@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "base_main_sha": "904436fb8673cd0f8110ca7241acdd98e38ecb76",
-  "phase": "deduplicated",
+  "phase": "final_scan",
   "publication_ready": false,
   "items": [
     {
@@ -43,6 +43,25 @@
         {
           "url": "https://health.ec.europa.eu/medical-devices-eudamed/overview_en",
           "label": "欧盟委员会：EUDAMED实施安排"
+        }
+      ]
+    },
+    {
+      "id": "eu-phev",
+      "date": "2026-11-28",
+      "jurisdiction": "欧盟",
+      "agency": "欧盟委员会",
+      "stage": "拟议修订，尚待相应审议程序",
+      "title": "欧盟拟将部分插电式混合动力汽车排放计算规则更新推迟至2030年",
+      "rank": 5,
+      "facts": "据路透社11月28日报道，欧盟委员会提出延后原定11月29日更新的插电式混合动力汽车电动行驶比例系数（Utility Factor），拟对纯电续航至少80公里的车型暂时维持原计算系数至2029年底，并拟从11月29日起追溯适用。系数用于车辆型式认证中的二氧化碳排放计算；有关修订尚需履行相应欧盟审议程序。",
+      "scope": "符合续航要求的插电式混合动力汽车及其电池、动力系统供应链。",
+      "impact": "中国车企应核对车型纯电续航、型式认证方案和排放测算，评估延后更新对欧盟车型投放、车队排放目标和合规成本的影响；正式修订出台前仍需依据现行规则安排认证。本项与11月25日已报道的混合动力汽车进口配额属于不同监管措施。",
+      "deadline": "原计划2026年11月29日更新；拟追溯至该日适用暂缓安排，2027至2029年维持相应系数，2030年1月1日起更新。",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/sustainability/climate-energy/eu-set-delay-plug-in-hybrid-emissions-rating-update-until-2030-2026-11-28/",
+          "label": "Reuters：欧盟委员会11月28日拟议调整说明"
         }
       ]
     },
@@ -191,7 +210,8 @@
         "EUR-Lex JS challenge"
       ],
       "duplicate": "CPTPP network",
-      "EUDAMED": "委员会官方过渡时间表PDF及官网已打开核对，11月28日到期"
+      "EUDAMED": "委员会官方过渡时间表PDF及官网已打开核对，11月28日到期",
+      "phev": "11月28日Reuters原文核验；CNA转载委员会公告打开失败，未作为链接列入"
     },
     "UK": {
       "checked": [
@@ -247,11 +267,11 @@
   },
   "last_error": null,
   "next_actions": [
-    "终扫",
-    "最终来源回查",
-    "发布"
+    "逐一回查最终来源",
+    "确认可发布",
+    "写入main"
   ],
-  "summary": "美国延长进口供应链披露规则意见期限、提高消费品安全罚款上限；欧盟医疗器械存量登记过渡期届满；澳大利亚通过天然气出口许可及保供立法；墨西哥释放加强原产地核查信号。",
+  "summary": "美国延长进口供应链披露规则意见期限、提高消费品安全罚款上限；欧盟医疗器械存量登记过渡期届满，拟推迟插混汽车排放计算规则更新；澳大利亚通过天然气出口许可及保供立法。",
   "dedup": {
     "range": "2026-11-22至2026-11-28",
     "previous": [
@@ -331,8 +351,18 @@
         "id": "us-chromium",
         "exactTitle": false,
         "urlMatches": []
+      },
+      {
+        "id": "eu-phev",
+        "exactTitle": false,
+        "urlMatches": [],
+        "event": "与11月25日进口配额不同，系11月28日排放型式认证拟议修订"
       }
     ],
     "manual": "逐事件比对，排除前期已收录的对华关税、日方钢材和化工、韩方PVC/镀锡板、加拿大铝挤压材及其他案件。焊接管线管、三氧化铬为11月27日正式刊登的独立案件。"
+  },
+  "final_scan": {
+    "completed": true,
+    "notes": "补查11月28日最新贸易/产品准入、出口管制动态及印日韩；新增欧盟插混排放计算独立事项，其余重复或未核实候选未录入。加拿大CBSA具体公告三次直开失败，剔除。"
   }
 }
