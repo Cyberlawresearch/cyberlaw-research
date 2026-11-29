@@ -1,8 +1,8 @@
 {
   "date": "2026-11-29",
   "base_main_sha": "904436fb8673cd0f8110ca7241acdd98e38ecb76",
-  "phase": "verified",
-  "publication_ready": false,
+  "phase": "publication_ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "us-cbp",
@@ -273,9 +273,8 @@
     "resolution": "候选剔除，不影响已核验条目"
   },
   "next_actions": [
-    "标记publication_ready",
-    "提交正文、首页与归档",
-    "核验对应部署及公开页面"
+    "正式写入main三文件",
+    "公开页面及部署验收"
   ],
   "summary": "美国延长进口供应链披露规则意见期限、提高消费品安全罚款上限；欧盟医疗器械存量登记过渡期届满，拟推迟插混汽车排放计算规则更新；澳大利亚通过天然气出口许可及保供立法。",
   "dedup": {
