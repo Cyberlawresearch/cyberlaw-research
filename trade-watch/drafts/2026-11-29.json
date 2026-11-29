@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "base_main_sha": "904436fb8673cd0f8110ca7241acdd98e38ecb76",
-  "phase": "publication_ready",
+  "phase": "main_written",
   "publication_ready": true,
   "items": [
     {
@@ -273,8 +273,7 @@
     "resolution": "候选剔除，不影响已核验条目"
   },
   "next_actions": [
-    "正式写入main三文件",
-    "公开页面及部署验收"
+    "核验最终提交对应的Pages部署与三页面、来源"
   ],
   "summary": "美国延长进口供应链披露规则意见期限、提高消费品安全罚款上限；欧盟医疗器械存量登记过渡期届满，拟推迟插混汽车排放计算规则更新；澳大利亚通过天然气出口许可及保供立法。",
   "dedup": {
@@ -443,5 +442,33 @@
       "opened": true,
       "checked": "final re-open; specific document content and date checked"
     }
-  ]
+  ],
+  "publication_attempt": {
+    "stage": "main_readback",
+    "commits": {
+      "issue": "88fc62c4a02ae81f359cd6721786a171872cd55c",
+      "index": "dfa4c7b4e5b6cd3f4a51aa95a0587304b97a6777",
+      "archive": "b28a64a5094ffdfee57a4f28ac2a482c25328621"
+    },
+    "check": {
+      "issue": true,
+      "index": true,
+      "archive": true,
+      "newsCount": 9,
+      "tocCount": 9,
+      "sourceCount": 12,
+      "sourceMatch": true,
+      "archivePreviousCount": 81,
+      "archiveNewCount": 82,
+      "archiveFirst": "issues/2026-11-29.html",
+      "indexLatest": "issues/2026-11-29.html"
+    },
+    "attempts": [
+      {
+        "stage": "issue",
+        "operation": "fetch_file",
+        "result": "404 expected for new issue"
+      }
+    ]
+  }
 }
