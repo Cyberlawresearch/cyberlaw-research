@@ -9,6 +9,7 @@ import os
 from pathlib import Path
 import sys
 import time
+import traceback
 import uuid
 from urllib.parse import urljoin, urlsplit
 
@@ -39,8 +40,9 @@ def record(name, function):
         RESULTS.append({'test': name, 'status': 'passed', 'detail': detail})
         print('PASS', name, flush=True)
     except Exception as error:
-        RESULTS.append({'test': name, 'status': 'failed', 'detail': str(error)[:3000]})
-        print('FAIL', name, str(error)[:500], flush=True)
+        detail = traceback.format_exc()
+        RESULTS.append({'test': name, 'status': 'failed', 'detail': detail[-3000:]})
+        print('FAIL', name, detail[-3000:], flush=True)
 
 
 def fixture(browser, body, url=FIXTURE_URL):
@@ -217,12 +219,17 @@ def live_checks(browser, site, output):
         navigate('articles/2026-09-02-lessig-code.html')
         actions = page.locator('.ctx-actions').first
         actions.locator('[data-note-inline]').wait_for()
-        heading = page.locator('main h1').inner_text()
+        title = page.locator('main h1')
+        # The shared interior design splits author and work into block spans.
+        # The canonical complete heading is its DOM text; innerText inserts a
+        # visual line break between those spans, which is not part of the title.
+        heading = title.text_content().strip()
+        assert ' '.join(title.inner_text().split()).replace('： ', '：') == ' '.join(heading.split()), 'Visible heading differs from canonical title'
         actions.locator('[data-note-inline]').click()
         actions.locator('.note-inline-text').fill(prefix)
         actions.locator('[data-note-save]').click()
         note = get(page, note_key)[0]; favorite = get(page, full_key)[0]
-        assert note['sourceTitle'] == favorite['title'] == heading
+        assert note['sourceTitle'] == favorite['title'] == heading, (note['sourceTitle'], favorite['title'], heading)
         assert note['favoriteId'] == favorite['id'] and '#' in note['sourceUrl']
         assert '写笔记' not in note['sourceExcerpt']
         navigate('notes.html')
