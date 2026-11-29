@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-29",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-11-29-duguit-transformations-du-droit-public.html",
+  "target_path": "articles/2026-11-29-duguit-transformations-du-droit-public.html",
+  "book": {
+    "author": "Léon Duguit（莱昂·狄骥）",
+    "original_title": "Les transformations du droit public",
+    "publisher": "Armand Colin",
+    "year": "1913",
+    "edition": "",
+    "text_version": "1913年法文著作；据学术网站2014—2015年分章重刊"
+  },
+  "source_urls": [
+    "https://www.revuegeneraledudroit.eu/blog/2014/08/07/les-transformations-du-droit-public-introduction/",
+    "https://www.revuegeneraledudroit.eu/blog/2014/08/07/les-transformations-du-droit-public-chapitre-1/",
+    "https://www.revuegeneraledudroit.eu/blog/2014/09/04/les-transformations-du-droit-public-chapitre-2/",
+    "https://www.revuegeneraledudroit.eu/blog/2014/10/02/les-transformations-du-droit-public-chapitre-3/",
+    "https://www.revuegeneraledudroit.eu/blog/2014/11/06/les-transformations-du-droit-public-chapitre-4/",
+    "https://www.revuegeneraledudroit.eu/blog/2014/12/04/les-transformations-du-droit-public-chapitre-5/",
+    "https://www.revuegeneraledudroit.eu/blog/2015/01/01/les-transformations-du-droit-public-chapitre-6/",
+    "https://www.revuegeneraledudroit.eu/blog/2015/02/05/les-transformations-du-droit-public-chapitre-7/",
+    "https://www.revuegeneraledudroit.eu/blog/2015/02/05/les-transformations-du-droit-public-conclusion/",
+    "https://books.google.com/books/about/Les_transformations_du_droit_public.html?id=8lVMAAAAIAAJ",
+    "https://openlibrary.org/books/OL24151195M/Law_in_the_modern_state",
+    "https://droitphilosophie.com/articles/l.-duguit-et-m.-hauriou-:-un-dialogue-juridique-au-prisme-de-la-sociologie-1757/",
+    "https://juspoliticum.com/articles/La-doctrine-juridique-pendant-la-Guerre-a-propos-de-Maurice-Hauriou-et-de-Leon-Duguit",
+    "https://www.jstor.org/stable/1946272"
+  ],
+  "original_verification": "查阅法国公法学术网站全书引言、七章、结论的法文重刊，按全书结构核对各章的代表性论证及案例；未逐段通读、未逐字校勘书影。1913年书目与1919年英译本书目分别核对。",
+  "chapter_sources": [
+    "https://www.revuegeneraledudroit.eu/blog/2014/08/07/les-transformations-du-droit-public-introduction/",
+    "https://www.revuegeneraledudroit.eu/blog/2014/08/07/les-transformations-du-droit-public-chapitre-1/",
+    "https://www.revuegeneraledudroit.eu/blog/2014/09/04/les-transformations-du-droit-public-chapitre-2/",
+    "https://www.revuegeneraledudroit.eu/blog/2014/10/02/les-transformations-du-droit-public-chapitre-3/",
+    "https://www.revuegeneraledudroit.eu/blog/2014/11/06/les-transformations-du-droit-public-chapitre-4/",
+    "https://www.revuegeneraledudroit.eu/blog/2014/12/04/les-transformations-du-droit-public-chapitre-5/",
+    "https://www.revuegeneraledudroit.eu/blog/2015/01/01/les-transformations-du-droit-public-chapitre-6/",
+    "https://www.revuegeneraledudroit.eu/blog/2015/02/05/les-transformations-du-droit-public-chapitre-7/",
+    "https://www.revuegeneraledudroit.eu/blog/2015/02/05/les-transformations-du-droit-public-conclusion/"
+  ],
+  "critics": [
+    {
+      "author": "Maurice Hauriou",
+      "work": "Principes de droit public",
+      "year": 1910,
+      "source": "https://www.revuegeneraledudroit.eu/blog/2014/09/04/les-transformations-du-droit-public-chapitre-2/",
+      "scope": "据狄骥第二章所引奥里乌论述，结合第六章有关裁判执行的直接争论及Milet研究；未通读奥里乌原著"
+    },
+    {
+      "author": "Marc Milet",
+      "work": "L. Duguit et M. Hauriou : un dialogue juridique au prisme de la sociologie",
+      "year": 2022,
+      "source": "https://droitphilosophie.com/articles/l.-duguit-et-m.-hauriou-:-un-dialogue-juridique-au-prisme-de-la-sociologie-1757/",
+      "scope": "核对文章有关公共服务思想史与社会学分歧的正文"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html全历史标题",
+    "classics-history.html",
+    "data/books.json",
+    "最新main完整递归树"
+  ],
+  "duplicate_found": false,
+  "sections": 45,
+  "prose_length": 10325,
+  "han_characters": 9312,
+  "checked_at": "2026-11-29",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "article_blob_sha": "a6f244d34634726e7bf1e66a7634b48d912e70bb",
+  "base_main_sha": "c7e40bb2067d310a758d24bf012bc23a44953d81",
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
