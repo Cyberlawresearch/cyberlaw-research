@@ -3,13 +3,100 @@
   "base_main_sha": "904436fb8673cd0f8110ca7241acdd98e38ecb76",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "us-cpsc",
+      "source": "https://www.federalregister.gov/d/2026-24153",
+      "date": "2026-11-27",
+      "title": "美国提高消费品安全民事罚款上限",
+      "stage": "正式公告，2027年1月1日后发生的违法适用",
+      "facts": "单项14万美元，相关系列2035万美元，原12万及1715万美元"
+    },
+    {
+      "id": "us-chromium",
+      "source": "https://www.federalregister.gov/d/2026-24053",
+      "date": "2026-11-27",
+      "title": "美国公布印度、土耳其三氧化铬产业损害终裁",
+      "stage": "11月23日裁定、27日正式刊登"
+    },
+    {
+      "id": "us-pipe",
+      "source": "https://www.federalregister.gov/d/2026-24047",
+      "date": "2026-11-27",
+      "title": "美国公布韩国、土耳其焊接管线管期满复审损害裁定",
+      "stage": "11月23日裁定、27日正式刊登"
+    }
+  ],
+  "coverage": {
+    "US": {
+      "checked": [
+        "Federal Register 11/27",
+        "OFAC recent actions"
+      ],
+      "candidates": [
+        "2026-24153",
+        "2026-24053",
+        "2026-24047"
+      ]
+    },
+    "EU": {
+      "checked": [
+        "DG Trade news",
+        "EUR-Lex daily view"
+      ],
+      "limitations": [
+        "EUR-Lex JS challenge"
+      ],
+      "duplicate": "CPTPP network"
+    },
+    "UK": {
+      "checked": [
+        "TRA latest",
+        "GOV.UK search"
+      ],
+      "candidate": "Import Trends Monitor"
+    },
+    "Japan": {
+      "checked": [
+        "METI search"
+      ],
+      "limitations": [
+        "METI press list 403"
+      ],
+      "duplicate": "steel and chemical tariffs"
+    },
+    "Korea": {
+      "checked": [
+        "MOTIR search"
+      ],
+      "limitations": [
+        "list route 404"
+      ],
+      "duplicate": "PVC/tinplate and origin enforcement"
+    },
+    "India": {
+      "checked": [
+        "DGTR latest"
+      ],
+      "duplicate": "TDI, clavulanic acid, copper"
+    },
+    "Canada": {
+      "checked": [
+        "CBSA search"
+      ],
+      "candidate": "refined sugar, direct open timeout"
+    },
+    "Australia": {
+      "checked": [
+        "trade remedy DCR search"
+      ],
+      "limitations": [
+        "current cases route inaccessible"
+      ]
+    }
+  },
   "last_error": null,
   "next_actions": [
-    "逐法域检索",
-    "事实与来源核验",
-    "事件级去重",
-    "发布"
+    "补查其他法域、最终链接回查、去重及发布"
   ]
 }
