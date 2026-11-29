@@ -1,30 +1,172 @@
 {
   "date": "2026-11-29",
   "base_main_sha": "904436fb8673cd0f8110ca7241acdd98e38ecb76",
-  "phase": "researching",
+  "phase": "candidate_verified",
   "publication_ready": false,
   "items": [
     {
-      "id": "us-cpsc",
-      "source": "https://www.federalregister.gov/d/2026-24153",
+      "id": "us-cbp",
       "date": "2026-11-27",
-      "title": "美国提高消费品安全民事罚款上限",
-      "stage": "正式公告，2027年1月1日后发生的违法适用",
-      "facts": "单项14万美元，相关系列2035万美元，原12万及1715万美元"
+      "jurisdiction": "美国",
+      "agency": "海关与边境保护局（CBP）",
+      "stage": "拟议规则预先公告征求意见延期",
+      "title": "美国延长进口供应链信息披露规则征求意见期限",
+      "rank": 5,
+      "facts": "11月27日，CBP在《联邦公报》发布延期通知（91 FR 76652），将9月2日发布的进口供应链透明度规则预先公告的意见期限延长45天。拟议规则旨在强化进口商品供应链信息掌握能力，尤其是识别通过第三国非法转运规避美国海关和贸易法律的行为。",
+      "scope": "美国进口商、报关代理、承运人及境外生产商和供应商。",
+      "impact": "对美出口企业及在第三国设厂企业可提前整理原料采购、生产加工、供应商及物流单证，评估向美国进口商提供上游溯源资料的成本和商业秘密保护安排；目前尚无新增强制申报义务。",
+      "deadline": "原截止日2026年12月1日，延至2027年1月15日；案号USCBP-2026-1058。",
+      "sources": [
+        {
+          "url": "https://www.federalregister.gov/d/2026-24149",
+          "label": "Federal Register：CBP延期通知（2026-24149）"
+        }
+      ]
     },
     {
-      "id": "us-chromium",
-      "source": "https://www.federalregister.gov/d/2026-24053",
+      "id": "eu-eudamed",
+      "date": "2026-11-28",
+      "jurisdiction": "欧盟",
+      "agency": "欧盟委员会／卫生与食品安全总司",
+      "stage": "既有法规过渡期届满",
+      "title": "欧盟医疗器械EUDAMED存量产品登记过渡期届满",
+      "rank": 5,
+      "facts": "按照欧盟委员会公布的过渡时间表，2026年11月28日为相关存量医疗器械在欧洲医疗器械数据库（EUDAMED）的UDI/器械模块完成登记的期限。适用对象包括在5月28日模块强制使用前已有首件产品投放欧盟市场、此后仍继续投放的旧指令下过渡器械及新法规下器械。",
+      "scope": "依MDR或IVDR规则进入欧盟市场的相关医疗器械和体外诊断医疗器械。",
+      "impact": "中国制造商应会同欧盟授权代表、进口商核实经营主体登记及SRN、器械标识和数据库记录，保证与标签和技术文件一致；对尚未完成必要登记的产品，应在继续投放前整改。",
+      "deadline": "2026年5月28日模块强制使用；2026年11月28日相关存量器械登记期限届满。",
+      "sources": [
+        {
+          "url": "https://health.ec.europa.eu/document/download/3bb39d28-dcaa-4907-9ea9-ea89cee091c0_en?filename=md_eudamed_tp-leg-reg-devices_en.pdf",
+          "label": "欧盟委员会：存量器械登记过渡时间表"
+        },
+        {
+          "url": "https://health.ec.europa.eu/medical-devices-eudamed/overview_en",
+          "label": "欧盟委员会：EUDAMED实施安排"
+        }
+      ]
+    },
+    {
+      "id": "au-gas",
       "date": "2026-11-27",
-      "title": "美国公布印度、土耳其三氧化铬产业损害终裁",
-      "stage": "11月23日裁定、27日正式刊登"
+      "jurisdiction": "澳大利亚",
+      "agency": "联邦议会／资源部等",
+      "stage": "立法已获议会通过，分阶段实施",
+      "title": "澳大利亚议会通过天然气国内保供制度及出口许可立法",
+      "rank": 5,
+      "facts": "11月27日，澳大利亚政府宣布国内天然气保供制度的立法方案获议会通过，包括保供、征费及配套修法三项法案。新制度将建立液化天然气出口许可框架，并要求相关出口商向澳大利亚国内市场供应相当于年度出口量最高20%的天然气。据路透社，西澳大利亚州因已有独立保供制度而基本豁免，既有合同不受新政策影响。",
+      "scope": "澳大利亚LNG出口项目，尤其东海岸项目及东北亚长期采购商。",
+      "impact": "中国能源进口商应区分现有合同和新增采购协议，核实供应项目是否纳入保供义务，并在新增长协中明确交付量调整、监管变化及替代货源机制，评估现货采购和运输成本。",
+      "deadline": "政府宣布出口许可框架自2027年1月1日启动；国内供气义务自2028年1月1日起适用。",
+      "sources": [
+        {
+          "url": "https://minister.dcceew.gov.au/bowen/media-releases/joint-media-release-australian-gas-reserved-australians",
+          "label": "澳大利亚政府：11月27日联合公告"
+        },
+        {
+          "url": "https://www.industry.gov.au/mining-oil-and-gas/oil-and-gas/domestic-gas-reservation-scheme",
+          "label": "澳大利亚工业部：制度及时间表"
+        },
+        {
+          "url": "https://www.reuters.com/business/energy/australia-clears-gas-reservation-law-industry-warns-prolonged-uncertainty-2026-11-27/",
+          "label": "Reuters：适用范围及供应链背景"
+        }
+      ]
+    },
+    {
+      "id": "us-cpsc",
+      "date": "2026-11-27",
+      "jurisdiction": "美国",
+      "agency": "消费品安全委员会（CPSC）",
+      "stage": "正式公布罚款上限调整，尚未适用",
+      "title": "美国提高消费品安全违法行为民事罚款上限",
+      "rank": 5,
+      "facts": "11月27日，CPSC公布依据法定生活成本调整机制修订的民事罚款上限。涉及《消费品安全法》《联邦危险物质法》和《易燃织物法》的相关违法行为，单项最高罚款由12万美元提高至14万美元，一系列相关违法行为的最高罚款由1715万美元提高至2035万美元。",
+      "scope": "受上述法律约束的消费品，包括儿童用品、纺织品及含危险物质的产品等。",
+      "impact": "中国出口商和美国进口商应复核产品测试、标签、合规证书、缺陷报告和召回机制；在采购合同中明确质量追溯、监管报告配合和费用分担，避免批量产品的相关违法行为累积造成高额风险。",
+      "deadline": "新上限适用于2027年1月1日之后发生的违法行为。",
+      "sources": [
+        {
+          "url": "https://www.federalregister.gov/d/2026-24153",
+          "label": "Federal Register：CPSC罚款上限调整公告（2026-24153）"
+        }
+      ]
+    },
+    {
+      "id": "mx-origin",
+      "date": "2026-11-26",
+      "jurisdiction": "墨西哥",
+      "agency": "经济部",
+      "stage": "部长政策表态，未公布新规则",
+      "title": "墨西哥呼吁亚太贸易伙伴加强原产地及转运核查",
+      "rank": 4,
+      "facts": "据路透社11月26日报道，墨西哥经济部长埃布拉德在越南举行的环太平洋贸易部长会议上呼吁各方提高商品可追溯性，防止通过第三国非法转运取得优惠关税。相关表态发生在美国要求墨西哥在美墨加协定谈判中加强原产地审查的背景下。",
+      "scope": "经墨西哥或其他亚太经济体生产、加工并输往北美的商品，尤其汽车零部件、电子产品和医药产品供应链。",
+      "impact": "在墨西哥投资生产的中国企业应依据产品具体原产地规则核算区域价值成分、保留实际加工与原材料记录，并核实优惠税率申报依据。现有规则仍适用，不能将部长表态视为已调整的区域价值比例。",
+      "deadline": "11月26日公开表态；未公布新规则实施或申报期限。",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/china/mexico-urges-asian-trade-partners-crack-down-tariff-dodging-2026-11-26/",
+          "label": "Reuters：墨西哥经济部长在越南会议上的表态"
+        }
+      ]
+    },
+    {
+      "id": "uk-tra",
+      "date": "2026-11-27",
+      "jurisdiction": "英国",
+      "agency": "贸易救济署（TRA）",
+      "stage": "监管监测报告，非调查立案",
+      "title": "英国贸易救济署公布最新进口异常监测报告",
+      "rank": 4,
+      "facts": "11月27日，TRA公布截至9月底的进口趋势监测报告。在最近12个月的全球进口数据中，税号58063210项下化纤窄幅机织物进口量同比增加160%、单位价格下降65%；税号84433100项下多功能打印设备分别增加144%、下降64%。两项均被识别为量价异常。报告用于识别可能需要进一步调查的产品，不是倾销或损害认定；按国家分组的统计采用发运国而非原产国。",
+      "scope": "英国贸易救济监测所列产品，包括纺织、机械及金属等商品。",
+      "impact": "涉及所列税号的中国出口商应按型号、质量等级和交易条件保留出口价格、成本和数量记录，向英国客户提供准确归类与原产地资料，以便应对潜在调查。",
+      "deadline": "报告于11月27日发布，数据截至9月30日；未启动调查或设置应诉期限。",
+      "sources": [
+        {
+          "url": "https://www.gov.uk/government/publications/import-trends-monitor/uk-imports-trends-monitor-imports-up-to-30-september-2026-html",
+          "label": "TRA：2026年9月进口趋势监测报告"
+        }
+      ]
     },
     {
       "id": "us-pipe",
-      "source": "https://www.federalregister.gov/d/2026-24047",
       "date": "2026-11-27",
-      "title": "美国公布韩国、土耳其焊接管线管期满复审损害裁定",
-      "stage": "11月23日裁定、27日正式刊登"
+      "jurisdiction": "美国",
+      "agency": "国际贸易委员会（USITC）",
+      "stage": "第二次期满复审损害裁定正式刊登",
+      "title": "美国正式公布韩国和土耳其焊接管线管期满复审损害裁定",
+      "rank": 4,
+      "facts": "11月27日，《联邦公报》刊登USITC第二次五年期满复审结果（701-TA-525、731-TA-1260至1261）。委员会于11月23日完成裁定，认定撤销针对韩国和土耳其焊接管线管的反倾销税令及针对土耳其的反补贴税令，很可能导致美国产业实质损害持续或再次发生。",
+      "scope": "韩国及土耳其原产涉案焊接管线管，油气管线及相关工程采购。",
+      "impact": "从韩国或土耳其采购涉案管材供美的贸易商及工程企业，应继续将既有双反税负纳入报价，核实生产商和适用税率，避免将期满复审误作税令自动终止。",
+      "deadline": "11月23日裁定、11月27日正式刊登；本公告未调整税率，后续延续税令以商务部公告为准。",
+      "sources": [
+        {
+          "url": "https://www.federalregister.gov/d/2026-24047",
+          "label": "Federal Register：USITC期满复审损害裁定（2026-24047）"
+        }
+      ]
+    },
+    {
+      "id": "us-chromium",
+      "date": "2026-11-27",
+      "jurisdiction": "美国",
+      "agency": "国际贸易委员会（USITC）",
+      "stage": "产业损害肯定性终裁正式刊登",
+      "title": "美国正式公布印度和土耳其三氧化铬贸易救济损害终裁",
+      "rank": 4,
+      "facts": "11月27日，《联邦公报》刊登USITC的最终产业损害认定（701-TA-779、731-TA-1765至1766）。委员会11月23日完成裁定，认定来自印度和土耳其的倾销三氧化铬以及来自印度的受补贴三氧化铬进口造成美国产业实质损害。",
+      "scope": "印度、土耳其原产三氧化铬（美国税则号2819.10.00），涉及金属表面处理等化工供应链。",
+      "impact": "中国化工企业在印度或土耳其布局涉案产品生产并对美销售时，应提前核查供应商税率、保证金和进口合同税负分担；美国采购商可能调整来源，相关替代供应需具备真实原产地证明。",
+      "deadline": "11月23日裁定、11月27日正式刊登；具体税令及执行日期以美国商务部后续公告为准。",
+      "sources": [
+        {
+          "url": "https://www.federalregister.gov/d/2026-24053",
+          "label": "Federal Register：USITC产业损害终裁（2026-24053）"
+        }
+      ]
     }
   ],
   "coverage": {
@@ -37,7 +179,8 @@
         "2026-24153",
         "2026-24053",
         "2026-24047"
-      ]
+      ],
+      "CBP": "11/27公告正文核验"
     },
     "EU": {
       "checked": [
@@ -47,14 +190,16 @@
       "limitations": [
         "EUR-Lex JS challenge"
       ],
-      "duplicate": "CPTPP network"
+      "duplicate": "CPTPP network",
+      "EUDAMED": "委员会官方过渡时间表PDF及官网已打开核对，11月28日到期"
     },
     "UK": {
       "checked": [
         "TRA latest",
         "GOV.UK search"
       ],
-      "candidate": "Import Trends Monitor"
+      "candidate": "Import Trends Monitor",
+      "TRA": "11/27正式报告正文核验"
     },
     "Japan": {
       "checked": [
@@ -84,7 +229,8 @@
       "checked": [
         "CBSA search"
       ],
-      "candidate": "refined sugar, direct open timeout"
+      "candidate": "refined sugar, direct open timeout",
+      "excluded": "CBSA糖复审具体公告直接打开三次失败，未收录"
     },
     "Australia": {
       "checked": [
@@ -92,11 +238,18 @@
       ],
       "limitations": [
         "current cases route inaccessible"
-      ]
+      ],
+      "gas": "议会通过，部长联合公告及部门实施方案已打开"
+    },
+    "Mexico": {
+      "status": "Reuters 11/26原文核验，政策表态"
     }
   },
   "last_error": null,
   "next_actions": [
-    "补查其他法域、最终链接回查、去重及发布"
-  ]
+    "近7日逐条回查",
+    "最终来源核验与结束前终扫",
+    "正式发布"
+  ],
+  "summary": "美国延长进口供应链披露规则意见期限、提高消费品安全罚款上限；欧盟医疗器械存量登记过渡期届满；澳大利亚通过天然气出口许可及保供立法；墨西哥释放加强原产地核查信号。"
 }
