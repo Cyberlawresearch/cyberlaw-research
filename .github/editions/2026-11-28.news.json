@@ -1,0 +1,1177 @@
+{
+  "date": "2026-11-28",
+  "column": "brief",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-11-28-tech-law-brief.html",
+  "mode": "facts_only",
+  "analysis_pending": true,
+  "news_count": 20,
+  "distribution": {
+    "domestic": 7,
+    "foreign": 13
+  },
+  "checked_at": "2026-11-29T08:15:58+08:00",
+  "updated_at": "2026-11-29T08:15:58+08:00",
+  "last_news_scan_at": "2026-11-29T08:15:58+08:00",
+  "content_verified": true,
+  "publication_ready": true,
+  "base_main_sha": "920d31435e57e155a30f37e5a74ce5652dfd20aa",
+  "checks": {
+    "all_sources_opened_for_candidates": false,
+    "domestic_major_omission_review": false,
+    "domestic_under_six_special_search": false,
+    "local_language_scan_korea_japan_vietnam": false,
+    "seven_day_event_dedup": true,
+    "final_recent_rescan": false,
+    "original_titles_final_review": true,
+    "background": false,
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true,
+    "foreign_layout_structure": true,
+    "prior_background_checked": false,
+    "background_outlook": false,
+    "all_sources_successfully_accessed": false
+  },
+  "coverage": {
+    "domestic_sources": [
+      {
+        "source": "国家网信办",
+        "entry_url": "https://www.cac.gov.cn/yaowen/wxyw/A093602index_1.htm",
+        "status": "checked_no_qualifying_item",
+        "notes": "打开要闻列表，27日数字身份等为已刊，28日可见回顾性内容。",
+        "checked_at": null
+      },
+      {
+        "source": "工信部",
+        "entry_url": "https://www.miit.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "notes": "打开首页，27日监管工作部署已刊。",
+        "checked_at": null
+      },
+      {
+        "source": "市场监管总局",
+        "entry_url": "https://www.samr.gov.cn/xw/sj/art/2026/art_33b801e2898840eb8980482b0eea2581.html",
+        "status": "checked_with_candidates",
+        "notes": "打开信息无障碍标准报道。",
+        "checked_at": null
+      },
+      {
+        "source": "国家数据局",
+        "entry_url": "https://www.nda.gov.cn/sjj/swdt/dfdt/1127/20261127194051984062960_mobile.html",
+        "status": "checked_with_candidates",
+        "notes": "天津条例索引全文可读，直接打开失败；天津日报及政策库正文可读。",
+        "checked_at": null
+      },
+      {
+        "source": "国务院",
+        "entry_url": "https://www.gov.cn/",
+        "status": "access_failed",
+        "notes": "栏目访问403。",
+        "checked_at": null
+      },
+      {
+        "source": "全国人大",
+        "entry_url": "https://www.npc.gov.cn/",
+        "status": "access_failed",
+        "notes": "访问超时。",
+        "checked_at": null
+      },
+      {
+        "source": "科技部",
+        "entry_url": "https://www.most.gov.cn/",
+        "status": "access_failed",
+        "notes": "访问超时。",
+        "checked_at": null
+      },
+      {
+        "source": "商务部",
+        "entry_url": "https://www.mofcom.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "notes": "打开首页，服务贸易规划已刊。",
+        "checked_at": null
+      },
+      {
+        "source": "国家发展改革委",
+        "entry_url": "https://www.ndrc.gov.cn/",
+        "status": "not_checked",
+        "notes": "打开首页并初筛，尚未巡视全部专栏。",
+        "checked_at": null
+      },
+      {
+        "source": "公安部",
+        "entry_url": "https://www.mps.gov.cn/",
+        "status": "access_failed",
+        "notes": "访问521。",
+        "checked_at": null
+      },
+      {
+        "source": "最高人民法院",
+        "entry_url": "https://www.court.gov.cn/index.html",
+        "status": "not_checked",
+        "notes": "打开首页，已刊AI司法草案相关内容；需补专项检索。",
+        "checked_at": null
+      },
+      {
+        "source": "最高人民检察院",
+        "entry_url": "https://www.spp.gov.cn/",
+        "status": "access_failed",
+        "notes": "访问403。",
+        "checked_at": null
+      },
+      {
+        "source": "国家金融监督管理总局",
+        "entry_url": "https://www.nfra.gov.cn/",
+        "status": "access_failed",
+        "notes": "访问403。",
+        "checked_at": null
+      },
+      {
+        "source": "人民银行",
+        "entry_url": "https://www.pbc.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "notes": "打开首页及相关报告，未发现可独立收录的重大新增。",
+        "checked_at": null
+      },
+      {
+        "source": "证监会",
+        "entry_url": "https://www.csrc.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "notes": "27日网络虚假信息处罚已刊。",
+        "checked_at": null
+      },
+      {
+        "source": "TC260",
+        "entry_url": "https://www.tc260.org.cn/",
+        "status": "checked_no_qualifying_item",
+        "notes": "打开列表，所见近期通知为已刊或旧闻。",
+        "checked_at": null
+      },
+      {
+        "source": "TC609",
+        "entry_url": "https://www.tc609.org.cn/",
+        "status": "checked_no_qualifying_item",
+        "notes": "打开网站可见列表，暂无合格新增。",
+        "checked_at": null
+      },
+      {
+        "source": "全国标准信息公共服务平台",
+        "entry_url": "https://std.samr.gov.cn/gb",
+        "status": "not_checked",
+        "notes": "检索返回27日具身智能项目已刊，待进一步查阅。",
+        "checked_at": null
+      },
+      {
+        "source": "中国信通院",
+        "entry_url": "https://www.caict.ac.cn/",
+        "status": "access_failed",
+        "notes": "访问超时。",
+        "checked_at": null
+      },
+      {
+        "source": "CNCERT",
+        "entry_url": "https://www.cert.org.cn/portal/index.htm",
+        "status": "checked_no_qualifying_item",
+        "notes": "打开首页，24日Cling事件已刊。",
+        "checked_at": null
+      },
+      {
+        "source": "国家知识产权局",
+        "entry_url": "https://www.cnipa.gov.cn/",
+        "status": "not_checked",
+        "notes": "打开首页初筛，未完成专栏。",
+        "checked_at": null
+      },
+      {
+        "source": "国家广电总局",
+        "entry_url": "https://www.nrta.gov.cn/",
+        "status": "not_checked",
+        "notes": "打开首页初筛。",
+        "checked_at": null
+      },
+      {
+        "source": "国家能源局",
+        "entry_url": "https://www.nea.gov.cn/",
+        "status": "not_checked",
+        "notes": "打开首页，27日公告未全部复核。",
+        "checked_at": null
+      },
+      {
+        "source": "自然资源部",
+        "entry_url": "https://www.mnr.gov.cn/",
+        "status": "not_checked",
+        "notes": "打开首页初筛。",
+        "checked_at": null
+      },
+      {
+        "source": "上海网信（媒体报道）",
+        "entry_url": "https://www.nbd.com.cn/articles/2026-11-26/4659737.html",
+        "status": "checked_with_candidates",
+        "notes": "每日经济新闻报道直接打开，待补原始链接。",
+        "checked_at": null
+      },
+      {
+        "source": "天津日报",
+        "entry_url": "https://epaper.tianjinwe.com/tjrb/html/2026-11/28/content_143078_4057697.htm",
+        "status": "checked_with_candidates",
+        "notes": "打开人大会议报道及卫星遥感数据报道；后者备案确切日期待查。",
+        "checked_at": null
+      },
+      {
+        "source": "香港特区政府",
+        "entry_url": "https://www.info.gov.hk/gia/general/202611/27/P2026112600362.htm",
+        "status": "checked_with_candidates",
+        "notes": "直接打开政府公报。",
+        "checked_at": null
+      },
+      {
+        "source": "北京、广东、江苏、湖南（部分检索）",
+        "entry_url": null,
+        "status": "not_checked",
+        "notes": "检索可见北京转发国家数据局征求意见、广东旧规划、江苏网信上海动态、湖南数据局列表；未完整查阅。",
+        "checked_at": null
+      },
+      {
+        "source": "国内权威、财经与专业媒体（部分）",
+        "entry_url": null,
+        "status": "not_checked",
+        "notes": "检索新华社、人民网、中新网、第一财经、澎湃、证券时报；每日经济新闻与天津日报打开正文；其余指定来源未全量完成。",
+        "checked_at": null
+      },
+      {
+        "source": "国家数据局（PC原文）",
+        "entry_url": "https://www.nda.gov.cn/sjj/swdt/dfdt/1127/20261127194051984062960_pc.html",
+        "status": "checked_with_candidates",
+        "notes": "天津市数据条例全文直读成功，已替换此前无法直开的移动端链接。",
+        "group": "中央机关",
+        "checked_at": null
+      },
+      {
+        "source": "国家数据局（11月28日最新动态）",
+        "entry_url": "https://www.nda.gov.cn/sjj/jgsz/jld/llh/llhldhd/1128/20261128190356539448068_pc.html",
+        "status": "checked_with_candidates",
+        "notes": "亚太数智赋能平台启动建设，新增候选。",
+        "group": "中央机关",
+        "checked_at": null
+      },
+      {
+        "source": "江苏省生态环境厅",
+        "entry_url": "https://sthjt.jiangsu.gov.cn/art/2026/11/26/art_83843_11865922.html",
+        "status": "checked_with_candidates",
+        "notes": "直接查阅人工智能生态环境服务商征集通知。",
+        "group": "重点地方",
+        "checked_at": null
+      },
+      {
+        "source": "北京市人民政府网站（新华社）",
+        "entry_url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202611/t20261127_4959379.html",
+        "status": "checked_with_candidates",
+        "notes": "查阅广电新规正式施行报道，结合广电总局两份原文核对。",
+        "group": "权威媒体",
+        "checked_at": null
+      },
+      {
+        "source": "国务院",
+        "entry_url": "https://www.gov.cn/yaowen/liebiao/",
+        "status": "access_failed",
+        "notes": "403 Forbidden",
+        "group": "中央机关",
+        "checked_at": null
+      },
+      {
+        "source": "全国人大",
+        "entry_url": "https://www.npc.gov.cn/npc/",
+        "status": "access_failed",
+        "notes": "TimeoutError",
+        "group": "中央机关",
+        "checked_at": null
+      },
+      {
+        "source": "科技部",
+        "entry_url": "https://www.most.gov.cn/kjbgz/",
+        "status": "checked_no_qualifying_item",
+        "notes": "科技部工作列表直读，所见可见最新条目为11月16日，未发现窗口内条目；不等于其他栏目全面完成。",
+        "group": "中央机关",
+        "checked_at": null
+      },
+      {
+        "source": "国家发展改革委",
+        "entry_url": "https://www.ndrc.gov.cn/xwdt/",
+        "status": "checked_no_qualifying_item",
+        "notes": "直读新闻及通知栏目，26日油价及对外投资格式文本不属于本栏重点。",
+        "group": "中央机关",
+        "checked_at": null
+      },
+      {
+        "source": "公安部",
+        "entry_url": "https://www.mps.gov.cn/",
+        "status": "access_failed",
+        "notes": "521",
+        "group": "中央机关",
+        "checked_at": null
+      },
+      {
+        "source": "最高人民法院",
+        "entry_url": "https://www.court.gov.cn/zixun.html",
+        "status": "checked_no_qualifying_item",
+        "notes": "法院资讯列表直读，27日利乐垄断后继民事诉讼针对包装设备及材料，不属于本栏数字竞争范围；28日枫桥式法庭等非本栏重点。",
+        "group": "中央机关",
+        "checked_at": null
+      },
+      {
+        "source": "最高人民检察院",
+        "entry_url": "https://www.spp.gov.cn/spp/xwfbh/wsfbt/",
+        "status": "access_failed",
+        "notes": "403 Forbidden",
+        "group": "中央机关",
+        "checked_at": null
+      },
+      {
+        "source": "国家金融监督管理总局",
+        "entry_url": "https://www.nfra.gov.cn/",
+        "status": "access_failed",
+        "notes": "403 Forbidden",
+        "group": "中央机关",
+        "checked_at": null
+      },
+      {
+        "source": "海关总署",
+        "entry_url": "http://www.customs.gov.cn/",
+        "status": "access_failed",
+        "notes": "400 Timeout fetching",
+        "group": "中央机关",
+        "checked_at": null
+      },
+      {
+        "source": "国家知识产权局",
+        "entry_url": "https://www.cnipa.gov.cn/",
+        "status": "not_checked",
+        "notes": "直读首页，仍须继续核查专栏。",
+        "group": "中央机关",
+        "checked_at": null
+      },
+      {
+        "source": "国家能源局",
+        "entry_url": "https://www.nea.gov.cn/",
+        "status": "not_checked",
+        "notes": "直读首页，仍须补查算力能源政策专栏。",
+        "group": "中央机关",
+        "checked_at": null
+      },
+      {
+        "source": "自然资源部",
+        "entry_url": "https://www.mnr.gov.cn/",
+        "status": "access_failed",
+        "notes": "400 Timeout fetching",
+        "group": "中央机关",
+        "checked_at": null
+      },
+      {
+        "source": "国家广播电视总局",
+        "entry_url": "https://www.nrta.gov.cn/",
+        "status": "checked_with_candidates",
+        "notes": "首页直读，另核对两项广电运营规章及新华社11月27日正式施行报道。",
+        "group": "中央机关",
+        "checked_at": null
+      }
+    ],
+    "international_notes": [
+      "已打开Reuters、CNIL、The Record、Bar and Bench、BleepingComputer上述候选正文。",
+      "韩国PIPC及政府简报检索最新主要为27日已刊，日语PPC季度报告索引与打开的历史快照不一致，越南司法部26日草案已刊，新加坡PDPC检索所见旧闻；尚未完成指定法域全量巡视。",
+      "本轮查阅日本PPC官网新着信息及季度报告PDF原文截图、英格兰银行FPC纪要、NHS England安全告警、CIRCL收录的CISA KEV记录；日、韩、越文检索已尝试但完整监管机构巡视未完。"
+    ],
+    "excluded": [
+      {
+        "title": "天津商业卫星遥感数据出境负面清单首个备案",
+        "reason": "天津日报11月28日正文已打开，但实际备案时间为不久前，需查明是否首次披露且属于72小时内新增。",
+        "url": "https://epaper.tianjinwe.com/tjrb/html/2026-11/28/content_143078_4057695.htm"
+      },
+      {
+        "title": "波士顿科学数据泄露通知",
+        "reason": "实际原始通知时间或新监管登记时间尚未可靠确认，保留为未核验候选，不纳入可刊数量。"
+      }
+    ],
+    "uncompleted": [
+      "指定来源逐项巡视仍未完全结束；已查阅来源与访问失败记录保留，不能视为全部完成。",
+      "完整近7日事件级终审、精确72小时复核、原题最终审校及整期发布终检未完成。"
+    ],
+    "domestic_low_count_review": {
+      "completed": false,
+      "notes": "初稿国内4条，已追加地方政策、主管机关动态、标准与传媒、司法监管、网络安全与产业等反向检索；新增3条国内候选，部分指定来源仍未完成逐项查阅。",
+      "new_candidates": [
+        "cn-apec-digital-platform",
+        "cn-jiangsu-ai-environment",
+        "cn-nrta-tv-effective"
+      ]
+    },
+    "recovery_audit": {
+      "date": "2026-11-28",
+      "prior_issue_range": "2026-11-21—2026-11-27",
+      "notes": "已读取7期正文标题逐项初筛；补充中央机关、地方数据与算力、标准评测、司法执法、国内媒体及日、韩、越语反向检索。部分来源仅返回检索摘要或旧闻，未标记完成。 后续再次实际访问13个中央机关入口，记录成功、拒绝和超时，仍须继续查阅地方、标准评测及媒体各指定来源。",
+      "publication_and_reader_status": {
+        "main_sha": "920d31435e57e155a30f37e5a74ce5652dfd20aa",
+        "pages_run_id": 46144913582,
+        "pages_deploy_job": 140978820066,
+        "pages_deploy_conclusion": "success",
+        "trade_source_run_id": 46145340449,
+        "reader_regression_run_id": 46145340375,
+        "reader_regression_artifact_id": 15263178116,
+        "reader_regression": "13项隔离样例通过，deployed-reader-journey失败且detail为空；截图定位到莱斯格经典文章页面，尚未确认具体断言，未修改测试或公共脚本。"
+      }
+    },
+    "manual_publication": {
+      "scope": "根据用户明确要求补发11月28日，采用可靠替代来源；沿用19条已有真实原文查阅核验记录，复核重要条目和源链接、法律状态、历史时效与近七日去重，补入1条直接查阅日本内阁府文件的新闻，剔除1条时效未核实候选。覆盖未全部完成，不据此伪造检查项。",
+      "history_dates": [
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27"
+      ],
+      "excluded": [
+        {
+          "key": "us-boston-medical",
+          "title": "波士顿科学向受影响个人发出数据泄露通知",
+          "reason": "新增通知或登记日期没有核实，未纳入本期。",
+          "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
+        }
+      ],
+      "new_item": "jp-ai-regulatory-obstacles-results",
+      "rechecked_keys": [
+        "cn-tianjin-data",
+        "cn-hk-platform-worker",
+        "cn-accessibility",
+        "cn-shanghai-genai",
+        "cn-apec-digital-platform",
+        "fr-health-ai",
+        "us-openai-apple",
+        "nl-match",
+        "in-ai-author",
+        "us-cloud-one",
+        "fr-afp",
+        "intl-zodia",
+        "intl-drupal",
+        "intl-pcloud",
+        "uk-boe-fpc-ai"
+      ],
+      "targeted_historical_rescan": {
+        "checked_at": "2026-11-29T08:15:58+08:00",
+        "notes": "检索11月27—28日国内与国际新闻及日韩越语来源；日本内阁府新增反馈结果，网信办数字身份及数字素养已刊，未将29日新闻倒填28日。未完成全面巡视。",
+        "sources": [
+          "https://www8.cao.go.jp/kisei-kaikaku/",
+          "https://www.nda.gov.cn/sjj/swdt/list/index_pc_1.html",
+          "https://www.cac.gov.cn/wxzw/wxfb/A093702index_1.htm",
+          "https://www.cnfin.com/zs-lb/detail/20261128/4501640_1.html"
+        ]
+      }
+    }
+  },
+  "deduplication": {
+    "history_dates": [
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27"
+    ],
+    "note": "已读取各期正文及标题；未将初筛当成最终去重。"
+  },
+  "final_html_sha256": "5d2d37e1ad02b200a2335725d58e54c853519529a7e7bbc10a9509b8d63c65f3",
+  "next_actions": [
+    "确认main正式提交及对应Pages部署",
+    "保留尚未完成的全面来源覆盖审计，后续继续补查"
+  ],
+  "last_error": null,
+  "publication": {
+    "commit_sha": null,
+    "pages_run_id": null,
+    "pages_result": null,
+    "online_verified": null
+  },
+  "items": [
+    {
+      "key": "cn-tianjin-data",
+      "date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "jurisdiction": "中国",
+      "agency": "天津市人大常委会",
+      "title": "天津通过数据条例，明确数据权益、授权运营与跨境流动机制",
+      "original_title": "天津市数据条例",
+      "source_name": "国家数据局（转载天津市人大常委会）",
+      "url": "https://www.nda.gov.cn/sjj/swdt/dfdt/1127/20261127194051984062960_pc.html",
+      "fact": "11月27日，天津市人大常委会通过《天津市数据条例》，自2027年1月1日起施行，原《天津市促进大数据发展应用条例》同时废止。条例规定数据持有、使用和经营权益，明确委托处理数据的权益归属及公共数据授权运营安排，并提出按照国家规定实行数据跨境流动负面清单制度。",
+      "legal_status": "通过并公布，2027年1月1日起施行",
+      "verification_note": "国家数据局检索返回条例全文；直接打开DisabledError，另打开天津日报11月28日会议报道及专业政策库条例全文交叉核对。 本轮成功直接打开国家数据局PC版条例全文，核对通过日期、施行日期、数据权益与受托处理条款。 本次复核取得可读原文、官方转载或可靠媒体正文/报道；未重新直连成功的来源不另记为已打开。",
+      "domestic": true,
+      "additional_sources": [
+        {
+          "source_name": "天津日报",
+          "title": "市十八届人大常委会举行第二十九次会议",
+          "url": "https://epaper.tianjinwe.com/tjrb/html/2026-11/28/content_143078_4057697.htm"
+        },
+        {
+          "source_name": "智慧城市行业分析",
+          "title": "《天津市数据条例》自2027年1月1日起施行",
+          "url": "https://www.smartcity.team/policies/shujuyaosu/%E5%A4%A9%E6%B4%A5%E5%B8%82%E6%95%B0%E6%8D%AE%E6%9D%A1%E4%BE%8B/"
+        }
+      ],
+      "id": "research-item-1",
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      },
+      "recheck_method": "本次补发检索与既有逐条核验记录对照"
+    },
+    {
+      "key": "cn-hk-platform-worker",
+      "date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "jurisdiction": "中国香港",
+      "agency": "香港特区政府劳工处",
+      "title": "香港公布数码平台工作者补偿条例草案，拟规定平台工伤保险责任",
+      "original_title": "Digital Platform Workers Compensation Bill gazetted",
+      "source_name": "香港特区政府新闻公报",
+      "url": "https://www.info.gov.hk/gia/general/202611/27/P2026112600354.htm",
+      "fact": "11月27日，香港特区政府刊宪公布《数码平台工作者补偿条例草案》，拟为餐饮及货品配送平台工作者建立法定工伤补偿制度。草案规定营运商的补偿责任、强制工伤保险、事故报告、工作者记录及付款单据等义务，拟于12月9日提交立法会首读及二读。若获通过，条例将分阶段实施。",
+      "legal_status": "草案刊宪，待立法会审议",
+      "verification_note": "已打开政府新闻公报，核对香港时间9时及适用范围。 本次复核取得可读原文、官方转载或可靠媒体正文/报道；未重新直连成功的来源不另记为已打开。",
+      "domestic": true,
+      "additional_sources": [],
+      "id": "research-item-2",
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "recheck_method": "本次补发检索与既有逐条核验记录对照"
+    },
+    {
+      "key": "cn-accessibility",
+      "date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "jurisdiction": "中国",
+      "agency": "国家市场监督管理总局",
+      "title": "市场监管总局披露互联网内容无障碍可访问性国家标准修订情况",
+      "original_title": "信息无障碍国家标准修订发布",
+      "source_name": "市场监管总局",
+      "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_33b801e2898840eb8980482b0eea2581.html",
+      "fact": "11月27日，市场监管总局介绍修订发布的《信息技术 互联网内容无障碍可访问性技术要求与测试方法》国家标准。标准参考国际无障碍指南，覆盖网页和移动应用中的多媒体、键盘操作等可访问性要求，自2027年2月1日起实施。",
+      "legal_status": "标准修订发布，待实施",
+      "verification_note": "打开主管机关11月27日新闻正文；实际标准发布日期需进一步核查，本条日期暂按主管机关披露日。 本次复核取得可读原文、官方转载或可靠媒体正文/报道；未重新直连成功的来源不另记为已打开。",
+      "domestic": true,
+      "additional_sources": [],
+      "id": "research-item-3",
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "recheck_method": "本次补发检索与既有逐条核验记录对照"
+    },
+    {
+      "key": "cn-apec-digital-platform",
+      "date": "2026-11-28",
+      "event_date": "2026-11-28",
+      "jurisdiction": "中国",
+      "agency": "国家数据局、四川省人民政府",
+      "title": "亚太数智赋能创新发展合作平台在成都启动建设",
+      "original_title": "“亚太数智赋能创新发展合作平台”在蓉揭牌并启动建设",
+      "source_name": "国家数据局",
+      "url": "https://www.nda.gov.cn/sjj/jgsz/jld/yuying/yyldhd/1128/20261128190356539448068_pc.html",
+      "fact": "11月28日，国家数据局与四川省人民政府推动建设的亚太数智赋能创新发展合作平台在成都揭牌并启动建设。平台面向亚太经济体提供数智服务，拟在数据基础设施、数据资源开发利用、产业数字化转型和数字人才培养等方面开展合作，是2026年APEC会议成果之一。",
+      "legal_status": "揭牌并启动建设",
+      "verification_note": "直接打开国家数据局28日公告，并对照新华社报道；与此前APEC合作成果宣布相比，本条是平台实际启动建设。 本次复核取得可读原文、官方转载或可靠媒体正文/报道；未重新直连成功的来源不另记为已打开。",
+      "domestic": true,
+      "additional_sources": [
+        {
+          "source_name": "新华社",
+          "title": "亚太数智赋能创新发展合作平台揭牌并启动建设",
+          "url": "https://www3.xinhuanet.com/politics/20261128/5388d2f3ec1749359bf1b9c8fe0d99ff/c.html"
+        },
+        {
+          "source_name": "央视新闻（国家数据局转载）",
+          "title": "联播 | 亚太数智赋能创新发展合作平台启动建设",
+          "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/1128/20261128203720420730172_mobile.html"
+        }
+      ],
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。此前为APEC合作成果公布，本次为11月28日平台实际启动。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      },
+      "id": "research-item-4",
+      "recheck_method": "本次补发检索与既有逐条核验记录对照"
+    },
+    {
+      "key": "cn-shanghai-genai",
+      "date": "2026-11-26",
+      "event_date": "2026-11-26",
+      "jurisdiction": "中国",
+      "agency": "上海市网信办",
+      "title": "上海新增14款完成登记的生成式人工智能服务",
+      "original_title": "上海市新增14款已完成登记的生成式人工智能服务",
+      "source_name": "每日经济新闻",
+      "url": "https://www.nbd.com.cn/articles/2026-11-26/4659737.html",
+      "fact": "据每日经济新闻11月26日报道，上海市网信办公布新一批生成式人工智能应用登记信息，新增14款，累计已完成278款登记。已上线的应用或功能应在显著位置或产品详情页面标明上线编号，并按规定添加人工智能生成合成内容标识。",
+      "legal_status": "新增登记结果公布",
+      "verification_note": "打开每日经济新闻正文，区分应用登记和模型备案；待补主管机关原始链接。 本次复核取得可读原文、官方转载或可靠媒体正文/报道；未重新直连成功的来源不另记为已打开。",
+      "domestic": true,
+      "additional_sources": [
+        {
+          "source_name": "第一财经",
+          "title": "上海市新增14款已完成登记的生成式人工智能服务",
+          "url": "https://www.yicai.com/brief/103455483.html"
+        },
+        {
+          "source_name": "网信上海（我的钢铁网转载）",
+          "title": "上海市新增14款已完成登记的生成式人工智能服务",
+          "url": "https://news.mysteel.com/a/26112615/AFF02485DBB0F2E7.html"
+        }
+      ],
+      "id": "research-item-5",
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "recheck_method": "本次补发检索与既有逐条核验记录对照"
+    },
+    {
+      "key": "cn-jiangsu-ai-environment",
+      "date": "2026-11-26",
+      "event_date": "2026-11-26",
+      "jurisdiction": "中国",
+      "agency": "江苏省生态环境厅",
+      "title": "江苏征集生态环境领域人工智能服务商，涵盖辅助审批与监管执法",
+      "original_title": "关于征集江苏省“人工智能+生态环境”服务商的通知",
+      "source_name": "江苏省生态环境厅",
+      "url": "https://sthjt.jiangsu.gov.cn/art/2026/11/26/art_83843_11865922.html",
+      "fact": "11月26日，江苏省生态环境厅发布通知，面向全国征集人工智能与生态环境领域服务商，拟建立省级服务商资源池。征集范围包括智能辅助环评审批、非现场监管执法、案卷智能评查、大模型与智能体研发、高质量数据集建设等，要求申报者具备相应资质、技术能力和良好信用记录，申报截止12月11日。",
+      "legal_status": "征集通知",
+      "verification_note": "直接打开11月26日15:58主管部门通知，核对范围、资质和截止日。",
+      "domestic": true,
+      "additional_sources": [],
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "id": "research-item-6"
+    },
+    {
+      "key": "cn-nrta-tv-effective",
+      "date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "jurisdiction": "中国",
+      "agency": "国家广播电视总局",
+      "title": "有线电视和交互式网络电视运营新规施行，明确广告及数据安全要求",
+      "original_title": "今天起，电视不得播放开机广告",
+      "source_name": "新华社（北京市人民政府网站转载）",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202611/t20261127_4959379.html",
+      "fact": "11月27日，《有线广播电视运营服务管理规定》和《交互式网络电视运营服务管理暂行规定》正式施行。新规要求相关运营服务坚持直播优先，不得播放开机广告，明示收费信息并提供便捷的用户选择入口。有线电视运营者还须建立用户信息安全保障体系，规范数据处理并落实网络安全事件应急处置和报告义务。",
+      "legal_status": "10月27日公布，11月27日施行",
+      "verification_note": "打开新华社当日生效报道，并核对广电总局10月27日公布的两项规章正文；收录依据为实际施行而非重复公布。",
+      "domestic": true,
+      "additional_sources": [
+        {
+          "source_name": "国家广播电视总局",
+          "title": "国家广播电视总局令第17号：《有线广播电视运营服务管理规定》",
+          "url": "https://www.nrta.gov.cn/art/2026/10/27/art_1588_74295.html"
+        },
+        {
+          "source_name": "国家广播电视总局",
+          "title": "国家广播电视总局令第18号：《交互式网络电视运营服务管理暂行规定》",
+          "url": "https://weihu.nrta.gov.cn/col/col1588/art/2026/art_86d1405c4d964f07ac1baa7422a34669.html"
+        }
+      ],
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。本次为规章11月27日正式施行。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      },
+      "id": "research-item-7"
+    },
+    {
+      "key": "jp-ai-regulatory-obstacles-results",
+      "date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "jurisdiction": "日本",
+      "agency": "内阁府、数字厅、经济产业省",
+      "title": "日本公布人工智能应用制度障碍意见征集结果，共收到274项反馈",
+      "original_title": "「ＡＩの社会実装において、障害となる又は不十分な効果をもたらす規制・制度についての情報提供」の結果について",
+      "source_name": "日本内阁府",
+      "url": "https://www8.cao.go.jp/kisei-kaikaku/kisei/pdf/result261002.pdf",
+      "fact": "11月27日，日本内阁府、数字厅和经济产业省公布人工智能社会应用制度障碍意见征集结果，共收到274项反馈。反馈集中反映合法使用人工智能的标准不够明确、部分制度仍以人工操作为前提等问题，涉及专利文件辅助撰写、医疗检查报告、自主移动机器人和自动驾驶许可等场景。有关意见将提交规制改革推进会议、人工智能与数字改革推进会议及人工智能战略本部等机构研究。",
+      "legal_status": "意见征集结果公布",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "verification_note": "本次日语检索并打开官方PDF文本，核对公告日期、274项意见及举例；官网公告列表同日列出该文件，PDF截图请求返回Cache miss，未记为成功。",
+      "source_evidence": {
+        "direct_open_success": true,
+        "pdf_screenshot_success": false,
+        "cross_source_checked": true
+      },
+      "additional_sources": [
+        {
+          "source_name": "日本内阁府",
+          "title": "規制改革",
+          "url": "https://www8.cao.go.jp/kisei-kaikaku/"
+        }
+      ],
+      "background": "",
+      "outlook": "",
+      "id": "research-item-8",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。本次为三部门274项制度障碍反馈结果公开，区别于11月24日数字厅专家调查会首次会议。"
+    },
+    {
+      "key": "fr-health-ai",
+      "date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "jurisdiction": "法国",
+      "agency": "CNIL、HAS",
+      "title": "法国发布医疗人工智能使用指南，覆盖采购、患者告知与人工监督",
+      "original_title": "IA en contexte de soins : accompagner le bon usage – Guide CNIL et HAS",
+      "source_name": "法国国家卫生管理局（HAS）",
+      "url": "https://www.has-sante.fr/jcms/p_4619832/fr/ia-en-contexte-de-soins-accompagner-le-bon-usage-guide-cnil-et-has",
+      "fact": "11月27日，法国国家信息与自由委员会和国家卫生管理局共同发布医疗场景人工智能使用指南，面向部署和使用人工智能系统的卫生专业人员及医疗机构。指南涉及系统选择、合同安排、患者告知及其个人数据权利、人工监督、运行质量和系统退出，旨在指导医疗机构合规、安全地使用人工智能。",
+      "legal_status": "联合监管指导文件",
+      "verification_note": "打开CNIL原文，核对指南性质和主要内容。 本次复核取得可读原文、官方转载或可靠媒体正文/报道；未重新直连成功的来源不另记为已打开。",
+      "domestic": false,
+      "additional_sources": [
+        {
+          "source_name": "CNIL",
+          "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
+          "url": "https://cnil.fr/fr/ia-en-soins-guide-has-cnil"
+        }
+      ],
+      "id": "research-item-9",
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "recheck_method": "本次补发检索与既有逐条核验记录对照"
+    },
+    {
+      "key": "uk-boe-fpc-ai",
+      "date": "2026-11-26",
+      "event_date": "2026-11-26",
+      "jurisdiction": "英国",
+      "agency": "英格兰银行金融政策委员会",
+      "title": "英格兰银行评估人工智能融资与第三方技术依赖的金融稳定风险",
+      "original_title": "Financial Policy Committee Record – November 2026",
+      "source_name": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
+      "fact": "11月26日，英格兰银行公布金融政策委员会11月19日会议纪要。委员会指出，人工智能投资的融资关系日益复杂，智能体的自主行为和共同技术供应商可能放大金融系统的网络及运营风险。委员会提出强化智能体访问控制、监测和测试，并指出关键第三方监管制度只能部分缓解前沿人工智能风险。",
+      "legal_status": "会议纪要公开、监管风险评估",
+      "verification_note": "打开官方纪要，核对发布日期、会议日期、金融稳定判断以及第46段关键第三方监管表述。 本次复核取得可读原文、官方转载或可靠媒体正文/报道；未重新直连成功的来源不另记为已打开。",
+      "domestic": false,
+      "additional_sources": [],
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "id": "research-item-10",
+      "recheck_method": "本次补发检索与既有逐条核验记录对照"
+    },
+    {
+      "key": "us-openai-apple",
+      "date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "jurisdiction": "美国",
+      "agency": "OpenAI、苹果、联邦法院",
+      "title": "OpenAI对苹果提出商业秘密诉讼反诉",
+      "original_title": "OpenAI countersues Apple for stealing trade secrets",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/",
+      "fact": "路透社11月27日报道，OpenAI在加利福尼亚州联邦法院对苹果提出反诉，指控苹果通过重新聘用员工等方式获取其商业秘密，并阻碍硬件供应商与OpenAI合作。苹果否认相关指控。反诉涉及苹果此前于7月针对OpenAI及两名前员工提起的商业秘密诉讼。",
+      "legal_status": "反诉，双方主张尚未经法院认定",
+      "verification_note": "打开路透社正文，报道时间18:28 UTC；日期用来源当地日期。 本次复核取得可读原文、官方转载或可靠媒体正文/报道；未重新直连成功的来源不另记为已打开。",
+      "domestic": false,
+      "additional_sources": [],
+      "id": "research-item-11",
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "recheck_method": "本次补发检索与既有逐条核验记录对照"
+    },
+    {
+      "key": "in-ai-author",
+      "date": "2026-11-26",
+      "event_date": "2026-11-26",
+      "jurisdiction": "印度",
+      "agency": "德里高等法院",
+      "title": "德里高等法院将审理人工智能能否成为著作权法上的作者",
+      "original_title": "Delhi High Court to examine whether AI can be recognised as author under Copyright Act",
+      "source_name": "Bar and Bench",
+      "url": "https://www.barandbench.com/news/litigation/delhi-high-court-to-examine-whether-ai-can-be-recognised-as-author-under-copyright-act",
+      "fact": "11月26日，德里高等法院就斯蒂芬·泰勒针对著作权登记机关决定提出的上诉发出通知，案件涉及人工智能系统DABUS能否被认定为著作权法上的作者。登记机关于8月拒绝其申请，法院安排2027年3月进一步审理，尚未就作者资格作出实体裁判。",
+      "legal_status": "司法程序进展",
+      "verification_note": "打开当地法律媒体正文，核对通知与后续审理时间。 本次复核取得可读原文、官方转载或可靠媒体正文/报道；未重新直连成功的来源不另记为已打开。",
+      "domestic": false,
+      "additional_sources": [],
+      "id": "research-item-12",
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "recheck_method": "本次补发检索与既有逐条核验记录对照"
+    },
+    {
+      "key": "nl-match",
+      "date": "2026-11-26",
+      "event_date": "2026-11-26",
+      "jurisdiction": "荷兰、美国",
+      "agency": "荷兰贸易主管部门",
+      "title": "荷兰表示将要求美国不实施拟议的MATCH法案",
+      "original_title": "Netherlands will ask Washington not to enforce MATCH Act, minister says",
+      "source_name": "路透社（Euronext转载）",
+      "url": "https://live.euronext.com/en/financial-news/netherlands-will-ask-washington-not-enforce-match-act-minister-says",
+      "fact": "11月26日，荷兰贸易部长在议会表示，如果美国国会通过拟议的MATCH法案，荷兰将要求美国政府不执行可能损害荷兰及其他欧洲半导体企业利益的相关限制。该法案拟通过美国年度国防授权立法推进，要求荷兰、日本等盟国进一步收紧对华设备出口限制，否则可能面临美国单方面限制。",
+      "legal_status": "政府回应拟议法案",
+      "verification_note": "打开路透社正文，与26日已刊英伟达服务器停供事件不同。 本次复核取得可读原文、官方转载或可靠媒体正文/报道；未重新直连成功的来源不另记为已打开。",
+      "domestic": false,
+      "additional_sources": [
+        {
+          "source_name": "路透社（Investing.com转载）",
+          "title": "Dutch minister says US chip curbs bill would hurt Europe",
+          "url": "https://www.investing.com/news/stock-market-news/dutch-minister-says-us-chip-curbs-bill-would-hurt-europe-5052431"
+        }
+      ],
+      "id": "research-item-13",
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "recheck_method": "本次补发检索与既有逐条核验记录对照"
+    },
+    {
+      "key": "jp-ppc-quarterly",
+      "date": "2026-11-26",
+      "event_date": "2026-11-26",
+      "jurisdiction": "日本",
+      "agency": "个人信息保护委员会（PPC）",
+      "title": "日本公布第二财季个人信息保护监管报告，针对民间经营者指导和建议95件",
+      "original_title": "令和８年度第２四半期における監視・監督権限の行使状況の概要",
+      "source_name": "日本个人信息保护委员会",
+      "url": "https://www.ppc.go.jp/files/pdf/261125quarter-report_kengenkoushi.pdf",
+      "fact": "11月26日，日本个人信息保护委员会公开2026财年第二季度监管报告。报告显示，依据《个人信息保护法》第147条或第157条开展的指导和建议共117件，其中针对民间经营者95件；防止外部非法访问措施不足23件，身份识别与认证措施不足11件。报告还列举了软件漏洞长期未修复、委托方监督不足等情况。",
+      "legal_status": "季度监管报告公开",
+      "verification_note": "打开官方新着信息列表确认11月26日公开，核对11月25日署期的原始PDF第2页并查看页面截图；原先索引差异已解决。",
+      "domestic": false,
+      "additional_sources": [
+        {
+          "source_name": "日本个人信息保护委员会",
+          "title": "新着情報一覧",
+          "url": "https://www.ppc.go.jp/information/"
+        }
+      ],
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      },
+      "id": "research-item-14"
+    },
+    {
+      "key": "us-cloud-one",
+      "date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "jurisdiction": "美国",
+      "agency": "美国空军",
+      "title": "美国空军Cloud One云计算平台据报遭入侵",
+      "original_title": "Hackers breach US Air Force flagship Cloud One computing platform",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
+      "fact": "11月27日，路透社援引知情人士报道，美国空军的Cloud One云计算平台发生网络安全事件，部分迁移工作暂停。报道指出事件在过去一个月内被发现，是否有数据遭窃尚未得到确认；美国空军未就具体事件细节作出评论。",
+      "legal_status": "媒体披露网络安全事件",
+      "verification_note": "打开路透社原文，明确匿名信源与未证实范围。 本次复核取得可读原文、官方转载或可靠媒体正文/报道；未重新直连成功的来源不另记为已打开。",
+      "domestic": false,
+      "additional_sources": [
+        {
+          "source_name": "路透社（Investing.com转载）",
+          "title": "Exclusive-Hackers breach US Air Force flagship Cloud One computing platform",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivehackers-breach-us-air-force-flagship-cloud-one-computing-platform-5053314"
+        }
+      ],
+      "id": "research-item-15",
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "recheck_method": "本次补发检索与既有逐条核验记录对照"
+    },
+    {
+      "key": "fr-afp",
+      "date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "jurisdiction": "法国",
+      "agency": "法新社",
+      "title": "法新社新闻分发平台遭网络攻击并启用替代服务",
+      "original_title": "Cyberattack disrupts global news distribution platform at France’s AFP",
+      "source_name": "The Record",
+      "url": "https://therecord.media/france-afp-hit-by-cyberattack",
+      "fact": "11月27日，The Record报道，法新社于26日披露其AFP Forum新闻分发平台受到网络攻击影响。机构启用替代访问方式以维持新闻内容供应，尚未公开确认攻击者身份及事件涉及的数据范围。",
+      "legal_status": "网络安全事件披露",
+      "verification_note": "打开报道全文，实际事件披露26日、报道27日。 本次复核取得可读原文、官方转载或可靠媒体正文/报道；未重新直连成功的来源不另记为已打开。",
+      "domestic": false,
+      "additional_sources": [],
+      "id": "research-item-16",
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "recheck_method": "本次补发检索与既有逐条核验记录对照"
+    },
+    {
+      "key": "intl-zodia",
+      "date": "2026-11-26",
+      "event_date": "2026-11-26",
+      "jurisdiction": "英国",
+      "agency": "Zodia Custody",
+      "title": "渣打旗下数字资产托管机构披露客户资料泄露事件",
+      "original_title": "Exclusive-StanChart’s crypto unit Zodia Custody hit by security breach, some client data exposed",
+      "source_name": "路透社（Investing.com转载）",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivestancharts-crypto-unit-zodia-custody-hit-security-breach-some-client-data-exposed-5052481",
+      "fact": "11月26日，数字资产托管机构Zodia Custody负责人披露，该机构发现网络安全事件，部分客户和员工姓名、电子邮箱等信息受到影响。负责人称未发现未经授权的交易，服务已经恢复，并已通知监管机构。",
+      "legal_status": "企业披露网络安全事件",
+      "verification_note": "打开路透社正文，事件发现日早于报道日，按新披露计。 本次复核取得可读原文、官方转载或可靠媒体正文/报道；未重新直连成功的来源不另记为已打开。",
+      "domestic": false,
+      "additional_sources": [
+        {
+          "source_name": "CoinDesk",
+          "title": "Standard Chartered's Zodia Custody suffers data breach, exposing client information",
+          "url": "https://www.coindesk.com/tech/2026/11/26/standard-chartered-s-zodia-custody-suffers-data-breach-exposing-client-information"
+        }
+      ],
+      "id": "research-item-17",
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "recheck_method": "本次补发检索与既有逐条核验记录对照"
+    },
+    {
+      "key": "intl-drupal",
+      "date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "jurisdiction": "英国、美国",
+      "agency": "英国NHS England、美国CISA",
+      "title": "英国卫生部门发布Drupal漏洞告警，美国CISA将其列入已知遭利用漏洞目录",
+      "original_title": "Active Exploitation of Critical Vulnerability in Drupal Core",
+      "source_name": "NHS England Digital",
+      "url": "https://digital.nhs.uk/cyber-alerts/2026/cc-4905",
+      "fact": "11月26日，英国NHS England发布Drupal核心软件安全告警，指出CVE-2026-136716已遭实际利用，并敦促相关机构及时升级和加固。美国网络安全和基础设施安全局11月27日将该漏洞纳入已知遭利用漏洞目录，规定适用的联邦机构按要求于11月30日前采取缓解措施。",
+      "legal_status": "安全告警及美国联邦漏洞目录更新",
+      "verification_note": "直接读取NHS 26日告警和CIRCL的CISA KEV记录（27日新增），原厂25日公告不是本条新进展。 本次复核取得可读原文、官方转载或可靠媒体正文/报道；未重新直连成功的来源不另记为已打开。",
+      "domestic": false,
+      "additional_sources": [
+        {
+          "source_name": "加拿大网络安全中心",
+          "title": "Drupal security advisory (AV26-1209) – Update 1",
+          "url": "https://www.cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1209"
+        },
+        {
+          "source_name": "CIRCL",
+          "title": "KEV Entry: CVE-2026-136716",
+          "url": "https://cve.circl.lu/known-exploited-vulnerabilities-catalog/fc990fd4-c97d-4b2d-82ae-c41ecab1ffc9"
+        }
+      ],
+      "id": "research-item-18",
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "recheck_method": "本次补发检索与既有逐条核验记录对照"
+    },
+    {
+      "key": "intl-pcloud",
+      "date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "jurisdiction": "瑞士",
+      "agency": "pCloud",
+      "title": "pCloud披露密码管理服务安全事件",
+      "original_title": "pCloud confirms password manager hack after suspicious login alerts",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+      "fact": "11月27日，BleepingComputer报道，pCloud确认其密码管理服务pCloud Pass遭受网络攻击，少量用户电子邮箱暴露，并出现登录尝试。企业表示已控制事件，云存储服务未受到影响。用户此前曾收到陌生设备连接账号的自动通知。",
+      "legal_status": "企业披露网络安全事件",
+      "verification_note": "打开专业媒体全文，企业声明作为归属明确的事实，不推断无数据外泄。 本次复核取得可读原文、官方转载或可靠媒体正文/报道；未重新直连成功的来源不另记为已打开。",
+      "domestic": false,
+      "additional_sources": [],
+      "id": "research-item-19",
+      "source_checked": true,
+      "source_checked_at": "2026-11-29T08:15:58+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "recheck_method": "本次补发检索与既有逐条核验记录对照"
+    },
+    {
+      "key": "kz-ru-ai",
+      "date": "2026-11-26",
+      "event_date": "2026-11-26",
+      "jurisdiction": "哈萨克斯坦、俄罗斯",
+      "agency": "哈萨克斯坦、俄罗斯政府",
+      "title": "哈萨克斯坦与俄罗斯推动人工智能产业合作",
+      "original_title": "Kazakhstan boosts AI cooperation with Russia, which is hungry for advanced US chips",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/business/finance/kazakhstan-boosts-ai-cooperation-with-russia-which-is-hungry-advanced-us-chips-2026-11-26/",
+      "fact": "11月26日，路透社报道，哈萨克斯坦与俄罗斯在两国会晤期间讨论人工智能合作，哈萨克斯坦总统欢迎俄罗斯人工智能企业及相关创业者参与当地项目。报道同时提及俄罗斯对海外数据中心安排的安全许可要求，但未将相关规定认定为当日新增法规。",
+      "legal_status": "政府合作动向",
+      "verification_note": "打开路透社正文；删除未经核验的新法发布日期。",
+      "domestic": false,
+      "additional_sources": [],
+      "id": "research-item-20",
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本次对照11月21日至27日已刊新闻事件和标题及既有去重记录，未发现同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    }
+  ],
+  "final_reviewed_at": "2026-11-29T08:15:58+08:00",
+  "checked_candidate_count": 20,
+  "historical_backfill": true,
+  "historical_window": {
+    "start": "2026-11-25T23:59:59+08:00",
+    "end": "2026-11-28T23:59:59+08:00",
+    "note": "11月29日补发11月28日期次；仅收录26—28日已公布或实质新增的事项，不加入29日事件。"
+  }
+}
