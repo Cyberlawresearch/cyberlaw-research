@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "base_main_sha": "904436fb8673cd0f8110ca7241acdd98e38ecb76",
-  "phase": "main_written",
+  "phase": "pages_pending",
   "publication_ready": true,
   "items": [
     {
@@ -266,14 +266,17 @@
     }
   },
   "last_error": {
-    "stage": "source_candidate_check",
-    "url": "https://www.cbsa-asfc.gc.ca/sima-lmsi/er-rre/sug2026/sug2026-nc-eng.html",
-    "error": "400 Timeout fetching; alternate non-www DisabledError; subsequent retry Timeout fetching",
-    "retries": 2,
-    "resolution": "候选剔除，不影响已核验条目"
+    "stage": "public_page_verification",
+    "tool": "web.open",
+    "target": "three public URLs",
+    "error": "URL is not accessible via this tool",
+    "retries": 1,
+    "commit": "b28a64a5094ffdfee57a4f28ac2a482c25328621",
+    "workflow_status": "pending"
   },
   "next_actions": [
-    "核验最终提交对应的Pages部署与三页面、来源"
+    "核验当前提交Pages成功",
+    "核验三公开页面及DOM来源链接"
   ],
   "summary": "美国延长进口供应链披露规则意见期限、提高消费品安全罚款上限；欧盟医疗器械存量登记过渡期届满，拟推迟插混汽车排放计算规则更新；澳大利亚通过天然气出口许可及保供立法。",
   "dedup": {
@@ -469,6 +472,29 @@
         "operation": "fetch_file",
         "result": "404 expected for new issue"
       }
-    ]
+    ],
+    "pages": {
+      "id": 46210137847,
+      "head_sha": "b28a64a5094ffdfee57a4f28ac2a482c25328621",
+      "status": "pending",
+      "conclusion": null,
+      "attempt": 1,
+      "url": "https://github.com/Cyberlawresearch/cyberlaw-research/actions/runs/46210137847"
+    },
+    "public_check": {
+      "status": "not_verified",
+      "attempts": 2,
+      "detail": "web open: URL is not accessible via this tool; cache-busting retry same result",
+      "paths": [
+        "issues/2026-11-29.html",
+        "index.html",
+        "archive.html"
+      ]
+    },
+    "source_diagnostics": {
+      "run_id": 46210142316,
+      "status": "completed",
+      "conclusion": "skipped"
+    }
   }
 }
