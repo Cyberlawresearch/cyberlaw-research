@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "base_main_sha": "904436fb8673cd0f8110ca7241acdd98e38ecb76",
-  "phase": "final_scan",
+  "phase": "verified",
   "publication_ready": false,
   "items": [
     {
@@ -265,11 +265,17 @@
       "status": "Reuters 11/26原文核验，政策表态"
     }
   },
-  "last_error": null,
+  "last_error": {
+    "stage": "source_candidate_check",
+    "url": "https://www.cbsa-asfc.gc.ca/sima-lmsi/er-rre/sug2026/sug2026-nc-eng.html",
+    "error": "400 Timeout fetching; alternate non-www DisabledError; subsequent retry Timeout fetching",
+    "retries": 2,
+    "resolution": "候选剔除，不影响已核验条目"
+  },
   "next_actions": [
-    "逐一回查最终来源",
-    "确认可发布",
-    "写入main"
+    "标记publication_ready",
+    "提交正文、首页与归档",
+    "核验对应部署及公开页面"
   ],
   "summary": "美国延长进口供应链披露规则意见期限、提高消费品安全罚款上限；欧盟医疗器械存量登记过渡期届满，拟推迟插混汽车排放计算规则更新；澳大利亚通过天然气出口许可及保供立法。",
   "dedup": {
@@ -364,5 +370,79 @@
   "final_scan": {
     "completed": true,
     "notes": "补查11月28日最新贸易/产品准入、出口管制动态及印日韩；新增欧盟插混排放计算独立事项，其余重复或未核实候选未录入。加拿大CBSA具体公告三次直开失败，剔除。"
-  }
+  },
+  "source_checks": [
+    {
+      "id": "us-cbp",
+      "url": "https://www.federalregister.gov/d/2026-24149",
+      "opened": true,
+      "checked": "final re-open; specific document content and date checked"
+    },
+    {
+      "id": "eu-eudamed",
+      "url": "https://health.ec.europa.eu/document/download/3bb39d28-dcaa-4907-9ea9-ea89cee091c0_en?filename=md_eudamed_tp-leg-reg-devices_en.pdf",
+      "opened": true,
+      "checked": "final re-open; specific document content and date checked"
+    },
+    {
+      "id": "eu-eudamed",
+      "url": "https://health.ec.europa.eu/medical-devices-eudamed/overview_en",
+      "opened": true,
+      "checked": "final re-open; specific document content and date checked"
+    },
+    {
+      "id": "eu-phev",
+      "url": "https://www.reuters.com/sustainability/climate-energy/eu-set-delay-plug-in-hybrid-emissions-rating-update-until-2030-2026-11-28/",
+      "opened": true,
+      "checked": "final re-open; specific document content and date checked"
+    },
+    {
+      "id": "au-gas",
+      "url": "https://minister.dcceew.gov.au/bowen/media-releases/joint-media-release-australian-gas-reserved-australians",
+      "opened": true,
+      "checked": "final re-open; specific document content and date checked"
+    },
+    {
+      "id": "au-gas",
+      "url": "https://www.industry.gov.au/mining-oil-and-gas/oil-and-gas/domestic-gas-reservation-scheme",
+      "opened": true,
+      "checked": "final re-open; specific document content and date checked"
+    },
+    {
+      "id": "au-gas",
+      "url": "https://www.reuters.com/business/energy/australia-clears-gas-reservation-law-industry-warns-prolonged-uncertainty-2026-11-27/",
+      "opened": true,
+      "checked": "final re-open; specific document content and date checked"
+    },
+    {
+      "id": "us-cpsc",
+      "url": "https://www.federalregister.gov/d/2026-24153",
+      "opened": true,
+      "checked": "final re-open; specific document content and date checked"
+    },
+    {
+      "id": "mx-origin",
+      "url": "https://www.reuters.com/world/china/mexico-urges-asian-trade-partners-crack-down-tariff-dodging-2026-11-26/",
+      "opened": true,
+      "checked": "final re-open; specific document content and date checked"
+    },
+    {
+      "id": "uk-tra",
+      "url": "https://www.gov.uk/government/publications/import-trends-monitor/uk-imports-trends-monitor-imports-up-to-30-september-2026-html",
+      "opened": true,
+      "checked": "final re-open; specific document content and date checked"
+    },
+    {
+      "id": "us-pipe",
+      "url": "https://www.federalregister.gov/d/2026-24047",
+      "opened": true,
+      "checked": "final re-open; specific document content and date checked"
+    },
+    {
+      "id": "us-chromium",
+      "url": "https://www.federalregister.gov/d/2026-24053",
+      "opened": true,
+      "checked": "final re-open; specific document content and date checked"
+    }
+  ]
 }
