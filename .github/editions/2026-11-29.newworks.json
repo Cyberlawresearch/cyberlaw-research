@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-29",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-11-29-new-works.html",
+  "page_blob_sha": "bbbf3fa958eaa1947a4825332c5b47f74c5d932c",
+  "newworks_count": 3,
+  "checked_at": "2026-11-29T12:36:32Z",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": true,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "archive.html",
+      "recursive main repository tree",
+      "GitHub repository code search for selected DOI, original title and all authors"
+    ],
+    "historical_body_paths": 102,
+    "matches_found_for_selected": 0,
+    "scope_note": "All 102 historical body paths inventoried, selected DOI, original title and authors searched across repository with no hits. Individual historical files were not all separately read. Duplicate candidates excluded. Selected papers were verified on publisher pages, including two advance articles and one volume-assigned version of record.",
+    "version_distinction": "Final publisher advance publication for items 1–2, journal version of record for item 3. No working-paper DOI."
+  },
+  "items": [
+    {
+      "cn_title": "欧盟新技术转让规则下，数据许可协议如何获得反垄断豁免",
+      "author": "Peter G Picht、Valerie Brunner",
+      "original_title": "Revised technology transfer rules and data licensing",
+      "journal": "Journal of European Competition Law & Practice",
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "publication_date": "2026-11-25",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "article_number": "lpag064",
+      "doi": "10.1093/jeclap/lpag064",
+      "publisher_page": "https://academic.oup.com/jeclap/advance-article/doi/10.1093/jeclap/lpag064/9122854",
+      "version": "Published journal advance article",
+      "source_access": "Publisher full HTML text"
+    },
+    {
+      "cn_title": "巴西数字产业政策与平台竞争监管之间的矛盾",
+      "author": "Marilia Maciel、Fabio Morosini、Lucas Tasquetto",
+      "original_title": "Digital trade without development? Brazil’s turn to industrial policy and competition law",
+      "journal": "Journal of International Economic Law",
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "publication_date": "2026-11-13",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "article_number": "jgag038",
+      "doi": "10.1093/jiel/jgag038",
+      "publisher_page": "https://academic.oup.com/jiel/advance-article-abstract/doi/10.1093/jiel/jgag038/9041157",
+      "version": "Published journal advance article",
+      "source_access": "Publisher bibliographic record and abstract; full text access restricted"
+    },
+    {
+      "cn_title": "医疗高风险AI如何证明符合欧盟人工智能法的技术要求",
+      "author": "Emílio Dolgener Cantú、David Mack、Katharina Weitz、Eva Weicken、Jackie Ma",
+      "original_title": "From law to practice: model-level operationalization of technical governance requirements for high-risk AI in healthcare",
+      "journal": "AI and Ethics",
+      "publisher": "Springer Nature",
+      "year": 2026,
+      "publication_date": "2026-11-20",
+      "volume": "6",
+      "issue": null,
+      "pages": null,
+      "article_number": "676",
+      "doi": "10.1007/s43681-026-01516-2",
+      "publisher_page": "https://link.springer.com/article/10.1007/s43681-026-01516-2",
+      "version": "Published journal version of record",
+      "source_access": "Publisher full HTML text"
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "f66bec37398a8f79ce57401df308051dfeb2f8fb",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
