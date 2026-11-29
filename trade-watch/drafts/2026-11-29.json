@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "base_main_sha": "904436fb8673cd0f8110ca7241acdd98e38ecb76",
-  "phase": "candidate_verified",
+  "phase": "deduplicated",
   "publication_ready": false,
   "items": [
     {
@@ -247,9 +247,92 @@
   },
   "last_error": null,
   "next_actions": [
-    "近7日逐条回查",
-    "最终来源核验与结束前终扫",
-    "正式发布"
+    "终扫",
+    "最终来源回查",
+    "发布"
   ],
-  "summary": "美国延长进口供应链披露规则意见期限、提高消费品安全罚款上限；欧盟医疗器械存量登记过渡期届满；澳大利亚通过天然气出口许可及保供立法；墨西哥释放加强原产地核查信号。"
+  "summary": "美国延长进口供应链披露规则意见期限、提高消费品安全罚款上限；欧盟医疗器械存量登记过渡期届满；澳大利亚通过天然气出口许可及保供立法；墨西哥释放加强原产地核查信号。",
+  "dedup": {
+    "range": "2026-11-22至2026-11-28",
+    "previous": [
+      {
+        "date": "2026-11-22",
+        "sha": "f2da549218c39295c6d9baf542adaf3c55d1d252",
+        "count": 5
+      },
+      {
+        "date": "2026-11-23",
+        "sha": "5780b29dbc0cf98bc1d399ab005d5090d87e19b8",
+        "count": 8
+      },
+      {
+        "date": "2026-11-24",
+        "sha": "66808f88dbf02e24a495d8b342825f2b190da24b",
+        "count": 7
+      },
+      {
+        "date": "2026-11-25",
+        "sha": "a9bf817f43e69bd2e5fb0362e7cc32de692e1055",
+        "count": 9
+      },
+      {
+        "date": "2026-11-26",
+        "sha": "487a2a64f92cab8baa5eedac4126e4fc8ec65400",
+        "count": 7
+      },
+      {
+        "date": "2026-11-27",
+        "sha": "5ec4e9bf65a06b71900d41b23a29d5ed974f6b08",
+        "count": 8
+      },
+      {
+        "date": "2026-11-28",
+        "sha": "b0a368e8298bc9a99e763ec40e63e21526b45b33",
+        "count": 10
+      }
+    ],
+    "matches": [
+      {
+        "id": "us-cbp",
+        "exactTitle": false,
+        "urlMatches": []
+      },
+      {
+        "id": "eu-eudamed",
+        "exactTitle": false,
+        "urlMatches": []
+      },
+      {
+        "id": "au-gas",
+        "exactTitle": false,
+        "urlMatches": []
+      },
+      {
+        "id": "us-cpsc",
+        "exactTitle": false,
+        "urlMatches": []
+      },
+      {
+        "id": "mx-origin",
+        "exactTitle": false,
+        "urlMatches": []
+      },
+      {
+        "id": "uk-tra",
+        "exactTitle": false,
+        "urlMatches": []
+      },
+      {
+        "id": "us-pipe",
+        "exactTitle": false,
+        "urlMatches": []
+      },
+      {
+        "id": "us-chromium",
+        "exactTitle": false,
+        "urlMatches": []
+      }
+    ],
+    "manual": "逐事件比对，排除前期已收录的对华关税、日方钢材和化工、韩方PVC/镀锡板、加拿大铝挤压材及其他案件。焊接管线管、三氧化铬为11月27日正式刊登的独立案件。"
+  }
 }
