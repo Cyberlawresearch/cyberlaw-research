@@ -1,8 +1,8 @@
 {
   "date": "2026-11-30",
   "base_main_sha": "88e45d307fc37e3318f579fc3d5d229df795993d",
-  "phase": "chip_addendum_research",
-  "publication_ready": false,
+  "phase": "chip_addendum_publication_ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "us-aluminum-final",
@@ -194,6 +194,25 @@
           "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
         }
       ]
+    },
+    {
+      "id": "us-si-on-demand",
+      "region": "美国",
+      "agency": "商务部国际贸易管理局（ITA）",
+      "date": "2026-11-27",
+      "stage": "正式公布技术出口联合体申报机制，11月30日起受理",
+      "rank": 4,
+      "title": "美国开放海外先进算力项目按需出口联合体申报，要求披露供应链和许可合规",
+      "body": "美国商务部11月27日发布公告2026-24107，在“美国超级智能出口计划”下新设按需联合体机制，11月30日起滚动受理。申请人可针对具体外国政府或私人部门的算力及技术采购机会，组合美国芯片、服务器、软件和云服务等资源，申请项目指定及后续融资、政府沟通等支持。联合体不必独自提供完整五层技术栈，但须说明整体方案及硬件来源、所有权和相关出口管制安排。项目指定不是BIS出口许可证，也不直接修改已有出口禁限。",
+      "scope": "面向海外政府或私人采购的先进计算芯片、服务器、数据中心、软件及云服务技术出口方案。",
+      "impact": "申请方案必须披露来自受关注国家的产品服务、供应商控制关系以及EAR等规则涉及的许可证和交易限制。中国设备商、云服务商及海外工程承包商在相关项目中可能面临更严格的供应商资格、原产地与受益所有权核验；采购方选择美国技术组合时，还可能将官方融资和技术支持纳入评标。",
+      "deadline": "11月27日正式公布，11月30日起滚动申报，无统一截止日；美国商务部预计在提交后60个日历日内作出指定决定。",
+      "sources": [
+        {
+          "label": "美国政府出版局：《美国超级智能出口计划按需联合体公告》（2026-24107）",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24107.htm"
+        }
+      ]
     }
   ],
   "coverage": {
@@ -218,9 +237,9 @@
     "retry_count": 2
   },
   "next_actions": [
-    "完善两条影响和法律阶段并更新断点",
-    "编辑当期正文及首页归档",
-    "ref=main回读核对并验收最终提交Pages"
+    "更新第083期HTML为10条",
+    "同步最新首页摘要与归档首项",
+    "回读main三份文件并检查Pages及来源"
   ],
   "issue": "083",
   "dedup": {
@@ -234,13 +253,21 @@
   },
   "source_checks": {
     "count": 12,
-    "verified": "逐一打开正文引用链接并核对事实；加拿大精制糖英文页重复超时，改用已打开并核对的官方法文同版；EUR-Lex直接访问受限，使用法国海关具体公告及已打开的欧盟公告全文镜像；美国四份公告均在GovInfo核实11月27日预公开及11月30日适用日期。"
+    "verified": "逐一打开正文引用链接并核对事实；加拿大精制糖英文页重复超时，改用已打开并核对的官方法文同版；EUR-Lex直接访问受限，使用法国海关具体公告及已打开的欧盟公告全文镜像；美国四份公告均在GovInfo核实11月27日预公开及11月30日适用日期。",
+    "chip_addendum": {
+      "count": 3,
+      "verified": [
+        "https://focustaiwan.tw/business/202611300010",
+        "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+        "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24107.htm"
+      ]
+    }
   },
   "final_sweep": {
     "completed": true,
     "notes": "终扫11月29日至30日新增动态，未发现满足新增事实与链接核验标准的额外候选；加拿大印尼海关新通知英文具体页重复超时，暂不纳入。"
   },
-  "summary": "美国预公开越南、泰国及阿联酋一次性铝容器反规避裁定和中国胆碱盐反补贴初裁；欧盟启动可持续航空燃料、床垫反倾销调查及草酸复审；CPTPP推进扩大成员。",
+  "summary": "美国一次性铝容器反规避及胆碱盐反补贴进展；技嘉核查先进AI服务器跨境流转，美国开放海外算力出口联合体申报；欧盟启动航空燃料与床垫反倾销调查。",
   "publication": {
     "date": "2026-11-30",
     "final_commit": "32c0858b79b4063ced6a0d093798a1bff1094690",
@@ -257,7 +284,7 @@
   "revision": {
     "reason": "依用户11月30日晚新增要求补充芯片及先进算力出口管制实质进展",
     "start_base_sha": "7d64e0ef838a2d53f01ad1c22c36516df1900de7",
-    "phase": "chip_candidate_one_saved",
+    "phase": "sources_dedup_and_final_sweep_completed",
     "candidates": [
       {
         "id": "us-si-consortia",
@@ -274,17 +301,22 @@
         "verified": true
       }
     ],
-    "dedup": "核对11月23日至11月30日8期正文：未收录上述两项；11月27日已收录荷兰反对MATCH法案，11月17日至20日已收录BIS远程算力规则，不作为本次新条目",
+    "dedup": "复核11月23日至30日八期完整正文：荷兰反对MATCH法案已于11月27日报道；BIS远程算力规则已于11月17日至20日报道；新收录仅技嘉11月30日首次正式公开回应和ITA11月27日按需出口联合体公告。",
     "verified_sources": [
-      "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24107.htm",
       "https://focustaiwan.tw/business/202611300010",
-      "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+      "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+      "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24107.htm"
     ],
     "next_actions": [
-      "完善两条影响和法律阶段并更新断点",
-      "编辑当期正文及首页归档",
-      "ref=main回读核对并验收最终提交Pages"
+      "更新第083期HTML为10条",
+      "同步最新首页摘要与归档首项",
+      "回读main三份文件并检查Pages及来源"
     ],
-    "items_after": 9
+    "items_after": 9,
+    "added_ids": [
+      "chip-gigabyte-routing",
+      "us-si-on-demand"
+    ],
+    "final_sweep": "完成11月30日最新芯片出口、半导体设备、云算力、第三国转运等消息终扫；去除媒体评论、旧规重复与未有实质进展的政策预测。"
   }
 }
