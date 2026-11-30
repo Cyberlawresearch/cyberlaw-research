@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-30",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-11-30-comande-schneider-research-data-protection.html",
+  "selection": "Differential Data Protection Regimes in Data-Driven Research: Why the GDPR is More Research-Friendly Than You Think",
+  "bibliography": {
+    "type": "article",
+    "author": "Giovanni Comandè, Giulia Schneider",
+    "originalTitle": "Differential Data Protection Regimes in Data-Driven Research: Why the GDPR is More Research-Friendly Than You Think",
+    "journal": "German Law Journal",
+    "year": "2022",
+    "volume": "23",
+    "issue": "4",
+    "pages": "559–596",
+    "doi": "10.1017/glj.2022.30",
+    "url": "https://doi.org/10.1017/glj.2022.30",
+    "cnTitle": "科研数据如何在保护个人信息的前提下共享：GDPR的差异化研究规则"
+  },
+  "versions": {
+    "full_text": "Publisher open-access formal journal HTML, all main body sections A–H read; relevant notes consulted. Table images and all individual footnotes were not separately inspected.",
+    "publication": "Formal 2022 journal issue; online 2022-05-26. No working-paper metadata used."
+  },
+  "sources": [
+    "https://www.cambridge.org/core/journals/german-law-journal/article/differential-data-protection-regimes-in-datadriven-research-why-the-gdpr-is-more-researchfriendly-than-you-think/ACA472EB20DBB958C8C875E9DFEA9C97",
+    "https://doi.org/10.1017/glj.2022.30",
+    "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/",
+    "https://eur-lex.europa.eu/eli/reg/2025/327/oj/eng"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "Complete papers.html and papers-history-1.html, recursive main tree; no matching title or authors/slug.",
+  "related_reading": [],
+  "timeline": null,
+  "body_length": 3560,
+  "checked_at": "2026-11-30",
+  "publication": {
+    "content_main_sha": null,
+    "validated_main_sha": null,
+    "pages_run_id": null,
+    "pages_conclusion": null,
+    "current_columns": null,
+    "live_page": null,
+    "live_entry_points": null
+  },
+  "last_error": null
+}
