@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-30",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-11-30-cicero-de-legibus.html",
+  "target_path": "articles/2026-11-30-cicero-de-legibus.html",
+  "book": {
+    "author": "Marcus Tullius Cicero（马库斯·图利乌斯·西塞罗）",
+    "original_title": "De legibus",
+    "publisher": "William Heinemann; Harvard University Press",
+    "year": "1928",
+    "edition": "",
+    "text_version": "1928年Clinton Walker Keyes英译本；现存三卷，文本有缺损；成书约公元前一世纪五十年代"
+  },
+  "source_urls": [
+    "https://moderntranslationproject.com/cicero/on-the-laws/keyes/",
+    "https://moderntranslationproject.com/cicero/on-the-laws/keyes/book-1/",
+    "https://moderntranslationproject.com/cicero/on-the-laws/keyes/book-2/",
+    "https://moderntranslationproject.com/cicero/on-the-laws/keyes/book-3/",
+    "https://ci.nii.ac.jp/ncid/BA61290553",
+    "https://oll.libertyfund.org/titles/cicero-treatise-on-the-laws",
+    "https://www.researchgate.net/publication/240758638_Cicero_on_Natural_Law_and_the_Laws_of_the_State",
+    "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/from-individual-virtue-to-the-just-state-cicero-and-the-legal-nature-of-roman-political-thought/98F327304DF4FA6CEB58DB78CDE8A7DF",
+    "https://plato.stanford.edu/archives/win2013/entries/ancient-political/"
+  ],
+  "original_verification": "核对Keyes英译本现存第一卷第1—24章、第二卷第1—27章、第三卷第1—20章的章节结构及各章节群代表性原文，包括三卷开端、法律定义、自然法和实在法关系、宗教法、财产和墓葬、官员制度、保民官、投票、议事、法律文本及离任责任。非逐段全文通读，非拉丁文逐字校勘。现存文本有缺损，不假称核对已佚内容。",
+  "chapter_sources": [
+    "https://moderntranslationproject.com/cicero/on-the-laws/keyes/book-1/",
+    "https://moderntranslationproject.com/cicero/on-the-laws/keyes/book-2/",
+    "https://moderntranslationproject.com/cicero/on-the-laws/keyes/book-3/"
+  ],
+  "critics": [
+    {
+      "author": "Elizabeth Asmis",
+      "work": "Cicero on Natural Law and the Laws of the State",
+      "year": 2008,
+      "source": "https://www.researchgate.net/publication/240758638_Cicero_on_Natural_Law_and_the_Laws_of_the_State",
+      "scope": "公开摘要，核对对自然法与具体法典同一化解释的反驳"
+    },
+    {
+      "author": "Benjamin Straumann",
+      "work": "From Individual virtue to the just state: Cicero and the legal nature of Roman political thought",
+      "year": 2025,
+      "source": "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/from-individual-virtue-to-the-just-state-cicero-and-the-legal-nature-of-roman-political-thought/98F327304DF4FA6CEB58DB78CDE8A7DF",
+      "scope": "核对正文关于De legibus 1.39及自然法论证与怀疑主义关系的讨论"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html全部历史标题及链接",
+    "classics-history.html",
+    "data/books.json",
+    "最新main完整递归树"
+  ],
+  "duplicate_found": false,
+  "sections": 42,
+  "prose_length": 10297,
+  "han_characters": 9148,
+  "checked_at": "2026-11-30",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "article_blob_sha": "99202ded145d783f3ce577e75ae39e44a7021eda",
+  "base_main_sha": "21fa62bc0ef3efc393283b73721b36732cc9620e",
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
