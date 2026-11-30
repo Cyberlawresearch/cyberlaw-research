@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "base_main_sha": "88e45d307fc37e3318f579fc3d5d229df795993d",
-  "phase": "repository_published_pages_pending",
+  "phase": "repository_published_pages_in_progress",
   "publication_ready": true,
   "items": [
     {
@@ -277,8 +277,8 @@
     "issue_sha": "2dc4065b8cd1fe8285d668f4d886f88729ea6a0f",
     "index_sha": "20a6f88e0193249b25c8282bc6bc4fb97f0027e5",
     "archive_sha": "c14d3e07562efbf3ebe461cee099fa66b1d7a0dd",
-    "pages_status": "pending",
-    "public_check": "2026-11-30: main三份文件已回读核验；与最终提交4a1d63bd关联的Pages部署运行46426150587在检查时为pending；三份公开网页独立访问返回URL is not accessible via this tool，暂不能完成公开内容验收。"
+    "pages_status": "in_progress",
+    "public_check": "最终提交4a1d63bd对应Pages运行46426150587在二次核验时处于in_progress；main已回读确认当期10条、首页最新入口及归档首项，15个来源URL结构完整且新补3个原始来源已打开核验；公开三页仍因访问工具返回URL is not accessible via this tool，无法宣称线上验收完成。"
   },
   "revision": {
     "reason": "依用户11月30日晚新增要求补充芯片及先进算力出口管制实质进展",
@@ -317,7 +317,7 @@
       "us-si-on-demand"
     ],
     "final_sweep": "完成11月30日最新芯片出口、半导体设备、云算力、第三国转运等消息终扫；去除媒体评论、旧规重复与未有实质进展的政策预测。",
-    "status": "main_verified_pages_pending",
+    "status": "main_verified_pages_in_progress",
     "final_commit": "4a1d63bd31ed569d83580bc96f8cd691bb4019db",
     "pages_workflow_id": 46426150587,
     "workflow_status_at_check": "pending",
@@ -326,6 +326,8 @@
     "issue_sha": "2dc4065b8cd1fe8285d668f4d886f88729ea6a0f",
     "index_sha": "20a6f88e0193249b25c8282bc6bc4fb97f0027e5",
     "archive_sha": "c14d3e07562efbf3ebe461cee099fa66b1d7a0dd",
-    "added_links_checked": true
+    "added_links_checked": true,
+    "last_workflow_status": "in_progress",
+    "workflow_id": 46426150587
   }
 }
