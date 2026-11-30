@@ -1,49 +1,132 @@
-/* Technology motifs join the existing book illustration in the home banner. */
-.home-hero .hero-visual {
-  display: flex;
-  flex: 0 0 auto;
-  flex-direction: column;
+/* Home artwork: quiet blue scenes held inside the existing warm paper palette.
+   Cropping and color treatment are presentation only; source images stay intact. */
+#view-home .home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
   align-items: center;
-  gap: 6px;
-  width: 300px;
+  gap: 28px;
+  padding: 25px 25px 25px 28px;
+  background: linear-gradient(105deg, #eef2f0, #f7f5ee 70%, #eeefea);
+  border-left-color: #6c8993;
 }
-.home-hero .hero-tech-motifs {
+#view-home .hero-copy { min-width: 0; }
+#view-home .hero-visual {
   display: block;
-  width: 210px;
-  max-width: 100%;
-  height: auto;
+  position: relative;
+  min-width: 0;
+  width: 100%;
+  padding: 5px;
+  border: 1px solid #cdd6d3;
+  background: #f6f4ed;
 }
-.home-hero .hero-visual > .hero-art {
+#view-home .hero-visual > .hero-art {
+  display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  object-position: 57% 56%;
   margin: 0;
+  filter: saturate(.74) sepia(.09) contrast(.94);
 }
-@media (max-width: 1170px) {
-  .home-hero .hero-visual { width: 260px; }
+#view-home .home-art-frame {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  padding: 4px;
+  border: 1px solid #d3d9d3;
+  background: #f6f4ed;
+  border-radius: 2px;
 }
-@media (max-width: 980px) {
-  .home-hero .hero-visual { width: 230px; }
-  .home-hero .hero-tech-motifs { width: 185px; }
+#view-home .home-art-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(.64) sepia(.12) contrast(.94);
+}
+#view-home .brief-home-lead {
+  grid-template-columns: minmax(0, 1fr) 148px;
+  gap: 20px;
+}
+#view-home .brief-art-link {
+  width: 148px;
+  height: 158px;
+  align-self: center;
+}
+#view-home .brief-feature-art {
+  width: 100%;
+  height: 100%;
+  object-position: 56% 74%;
+  filter: saturate(.44) sepia(.14) contrast(.92);
+}
+#view-home .portal-card:not(.portal-brief) .portal-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 112px;
+  align-items: start;
+  gap: 15px;
+}
+#view-home .portal-card:not(.portal-brief) .home-art-frame {
+  width: 112px;
+  height: 102px;
+  margin-top: 3px;
+}
+#view-home .portal-card:not(.portal-brief) .portal-art {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+#view-home .portal-paper .portal-art { object-position: 55% 73%; }
+#view-home .portal-classic .portal-art { object-position: 55% 73%; }
+#view-home .portal-newworks .portal-art { object-position: 51% 75%; }
+#view-home .portal-tech .portal-art { object-position: 54% 72%; }
+#view-home .portal-media .portal-art { object-position: 62% 62%; }
+@media (min-width: 761px) and (max-width: 1100px) {
+  #view-home .home-hero { gap: 22px; padding: 23px; }
+  #view-home .home-hero h1 { font-size: 31px; }
+  #view-home .brief-home-lead { grid-template-columns: minmax(0, 1fr) 112px; gap: 15px; }
+  #view-home .brief-art-link { width: 112px; height: 132px; }
+  #view-home .portal-card:not(.portal-brief) .portal-content { grid-template-columns: minmax(0, 1fr) 82px; gap: 11px; }
+  #view-home .portal-card:not(.portal-brief) .home-art-frame { width: 82px; height: 82px; }
+}
+@media (min-width: 761px) and (max-width: 900px) {
+  #view-home .brief-home-lead { grid-template-columns: minmax(0, 1fr); }
+  #view-home .brief-art-link { display: none; }
+  #view-home .portal-card:not(.portal-brief) .portal-content { grid-template-columns: minmax(0, 1fr); }
+  #view-home .portal-card:not(.portal-brief) .home-art-frame { width: 100%; height: 82px; }
 }
 @media (max-width: 760px) {
-  .home-hero .hero-visual { width: 125px; gap: 4px; }
-  .home-hero .hero-tech-motifs { width: 114px; }
-}
-@media (max-width: 520px) {
-  .home-hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
-  .home-hero .hero-visual {
-    width: 100%;
-    flex-direction: row;
-    justify-content: space-between;
-    gap: 16px;
+  #view-home .home-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 19px;
+    padding: 23px 17px 18px;
   }
-  .home-hero .hero-tech-motifs { width: 150px; }
-  .home-hero .hero-visual > .hero-art { display: block; width: 112px; }
+  #view-home .home-hero h1 { max-width: none; white-space: normal; }
+  #view-home .hero-visual { width: 100%; padding: 4px; }
+  #view-home .hero-visual > .hero-art { width: 100%; aspect-ratio: 2.2 / 1; }
+  #view-home .brief-home-lead { grid-template-columns: minmax(0, 1fr) 94px; gap: 13px; }
+  #view-home .brief-art-link { width: 94px; height: 112px; }
+  #view-home .portal-card:not(.portal-brief) .portal-content { grid-template-columns: minmax(0, 1fr) 100px; gap: 14px; }
+  #view-home .portal-card:not(.portal-brief) .home-art-frame { width: 100px; height: 90px; }
+}
+@media (max-width: 420px) {
+  #view-home .brief-home-lead { grid-template-columns: minmax(0, 1fr); }
+  #view-home .brief-art-link { display: none; }
+  #view-home .portal-card:not(.portal-brief) .portal-content { grid-template-columns: minmax(0, 1fr) 85px; gap: 11px; }
+  #view-home .portal-card:not(.portal-brief) .home-art-frame { width: 85px; height: 80px; padding: 3px; }
 }
 @media (max-width: 350px) {
-  .home-hero .hero-tech-motifs { width: 126px; }
-  .home-hero .hero-visual > .hero-art { width: 90px; }
+  #view-home .home-hero { padding: 20px 13px 14px; }
+  #view-home .home-hero h1 { font-size: 22px; }
+  #view-home .portal-card:not(.portal-brief) .portal-content { grid-template-columns: minmax(0, 1fr) 70px; gap: 10px; }
+  #view-home .portal-card:not(.portal-brief) .home-art-frame { width: 70px; height: 72px; }
 }
 @media print {
-  .home-hero .hero-visual { display: none; }
+  #view-home .home-hero { grid-template-columns: 1fr; background: none; }
+  #view-home .hero-visual, #view-home .home-art-frame { display: none; }
+  #view-home .brief-home-lead,
+  #view-home .portal-card:not(.portal-brief) .portal-content { grid-template-columns: 1fr; }
 }
