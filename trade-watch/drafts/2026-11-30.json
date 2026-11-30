@@ -1,8 +1,8 @@
 {
   "date": "2026-11-30",
   "base_main_sha": "88e45d307fc37e3318f579fc3d5d229df795993d",
-  "phase": "repository_published_pages_unverified",
-  "publication_ready": true,
+  "phase": "chip_addendum_research",
+  "publication_ready": false,
   "items": [
     {
       "id": "us-aluminum-final",
@@ -195,8 +195,9 @@
     "retry_count": 2
   },
   "next_actions": [
-    "根据最终提交检查Pages工作流",
-    "验收当期公开正文、首页和归档及来源链接"
+    "完善两条影响和法律阶段并更新断点",
+    "编辑当期正文及首页归档",
+    "ref=main回读核对并验收最终提交Pages"
   ],
   "issue": "083",
   "dedup": {
@@ -229,5 +230,37 @@
     "archive_sha": "1c28261a2470567b297f957f52276d97fb8cd3f4",
     "pages_status": "unverified",
     "public_check": "3次打开当期、首页、归档均返回 URL is not accessible via this tool；GitHub Actions页面返回 DisabledError，API查询不可访问，无法确认本次部署运行状态。未观察到明确部署失败，不触发重跑。"
+  },
+  "revision": {
+    "reason": "依用户11月30日晚新增要求补充芯片及先进算力出口管制实质进展",
+    "start_base_sha": "7d64e0ef838a2d53f01ad1c22c36516df1900de7",
+    "phase": "research_sources_verified",
+    "candidates": [
+      {
+        "id": "us-si-consortia",
+        "date": "2026-11-27",
+        "source": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24107.htm",
+        "stage": "美国ITA正式设立按需技术出口联合体申报程序，11月30日起受理",
+        "verified": true
+      },
+      {
+        "id": "gigabyte-transshipment",
+        "date": "2026-11-30",
+        "source": "https://focustaiwan.tw/business/202611300010",
+        "stage": "企业核查及公开回应，并非美国政府最终认定",
+        "verified": true
+      }
+    ],
+    "dedup": "核对11月23日至11月30日8期正文：未收录上述两项；11月27日已收录荷兰反对MATCH法案，11月17日至20日已收录BIS远程算力规则，不作为本次新条目",
+    "verified_sources": [
+      "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24107.htm",
+      "https://focustaiwan.tw/business/202611300010",
+      "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm"
+    ],
+    "next_actions": [
+      "完善两条影响和法律阶段并更新断点",
+      "编辑当期正文及首页归档",
+      "ref=main回读核对并验收最终提交Pages"
+    ]
   }
 }
