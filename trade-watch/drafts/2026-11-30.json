@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "base_main_sha": "88e45d307fc37e3318f579fc3d5d229df795993d",
-  "phase": "chip_addendum_publication_ready",
+  "phase": "repository_published_pages_pending",
   "publication_ready": true,
   "items": [
     {
@@ -237,9 +237,8 @@
     "retry_count": 2
   },
   "next_actions": [
-    "更新第083期HTML为10条",
-    "同步最新首页摘要与归档首项",
-    "回读main三份文件并检查Pages及来源"
+    "核对最终main提交4a1d63bd对应的Pages运行完成结果",
+    "复查三份公开页面日期、期号、10条正文与15个原始来源链接"
   ],
   "issue": "083",
   "dedup": {
@@ -270,16 +269,16 @@
   "summary": "美国一次性铝容器反规避及胆碱盐反补贴进展；技嘉核查先进AI服务器跨境流转，美国开放海外算力出口联合体申报；欧盟启动航空燃料与床垫反倾销调查。",
   "publication": {
     "date": "2026-11-30",
-    "final_commit": "32c0858b79b4063ced6a0d093798a1bff1094690",
+    "final_commit": "4a1d63bd31ed569d83580bc96f8cd691bb4019db",
     "repository_verified": true,
-    "issue_count": 8,
+    "issue_count": 10,
     "archive_count": 83,
-    "source_count": 12,
-    "issue_sha": "555ec8447201c5d1d077d8bfe5dddf39db8b9333",
-    "index_sha": "8b6e921ff4ddd2ab44f95ab51ec9d37b4a2fd650",
-    "archive_sha": "1c28261a2470567b297f957f52276d97fb8cd3f4",
-    "pages_status": "unverified",
-    "public_check": "3次打开当期、首页、归档均返回 URL is not accessible via this tool；GitHub Actions页面返回 DisabledError，API查询不可访问，无法确认本次部署运行状态。未观察到明确部署失败，不触发重跑。"
+    "source_count": 15,
+    "issue_sha": "2dc4065b8cd1fe8285d668f4d886f88729ea6a0f",
+    "index_sha": "20a6f88e0193249b25c8282bc6bc4fb97f0027e5",
+    "archive_sha": "c14d3e07562efbf3ebe461cee099fa66b1d7a0dd",
+    "pages_status": "pending",
+    "public_check": "2026-11-30: main三份文件已回读核验；与最终提交4a1d63bd关联的Pages部署运行46426150587在检查时为pending；三份公开网页独立访问返回URL is not accessible via this tool，暂不能完成公开内容验收。"
   },
   "revision": {
     "reason": "依用户11月30日晚新增要求补充芯片及先进算力出口管制实质进展",
@@ -317,6 +316,16 @@
       "chip-gigabyte-routing",
       "us-si-on-demand"
     ],
-    "final_sweep": "完成11月30日最新芯片出口、半导体设备、云算力、第三国转运等消息终扫；去除媒体评论、旧规重复与未有实质进展的政策预测。"
+    "final_sweep": "完成11月30日最新芯片出口、半导体设备、云算力、第三国转运等消息终扫；去除媒体评论、旧规重复与未有实质进展的政策预测。",
+    "status": "main_verified_pages_pending",
+    "final_commit": "4a1d63bd31ed569d83580bc96f8cd691bb4019db",
+    "pages_workflow_id": 46426150587,
+    "workflow_status_at_check": "pending",
+    "item_count": 10,
+    "source_count": 15,
+    "issue_sha": "2dc4065b8cd1fe8285d668f4d886f88729ea6a0f",
+    "index_sha": "20a6f88e0193249b25c8282bc6bc4fb97f0027e5",
+    "archive_sha": "c14d3e07562efbf3ebe461cee099fa66b1d7a0dd",
+    "added_links_checked": true
   }
 }
