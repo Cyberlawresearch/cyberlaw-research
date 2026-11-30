@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-30",
+  "column": "trade-watch",
+  "issue": "083",
+  "kind": "source-link-repair",
+  "previous_verified_commit": "4a1d63bd31ed569d83580bc96f8cd691bb4019db",
+  "failed_source_check_run": 46427103177,
+  "failed_url": "https://www.spglobal.com/energy/en/news-research/latest-news/refined-products/112726-eu-opens-antidumping-probe-into-china-singapore-saf-imports",
+  "failure": "HTTP 403 Client Error: Forbidden",
+  "action": "停止访问被拒绝的来源；独立查阅德国联邦外贸与投资署关于同一立案公告的报道及申诉方公开声明，替换失效的补充来源链接；保留法国海关原始公告和全部10条正文，不修改来源检查程序。",
+  "replacement_source": {
+    "url": "https://www.gtai.de/de/trade/eu/zoll/antidumping-flugkraftstoffe-china-singapur-2046822",
+    "verified_scope": "同一欧盟公告C/2026/6262、涉案中国及新加坡航空燃料、申诉方、拟另行登记及临时措施和调查最长期限"
+  },
+  "corroboration": [
+    "https://ebb-eu.org/news/ebb-welcomes-the-eu-commissions-action-to-address-unfair-trading-practices-from-chinese-biosaf-exporters-on-the-eu-market/"
+  ],
+  "publication_verification": "await final commit deployment and source diagnostics"
+}
