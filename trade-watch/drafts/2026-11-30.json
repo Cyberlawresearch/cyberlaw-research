@@ -1,8 +1,8 @@
 {
   "date": "2026-11-30",
   "base_main_sha": "88e45d307fc37e3318f579fc3d5d229df795993d",
-  "phase": "sources_verified",
-  "publication_ready": false,
+  "phase": "ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "us-aluminum-final",
@@ -191,10 +191,10 @@
   },
   "last_error": null,
   "next_actions": [
-    "核实欧盟三案具体来源",
-    "进一步巡视日韩英及美国公开预告",
-    "去重及终扫",
-    "发布"
+    "写入当期正文",
+    "更新首页及归档",
+    "回读主分支",
+    "检查Pages部署及公开页面"
   ],
   "issue": "083",
   "dedup": {
@@ -209,5 +209,10 @@
   "source_checks": {
     "count": 12,
     "verified": "逐一打开正文引用链接并核对事实；加拿大精制糖英文页重复超时，改用已打开并核对的官方法文同版；EUR-Lex直接访问受限，使用法国海关具体公告及已打开的欧盟公告全文镜像；美国四份公告均在GovInfo核实11月27日预公开及11月30日适用日期。"
-  }
+  },
+  "final_sweep": {
+    "completed": true,
+    "notes": "终扫11月29日至30日新增动态，未发现满足新增事实与链接核验标准的额外候选；加拿大印尼海关新通知英文具体页重复超时，暂不纳入。"
+  },
+  "summary": "美国预公开越南、泰国及阿联酋一次性铝容器反规避裁定和中国胆碱盐反补贴初裁；欧盟启动可持续航空燃料、床垫反倾销调查及草酸复审；CPTPP推进扩大成员。"
 }
