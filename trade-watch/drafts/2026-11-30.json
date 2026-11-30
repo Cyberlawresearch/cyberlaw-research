@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "base_main_sha": "88e45d307fc37e3318f579fc3d5d229df795993d",
-  "phase": "ready",
+  "phase": "repository_published_pages_unverified",
   "publication_ready": true,
   "items": [
     {
@@ -189,12 +189,14 @@
     "AU": "主管机构公告及贸易新闻，未发现未收录重大更新",
     "other": "CPTPP、越南、泰国、阿联酋"
   },
-  "last_error": null,
+  "last_error": {
+    "stage": "pages_public_verification",
+    "message": "URL is not accessible via this tool; Actions DisabledError",
+    "retry_count": 2
+  },
   "next_actions": [
-    "写入当期正文",
-    "更新首页及归档",
-    "回读主分支",
-    "检查Pages部署及公开页面"
+    "根据最终提交检查Pages工作流",
+    "验收当期公开正文、首页和归档及来源链接"
   ],
   "issue": "083",
   "dedup": {
@@ -214,5 +216,18 @@
     "completed": true,
     "notes": "终扫11月29日至30日新增动态，未发现满足新增事实与链接核验标准的额外候选；加拿大印尼海关新通知英文具体页重复超时，暂不纳入。"
   },
-  "summary": "美国预公开越南、泰国及阿联酋一次性铝容器反规避裁定和中国胆碱盐反补贴初裁；欧盟启动可持续航空燃料、床垫反倾销调查及草酸复审；CPTPP推进扩大成员。"
+  "summary": "美国预公开越南、泰国及阿联酋一次性铝容器反规避裁定和中国胆碱盐反补贴初裁；欧盟启动可持续航空燃料、床垫反倾销调查及草酸复审；CPTPP推进扩大成员。",
+  "publication": {
+    "date": "2026-11-30",
+    "final_commit": "32c0858b79b4063ced6a0d093798a1bff1094690",
+    "repository_verified": true,
+    "issue_count": 8,
+    "archive_count": 83,
+    "source_count": 12,
+    "issue_sha": "555ec8447201c5d1d077d8bfe5dddf39db8b9333",
+    "index_sha": "8b6e921ff4ddd2ab44f95ab51ec9d37b4a2fd650",
+    "archive_sha": "1c28261a2470567b297f957f52276d97fb8cd3f4",
+    "pages_status": "unverified",
+    "public_check": "3次打开当期、首页、归档均返回 URL is not accessible via this tool；GitHub Actions页面返回 DisabledError，API查询不可访问，无法确认本次部署运行状态。未观察到明确部署失败，不触发重跑。"
+  }
 }
