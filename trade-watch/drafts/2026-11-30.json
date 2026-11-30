@@ -3,14 +3,47 @@
   "base_main_sha": "88e45d307fc37e3318f579fc3d5d229df795993d",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "us-ptmeg",
+      "title": "美国更正PTMEG反倾销终裁阶段程序期限",
+      "date": "2026-11-27",
+      "source": "https://www.federalregister.gov/d/2026-24155",
+      "stage": "程序更正",
+      "details": "2027年1月6日听证前报告、1月13日书面陈述、1月14日出席申请、1月15日预备会议（如需）"
+    },
+    {
+      "id": "in-tdi",
+      "title": "印度延长TDI期满复审答卷期限",
+      "date": "2026-11-27",
+      "source": "https://dgtr.gov.in/sites/default/files/2026-11/Letter%20regarding%20further%20extension%20of%20time%20for%20QR%20filing%20TDI.pdf",
+      "stage": "答卷延期",
+      "details": "12月4日截止，不再延期"
+    },
+    {
+      "id": "ca-sugar",
+      "title": "加拿大公布精制糖期满复审倾销及补贴可能性裁定",
+      "date": "2026-11-27",
+      "source": "https://www.cbsa-asfc.gc.ca/sima-lmsi/er-rre/sug2026/sug2026-nc-eng.html",
+      "stage": "CBSA肯定性裁定，待CITT损害复审",
+      "details": "2027年5月6日前损害裁定"
+    }
+  ],
+  "coverage": {
+    "US": "Federal Register/USITC、BIS/OFAC、媒体检索",
+    "EU": "EUR-Lex 11月27日三起案件；具体公告链接暂无法直接打开",
+    "UK": "gov.uk、TRA检索，未见新增重大事件",
+    "Japan": "METI/海关检索，已报道钢材政令不重复",
+    "Korea": "初步主管部门检索",
+    "India": "DGTR答卷延期及听证公告",
+    "Canada": "CBSA精糖期满复审结论",
+    "Australia": "反倾销及政府公告检索，未见新增重大事项"
+  },
   "last_error": null,
   "next_actions": [
-    "法域巡视",
-    "近7期去重",
-    "来源核验",
-    "终扫",
-    "正式发布"
+    "核实欧盟三案具体来源",
+    "进一步巡视日韩英及美国公开预告",
+    "去重及终扫",
+    "发布"
   ]
 }
