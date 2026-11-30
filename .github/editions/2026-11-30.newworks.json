@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-30",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-11-30-new-works.html",
+  "page_blob_sha": "2563e88070be665548752788ad32a9bdbb47b0a1",
+  "newworks_count": 3,
+  "checked_at": "2026-11-30T12:30:43.486Z",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": true,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "archive.html",
+      "recursive main repository tree",
+      "GitHub code search for selected DOI, original title and all authors"
+    ],
+    "historical_body_paths": 103,
+    "matches_found_for_selected": 0,
+    "scope_note": "All historical paths inventoried; selected DOI, original title and authors searched across repository. Mark English search returned unrelated matches, including 2026-11-17 record checked directly. Individual historical files not all separately read. Prior duplicates excluded (Walsh, Guild and Barclay, Bartlett, Burgess).",
+    "version_distinction": "Two volume-assigned journal versions of record and one publisher advance article; no working-paper DOI."
+  },
+  "items": [
+    {
+      "cn_title": "数据安全措施与数字产业政策：国际贸易协定的安全例外如何完善",
+      "author": "Xiaomeng Qu、Weihuan Zhou",
+      "original_title": "Digital industrial policy through data security? – China’s approach and security exceptions under trade agreements",
+      "journal": "Leiden Journal of International Law",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-07-15",
+      "volume": "39",
+      "issue": "3",
+      "pages": "655–676",
+      "article_number": null,
+      "doi": "10.1017/S0922156526100909",
+      "publisher_page": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/digital-industrial-policy-through-data-security-chinas-approach-and-security-exceptions-under-trade-agreements/6E27312842C64B1C89BE6F07D87FB114",
+      "version": "Published journal version of record",
+      "source_access": "Publisher full HTML text"
+    },
+    {
+      "cn_title": "人工智能对神经多样性人群的累积性损害及其权利保护",
+      "author": "David Ruttenberg",
+      "original_title": "The Invisible Harm Doctrine: Structural AI Harm And Neurodivergent Cognitive Liberty",
+      "journal": "Neuroethics",
+      "publisher": "Springer Nature",
+      "year": 2026,
+      "publication_date": "2026-11-23",
+      "volume": "19",
+      "issue": null,
+      "pages": null,
+      "article_number": "60",
+      "doi": "10.1007/s12152-026-09687-9",
+      "publisher_page": "https://link.springer.com/article/10.1007/s12152-026-09687-9",
+      "version": "Published journal version of record",
+      "source_access": "Publisher full HTML text"
+    },
+    {
+      "cn_title": "欧盟竞争法与《数字市场法》罚款执法的年度比较",
+      "author": "Mark English、Carla Farinhas、Dawn Kim",
+      "original_title": "Survey 2025: fines imposed and litigated in EU competition and digital markets proceedings",
+      "journal": "Journal of European Competition Law & Practice",
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "publication_date": "2026-11-13",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "article_number": "lpag061",
+      "doi": "10.1093/jeclap/lpag061",
+      "publisher_page": "https://academic.oup.com/jeclap/advance-article-abstract/doi/10.1093/jeclap/lpag061/9040790",
+      "version": "Published journal advance article",
+      "source_access": "Publisher bibliographic record and introduction extract; full text restricted"
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "df018e033e1e17999c03a8c38051975458562896",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
