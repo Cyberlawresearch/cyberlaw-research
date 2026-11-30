@@ -47,6 +47,7 @@ def record(name, function):
 
 def fixture(browser, body, url=FIXTURE_URL):
     context = browser.new_context(offline=True)
+    context.route("**/functions/v1/site-presence",lambda route: route.fulfill(status=200,headers={"Access-Control-Allow-Origin":"*","Access-Control-Allow-Headers":"content-type, apikey, authorization","Access-Control-Allow-Methods":"POST, OPTIONS","Content-Type":"application/json"},body='{"ok":true}'))
     page = context.new_page()
     page.set_default_timeout(4000)
     page.set_content(STYLE + '<main><h1>完整著作题名</h1>' + body + '</main>')
@@ -174,6 +175,7 @@ def fixture_excerpt_jump(browser, case):
 
 def live_checks(browser, site, output):
     context = browser.new_context(viewport={'width': 1440, 'height': 1000}, accept_downloads=True)
+    context.route("**/functions/v1/site-presence",lambda route: route.fulfill(status=200,headers={"Access-Control-Allow-Origin":"*","Access-Control-Allow-Headers":"content-type, apikey, authorization","Access-Control-Allow-Methods":"POST, OPTIONS","Content-Type":"application/json"},body='{"ok":true}'))
     page = context.new_page(); page.set_default_timeout(20000)
     errors = []; page.on('pageerror', lambda error: errors.append(str(error)))
     token = uuid.uuid4().hex

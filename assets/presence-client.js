@@ -1,4 +1,4 @@
-/* Online presence only. No page URL, visitor fingerprint or legacy password is transmitted. */
+/* Browser-reported activity is not proof of identity. Admin reads require independent authentication. */
 (()=>{
   'use strict';
   const endpoint='https://btgmuyuhmjzgxmpkglah.supabase.co/functions/v1/site-presence';
@@ -8,12 +8,13 @@
   const validKey=k=>/^[0-9a-f]{64}$/.test(k||'');
   const $=id=>document.getElementById(id);
   const current=()=>{try{const s=JSON.parse(sessionStorage.getItem(storageKey)||'null');return s&&validAccount(s.account)&&validKey(s.key)?s:null}catch{return null}};
-  function forget(){try{sessionStorage.removeItem(storageKey);sessionStorage.removeItem(pingKey)}catch{}}
-  function setSession(account,key){sessionStorage.setItem(storageKey,JSON.stringify({account,key}));sessionStorage.setItem(pingKey,String(Date.now()))}
+  const pingFor=account=>pingKey+'::'+account;
+  function forget(){try{const s=current();sessionStorage.removeItem(storageKey);sessionStorage.removeItem(pingKey);if(s)sessionStorage.removeItem(pingFor(s.account))}catch{}}
+  function setSession(account,key){sessionStorage.setItem(storageKey,JSON.stringify({account,key}));sessionStorage.setItem(pingFor(account),String(Date.now()))}
   async function call(action,key,account='',params={}){
     const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),8000);
     try{
-      const r=await fetch(endpoint,{method:'POST',mode:'cors',credentials:'omit',cache:'no-store',signal:abort.signal,headers:{'Content-Type':'application/json','apikey':publishable},body:JSON.stringify({action,key,account,...params})});
+      const r=await fetch(endpoint,{method:'POST',mode:'cors',credentials:'omit',cache:'no-store',signal:abort.signal,headers:{'Content-Type':'application/json','apikey':publishable},body:JSON.stringify(action==='report'?{action,account}:{action,key,account,...params})});
       const data=await r.json();
       if(!r.ok||!data?.ok)throw new Error(data?.error==='unauthorized'?'unauthorized':data?.error==='forbidden'?'forbidden':'unavailable');
       return data;
@@ -28,17 +29,29 @@
   }
   window.CyberlawPresence={verify,forget};
   document.addEventListener('click',e=>{if(e.target.closest('.account-logout,#account-signout'))forget()},true);
-  let activeAt=Date.now(),heartbeatBusy=false;
+
+  let activeAt=Date.now(),heartbeatBusy=false,lastSuccess=0,lastAccount='';
   async function heartbeat(){
-    const s=current(),u=window.CyberlawAuth?.user;
-    if(!s||s.account!==u||document.visibilityState!=='visible'||Date.now()-activeAt>60000||heartbeatBusy)return;
-    let last=0;try{last=Number(sessionStorage.getItem(pingKey)||0)}catch{}
+    const u=window.CyberlawAuth?.user,s=current();
+    if(!validAccount(u)||document.visibilityState!=='visible'||Date.now()-activeAt>240000||heartbeatBusy)return;
+    let last=lastAccount===u?lastSuccess:0;
+    try{last=Math.max(last,Number(sessionStorage.getItem(pingFor(u))||0))}catch{}
     if(Date.now()-last<60000)return;
-    heartbeatBusy=true;try{sessionStorage.setItem(pingKey,String(Date.now()));await call('heartbeat',s.key,s.account)}
-    catch(e){if(e?.message==='unauthorized'){forget();document.dispatchEvent(new Event('presence-revoked'))}}
-    finally{heartbeatBusy=false}
+    heartbeatBusy=true;
+    try{
+      if(s?.account===u)await call('heartbeat',s.key,u);
+      else await call('report','',u);
+      lastSuccess=Date.now();lastAccount=u;
+      try{sessionStorage.setItem(pingFor(u),String(lastSuccess))}catch{}
+    }catch(e){
+      if(s?.account===u&&e?.message==='unauthorized'){forget();document.dispatchEvent(new Event('presence-revoked'))}
+    }finally{heartbeatBusy=false}
   }
   function markActive(){if(document.visibilityState==='visible'){activeAt=Date.now();void heartbeat()}}
+  function reportedLabel(target,reported){
+    if(!reported)return;
+    const source=document.createElement('small');source.className='presence-record-source';source.textContent='普通上报';target.append(source);
+  }
   function adminPanel(){
     const panel=$('presence-admin'),auth=window.CyberlawAuth;
     if(!panel||auth?.user!=='researcher02')return;
@@ -53,10 +66,10 @@
       list.replaceChildren();
       const users=Array.isArray(rows)?rows.filter(r=>validAccount(r.account)&&Number.isFinite(Date.parse(r.last_seen))):[];
       count.textContent=String(users.length);
-      if(!users.length){const p=document.createElement('p');p.className='presence-empty';p.textContent='当前没有已验证的在线账号。';list.append(p);return}
+      if(!users.length){const p=document.createElement('p');p.className='presence-empty';p.textContent='当前没有在线账号。';list.append(p);return}
       users.forEach(r=>{
         const row=document.createElement('div');row.className='presence-row';
-        const name=document.createElement('span');name.className='presence-account';name.textContent=r.account;
+        const name=document.createElement('span');name.className='presence-account';name.textContent=r.account;reportedLabel(name,r.browser_reported);
         const time=document.createElement('time');time.dateTime=r.last_seen;
         time.textContent=new Date(r.last_seen).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
         time.title=new Date(r.last_seen).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false})+'（北京时间）';row.append(name,time);list.append(row);
@@ -76,7 +89,7 @@
       const fmt=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
       rows.forEach(r=>{
         const tr=document.createElement('tr');
-        [r.active_date,r.account,fmt.format(new Date(r.first_seen)),fmt.format(new Date(r.last_seen))].forEach(value=>{const td=document.createElement('td');td.textContent=value;tr.append(td)});
+        [r.active_date,r.account,fmt.format(new Date(r.first_seen)),fmt.format(new Date(r.last_seen))].forEach((value,i)=>{const td=document.createElement('td');td.textContent=value;if(i===1)reportedLabel(td,r.browser_reported);tr.append(td)});
         historyRows.append(tr);
       });
       if(!rows.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=4;td.textContent='所选范围暂无记录。';tr.append(td);historyRows.append(tr)}
@@ -113,7 +126,7 @@
       try{
         const data=await call('online',s.key);
         const live=current();if(!live||live.key!==s.key)return;
-        const first=!verified;verified=true;form.hidden=true;dashboard.hidden=false;render(data.online);if(first)void refreshHistory(1);
+        const first=!verified;verified=true;form.hidden=true;dashboard.hidden=false;render(data.online);void refreshHistory(first?1:historyPage);
         status.textContent='已验证管理员身份 · 最近活跃时间（北京时间）';
       }catch(e){
         if(e?.message==='unauthorized'||e?.message==='forbidden'){forget();reset('后台身份已失效，请重新验证。')}

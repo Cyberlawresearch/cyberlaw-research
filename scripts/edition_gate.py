@@ -116,6 +116,7 @@ def browser_check(m,base,output):
   context.close()
   for width,height in [(1440,1000),(390,844)]:
    context=browser.new_context(viewport={'width':width,'height':height})
+   context.route("**/functions/v1/site-presence",lambda route: route.fulfill(status=200,headers={"Access-Control-Allow-Origin":"*","Access-Control-Allow-Headers":"content-type, apikey, authorization","Access-Control-Allow-Methods":"POST, OPTIONS","Content-Type":"application/json"},body='{"ok":true}'))
    context.add_cookies([{'name':'cyberlaw_user','value':'researcher20','url':base,'sameSite':'Lax'}])
    page=context.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
    page.goto(urljoin(base,'index.html'),wait_until='networkidle')

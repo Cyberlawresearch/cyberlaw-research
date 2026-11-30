@@ -28,3 +28,6 @@
 #presence-history-table td[colspan]{white-space:normal;color:#68726c}
 .presence-history-pager{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:12px;font-size:.84rem}
 .presence-history-pager[hidden]{display:none!important}
+
+.presence-record-source{display:inline-block;font-weight:400;font-size:.69rem;color:#68726c;margin-left:5px;white-space:nowrap}.presence-account .presence-record-source{margin-left:0}
+#presence-history-table td:nth-child(2) .presence-record-source{display:block;margin:0;line-height:1.2}

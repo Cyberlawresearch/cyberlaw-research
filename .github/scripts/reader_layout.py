@@ -39,6 +39,7 @@ def assert_header(page):
 
 def fixture(browser, width):
     context = browser.new_context(viewport={'width': width, 'height': 900}, offline=True)
+    context.route("**/functions/v1/site-presence",lambda route: route.fulfill(status=200,headers={"Access-Control-Allow-Origin":"*","Access-Control-Allow-Headers":"content-type, apikey, authorization","Access-Control-Allow-Methods":"POST, OPTIONS","Content-Type":"application/json"},body='{"ok":true}'))
     try:
         page = context.new_page()
         page.set_content('<style>' + BASE_CSS + (ROOT / 'assets/auth.css').read_text() + '</style>' + HEADER)
@@ -50,6 +51,7 @@ def fixture(browser, width):
 def live(browser, site, output):
     site = site.rstrip('/') + '/'
     context = browser.new_context(viewport={'width': 1440, 'height': 1000})
+    context.route("**/functions/v1/site-presence",lambda route: route.fulfill(status=200,headers={"Access-Control-Allow-Origin":"*","Access-Control-Allow-Headers":"content-type, apikey, authorization","Access-Control-Allow-Methods":"POST, OPTIONS","Content-Type":"application/json"},body='{"ok":true}'))
     page = context.new_page(); page.set_default_timeout(20000)
     errors = []; page.on('pageerror', lambda error: errors.append(str(error)))
     token = uuid.uuid4().hex

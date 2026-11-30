@@ -29,11 +29,43 @@ def main():
             for width, height in [(1440, 1000), (390, 844)]:
                 context = browser.new_context(viewport={'width': width, 'height': height})
                 context.add_cookies([{'name':'cyberlaw_user','value':'researcher20','url':base,'sameSite':'Lax'}])
+                # Presence UI test: no real account credentials or online events in CI.
+                presence_api = 'https://btgmuyuhmjzgxmpkglah.supabase.co/functions/v1/site-presence'
+                calls = []
+                def presence_stub(route):
+                    request = route.request
+                    headers = {'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'content-type, apikey, authorization', 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Content-Type': 'application/json'}
+                    if request.method == 'OPTIONS':
+                        route.fulfill(status=204, headers=headers, body='')
+                        return
+                    data = request.post_data_json
+                    calls.append({k: v for k, v in data.items() if k != 'key'})
+                    if data['action'] == 'report':
+                        assert set(data)=={'action','account'}
+                        route.fulfill(status=200,headers=headers,body=json.dumps({'ok':True}))
+                        return
+                    good = data.get('key') == 'a' * 64
+                    if not good:
+                        route.fulfill(status=401, headers=headers, body=json.dumps({'ok':False,'error':'unauthorized'}))
+                    elif data['action'] == 'verify' and data.get('account') == 'researcher02':
+                        route.fulfill(status=200, headers=headers, body=json.dumps({'ok':True,'account':'researcher02','admin':True}))
+                    elif data['action'] == 'online':
+                        route.fulfill(status=200, headers=headers, body=json.dumps({'ok':True,'online':[{'account':'researcher02','last_seen':'2026-11-25T11:00:00Z'},{'account':'researcher03','browser_reported':True,'last_seen':'2026-11-25T11:01:00Z'}]}))
+                    elif data['action'] == 'history':
+                        assert data.get('days') in (7,30,90,366,400)
+                        assert isinstance(data.get('page'),int)
+                        rows=[{'active_date':'2026-11-25','account':'researcher02','first_seen':'2026-11-25T10:00:00Z','last_seen':'2026-11-25T11:00:00Z'},{'active_date':'2026-11-24','account':'researcher03','browser_reported':True,'first_seen':'2026-11-24T10:00:00Z','last_seen':'2026-11-24T11:01:00Z'}]
+                        if data.get('account'):
+                            rows=[row for row in rows if row['account']==data['account']]
+                        route.fulfill(status=200, headers=headers, body=json.dumps({'ok':True,'rows':rows,'total':len(rows),'page':1,'page_size':50}))
+                    else:
+                        route.fulfill(status=403, headers=headers, body=json.dumps({'ok':False,'error':'forbidden'}))
+                context.route(presence_api, presence_stub)
                 page = context.new_page()
                 errors = []
                 page.on('pageerror', lambda error: errors.append(str(error)))
 
-                for asset in ('context-refine.js', 'context-insight.js', 'news-layout-fix.css', 'research-tools.js', 'account.js', 'research-tools.css'):
+                for asset in ('context-refine.js', 'context-insight.js', 'news-layout-fix.css', 'research-tools.js', 'account.js', 'research-tools.css', 'presence-client.js'):
                     expected = (ROOT/'assets'/asset).read_bytes()
                     for attempt in range(10):
                         response = context.request.get(urljoin(base, f'assets/{asset}?v=context-test-{attempt}'))
@@ -45,6 +77,7 @@ def main():
 
                 # Always verify the brief currently exposed by current-edition.json.
                 page.goto(urljoin(base, current_brief), wait_until='networkidle')
+                assert any(c.get('action')=='report' and c.get('account')=='researcher20' for c in calls), 'existing ordinary session must report without a key'
                 current_items = page.locator('.brief-item')
                 assert current_items.count() == current_news_count
                 assert current_items.count() >= 10
@@ -195,41 +228,30 @@ def main():
                 assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 1')
                 assert not errors, errors
                 results.append({'test':f'research-tools-{width}','status':'passed','detail':'Search counts, course/media filters, pagination, responsive layout and private local-data export passed.'})
-                # Presence UI test: no real account credentials or online events in CI.
-                presence_api = 'https://btgmuyuhmjzgxmpkglah.supabase.co/functions/v1/site-presence'
-                calls = []
-                def presence_stub(route):
-                    request = route.request
-                    headers = {'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'content-type, apikey, authorization', 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Content-Type': 'application/json'}
-                    if request.method == 'OPTIONS':
-                        route.fulfill(status=204, headers=headers, body='')
-                        return
-                    data = request.post_data_json
-                    calls.append({k: v for k, v in data.items() if k != 'key'})
-                    good = data.get('key') == 'a' * 64
-                    if not good:
-                        route.fulfill(status=401, headers=headers, body=json.dumps({'ok':False,'error':'unauthorized'}))
-                    elif data['action'] == 'verify' and data.get('account') == 'researcher02':
-                        route.fulfill(status=200, headers=headers, body=json.dumps({'ok':True,'account':'researcher02','admin':True}))
-                    elif data['action'] == 'online':
-                        route.fulfill(status=200, headers=headers, body=json.dumps({'ok':True,'online':[{'account':'researcher02','last_seen':'2026-11-25T11:00:00Z'},{'account':'researcher03','last_seen':'2026-11-25T11:01:00Z'}]}))
-                    elif data['action'] == 'history':
-                        assert data.get('days') in (7,30,90,366,400)
-                        assert isinstance(data.get('page'),int)
-                        rows=[{'active_date':'2026-11-25','account':'researcher02','first_seen':'2026-11-25T10:00:00Z','last_seen':'2026-11-25T11:00:00Z'},{'active_date':'2026-11-24','account':'researcher03','first_seen':'2026-11-24T10:00:00Z','last_seen':'2026-11-24T11:01:00Z'}]
-                        if data.get('account'):
-                            rows=[row for row in rows if row['account']==data['account']]
-                        route.fulfill(status=200, headers=headers, body=json.dumps({'ok':True,'rows':rows,'total':len(rows),'page':1,'page_size':50}))
-                    else:
-                        route.fulfill(status=403, headers=headers, body=json.dumps({'ok':False,'error':'forbidden'}))
-                context.route(presence_api, presence_stub)
+                # Presence regression: the original-password flow and an existing session both report automatically.
+                calls.clear()
+                context.clear_cookies()
+                page.goto(urljoin(base,'login.html'), wait_until='domcontentloaded')
+                page.evaluate("""() => {
+                  const u='researcher20', p='fixture-local-password';
+                  let h=0x811c9dc5;for(const c of u+'|'+p){h^=c.charCodeAt(0);h=Math.imul(h,0x01000193)>>>0;}
+                  localStorage.setItem('cyberlawPasswordVersion::'+u,'3');
+                  localStorage.setItem('cyberlawPasswordOverride::'+u,String(h));
+                  sessionStorage.removeItem('technologyLawPresenceLastAttemptV1::'+u);
+                }""")
+                page.locator('#login-user').fill('researcher20')
+                page.locator('#login-password').fill('fixture-local-password')
+                with page.expect_response(lambda r: r.url==presence_api and r.request.method=='POST' and r.request.post_data_json.get('action')=='report') as reported:
+                    page.locator('#login-form button').click()
+                assert reported.value.ok
+                assert any(c.get('action')=='report' and c.get('account')=='researcher20' for c in calls)
                 page.goto(urljoin(base,'account.html'), wait_until='domcontentloaded')
                 assert page.locator('#presence-admin').is_hidden()
                 context.add_cookies([{'name':'cyberlaw_user','value':'researcher02','url':base,'sameSite':'Lax'}])
                 page.reload(wait_until='domcontentloaded')
                 page.locator('#presence-verify-form').wait_for()
                 assert page.locator('#presence-dashboard').is_hidden()
-                assert not calls, 'legacy cookie alone must not query the backend'
+                assert not any(c.get('action') in ('online','history','issue','verify') for c in calls), 'legacy cookie alone must not authorize administrator queries'
                 page.locator('#presence-verify-key').fill('b'*64)
                 page.locator('#presence-verify-form button').click()
                 page.wait_for_function("document.getElementById('presence-status').textContent.includes('不正确')")
@@ -239,6 +261,7 @@ def main():
                 page.locator('#presence-dashboard').wait_for()
                 assert page.locator('#presence-count').inner_text() == '2'
                 assert page.locator('.presence-row').count() == 2
+                assert page.locator('.presence-row .presence-record-source').count()==1
                 page.wait_for_function("document.getElementById('presence-history-status').textContent.includes('共 2 条')")
                 assert page.locator('#presence-history-rows tr').count()==2
                 page.locator('#presence-history-days').select_option('400')
@@ -247,6 +270,7 @@ def main():
                 page.wait_for_function("document.getElementById('presence-history-status').textContent.includes('共 1 条')")
                 assert 'researcher03' in page.locator('#presence-history-rows').inner_text()
                 assert 'researcher02' not in page.locator('#presence-history-rows').inner_text()
+                assert page.locator('#presence-history-rows .presence-record-source').count()==1
                 assert any(x.get('action')=='history' and x.get('days')==400 and x.get('account')=='researcher03' for x in calls)
                 assert all(set(x) <= {'action','account','days','page'} for x in calls)
                 assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 1')
@@ -255,7 +279,7 @@ def main():
                 assert page.evaluate("sessionStorage.getItem('technologyLawPresenceSessionV1') === null")
                 assert page.locator('#presence-history-rows tr').count()==0
                 context.unroute(presence_api, presence_stub)
-                results.append({'test':f'presence-admin-{width}','status':'passed','detail':'Non-admin hidden, legacy cookie alone rejected, verified 02 dashboard, logout removes token, no page paths, mobile layout; mock API.'})
+                results.append({'test':f'presence-admin-{width}','status':'passed','detail':'Original-password login automatically reports, only verified 02 can query history, reported source marked, no page paths, mobile layout; mock API.'})
                 context.close()
             browser.close()
     except Exception as error:

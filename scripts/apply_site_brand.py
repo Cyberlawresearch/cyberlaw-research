@@ -117,8 +117,8 @@ def transform(source: str, relative: Path, *, names_only: bool = False) -> str:
         prefix = "../" * len(relative.parent.parts)
         resources = ("\n<!-- shared-site-brand:start -->\n"
                      f'<link rel="stylesheet" href="{prefix}assets/site-brand.css?v={VERSION}">\n'
-                     f'<script defer src="{prefix}assets/presence-client.js?v=20261125h"></script>\n'
-                     f'<link rel="stylesheet" href="{prefix}assets/presence.css?v=20261125h">\n'
+                     f'<script defer src="{prefix}assets/presence-client.js?v=20261130p"></script>\n'
+                     f'<link rel="stylesheet" href="{prefix}assets/presence.css?v=20261130p">\n'
                      "<!-- shared-site-brand:end -->\n")
         edits.append((parser.head_end, parser.head_end, resources))
     for start, end, replacement in sorted(edits, reverse=True):
@@ -159,6 +159,12 @@ def main():
         self_test()
         inspect(args.root.resolve())
     if not args.names_only:
+        home = args.root.resolve() / 'index.html'
+        if home.is_file():
+            source = home.read_text(encoding='utf-8')
+            cleaned = re.sub(r'<p\s+class=["\x27](?:hero-description|footer-note|portal-description)["\x27]>[^<]*</p>', '', source)
+            if cleaned != source:
+                home.write_text(cleaned, encoding='utf-8')
         from site_quality import inspect_site, sync_archive_media
         sync_archive_media(args.root.resolve())
         inspect_site(args.root.resolve())
