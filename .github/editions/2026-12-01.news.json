@@ -4,10 +4,50 @@
   "state": "verified",
   "page": "articles/2026-12-01-tech-law-brief.html",
   "mode": "facts_only",
-  "updated_at": "2026-12-01T11:07:18.864Z",
-  "base_main_sha": "0a23533b943f5227203ed7ef28753d971518b7e3",
+  "updated_at": "2026-12-01T13:05:19Z",
+  "base_main_sha": "f7c88fbfbe556316ce3b1ef927b90bda4448f972",
   "phase": "ready_to_publish",
   "items": [
+    {
+      "key": "20261201-20",
+      "jurisdiction": "中国",
+      "agency": "商务部、海关总署",
+      "title": "商务部、海关总署决定对部分腿式机器人相关物项实施出口管制",
+      "original_title": "商务部 海关总署公告2026年第63号 公布对部分腿式机器人相关物项实施出口管制的决定",
+      "source_name": "商务部",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+      "fact": "11月30日20时，商务部、海关总署发布2026年第63号公告，将符合规定条件的足式、轮足机器人及特定一体化关节纳入出口管制，并管制专门为各类腿式机器人设计的操作系统、仿真系统、数据采集与模型训练系统等软件及相关技术。出口经营者须依法申请出口许可，并按公告要求办理报关申报。公告自12月29日起实施，两用物项出口管制清单同步更新。",
+      "legal_status": "正式公告；2026年12月29日起实施",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": "2026-12-01T13:05:19Z",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "11月30日20:00公开，晚于当日简报19:00首轮发布；历史正文曾事后补录，但未随首轮简报推送。按读者可见性规则在12月1日当期补刊一次，保留事件原日期；此后按同一事件去重。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        {
+          "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_08f0172b6a7d492eb6fd8c6bdaaf8581.html",
+          "title": "商务部新闻发言人就对部分腿式机器人相关物项实施出口管制答记者问"
+        }
+      ],
+      "id": "research-item-20",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      },
+      "carryover": {
+        "type": "late_release_after_prior_issue",
+        "prior_issue": "2026-11-30",
+        "prior_item_id": "research-item-13",
+        "prior_archive_already_supplemented": true,
+        "first_regular_issue_carryover": "2026-12-01",
+        "original_release_time": "2026-11-30T20:00:00+08:00"
+      }
+    },
     {
       "key": "20261201-1",
       "jurisdiction": "中国",
@@ -527,9 +567,9 @@
       }
     }
   ],
-  "news_count": 19,
+  "news_count": 20,
   "distribution": {
-    "domestic": 6,
+    "domestic": 7,
     "foreign": 13
   },
   "coverage": {
@@ -665,7 +705,17 @@
       "中国人大、国家数据局、法院检察机关及若干地方和财经专业媒体未完成逐项覆盖验证；部分网站无法读取，已尝试政府转载及主题反查。",
       "欧盟成员国、美国监管机关、英日韩越及其他法域逐项巡视未完整完成。日语、韩语、越语检索已尝试，部分未找到可核验新增。",
       "最后阶段补检发现12月1日希腊网络攻击调查、Westfield数据处理计划、Megaspeed交易记录新披露；近1—2小时全部重要来源复扫未完成，不作完整覆盖声明。"
-    ]
+    ],
+    "carryover_review": {
+      "checked_at": "2026-12-01T13:05:19Z",
+      "item_id": "research-item-20",
+      "source_urls": [
+        "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+        "https://www.mofcom.gov.cn/syxwfb/art/2026/art_08f0172b6a7d492eb6fd8c6bdaaf8581.html"
+      ],
+      "prior_issue": "2026-11-30",
+      "note": "11月30日20:00公开，晚于当日简报19:00首轮发布；历史正文曾事后补录，但未随首轮简报推送。按读者可见性规则在12月1日当期补刊一次，保留事件原日期；此后按同一事件去重。"
+    }
   },
   "checks": {
     "sources": true,
@@ -711,10 +761,19 @@
       "2026-11-29",
       "2026-11-30"
     ],
-    "note": "对照七日历史标题及相关事项，机器人出口管制已刊，Megaspeed合同记录属于新披露。"
+    "note": "对照七日历史标题及相关事项，机器人出口管制已刊，Megaspeed合同记录属于新披露。 11月30日20:00公开，晚于当日简报19:00首轮发布；历史正文曾事后补录，但未随首轮简报推送。按读者可见性规则在12月1日当期补刊一次，保留事件原日期；此后按同一事件去重。",
+    "carryover_exceptions": [
+      {
+        "id": "research-item-20",
+        "prior_issue": "2026-11-30",
+        "prior_item_id": "research-item-13",
+        "reason": "11月30日20:00公开，晚于当日简报19:00首轮发布；历史正文曾事后补录，但未随首轮简报推送。按读者可见性规则在12月1日当期补刊一次，保留事件原日期；此后按同一事件去重。"
+      }
+    ]
   },
-  "final_html_sha256": "8286a88964f9cdbf177b828bb646bd084abdd8f06816227c91d26bf536a12204",
+  "final_html_sha256": "25dd00cf38b12dcda91f97763eb627e2fd620bcef9451b7697cfeb6b40701ef0",
   "freshness_72h_verified_ids": [
+    "research-item-20",
     "research-item-1",
     "research-item-2",
     "research-item-3",
