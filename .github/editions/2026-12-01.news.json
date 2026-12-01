@@ -1,0 +1,738 @@
+{
+  "date": "2026-12-01",
+  "column": "brief",
+  "state": "verified",
+  "page": "articles/2026-12-01-tech-law-brief.html",
+  "mode": "facts_only",
+  "updated_at": "2026-12-01T11:07:18.864Z",
+  "base_main_sha": "0a23533b943f5227203ed7ef28753d971518b7e3",
+  "phase": "ready_to_publish",
+  "items": [
+    {
+      "key": "20261201-1",
+      "jurisdiction": "中国",
+      "agency": "科技部、国家科技伦理委员会人工智能伦理分委员会",
+      "title": "我国发布智能机器人研发伦理指引，明确人类监督和研发责任",
+      "original_title": "《智能机器人研发伦理指引》发布",
+      "source_name": "科技部",
+      "url": "https://most.gov.cn/kjbgz/202611/t20261130_197735.html",
+      "fact": "11月30日，科技部发布国家科技伦理委员会人工智能伦理分委员会编制的《智能机器人研发伦理指引》，供科研机构和科研人员参考。指引提出按潜在危害程度开展分级风险评估，保障人类对机器人自主决策和行为执行的干预及最终控制能力，并要求设置易识别的机器人身份标识。对研发数据提出知情同意、最小必要及敏感个人信息保护要求，明确联合研发、技术外包和第三方集成中的责任划分。",
+      "legal_status": "伦理指引，供参考使用",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        {
+          "title": "智能机器人研发伦理指引",
+          "url": "https://most.gov.cn/kjbgz/202611/P020261116341873899756.pdf"
+        }
+      ],
+      "id": "research-item-1",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-2",
+      "jurisdiction": "中国",
+      "agency": "国务院",
+      "title": "国务院公布跨境赌博防治条例，规定网络服务商的信息治理义务",
+      "original_title": "跨境赌博防治条例(中华人民共和国国务院令 第852号)",
+      "source_name": "生态环境部转载中国政府网",
+      "url": "https://www.mee.gov.cn/zcwj/gwywj/202612/t20261201_1187986.shtml",
+      "fact": "国务院公布《跨境赌博防治条例》，自2027年1月1日起施行，生态环境部网站于12月1日转载全文。条例规定应用程序封装、分发服务提供者应核验开发运营者身份及程序功能用途，域名解析等服务提供者应核验相关信息并留存日志。电信业务经营者和互联网服务提供者发现涉赌信息须停止传输、处置、保存记录并报告；对相关异常情形采取处置措施时还须告知原因及救济渠道，建立申诉机制。",
+      "legal_status": "已公布行政法规，2027-01-01施行；国务院令落款11-23",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-2",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-3",
+      "jurisdiction": "中国",
+      "agency": "工业和信息化部等四部门",
+      "title": "四部门部署生物制造产业人工智能融合发展",
+      "original_title": "工业和信息化部等四部门印发《生物制造产业发展“十五五”规划》",
+      "source_name": "工业和信息化部",
+      "url": "https://wap.miit.gov.cn/jgsj/xfpgys/sp/art/2026/art_914d8e6b468b4093a06d10619c96c052.html",
+      "fact": "11月30日，工业和信息化部公开四部门联合印发的《生物制造产业发展“十五五”规划》消息。规划将深化人工智能融合与技术创新、生产提质、产业布局等并列为六方面19项主要任务，强调统筹发展和安全。到2030年，生物制造产值规模力争较“十四五”末翻一番。",
+      "legal_status": "产业发展规划已印发",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-3",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-4",
+      "jurisdiction": "中国",
+      "agency": "市场监管总局、ISO/IEC联合技术委员会",
+      "title": "我国提出的数据管理成熟度模型国际标准正式立项",
+      "original_title": "我国提出的数据管理领域国际标准提案 正式立项",
+      "source_name": "市场监管总局",
+      "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_c0cbe44969eb45d79950a4ff0095499b.html",
+      "fact": "12月1日，市场监管总局披露，我国专家提出的《信息技术 数据利用 数据管理成熟度模型》国际标准项目近日在ISO与IEC联合技术委员会正式立项。提案涵盖数据管理核心能力域、成熟度分级、评估方法和实施指引，英国、加拿大、韩国、沙特阿拉伯等国专家参与研制。",
+      "legal_status": "国际标准项目立项，尚处研制阶段",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-4",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-5",
+      "jurisdiction": "中国",
+      "agency": "全国网络安全标准化技术委员会",
+      "title": "网安标委征集网络安全和隐私保护国际标准提案",
+      "original_title": "关于征集ISO/IEC JTC1/SC27、SC44网络安全及隐私保护国际标准提案的通知",
+      "source_name": "全国网络安全标准化技术委员会",
+      "url": "https://www.tc260.org.cn/tc260/tzgg/202612/48b510ff68e448fab4e435834260a47f.shtml",
+      "fact": "12月1日，网安标委秘书处面向产学研用相关单位征集ISO/IEC JTC1/SC27、SC44国际标准提案，涉及信息安全、网络安全、隐私保护和隐私设计等领域。申报单位须论证技术成果的通用性、优势及与既有国际标准的关系，并在12月18日下班前提交材料；秘书处评审遴选后报国家标准委。",
+      "legal_status": "提案征集通知",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-5",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-6",
+      "jurisdiction": "中国",
+      "agency": "北京市科委、中关村管委会",
+      "title": "北京披露太空数据中心在轨试验平台开放科研服务",
+      "original_title": "星轨之上 算力生长 北京太空数据中心建设取得重大阶段进展",
+      "source_name": "北京市人民政府门户网站",
+      "url": "https://www.beijing.gov.cn/ywdt/gzdt/202612/t20261201_4961439.html",
+      "fact": "12月1日，北京市科委、中关村管委会披露，基于“辰光一号”01星建设的在轨技术试验平台已上线并面向商业航天和人工智能领域开放科研服务。平台开放卫星在轨算力、能源、散热及测控资源，提供模型训练推理和载荷验证服务。太空数据中心创新联合体成员单位由24家增至54家。",
+      "legal_status": "公共科研基础设施开放情况披露",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-6",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-7",
+      "jurisdiction": "美国",
+      "agency": "英伟达",
+      "title": "英伟达扩大出口管制合规计划，要求部分境外云商验证芯片位置",
+      "original_title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+      "source_name": "NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "fact": "11月30日，英伟达宣布扩大国家安全与出口管制合规计划，拟要求美国以外的新兴云服务商使用Fleet Intelligence工具，以核验产品身份和位置并支持美国商务部工业与安全局的审计。公司称该工具已覆盖逾10万块在用数据中心GPU，将继续开展交付后客户现场核验，并在全球落实美国商务部新的远程访问规则。",
+      "legal_status": "企业合规措施公告",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-7",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-8",
+      "jurisdiction": "美国",
+      "agency": "Anthropic",
+      "title": "Anthropic推迟新模型预训练并设置模型自我改进等待期",
+      "original_title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+      "fact": "11月30日，Anthropic首席执行官宣布，公司将在利用新发布的前沿模型辅助研发下一代模型之前设置14天等待期，以放缓模型递归式自我改进。下一代模型的预训练也已由11月推迟至少六周至2027年1月，用于完善安全防护。公司称该调整系主动采取的安全措施，并可能根据安全进展继续延长等待时间。",
+      "legal_status": "企业自愿安全措施",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-8",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-9",
+      "jurisdiction": "美国",
+      "agency": "Anthropic、密码学专家",
+      "title": "Anthropic披露后量子密码理论研究发现，专家建议继续推进迁移",
+      "original_title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+      "fact": "11月30日，Anthropic披露利用未公开的Claude模型获得一项数学研究结果，称有关算法降低了其对两项主要后量子密码标准长期安全性的信心。公司和外部密码学专家均表示，目前尚无现实可行的攻击，未来利用该结果仍需极大量量子计算资源。密码学事件审查小组建议继续推进后量子密码迁移，并选择应用能够支持的较高安全等级。",
+      "legal_status": "研究披露及专家建议，非标准废止",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-9",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-10",
+      "jurisdiction": "加拿大",
+      "agency": "加拿大政府首席信息官办公室",
+      "title": "加拿大政府披露疑似使用人工智能工具的网络入侵",
+      "original_title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
+      "fact": "加拿大政府首席信息官办公室11月30日表示，近数周在政府数字网络中发现未经授权的活动，攻击者疑似使用人工智能工具。为安装安全补丁，部分公众网站可能临时下线；办公室表示将尽快通知信息受到影响的个人或组织。路透社于12月1日（UTC）报道该声明。",
+      "legal_status": "政府安全事件披露，调查处置中",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-10",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-11",
+      "jurisdiction": "美国",
+      "agency": "国务院、国土安全部、美国贸易代表办公室",
+      "title": "美国三部门联合发布涉华商业风险提示，涉及出口合规及知识产权",
+      "original_title": "Trump administration issues new warning to US companies about risks in China",
+      "source_name": "Associated Press",
+      "url": "https://apnews.com/article/us-china-nvidia-huang-15c8a251dd64e1de31eb6e3f72e9b8a0",
+      "fact": "据美联社报道，11月30日，美国国务院、国土安全部和贸易代表办公室联合向在华经营的美国企业发布风险提示。美方在提示中声称，近期中国有关措施可能给企业遵守美国出口管制规则、保护专有信息和知识产权以及人员出入境带来风险。该文件属于美方风险提示，并非新设的出口许可规则。",
+      "legal_status": "联合商业风险提示",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-11",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-12",
+      "jurisdiction": "英国",
+      "agency": "英国首相、人工智能安全研究所",
+      "title": "英国首相提出推动二十国集团达成人工智能安全协议",
+      "original_title": "UK's Burnham warns AI could outpace human control, calls for global action",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30/",
+      "fact": "11月30日，英国首相安迪·伯纳姆在议会委员会会议上援引英国人工智能安全研究所的来信，指出前沿模型能力增长可能超出人类监督和控制能力。他表示希望在英国2027年担任二十国集团主席国期间推动达成人工智能协议，重点涉及控制、透明度、研发独立验证和社会收益等原则。",
+      "legal_status": "政府首脑政策倡议，协议尚未达成",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-12",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-13",
+      "jurisdiction": "希腊",
+      "agency": "国家网络安全局",
+      "title": "希腊网络安全机构披露外交部和司法部网络攻击调查",
+      "original_title": "Greek agency says Chinese group may be behind cyberattack on government ministries",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/greek-agency-says-chinese-group-may-be-behind-cyberattack-government-ministries-2026-12-01/",
+      "fact": "12月1日，希腊国家网络安全局负责人表示，该国外交部和司法部遭受网络攻击，一个已知的中国黑客团体可能参与其中。路透社援引知情人士称，希腊方面于11月30日发现事件，首相随后召集安全和情报官员讨论应对。有关机构尚未公布完整影响范围，也未确认最终攻击归属或是否涉及国家机关。",
+      "legal_status": "安全事件调查，归因未最终确认",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-13",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-14",
+      "jurisdiction": "法国、美国",
+      "agency": "Westfield（URW）",
+      "title": "商场运营商Westfield拟利用人工智能分析监控影像和消费者行为",
+      "original_title": "Mall operator Westfield to use CCTV data on shoppers to drive growth",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/business/mall-operator-westfield-use-cctv-data-shoppers-drive-growth-2026-12-01/",
+      "fact": "12月1日，Westfield运营商URW宣布拟在欧美65家购物中心推广人工智能监控影像分析，覆盖每年逾9亿人次到访数据，分析年龄、性别及到店行为等特征。公司称技术可利用衣着和步态等外观特征识别同一到访者的购物路径，不处理或存储面部识别及敏感数据。计划先在欧洲推广，并于2027年上半年在美国两家商场测试。",
+      "legal_status": "企业数据处理计划",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-14",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-15",
+      "jurisdiction": "新加坡、美国",
+      "agency": "Megaspeed、英伟达",
+      "title": "路透社披露Megaspeed涉先进芯片及算力交易内部记录",
+      "original_title": "Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+      "fact": "12月1日，路透社披露其查阅的Megaspeed内部记录，包括2024至2025年110项合同审批，涉及133亿美元先进计算设备及相关交易，其中包括阿里巴巴新加坡子公司和与浪潮有关联的服务器供应商。记录未显示算力最终使用者、是否远程访问或硬件是否运往中国。Megaspeed此前否认违规，英伟达表示正在配合美国国会调查。",
+      "legal_status": "媒体新披露交易记录，非监管违法认定",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "11月24日实体清单与11月30日技嘉转运报道已刊；本条为12月1日新披露内部合同记录。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-15",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-16",
+      "jurisdiction": "美国",
+      "agency": "Turnitin",
+      "title": "教育技术企业Turnitin更新数据泄露调查，拟向受影响机构发通知",
+      "original_title": "Turnitin confirms student data exposed in education platform breach",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "fact": "11月30日，Turnitin更新此前披露的网络事件调查结果，确认部分支持学术诚信产品的系统在10月1日至11月23日期间遭未经授权访问，可能涉及部分用户姓名和电子邮箱。公司称目前没有迹象显示学生提交的论文被访问，将于12月14日前向各受影响机构发送具体调查通知。机构可在2027年1月8日前决定由Turnitin代为通知个人或自行通知。",
+      "legal_status": "企业事故调查更新及通知安排",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-16",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-17",
+      "jurisdiction": "德国、美国",
+      "agency": "dm、Bazaarvoice",
+      "title": "德国零售商dm披露第三方评价服务商客户数据泄露",
+      "original_title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "fact": "据11月30日报道，德国零售商dm披露其商品评价服务商Bazaarvoice系统遭入侵，部分网购客户姓名、邮箱、订单编号和金额可能泄露。dm称于11月28日晚获悉事件，自有系统未遭攻击，账户密码及支付信息不在已知影响范围内。事件还涉及dm其他国家子公司，服务商正在调查。",
+      "legal_status": "企业安全事件披露，影响范围尚在调查",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-17",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-18",
+      "jurisdiction": "国际",
+      "agency": "CloudSEK",
+      "title": "安全研究机构披露利用人工智能自动化窃取凭证的攻击活动",
+      "original_title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "fact": "11月30日，安全媒体报道CloudSEK研究人员披露的一项网络攻击调查结果。研究人员称，11月9日至19日的攻击活动影响约400家组织、至少1.9万台主机，涉及超过5万项云服务、模型接口及其他凭证，并使用人工智能工具辅助自动化操作。研究机构建议受影响组织更新软件、撤销或轮换泄露凭证并审查云平台及人工智能服务访问记录。",
+      "legal_status": "安全研究新披露，非行政或司法认定",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-18",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261201-19",
+      "jurisdiction": "加拿大",
+      "agency": "Pacific Blue Cross",
+      "title": "加拿大保险机构Pacific Blue Cross调查网络安全事件并暂停部分服务",
+      "original_title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "fact": "据11月30日报道，加拿大健康保险机构Pacific Blue Cross披露部分系统遭网络安全事件影响，网站暂时下线。机构称已采取遏制措施并聘请外部专家调查，恢复服务前部分理赔及管理请求需暂缓处理，现有保险保障不变。事件完整范围及是否涉及个人信息泄露尚待调查。",
+      "legal_status": "企业安全事件披露及调查",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照11月24—30日历史标题及相关事件，未见同一新增动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-19",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    }
+  ],
+  "news_count": 19,
+  "distribution": {
+    "domestic": 6,
+    "foreign": 13
+  },
+  "coverage": {
+    "domestic_sources": [
+      {
+        "source": "科技部",
+        "entry_url": "https://most.gov.cn/kjbgz/202611/t20261130_197735.html",
+        "status": "checked_with_candidates",
+        "notes": "伦理指引，供参考使用"
+      },
+      {
+        "source": "生态环境部转载中国政府网",
+        "entry_url": "https://www.mee.gov.cn/zcwj/gwywj/202612/t20261201_1187986.shtml",
+        "status": "checked_with_candidates",
+        "notes": "已公布行政法规，2027-01-01施行；国务院令落款11-23"
+      },
+      {
+        "source": "工业和信息化部",
+        "entry_url": "https://wap.miit.gov.cn/jgsj/xfpgys/sp/art/2026/art_914d8e6b468b4093a06d10619c96c052.html",
+        "status": "checked_with_candidates",
+        "notes": "产业发展规划已印发"
+      },
+      {
+        "source": "市场监管总局",
+        "entry_url": "https://www.samr.gov.cn/xw/sj/art/2026/art_c0cbe44969eb45d79950a4ff0095499b.html",
+        "status": "checked_with_candidates",
+        "notes": "国际标准项目立项，尚处研制阶段"
+      },
+      {
+        "source": "全国网络安全标准化技术委员会",
+        "entry_url": "https://www.tc260.org.cn/tc260/tzgg/202612/48b510ff68e448fab4e435834260a47f.shtml",
+        "status": "checked_with_candidates",
+        "notes": "提案征集通知"
+      },
+      {
+        "source": "北京市人民政府门户网站",
+        "entry_url": "https://www.beijing.gov.cn/ywdt/gzdt/202612/t20261201_4961439.html",
+        "status": "checked_with_candidates",
+        "notes": "公共科研基础设施开放情况披露"
+      },
+      {
+        "source": "商务部",
+        "entry_url": "https://www.mofcom.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "notes": "第63号机器人出口管制公告已于11月30日补刊，不重复。"
+      }
+    ],
+    "international_sources": [
+      {
+        "source": "NVIDIA Newsroom",
+        "entry_url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+        "status": "checked_with_candidates",
+        "notes": "企业合规措施公告"
+      },
+      {
+        "source": "Reuters",
+        "entry_url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+        "status": "checked_with_candidates",
+        "notes": "企业自愿安全措施"
+      },
+      {
+        "source": "Reuters",
+        "entry_url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+        "status": "checked_with_candidates",
+        "notes": "研究披露及专家建议，非标准废止"
+      },
+      {
+        "source": "Reuters",
+        "entry_url": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
+        "status": "checked_with_candidates",
+        "notes": "政府安全事件披露，调查处置中"
+      },
+      {
+        "source": "Associated Press",
+        "entry_url": "https://apnews.com/article/us-china-nvidia-huang-15c8a251dd64e1de31eb6e3f72e9b8a0",
+        "status": "checked_with_candidates",
+        "notes": "联合商业风险提示"
+      },
+      {
+        "source": "Reuters",
+        "entry_url": "https://www.reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30/",
+        "status": "checked_with_candidates",
+        "notes": "政府首脑政策倡议，协议尚未达成"
+      },
+      {
+        "source": "Reuters",
+        "entry_url": "https://www.reuters.com/legal/litigation/greek-agency-says-chinese-group-may-be-behind-cyberattack-government-ministries-2026-12-01/",
+        "status": "checked_with_candidates",
+        "notes": "安全事件调查，归因未最终确认"
+      },
+      {
+        "source": "Reuters",
+        "entry_url": "https://www.reuters.com/business/mall-operator-westfield-use-cctv-data-shoppers-drive-growth-2026-12-01/",
+        "status": "checked_with_candidates",
+        "notes": "企业数据处理计划"
+      },
+      {
+        "source": "Reuters",
+        "entry_url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+        "status": "checked_with_candidates",
+        "notes": "媒体新披露交易记录，非监管违法认定"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+        "status": "checked_with_candidates",
+        "notes": "企业事故调查更新及通知安排"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+        "status": "checked_with_candidates",
+        "notes": "企业安全事件披露，影响范围尚在调查"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+        "status": "checked_with_candidates",
+        "notes": "安全研究新披露，非行政或司法认定"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+        "status": "checked_with_candidates",
+        "notes": "企业安全事件披露及调查"
+      }
+    ],
+    "domestic_low_count_review": {
+      "completed": null,
+      "notes": "本期6条国内新闻；已开展反向主题及替代来源检索，尚未完成所有机构逐项审计。"
+    },
+    "limitations": [
+      "中国人大、国家数据局、法院检察机关及若干地方和财经专业媒体未完成逐项覆盖验证；部分网站无法读取，已尝试政府转载及主题反查。",
+      "欧盟成员国、美国监管机关、英日韩越及其他法域逐项巡视未完整完成。日语、韩语、越语检索已尝试，部分未找到可核验新增。",
+      "最后阶段补检发现12月1日希腊网络攻击调查、Westfield数据处理计划、Megaspeed交易记录新披露；近1—2小时全部重要来源复扫未完成，不作完整覆盖声明。"
+    ]
+  },
+  "checks": {
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "local_language_scan_korea_japan_vietnam": true,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true,
+    "prior_background_checked": false,
+    "background_outlook": false,
+    "domestic_major_omission_review": false,
+    "domestic_under_six_special_search": false,
+    "final_recent_rescan": false,
+    "all_sources_successfully_accessed": false,
+    "foreign_layout_structure": true,
+    "original_titles_final_review": true
+  },
+  "next_actions": [
+    "跟踪当期正式提交的Pages部署及线上验收"
+  ],
+  "last_error": null,
+  "publication": {
+    "commit_sha": null,
+    "pages_run_id": null,
+    "pages_result": null,
+    "online_verified": null
+  },
+  "content_verified": true,
+  "publication_ready": true,
+  "analysis_pending": true,
+  "checked_at": "2026-12-01T11:07:18.864Z",
+  "last_news_scan_at": "2026-12-01T11:07:18.864Z",
+  "deduplication": {
+    "history_dates": [
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30"
+    ],
+    "note": "对照七日历史标题及相关事项，机器人出口管制已刊，Megaspeed合同记录属于新披露。"
+  },
+  "final_html_sha256": "8286a88964f9cdbf177b828bb646bd084abdd8f06816227c91d26bf536a12204",
+  "freshness_72h_verified_ids": [
+    "research-item-1",
+    "research-item-2",
+    "research-item-3",
+    "research-item-4",
+    "research-item-5",
+    "research-item-6",
+    "research-item-7",
+    "research-item-8",
+    "research-item-9",
+    "research-item-10",
+    "research-item-11",
+    "research-item-12",
+    "research-item-13",
+    "research-item-14",
+    "research-item-15",
+    "research-item-16",
+    "research-item-17",
+    "research-item-18",
+    "research-item-19"
+  ]
+}
