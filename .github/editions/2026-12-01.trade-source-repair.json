@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-01",
+  "base_main_sha": "5707142d9e6b3779e27ceaf0856ea6ff56c8207c",
+  "issue": "084",
+  "source_diagnostics_run": 46654039372,
+  "source_diagnostics_job": 142665557790,
+  "original_errors": [
+    {
+      "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/11/30/",
+      "label": "欧盟理事会：11月30日贸易部长会议结果",
+      "http_status": 403,
+      "alternative": "https://audiovisual.ec.europa.eu/en/media/video/I-298816",
+      "alternative_label": "欧盟委员会：贸易部长会议记者会问答及文字记录"
+    },
+    {
+      "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/",
+      "label": "路透社：欧盟支持荷兰对MATCH法案的关切",
+      "http_status": 401,
+      "alternative": "https://www.rd.nl/artikel/sjoerdsma-voelt-steun-vanuit-brussel-voor-verzet-match-act",
+      "alternative_label": "荷兰通讯社（ANP）：荷兰贸易部长会后说明"
+    },
+    {
+      "url": "https://www.forth.news/lists/state/ChZi3vYeRrkSSZazRaPYh",
+      "label": "美国国务院事实清单（Forth转载原文）",
+      "http_status": 429,
+      "alternative": "https://apnews.com/article/us-china-nvidia-huang-15c8a251dd64e1de31eb6e3f72e9b8a0",
+      "alternative_label": "美联社：三部门联合经营风险提示"
+    },
+    {
+      "url": "https://www.reuters.com/world/us-issues-advisory-saying-china-is-riskier-business-2026-11-30/",
+      "label": "路透社：联合风险提示及政府说明",
+      "http_status": 401,
+      "alternative": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+      "alternative_label": "《卫报》转载美联社报道"
+    }
+  ],
+  "verification": {
+    "eu": "已打开欧盟委员会记者会文字记录及荷兰通讯社11月30日报道，核对部长会后表态、国会审议阶段。",
+    "us": "已打开美联社完整报道及卫报转载；美国政府联合风险提示原文访问受限，按媒体核验来源标明，不称原文核验通过。",
+    "preflight": "8条新闻、原锚点、其余6条正文不变；替代来源已实际读取，生产环境自动链接核验待部署。"
+  },
+  "note": "保留原访问错误，不重试401/403；独立来源复核，不修改测试或其他栏目。"
+}
