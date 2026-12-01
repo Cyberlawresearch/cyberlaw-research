@@ -2,8 +2,8 @@
   "date": "2026-12-01",
   "base_main_sha": "2db9262b98d46b92f6346585e008e77ed1f77df3",
   "issue": "084",
-  "phase": "researching",
-  "publication_ready": false,
+  "phase": "ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "cn-robot-export",
@@ -124,7 +124,7 @@
       "stage": "反倾销及反补贴行政复审结案，新正常价值即日起适用",
       "rank": 5,
       "title": "加拿大完成铜管件复审，更新中国出口商正常价值与补贴额",
-      "body": "加拿大边境服务局11月30日结束铜管件正常价值及补贴额行政复审（CPF 2026 UP1），涉及中国、韩国和美国原产或出口货物的反倾销措施，以及中国货物的反补贴措施。浙江海亮和诸暨相关合作出口商取得更新的正常价值，补贴额分别为每千克人民币0.28元和0.43元；未取得特定正常价值的相关出口货物按出口价格的242%确定正常价值加成。",
+      "body": "加拿大边境服务局11月30日结束铜管件正常价值及补贴额行政复审（CPF 2026 UP1），涉及中国、韩国和美国原产或出口货物的反倾销措施，以及中国货物的反补贴措施。浙江海亮和诸暨Howhi两家合作出口商取得更新的正常价值，补贴额分别为每千克人民币0.28元和0.43元。未获特定正常价值的中国出口商及未参与复审的韩国、美国出口商，适用相当于出口价格242%的反倾销税。",
       "scope": "涉案铜管件出口商、加拿大进口商及暖通、建筑和管道供应链。",
       "impact": "进口商需向供应商核对适用的新正常价值与补贴额，重新测算反倾销及反补贴税负；出口商应及时反映成本和售价变化，避免正常价值未及时调整引发追溯核税。",
       "deadline": "11月30日起适用更新结果；季度调整机制自2027年4月1日起实施。",
@@ -162,9 +162,9 @@
       "stage": "反倾销调查程序进展，新增书面意见截止日",
       "rank": 4,
       "title": "印度对华及欧盟克拉维酸反倾销调查明确书面意见提交期限",
-      "body": "印度贸易救济总局在克拉维酸及其胺盐反倾销调查（案号6/51/2026-DGTR）中，于11月30日举行听证后明确书面意见提交要求。11月28日本刊已报道听证安排变动，本次新增事项为听证后的书面意见截止日；调查尚未形成最终征税决定。",
+      "body": "印度贸易救济总局在克拉维酸及其胺盐反倾销调查（案号6/51/2026-DGTR）中，于11月30日举行产品范围及产品控制编号（PCN）方法线上会议后明确书面意见提交要求。11月28日本刊已报道会议安排变动，本次新增事项为会议后的书面意见截止日；调查尚未形成最终征税决定。",
       "scope": "中国和欧盟克拉维酸及其胺盐生产商、出口商、印度进口商和抗生素原料供应链。",
-      "impact": "参加听证的中国出口企业及其他利害关系方应及时整理书面陈述，按要求通过SETU系统提交保密及非保密版本，确保价格、成本及产业损害意见进入调查记录。",
+      "impact": "中国出口企业及其他利害关系方可就会议讨论的产品范围和PCN方法提交书面意见，并按要求通过SETU系统提交保密及非保密版本。产品范围和型号划分将影响后续价格比较及涉案货物认定。",
       "deadline": "2026年12月3日为书面意见提交截止日。",
       "sources": [
         {
@@ -187,13 +187,12 @@
     "Korea": "产业通商资源部及贸易监管媒体检索；未确认新增重大监管事项",
     "India": "DGTR案件及程序通知",
     "Canada": "CBSA复审结案通知",
-    "Australia": "反倾销委员会及商品登记检索；未确认新增重大事项"
+    "Australia": "贸易救济委员会当前案件和措施登记册；691案11月30日仅新增行业意见，未出现新的裁决或期限变化，不收录。"
   },
   "last_error": null,
   "next_actions": [
-    "最终来源复核",
-    "生成正文并顺序发布",
-    "Pages与公开页面验收"
+    "顺序写入正文、首页、归档",
+    "回读及Pages公开验收"
   ],
   "dedup": {
     "range": "2026-11-24至2026-11-30",
@@ -202,5 +201,30 @@
       "MATCH：11月30日欧盟层面交涉区别于11月27日荷兰表态",
       "印度克拉维酸：11月30日书面意见截止日区别于11月28日听证安排"
     ]
+  },
+  "summary": "英伟达强化境外GPU云服务核验；英国战略出口管制修订生效；欧盟就MATCH法案向美方交涉；中国公布腿式机器人出口管制；加拿大更新铜管件反倾销与反补贴措施。",
+  "source_checks": {
+    "count": 13,
+    "all_opened": true,
+    "checked_urls": [
+      "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+      "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "https://www.legislation.gov.uk/uksi/2026/1150/made/data.html",
+      "https://www.gov.uk/government/publications/notice-to-exporters-202624-proposed-amendments-to-uk-strategic-export-controls/notice-to-exporters-202624-proposed-amendments-to-uk-strategic-export-controls",
+      "https://www.consilium.europa.eu/en/meetings/fac/2026/11/30/",
+      "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/",
+      "https://www.forth.news/lists/state/ChZi3vYeRrkSSZazRaPYh",
+      "https://www.reuters.com/world/us-issues-advisory-saying-china-is-riskier-business-2026-11-30/",
+      "https://www.cbsa-asfc.gc.ca/sima-lmsi/ar-ra/cpf2026/cpf202601-nc-eng.html",
+      "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_bba6500932604fb6aa68a6f3b9afdf16.html",
+      "https://dgtr.gov.in/sites/default/files/2026-11/Written%20submissions%20last%20date.pdf",
+      "https://www.dgtr.gov.in/en/anti-dumping-cases/initiation-anti-dumping-investigation-concerning-imports-clavulanic-acid-also?blink=9435"
+    ],
+    "notes": "具体公告、企业声明、法规、案件页及对应报道逐一打开；美国风险提示使用国务院原文转载及路透交叉核验；印度PDF逐页查看。"
+  },
+  "final_sweep": {
+    "completed": true,
+    "notes": "最后补查日韩澳及半导体监管，澳大利亚691案仅新增当事人意见；韩国常规出口统计不收录。"
   }
 }
