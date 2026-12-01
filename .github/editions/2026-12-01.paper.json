@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-01",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-01-palmiotto-automated-decision-taxonomy.html",
+  "selection": "When Is a Decision Automated? A Taxonomy for a Fundamental Rights Analysis",
+  "bibliography": {
+    "type": "article",
+    "author": "Francesca Palmiotto",
+    "originalTitle": "When Is a Decision Automated? A Taxonomy for a Fundamental Rights Analysis",
+    "journal": "German Law Journal",
+    "year": "2024",
+    "volume": "25",
+    "issue": "2",
+    "pages": "210–236",
+    "doi": "10.1017/glj.2023.112",
+    "url": "https://doi.org/10.1017/glj.2023.112",
+    "cnTitle": "行政决定由人作出，算法就不受约束吗：自动化分流、风险研判与证据生成"
+  },
+  "versions": {
+    "full_text": "Publisher formal journal open-access HTML: introduction, sections A–D including all main-body subsections read; selected references consulted; figures and every individual footnote not separately inspected.",
+    "publication": "2024 formal issue, online 2024-04-02; no working paper metadata used."
+  },
+  "sources": [
+    "https://www.cambridge.org/core/journals/german-law-journal/article/when-is-a-decision-automated-a-taxonomy-for-a-fundamental-rights-analysis/362AF985585D28E5E762F4FEEF4719B7",
+    "https://doi.org/10.1017/glj.2023.112",
+    "https://ai-act-service-desk.ec.europa.eu/en/general-principles-classification-high-risk-ai-systems",
+    "https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-86"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "papers.html, papers-history-1.html, recursive main tree; no title/author/slug match",
+  "related_reading": [],
+  "timeline": null,
+  "body_length": 3764,
+  "checked_at": "2026-12-01",
+  "publication": {
+    "content_main_sha": null,
+    "validated_main_sha": null,
+    "pages_run_id": null,
+    "pages_conclusion": null,
+    "current_columns": null,
+    "live_page": null,
+    "live_entry_points": null
+  },
+  "last_error": null
+}
