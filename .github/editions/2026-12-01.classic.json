@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-01",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-01-spooner-law-of-intellectual-property.html",
+  "target_path": "articles/2026-12-01-spooner-law-of-intellectual-property.html",
+  "book": {
+    "author": "Lysander Spooner（莱桑德·斯普纳）",
+    "original_title": "The Law of Intellectual Property; or An Essay on the Right of Authors and Inventors to a Perpetual Property in their Ideas",
+    "publisher": "Bela Marsh",
+    "year": "1855",
+    "edition": "",
+    "text_version": "1855年第一卷，Online Library of Liberty公开转录；含接续第六章及尾注，第二卷未出版"
+  },
+  "source_urls": [
+    "https://dev.oll.libertyfund.org/titles/spooner-the-law-of-intellectual-property-1855/read",
+    "https://oll.libertyfund.org/titles/spooner-the-law-of-intellectual-property-1855",
+    "https://fair-use.org/liberty/1891/03/21/land-monopoly-and-literary-monopoly",
+    "https://oll.libertyfund.org/publications/liberty-matters/2016-01-29-lysander-spooner-s-theory-of-property"
+  ],
+  "original_verification": "查阅完整公开电子版题名页、目录、卷首Note、第一章各节原理、第二章十五项异议、第三章继承、第四章交易及三类用途、第五章政策、第六章四节普通法及Millar、Donaldson案、尾注及附收材料的代表性原文。系统核对章节及代表性论证，非逐段全文通读，未校勘书影。",
+  "chapter_sources": [
+    "https://dev.oll.libertyfund.org/titles/spooner-the-law-of-intellectual-property-1855/read"
+  ],
+  "critics": [
+    {
+      "name": "T.（原刊署名；转录指向Benjamin Tucker）",
+      "work": "Land Monopoly and Literary Monopoly (1891)",
+      "url": "https://fair-use.org/liberty/1891/03/21/land-monopoly-and-literary-monopoly",
+      "checked": "核对原文对自然财产取得及独立发明者联合的批评"
+    },
+    {
+      "name": "Roderick T. Long",
+      "work": "Lysander Spooner’s Theory of Property (2016)",
+      "url": "https://oll.libertyfund.org/publications/liberty-matters/2016-01-29-lysander-spooner-s-theory-of-property",
+      "checked": "核对全文对永久产权、有形财产权冲突及公开传播的直接批评"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html全部历史链接",
+    "classics-history.html完整旧期标题",
+    "data/books.json",
+    "main递归树977项（初始读取，未截断）",
+    "发布前重新读取索引"
+  ],
+  "duplicate_found": false,
+  "sections": 43,
+  "prose_length": 10977,
+  "han_characters": 9922,
+  "checked_at": "2026-12-01",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "article_blob_sha": "a6d7075334c667769591b77bfa7775f93d3857f7",
+  "base_main_sha": "0f72e6b2725b3c90b585d7b37c688812821d36a2",
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
