@@ -4,12 +4,129 @@
   "issue": "084",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "cn-robot-export",
+      "region": "中国",
+      "agency": "商务部、海关总署",
+      "date": "2026-11-30",
+      "stage": "正式公告，12月29日起实施",
+      "rank": 5,
+      "title": "中国将部分腿式机器人及相关软件和技术纳入出口管制",
+      "body": "11月30日，商务部、海关总署发布2026年第63号公告，将符合规定性能条件的足式、轮足机器人及指定一体化关节纳入两用物项清单；专门设计用于各类腿式机器人的操作系统、仿真系统、云边端协同平台、数据采集和训练系统，以及相关感知、控制和决策技术亦纳入管制。软件和技术的适用范围不局限于达到整机管制指标的机器人。",
+      "scope": "机器人整机、关键部件、专用软件和研发技术，及境外采购和技术合作项目。",
+      "impact": "出口企业须重新核对物项编码、技术资料、软件交付和许可要求；接近管制指标的非管制商品也须按公告填写具体参数。跨境研发、海外部署及既有供货合同应核实是否涉及受控技术交付，并预留许可办理时间。",
+      "deadline": "12月29日起实施，管制清单同步更新。",
+      "sources": [
+        {
+          "label": "商务部、海关总署：2026年第63号公告",
+          "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"
+        },
+        {
+          "label": "商务部：出口管制答记者问",
+          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html"
+        }
+      ]
+    },
+    {
+      "id": "us-nvidia-compliance",
+      "region": "美国",
+      "agency": "英伟达（NVIDIA）",
+      "date": "2026-11-30",
+      "stage": "企业正式宣布合规措施，非新增政府规则",
+      "rank": 5,
+      "title": "英伟达要求美国境外新型云服务商使用GPU身份与位置核验工具",
+      "body": "11月30日，英伟达宣布扩大国家安全与出口管制合规计划，要求美国境外新型云服务商（Neocloud）使用Fleet Intelligence，以支持BIS审计中的设备身份和位置核验；公司还将继续开展交付后现场核查，在全球落实美国商务部远程访问规则，并增设负责出口管制等事项的高级管理岗位。",
+      "scope": "美国境外GPU云服务商、服务器采购商、数据中心运营商及其客户。",
+      "impact": "有关企业应核实供应合同的设备核验、审计配合和远程访问限制条款，完善设备台账、部署地点及客户授权记录，并评估新合规要求对运维和算力服务合同的影响。企业措施本身不替代法定许可。",
+      "deadline": "11月30日公布；声明未列明工具强制部署的统一截止日期。",
+      "sources": [
+        {
+          "label": "英伟达：扩大国家安全与出口管制合规计划",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        }
+      ]
+    },
+    {
+      "id": "uk-export-control-amendment",
+      "region": "英国",
+      "agency": "商业、创新、科学及技术部；出口管制联合部门（ECJU）",
+      "date": "2026-12-01",
+      "stage": "正式修订条例按规定生效",
+      "rank": 5,
+      "title": "英国更新战略出口管制清单，涉及半导体设备与先进计算技术",
+      "body": "英国《2026年出口管制（修订）条例》（SI 2026/1150）规定12月1日起施行，修改军品及两用物项清单，涵盖半导体制造设备、先进计算技术和特殊材料等；同时调整部分目的地的管制分类，撤销大不列颠地区原通用出口授权GEA001，并为已登记使用者设置过渡安排。",
+      "scope": "英国出口的相关设备、软件和技术，以及通过英国采购或开展技术合作的企业。",
+      "impact": "采购企业应与英国供应商核对更新后的物项分类、实际许可及其适用条件；涉及后续维修、技术更新或跨境交付的合同须重新核查许可覆盖范围。使用GEA001的已登记出口商应安排改用适用的新授权。",
+      "deadline": "12月1日生效；符合条件的GEA001已登记使用者过渡期至2027年4月1日。",
+      "sources": [
+        {
+          "label": "英国立法数据库：SI 2026/1150",
+          "url": "https://www.legislation.gov.uk/uksi/2026/1150/made/data.html"
+        },
+        {
+          "label": "ECJU：第2026/24号出口商通知",
+          "url": "https://www.gov.uk/government/publications/notice-to-exporters-202624-proposed-amendments-to-uk-strategic-export-controls/notice-to-exporters-202624-proposed-amendments-to-uk-strategic-export-controls"
+        }
+      ]
+    },
+    {
+      "id": "eu-match-response",
+      "region": "欧盟／美国",
+      "agency": "欧盟贸易部长、欧盟委员会；美国国会",
+      "date": "2026-11-30",
+      "stage": "欧盟层面政策表态，法案仍在审议",
+      "rank": 5,
+      "title": "欧盟支持荷兰反对美国拟议MATCH芯片设备管制法案",
+      "body": "11月30日，欧盟贸易部长在布鲁塞尔讨论欧美贸易关系。据路透社，欧盟贸易委员及多国部长支持荷兰对拟议MATCH法案的关切，欧盟已向美国贸易代表和商务部长传达反对单方面强加出口控制的立场。与11月27日本刊报道荷兰政府表态相比，本次新增事实是欧盟层面的共同交涉。",
+      "scope": "欧洲半导体制造设备及零部件供应商、在华晶圆制造企业和跨国维修服务。",
+      "impact": "现阶段采购和交付仍以有效的美国及欧洲出口管制为准；企业可就拟议限制可能影响的设备、备件及售后服务开展合同风险评估，但不能将国会提案当作已生效的禁令。",
+      "deadline": "11月30日欧盟部长会议；据报道荷兰拟于12月14—15日G20峰会继续沟通，法案尚无生效日期。",
+      "sources": [
+        {
+          "label": "欧盟理事会：11月30日贸易部长会议结果",
+          "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/11/30/"
+        },
+        {
+          "label": "路透社：欧盟支持荷兰对MATCH法案的关切",
+          "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "id": "us-china-advisory",
+      "region": "美国",
+      "agency": "国务院、国土安全部、美国贸易代表办公室",
+      "date": "2026-11-30",
+      "stage": "联合经营风险提示，未新增制裁",
+      "rank": 5,
+      "title": "美国三部门发布在华经营风险提示，涉及出口管制与供应链调整",
+      "body": "11月30日，美国国务院、国土安全部和贸易代表办公室联合发布涉华经营风险提示，列举中国今年出台的六项国务院规定，并就外国制裁与出口管制合规、供应链调整、投资、技术及数据转移等事项提出风险判断。美国政府表示将与相关企业及其他政府沟通；本次提示不构成新的对华制裁措施。",
+      "scope": "在华经营的美国企业及其供应商、投资方、金融机构和跨境技术合作伙伴。",
+      "impact": "中国供应商应关注美方客户可能提高的交易审查和合同合规要求。跨国企业应按具体交易核对中美两地法律义务，对终止供货、技术转移和资产处置等事项进行双向合规评估，避免将一般风险提示直接作为拒绝履行合同的依据。",
+      "deadline": "11月30日发布；未设置新的许可证或合规申报期限。",
+      "sources": [
+        {
+          "label": "美国国务院事实清单（Forth转载原文）",
+          "url": "https://www.forth.news/lists/state/ChZi3vYeRrkSSZazRaPYh"
+        },
+        {
+          "label": "路透社：联合风险提示及政府说明",
+          "url": "https://www.reuters.com/world/us-issues-advisory-saying-china-is-riskier-business-2026-11-30/"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "US": "BIS、Federal Register、OFAC检索及媒体、NVIDIA正式披露",
+    "EU": "贸易部长会议及MATCH进展",
+    "UK": "SI 2026/1150与ECJU",
+    "China": "商务部第63号公告"
+  },
   "last_error": null,
   "next_actions": [
-    "近7期事件级去重",
-    "法域及半导体重点检索",
-    "核验来源并分阶段保存"
+    "加拿大铜管件复审、中国PPS复审、印度程序进展",
+    "日韩澳巡视",
+    "来源复核和终扫"
   ]
 }
