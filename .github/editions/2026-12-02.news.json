@@ -1,0 +1,750 @@
+{
+  "date": "2026-12-02",
+  "column": "brief",
+  "state": "verified",
+  "page": "articles/2026-12-02-tech-law-brief.html",
+  "mode": "facts_only",
+  "updated_at": null,
+  "base_main_sha": "ea9fd660d926e3b4693111a216793f34696d5521",
+  "phase": "ready_to_publish",
+  "items": [
+    {
+      "key": "20261202-1",
+      "jurisdiction": "中国",
+      "agency": "商务部",
+      "title": "商务部回应美国涉华商业风险提示，涉及先进芯片与远程算力限制",
+      "original_title": "商务部新闻发言人就美国发布中国商业风险提示答记者问",
+      "source_name": "商务部",
+      "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_3b7a2de62ce14154a29c0dfaee421a3b.html",
+      "fact": "12月1日20时10分，商务部就美国多部门发布涉华商业风险提示作出回应，反对美方以国家安全为由限制正常经贸活动。回应涉及先进半导体及境外远程算力限制、通信领域措施以及人工智能企业遭受制裁等事项，要求美方停止单边限制措施。",
+      "legal_status": "政府正式回应，非新增管制措施",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "迟发补刊；对12月1日简报所载美国风险提示的新回应。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-1",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "carryover": {
+        "type": "late_release_after_prior_issue",
+        "prior_issue": "2026-12-01",
+        "first_regular_issue_carryover": "2026-12-02"
+      }
+    },
+    {
+      "key": "20261202-2",
+      "jurisdiction": "中国",
+      "agency": "公安部网安局",
+      "title": "公安部网安局公布10起黑客犯罪典型案例，涉及算力盗卖和医疗挂号",
+      "original_title": "净网专项行动丨公安部网安局发布依法严厉打击黑客犯罪10起典型案例",
+      "source_name": "新华网",
+      "url": "https://www.xinhuanet.com/legal/20261130/806bc0ecef8d482ba2e2361450b2fea1/c.html",
+      "fact": "11月30日，公安部网安局公布10起打击黑客犯罪典型案例，涉及非法获取计算资源、侵入医疗挂号系统等行为。四川绵阳相关案件中，9名犯罪嫌疑人被依法采取刑事强制措施；上海医疗挂号相关案件涉及2名犯罪嫌疑人。",
+      "legal_status": "公安机关公布侦办案例，非生效裁判",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "前期遗漏，本期补刊；未见近七日同一事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-2",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "carryover": {
+        "type": "previously_omitted",
+        "prior_issue": "2026-11-30",
+        "first_regular_issue_carryover": "2026-12-02"
+      }
+    },
+    {
+      "key": "20261202-3",
+      "jurisdiction": "中国",
+      "agency": "市场监管总局",
+      "title": "汽车软件质量与缺陷管理、智能制造效能评测两项国家标准开始实施",
+      "original_title": "12月1日起，一批国家标准将实施",
+      "source_name": "市场监管总局",
+      "url": "https://www.samr.gov.cn/xw/zj/art/2026/art_8cdd809167ba4c15b19400bb4b1a56f6.html",
+      "fact": "12月1日起，一批国家标准实施，其中包括GB/T 48140—2026和GB/T 47695—2026。前者涉及汽车软件全生命周期质量策划、评审、风险及缺陷管理，后者涉及智能制造效能评测。两项均为推荐性国家标准。",
+      "legal_status": "推荐性国家标准实施",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月25日至12月1日新闻目录对照，未发现同一新增动作已刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-3",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261202-4",
+      "jurisdiction": "中国",
+      "agency": "腾讯、阿里巴巴、字节跳动",
+      "title": "路透社：三家中国科技企业拟将部分英伟达采购预算转向国产芯片",
+      "original_title": "Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+      "fact": "路透社12月2日援引知情人士报道，受美国出口限制影响，腾讯、阿里巴巴和字节跳动拟在2027年将部分原计划用于采购英伟达芯片的预算转向国产芯片。腾讯调整的预算比例可能达到一半，阿里巴巴和字节跳动亦考虑使用自研或其他国产芯片。有关分配尚未最终确定，相关企业未正式确认报道所述安排。",
+      "legal_status": "媒体报道企业采购计划，尚未获企业正式确认",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月25日至12月1日新闻目录对照，未发现同一新增动作已刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-4",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261202-5",
+      "jurisdiction": "中国",
+      "agency": "常州市数据局",
+      "title": "常州数据局介绍词元券、数据券申报及大模型备案流程",
+      "original_title": "常州市数据局举办数智经济高质量发展主题沙龙",
+      "source_name": "江苏省政务服务管理办公室网站",
+      "url": "https://jszwb.jiangsu.gov.cn/art/2026/12/1/art_19420_11867889.html",
+      "fact": "据12月1日发布的消息，常州市数据局11月30日举办数智经济高质量发展主题沙龙，介绍词元券、算力及数据语料相关支持措施的申报条件和办理流程。国家互联网应急中心江苏分中心介绍大模型合规备案等事项，活动有160余人参加。",
+      "legal_status": "地方政策实施及申报指导，非新增规范",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月25日至12月1日新闻目录对照，未发现同一新增动作已刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-5",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261202-6",
+      "jurisdiction": "欧盟",
+      "agency": "欧盟委员会",
+      "title": "欧盟人工智能法新增禁令及存量系统内容标识宽限期届满",
+      "original_title": "When does enforcement start?",
+      "source_name": "European Commission AI Act Service Desk",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start",
+      "fact": "12月2日起，欧盟人工智能法有关生成或操纵未经同意的私密内容、儿童性虐待材料的新增禁令开始适用。此前已投放市场的相关人工智能系统适用的生成内容机器可读标识和检测义务过渡期亦于当日届满。欧盟委员会明确，附件三高风险系统的相关义务另于2027年12月2日起适用。",
+      "legal_status": "法定义务开始适用",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月25日至12月1日新闻目录对照，未发现同一新增动作已刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-6",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261202-7",
+      "jurisdiction": "美国",
+      "agency": "加利福尼亚北区联邦地区法院",
+      "title": "美国联邦地区法院驳回亚马逊诉Perplexity部分智能体访问主张",
+      "original_title": "Perplexity fends off some claims in Amazon lawsuit over AI shopping agents",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/legal/government/perplexity-fends-off-some-claims-amazon-lawsuit-over-ai-shopping-agents-2026-12-01/",
+      "fact": "路透社12月1日报道，加利福尼亚北区联邦地区法院11月30日就亚马逊与Perplexity的智能购物代理纠纷作出裁定，驳回部分涉及Comet浏览器访问的主张。法院区分用户自行访问亚马逊平台与应用程序代为访问的情形，涉及iOS应用程序的部分联邦及加州法律主张仍可继续审理。裁定并未终结全部诉讼。",
+      "legal_status": "诉讼阶段性裁定",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月25日至12月1日新闻目录对照，未发现同一新增动作已刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-7",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261202-8",
+      "jurisdiction": "美国",
+      "agency": "司法部",
+      "title": "美国司法部据报向英伟达发出传票，协助先进芯片走私调查",
+      "original_title": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, source says",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/",
+      "fact": "12月2日，路透社援引消息人士报道，美国司法部已向英伟达发出传票，要求其协助涉及先进芯片涉嫌非法转运的调查，相关调查涉及超微电脑及Megaspeed等企业。报道称英伟达是协助调查的证人而非调查对象；英伟达表示配合调查，美国司法部未予置评。",
+      "legal_status": "媒体报道调查取证措施，非起诉或违法认定",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "相对于12月1日Megaspeed交易报道的新调查动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-8",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261202-9",
+      "jurisdiction": "意大利",
+      "agency": "个人数据保护局（Garante）",
+      "title": "意大利数据保护机关因员工定位监控对Sicuritalia罚款205.5万欧元",
+      "original_title": "Geolocalizzazione dei lavoratori, il Garante sanziona Sicuritalia per oltre 2 milioni di euro",
+      "source_name": "Garante",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10326064",
+      "fact": "意大利个人数据保护局12月1日公开对安保企业Sicuritalia的处罚，罚款205.5万欧元。监管机关认定企业长期以约两分钟一次的频率采集安保人员位置数据，未取得相关劳动协议或行政许可，且未充分告知员工。该处罚决定于11月25日作出。",
+      "legal_status": "行政处罚决定公开",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月25日至12月1日新闻目录对照，未发现同一新增动作已刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-9",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261202-10",
+      "jurisdiction": "韩国",
+      "agency": "政府",
+      "title": "韩国拟于12月15日推出政府公共人工智能服务",
+      "original_title": "South Korea to introduce public AI service on December 15, minister says",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korea-introduce-public-ai-service-december-15-minister-says-2026-12-02/",
+      "fact": "路透社12月2日报道，韩国政府在12月1日内阁会议上披露，计划于12月15日推出公共人工智能服务，为公众办理税务、证明文件等政务事项提供支持。韩国总统同时提出探讨数据使用收益返还等安排，相关设想尚未形成正式制度。",
+      "legal_status": "政府公布服务计划，数据收益机制处于讨论阶段",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月25日至12月1日新闻目录对照，未发现同一新增动作已刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-10",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261202-11",
+      "jurisdiction": "英国",
+      "agency": "最高法院",
+      "title": "英国最高法院撤销苹果专利争议5.02亿美元许可费裁定，发回重审",
+      "original_title": "Apple wins appeal against $502 million lump sum in UK patent dispute with Optis",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/",
+      "fact": "英国最高法院12月2日在苹果与Optis的4G标准必要专利许可纠纷中支持苹果的上诉，撤销5.02亿美元一次性许可费裁定。法院认为下级法院在可比许可协议及公平、合理、无歧视许可费确定方法方面存在错误，将案件发回重审。",
+      "legal_status": "最高法院上诉裁判，许可费须重审",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月25日至12月1日新闻目录对照，未发现同一新增动作已刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-11",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261202-12",
+      "jurisdiction": "美国",
+      "agency": "谷歌",
+      "title": "谷歌宣布将搜索记录保存与生成式AI训练授权分离",
+      "original_title": "We're rolling out a new model training control for Search Services History.",
+      "source_name": "Google",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "fact": "谷歌11月30日宣布，为搜索服务历史记录推出独立的模型训练控制选项。新设置允许用户继续保存搜索等服务历史记录，同时选择不将未来相关活动用于生成式人工智能模型训练，涉及搜索、地图和购物等服务。该功能将在未来数月逐步推出。",
+      "legal_status": "企业宣布分阶段实施新的数据处理设置",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月25日至12月1日新闻目录对照，未发现同一新增动作已刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-12",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261202-13",
+      "jurisdiction": "英国",
+      "agency": "首相、工作与养老金部",
+      "title": "英国首相称养老金部门网络攻击由人工智能辅助，要求开展跨部门审查",
+      "original_title": "Cyberattack on British government was AI-enabled, Prime Minister says",
+      "source_name": "The Record",
+      "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
+      "fact": "据12月1日报道，英国首相11月30日在议会委员会表示，工作与养老金部此前遭遇的网络攻击涉及人工智能辅助，并要求开展紧急调查及政府部门网络防御审查。截至有关表态时，尚无证据表明个人数据已被窃取，养老金等支付仍继续进行。",
+      "legal_status": "政府确认新增调查信息",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "相对于此前英国养老金部门事件的新确认及审查。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-13",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261202-14",
+      "jurisdiction": "美国",
+      "agency": "网络安全和基础设施安全局（CISA）",
+      "title": "美国CISA披露已处置多起涉及AI攻击工具的政府网络事件",
+      "original_title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+      "source_name": "The Record",
+      "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+      "fact": "据12月1日报道，美国CISA确认，已应对多起涉及人工智能攻击工具的网络事件，相关对象包括联邦、州及地方政府机构和关键基础设施。该机构认为，人工智能工具加快了攻击活动的速度并扩大其规模，未公布具体事件总数。",
+      "legal_status": "监管机构披露事件应对情况",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月25日至12月1日新闻目录对照，未发现同一新增动作已刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-14",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261202-15",
+      "jurisdiction": "美国",
+      "agency": "CISA",
+      "title": "美国CISA要求联邦民事行政机关12月3日前修补已被利用的HFS漏洞",
+      "original_title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "fact": "美国CISA于11月30日将HFS服务器漏洞CVE-2026-61500纳入已知遭利用漏洞目录，要求适用有关约束性操作指令的联邦民事行政机关在12月3日前完成修补。该机构同时建议其他组织及时处置这一漏洞。",
+      "legal_status": "联邦机关限期修补要求",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月25日至12月1日新闻目录对照，未发现同一新增动作已刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-15",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261202-16",
+      "jurisdiction": "美国",
+      "agency": "Docker",
+      "title": "Docker修复智能体沙箱凭证泄露漏洞，涉及多个AI服务",
+      "original_title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "fact": "据12月1日报道，Docker于11月30日发布0.55.0版本，修复其智能体沙箱中编号为CVE-2026-136998的凭证处理漏洞。该漏洞涉及多个人工智能服务的API凭证安全，研究人员建议升级并检查相关凭证。现有披露未确认已实际发生凭证泄露。",
+      "legal_status": "企业漏洞修复及安全披露",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月25日至12月1日新闻目录对照，未发现同一新增动作已刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-16",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261202-17",
+      "jurisdiction": "日本",
+      "agency": "JERA",
+      "title": "日本JERA披露网络入侵调查第二报，涉及业务伙伴信息",
+      "original_title": "当社システムへの不正アクセスによる情報の流出（第二報）",
+      "source_name": "JERA",
+      "url": "https://www.jera.co.jp/news/notice/20261130_2616",
+      "fact": "日本能源企业JERA于11月30日发布网络入侵及信息外泄事件第二次公告。据相关专业媒体报道，调查发现事件涉及业务伙伴信息及部分电子邮件地址，公司表示电力供应未受影响。",
+      "legal_status": "企业安全事件调查进展",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月25日至12月1日新闻目录对照，未发现同一新增动作已刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+          "title": "BleepingComputer相关报道"
+        }
+      ],
+      "id": "research-item-17",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261202-18",
+      "jurisdiction": "日本",
+      "agency": "数字厅",
+      "title": "日本数字厅披露个人编号应用漏洞处置，提醒用户更新旧版",
+      "original_title": "マイナアプリの脆弱性の公表について",
+      "source_name": "デジタル庁",
+      "url": "https://www.digital.go.jp/press/5c7d738f-9613-488e-a545-c0d761a57104",
+      "fact": "日本数字厅11月30日发布个人编号应用漏洞处置公告，说明修复版本已于11月19日发布，11月25日实施强制更新。部分旧版应用在特定网站仍可能使用，数字厅提醒尚未更新的用户手动升级。",
+      "legal_status": "政府应用安全披露及整改提示",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月25日至12月1日新闻目录对照，未发现同一新增动作已刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-18",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261202-19",
+      "jurisdiction": "美国",
+      "agency": "伊利诺伊州库克县巡回法院",
+      "title": "美国库克县法院遭遇网络事件后启用纸质诉讼材料提交机制",
+      "original_title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+      "source_name": "The Record",
+      "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+      "fact": "据12月1日报道，美国伊利诺伊州库克县巡回法院遭遇网络安全事件后，根据紧急命令采取纸质材料提交安排，以维持法院运行。相关庭审继续进行；截至11月30日，尚未发现个人数据遭窃取的迹象。",
+      "legal_status": "司法机关应急运行安排",
+      "event_date": "2026-11-30",
+      "date": "2026-11-30",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月25日至12月1日新闻目录对照，未发现同一新增动作已刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-19",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    }
+  ],
+  "news_count": 19,
+  "distribution": {
+    "domestic": 5,
+    "foreign": 14
+  },
+  "coverage": {
+    "domestic_sources": [
+      {
+        "source": "商务部",
+        "entry_url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_3b7a2de62ce14154a29c0dfaee421a3b.html",
+        "status": "checked_with_candidates",
+        "notes": "政府正式回应，非新增管制措施"
+      },
+      {
+        "source": "新华网",
+        "entry_url": "https://www.xinhuanet.com/legal/20261130/806bc0ecef8d482ba2e2361450b2fea1/c.html",
+        "status": "checked_with_candidates",
+        "notes": "公安机关公布侦办案例，非生效裁判"
+      },
+      {
+        "source": "市场监管总局",
+        "entry_url": "https://www.samr.gov.cn/xw/zj/art/2026/art_8cdd809167ba4c15b19400bb4b1a56f6.html",
+        "status": "checked_with_candidates",
+        "notes": "推荐性国家标准实施"
+      },
+      {
+        "source": "Reuters",
+        "entry_url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+        "status": "checked_with_candidates",
+        "notes": "媒体报道企业采购计划，尚未获企业正式确认"
+      },
+      {
+        "source": "江苏省政务服务管理办公室网站",
+        "entry_url": "https://jszwb.jiangsu.gov.cn/art/2026/12/1/art_19420_11867889.html",
+        "status": "checked_with_candidates",
+        "notes": "地方政策实施及申报指导，非新增规范"
+      }
+    ],
+    "international_sources": [
+      {
+        "source": "European Commission AI Act Service Desk",
+        "entry_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start",
+        "status": "checked_with_candidates",
+        "notes": "法定义务开始适用"
+      },
+      {
+        "source": "Reuters",
+        "entry_url": "https://www.reuters.com/legal/government/perplexity-fends-off-some-claims-amazon-lawsuit-over-ai-shopping-agents-2026-12-01/",
+        "status": "checked_with_candidates",
+        "notes": "诉讼阶段性裁定"
+      },
+      {
+        "source": "Reuters",
+        "entry_url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/",
+        "status": "checked_with_candidates",
+        "notes": "媒体报道调查取证措施，非起诉或违法认定"
+      },
+      {
+        "source": "Garante",
+        "entry_url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10326064",
+        "status": "checked_with_candidates",
+        "notes": "行政处罚决定公开"
+      },
+      {
+        "source": "Reuters",
+        "entry_url": "https://www.reuters.com/world/asia-pacific/south-korea-introduce-public-ai-service-december-15-minister-says-2026-12-02/",
+        "status": "checked_with_candidates",
+        "notes": "政府公布服务计划，数据收益机制处于讨论阶段"
+      },
+      {
+        "source": "Reuters",
+        "entry_url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/",
+        "status": "checked_with_candidates",
+        "notes": "最高法院上诉裁判，许可费须重审"
+      },
+      {
+        "source": "Google",
+        "entry_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "status": "checked_with_candidates",
+        "notes": "企业宣布分阶段实施新的数据处理设置"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
+        "status": "checked_with_candidates",
+        "notes": "政府确认新增调查信息"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+        "status": "checked_with_candidates",
+        "notes": "监管机构披露事件应对情况"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+        "status": "checked_with_candidates",
+        "notes": "联邦机关限期修补要求"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+        "status": "checked_with_candidates",
+        "notes": "企业漏洞修复及安全披露"
+      },
+      {
+        "source": "JERA",
+        "entry_url": "https://www.jera.co.jp/news/notice/20261130_2616",
+        "status": "checked_with_candidates",
+        "notes": "企业安全事件调查进展"
+      },
+      {
+        "source": "デジタル庁",
+        "entry_url": "https://www.digital.go.jp/press/5c7d738f-9613-488e-a545-c0d761a57104",
+        "status": "checked_with_candidates",
+        "notes": "政府应用安全披露及整改提示"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+        "status": "checked_with_candidates",
+        "notes": "司法机关应急运行安排"
+      }
+    ],
+    "domestic_low_count_review": {
+      "completed": false,
+      "notes": "已围绕中央部门、地方政策、法院、标准、安全、芯片及媒体进行反向专项补检；找到公安部案例的新华网转载、常州数据局政策申报信息，部分来源仍未逐项核完。"
+    },
+    "limitations": [
+      "网信、工信、国家数据、发展改革、科技、公安、国务院、人大及法院检察机关进行了入口或主题检索，部分直连失败或返回旧闻；未完成全部中央机关、地方及专业媒体逐项覆盖。",
+      "美国、欧盟及成员国、英国、日本、韩国、新加坡、越南等进行了机构和主题搜索；日本数字厅及意大利监管机关取得原文，若干机构入口未能读取，部分国家未完成逐项巡查。",
+      "已进行发布前追加检索，未完成所有重要来源的1—2小时全面复扫；相关检查项保持false。",
+      "外语本地检索有日语、韩语、越语；未确认越南新候选。"
+    ],
+    "carryover_review": {
+      "items": [
+        "research-item-1",
+        "research-item-2"
+      ],
+      "note": "商务部12月1日20:10回应属于前一期之后发布；公安网安案例此前未刊，均进入今日正常简报；第63号机器人管制已在12月1日正常期补刊，本期不再重复。"
+    }
+  },
+  "checks": {
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "local_language_scan_korea_japan_vietnam": true,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true,
+    "prior_background_checked": false,
+    "background_outlook": false,
+    "domestic_major_omission_review": false,
+    "domestic_under_six_special_search": false,
+    "final_recent_rescan": false,
+    "all_sources_successfully_accessed": false,
+    "foreign_layout_structure": true,
+    "original_titles_final_review": true
+  },
+  "next_actions": [
+    "跟踪实际Pages部署与线上验收；完整覆盖仍有缺口"
+  ],
+  "last_error": null,
+  "publication": {
+    "commit_sha": null,
+    "pages_run_id": null,
+    "pages_result": null,
+    "online_verified": null
+  },
+  "content_verified": true,
+  "publication_ready": true,
+  "analysis_pending": true,
+  "checked_at": null,
+  "last_news_scan_at": null,
+  "deduplication": {
+    "history_dates": [
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01"
+    ],
+    "note": "按事件和新增动作对照七日已刊目录；迟发或前期漏发于本期补刊；已刊机器人管制不再重复。"
+  },
+  "final_html_sha256": "c5623b2d6c273970a01f4990a243a8fc3691c4ad278fc681b962c9aeaf817d00",
+  "freshness_72h_verified_ids": [
+    "research-item-1",
+    "research-item-2",
+    "research-item-3",
+    "research-item-4",
+    "research-item-5",
+    "research-item-6",
+    "research-item-7",
+    "research-item-8",
+    "research-item-9",
+    "research-item-10",
+    "research-item-11",
+    "research-item-12",
+    "research-item-13",
+    "research-item-14",
+    "research-item-15",
+    "research-item-16",
+    "research-item-17",
+    "research-item-18",
+    "research-item-19"
+  ]
+}
