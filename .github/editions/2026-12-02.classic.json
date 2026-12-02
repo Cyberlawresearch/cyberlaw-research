@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-02",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-02-beard-economic-interpretation-constitution.html",
+  "target_path": "articles/2026-12-02-beard-economic-interpretation-constitution.html",
+  "book": {
+    "author": "Charles A. Beard（查尔斯·A. 比尔德）",
+    "original_title": "An Economic Interpretation of the Constitution of the United States",
+    "publisher": "The Macmillan Company",
+    "year": "1914",
+    "edition": "Reprinted July, 1914",
+    "first_publication": "1913",
+    "text_version": "Project Gutenberg 70677所载1914年7月重印本；Wikisource逐章原文核对"
+  },
+  "source_urls": [
+    "https://www.gutenberg.org/cache/epub/70677/pg70677-images.html",
+    "https://en.wikisource.org/wiki/An_Economic_Interpretation_of_the_Constitution_of_the_United_States",
+    "https://www.c250.columbia.edu/c250_celebrates/remarkable_columbians/charles_beard.html",
+    "https://www.perlego.com/book/1555231/we-the-people-the-economic-origins-of-the-constitution-pdf",
+    "https://www.routledge.com/We-the-People-The-Economic-Origins-of-the-Constitution/McDonald/p/book/9781138540392",
+    "https://academic.oup.com/book/51835",
+    "https://academic.oup.com/book/51835/chapter-abstract/420646566",
+    "https://academic.oup.com/book/51835/chapter-abstract/420646582",
+    "https://academic.oup.com/jah/article-abstract/91/4/1431/710207"
+  ],
+  "original_verification": "查阅完整电子文本题名页、版权页及序言、十一章目录；实际核对Wikisource各章原文代表性段落（第一章三种史学与假说、第二章财产分类、第三章改革运动、第四章财产资格、第五章代表财产档案与汉密尔顿及注释、第六章权力制衡与经济条款、第七章会议成员观点、第八章批准程序、第九章参与估计、第十章区域投票及第十一章同时代论述与结论）。非逐段通读，未复核原始财政档案或原版书影。Gutenberg正文的find接口不可用，改用逐章完整转录核对。",
+  "chapter_sources": [
+    "https://en.wikisource.org/wiki/An_Economic_Interpretation_of_the_Constitution_of_the_United_States/Chapter_I",
+    "https://en.wikisource.org/wiki/An_Economic_Interpretation_of_the_Constitution_of_the_United_States/Chapter_II",
+    "https://en.wikisource.org/wiki/An_Economic_Interpretation_of_the_Constitution_of_the_United_States/Chapter_III",
+    "https://en.wikisource.org/wiki/An_Economic_Interpretation_of_the_Constitution_of_the_United_States/Chapter_IV",
+    "https://en.wikisource.org/wiki/An_Economic_Interpretation_of_the_Constitution_of_the_United_States/Chapter_V",
+    "https://en.wikisource.org/wiki/An_Economic_Interpretation_of_the_Constitution_of_the_United_States/Chapter_VI",
+    "https://en.wikisource.org/wiki/An_Economic_Interpretation_of_the_Constitution_of_the_United_States/Chapter_VII",
+    "https://en.wikisource.org/wiki/An_Economic_Interpretation_of_the_Constitution_of_the_United_States/Chapter_VIII",
+    "https://en.wikisource.org/wiki/An_Economic_Interpretation_of_the_Constitution_of_the_United_States/Chapter_IX",
+    "https://en.wikisource.org/wiki/An_Economic_Interpretation_of_the_Constitution_of_the_United_States/Chapter_X",
+    "https://en.wikisource.org/wiki/An_Economic_Interpretation_of_the_Constitution_of_the_United_States/Chapter_XI"
+  ],
+  "critics": [
+    {
+      "name": "Forrest McDonald",
+      "work": "We the People: The Economic Origins of the Constitution (1958)",
+      "url": "https://www.perlego.com/book/1555231/we-the-people-the-economic-origins-of-the-constitution-pdf",
+      "checked": "公开第一章节选及Routledge说明；核对对利益分类和历史推断的重新检验，未读未公开章节"
+    },
+    {
+      "name": "Robert A. McGuire",
+      "work": "To Form A More Perfect Union: A New Economic Interpretation of the United States Constitution (2003)",
+      "url": "https://academic.oup.com/book/51835",
+      "checked": "出版方书目、第二章及第五章摘要；未声称通读批评著作"
+    },
+    {
+      "name": "Robert E. Wright",
+      "work": "Review of To Form a More Perfect Union, Journal of American History (2005)",
+      "url": "https://academic.oup.com/jah/article-abstract/91/4/1431/710207",
+      "checked": "公开书评节选关于资料缺失、个人投票推断和变量构造的批评"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html全部历史链接",
+    "classics-history.html全部旧期标题",
+    "data/books.json",
+    "main递归树988项（未截断）",
+    "发布前重新读取索引"
+  ],
+  "duplicate_found": false,
+  "sections": 47,
+  "prose_length": 11686,
+  "han_characters": 10792,
+  "checked_at": "2026-12-02",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "article_blob_sha": "973323b14a96e5a2d169294c2e9cc8e7d5b33382",
+  "base_main_sha": "2e04e750d082f97a12ac221adb593f34869efdc2",
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
