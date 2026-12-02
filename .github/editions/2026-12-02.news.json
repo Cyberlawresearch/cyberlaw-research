@@ -5,7 +5,7 @@
   "page": "articles/2026-12-02-tech-law-brief.html",
   "mode": "facts_only",
   "updated_at": null,
-  "base_main_sha": "ea9fd660d926e3b4693111a216793f34696d5521",
+  "base_main_sha": "5eaede5754022d088a77584c37d16132f0e1b2d6",
   "phase": "ready_to_publish",
   "items": [
     {
@@ -535,12 +535,49 @@
         "direct_open_error": null,
         "cross_source_checked": false
       }
+    },
+    {
+      "key": "20261202-20",
+      "jurisdiction": "越南",
+      "agency": "科技部",
+      "title": "越南科技部正式交付首个私营国际海底通信光缆项目安装许可证",
+      "original_title": "Stavian HighTech officially receives license to install the MViSTA international submarine cable",
+      "source_name": "Stavian Group",
+      "url": "https://stavian.com/stavian-hightech-officially-receives-license-to-install-the-mvista-international-submarine-cable/",
+      "fact": "12月1日，越南科技部正式向Stavian HighTech交付海底通信光缆安装许可证，该许可证签发于11月25日。MViSTA为越南首个私营国际海底光缆项目，由越南Stavian HighTech与新加坡AsiaHub One共同持有，拟连接越南、新加坡、泰国和马来西亚。项目设计总容量最高为576 Tbps，预计2029年投入运营，目前尚未建成。",
+      "legal_status": "行政许可已签发并于12月1日交付，项目尚未运营",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "此前七日目录未见该许可证交付；12月1日正式交付为新增动作，路透社报道发表于北京时间12月1日20:25，纳入本期。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        {
+          "url": "https://www.reuters.com/markets/emerging/vietnams-stavian-gets-government-licence-southeast-asia-undersea-cable-2026-12-01/",
+          "title": "Vietnam's Stavian gets government licence for Southeast Asia undersea cable"
+        }
+      ],
+      "id": "research-item-20",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      },
+      "carryover": {
+        "type": "late_release_after_prior_issue",
+        "prior_issue": "2026-12-01",
+        "first_regular_issue_carryover": "2026-12-02"
+      }
     }
   ],
-  "news_count": 19,
+  "news_count": 20,
   "distribution": {
     "domestic": 5,
-    "foreign": 14
+    "foreign": 15
   },
   "coverage": {
     "domestic_sources": [
@@ -659,6 +696,12 @@
         "entry_url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
         "status": "checked_with_candidates",
         "notes": "司法机关应急运行安排"
+      },
+      {
+        "source": "Stavian Group；Reuters",
+        "entry_url": "https://stavian.com/stavian-hightech-officially-receives-license-to-install-the-mvista-international-submarine-cable/",
+        "status": "checked_with_candidates",
+        "notes": "行政许可已签发并于12月1日交付，项目尚未运营"
       }
     ],
     "domestic_low_count_review": {
@@ -669,14 +712,15 @@
       "网信、工信、国家数据、发展改革、科技、公安、国务院、人大及法院检察机关进行了入口或主题检索，部分直连失败或返回旧闻；未完成全部中央机关、地方及专业媒体逐项覆盖。",
       "美国、欧盟及成员国、英国、日本、韩国、新加坡、越南等进行了机构和主题搜索；日本数字厅及意大利监管机关取得原文，若干机构入口未能读取，部分国家未完成逐项巡查。",
       "已进行发布前追加检索，未完成所有重要来源的1—2小时全面复扫；相关检查项保持false。",
-      "外语本地检索有日语、韩语、越语；未确认越南新候选。"
+      "外语本地检索有日语、韩语、越语；补检已确认越南MViSTA行政许可交付；越南语其他机构逐项巡查仍未完成。"
     ],
     "carryover_review": {
       "items": [
         "research-item-1",
-        "research-item-2"
+        "research-item-2",
+        "research-item-20"
       ],
-      "note": "商务部12月1日20:10回应属于前一期之后发布；公安网安案例此前未刊，均进入今日正常简报；第63号机器人管制已在12月1日正常期补刊，本期不再重复。"
+      "note": "商务部12月1日20:10回应属于前一期之后发布；公安网安案例此前未刊，均进入今日正常简报；第63号机器人管制已在12月1日正常期补刊，本期不再重复。 越南海底光缆许可交付及路透社迟发报道纳入本期。"
     }
   },
   "checks": {
@@ -725,7 +769,7 @@
     ],
     "note": "按事件和新增动作对照七日已刊目录；迟发或前期漏发于本期补刊；已刊机器人管制不再重复。"
   },
-  "final_html_sha256": "c5623b2d6c273970a01f4990a243a8fc3691c4ad278fc681b962c9aeaf817d00",
+  "final_html_sha256": "5bb0997f815080e280f1910355e71aa714bc9f43394603cf91d48a6daf904226",
   "freshness_72h_verified_ids": [
     "research-item-1",
     "research-item-2",
@@ -745,6 +789,7 @@
     "research-item-16",
     "research-item-17",
     "research-item-18",
-    "research-item-19"
+    "research-item-19",
+    "research-item-20"
   ]
 }
