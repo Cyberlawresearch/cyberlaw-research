@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-02",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-02-new-works.html",
+  "page_blob_sha": "f1002bc31fc01c87097f407987eea96fed1f4148",
+  "newworks_count": 3,
+  "checked_at": "2026-12-02T20:27:40+08:00",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": true,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "archive.html",
+      "recursive main tree",
+      "GitHub code search for DOI, original title and authors"
+    ],
+    "historical_body_paths": 105,
+    "scope_note": "Historical paths inventoried, candidate DOI/title/author searched across repository; individual historical files not all separately read. Broad title search for Naumowicz produced unrelated token matches; DOI and author not found. Excluded Walsh, Teichmann, Chiettini, Deppe, Stone, Sylwestrzak, Abiri due to prior publication.",
+    "version_distinction": "All three formal journal versions; Cofone published online in 2026 assigned to 2027 volume, Nwodo and Ubochioma published online in 2025 assigned to 2026 volume."
+  },
+  "items": [
+    {
+      "cn_title": "何时可以由个人同意决定信息流动的合法性",
+      "author": "Ignacio Cofone",
+      "original_title": "A four-condition account for consent’s role in personal information flows",
+      "journal": "Ethics and Information Technology",
+      "publisher": "Springer Nature",
+      "year": 2027,
+      "publication_date": "2026-12-02",
+      "volume": "29",
+      "issue": null,
+      "pages": null,
+      "article_number": "2",
+      "doi": "10.1007/s10676-026-09936-8",
+      "publisher_page": "https://link.springer.com/article/10.1007/s10676-026-09936-8",
+      "version": "Published journal version of record",
+      "source_access": "Publisher full HTML text"
+    },
+    {
+      "cn_title": "劳动场所的情绪监测与劳动者人格尊严保护",
+      "author": "Kamila Naumowicz",
+      "original_title": "The right to be human at work: why the GDPR and the AI act fail to protect workers’ inner lives",
+      "journal": "Journal of Law and the Biosciences",
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "publication_date": "2026-11-09",
+      "volume": "13",
+      "issue": "2",
+      "pages": null,
+      "article_number": "lsag031",
+      "doi": "10.1093/jlb/lsag031",
+      "publisher_page": "https://academic.oup.com/jlb/article/13/2/lsag031/9022340",
+      "version": "Published journal version of record",
+      "source_access": "Publisher full HTML text"
+    },
+    {
+      "cn_title": "尼日利亚数字市场中竞争法与数据保护法的衔接",
+      "author": "Fochi Amabilis Nwodo、Wiseman Ubochioma",
+      "original_title": "Managing the intersection between competition law and data protection in Nigeria",
+      "journal": "International Data Privacy Law",
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "publication_date": "2025-11-21",
+      "volume": "16",
+      "issue": "1",
+      "pages": null,
+      "article_number": "ipaf028",
+      "doi": "10.1093/idpl/ipaf028",
+      "publisher_page": "https://academic.oup.com/idpl/article-abstract/16/1/ipaf028/8339687",
+      "version": "Published journal version of record",
+      "source_access": "Publisher original bibliographic page and public introduction; full text restricted, summary limited to accessible introduction"
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "990d8224a94a371cd4e09969f7957316bf1dbdb4",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
