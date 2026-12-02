@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-02",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-02-fabbrini-celeste-right-to-be-forgotten.html",
+  "selection": "The Right to Be Forgotten in the Digital Age: The Challenges of Data Protection Beyond Borders",
+  "bibliography": {
+    "type": "article",
+    "author": "Federico Fabbrini、Edoardo Celeste",
+    "originalTitle": "The Right to Be Forgotten in the Digital Age: The Challenges of Data Protection Beyond Borders",
+    "journal": "German Law Journal",
+    "year": "2020",
+    "volume": "21",
+    "issue": "S1",
+    "pages": "55–65",
+    "doi": "10.1017/glj.2020.14",
+    "url": "https://doi.org/10.1017/glj.2020.14",
+    "cnTitle": "被遗忘权能否在全球范围内实现：数据保护法的域外适用与司法禁令"
+  },
+  "versions": {
+    "full_text": "Publisher formal journal HTML, main text sections A–F read in full; footnotes consulted, not every referenced work independently read.",
+    "publication": "2020 formal issue S1, online 24 March 2020; no working-paper metadata used."
+  },
+  "sources": [
+    "https://www.cambridge.org/core/journals/german-law-journal/article/right-to-be-forgotten-in-the-digital-age-the-challenges-of-data-protection-beyond-borders/3E3E182352F1AD555CBB788E2380E23F",
+    "https://doi.org/10.1017/glj.2020.14",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62017CJ0507",
+    "https://infocuria.curia.europa.eu/tabs/redirect/juris/documents.jsf?critereEcli=ECLI%3AEU%3AC%3A2019%3A821",
+    "https://eur-lex.europa.eu/eli/reg/2016/679",
+    "https://eur-lex.europa.eu/eli/reg/2022/2065"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "papers.html and papers-history-1.html complete index, recursive main tree (not truncated); no title/author/slug match",
+  "related_reading": [],
+  "timeline": null,
+  "body_length": 3066,
+  "checked_at": "2026-12-02",
+  "publication": {
+    "content_main_sha": null,
+    "validated_main_sha": null,
+    "pages_run_id": null,
+    "pages_conclusion": null,
+    "current_columns": null,
+    "live_page": null,
+    "live_entry_points": null
+  },
+  "last_error": null
+}
