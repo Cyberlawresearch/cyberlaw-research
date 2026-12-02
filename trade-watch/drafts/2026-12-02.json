@@ -3,13 +3,82 @@
   "base_main_sha": "2d4e19fda8cfc4e942c399fc4e452322432b95bf",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "my-nvidia-importers",
+      "region": "马来西亚",
+      "agency": "投资、贸易与工业部",
+      "date": "2026-12-01",
+      "stage": "政府部门提出跨境执法协作请求，未出台新禁令",
+      "rank": 5,
+      "title": "马来西亚要求美国提供先进英伟达芯片进口企业名单",
+      "body": "12月1日，马来西亚投资、贸易与工业部长在国会表示，已要求美方提供当地进口先进英伟达芯片的企业及数据中心运营商名单，以完善进口记录并防止未经许可的转运。马方正在调查与新加坡Megaspeed有关的涉嫌转运线索；相关调查尚未作出违法认定。马来西亚总理同日表示，不接受禁止其他国家企业在马来西亚投资生产芯片的条件。",
+      "scope": "先进GPU、AI服务器、马来西亚数据中心及设备经销商、跨境算力采购。",
+      "impact": "在马来西亚采购、部署设备的企业应核实出口及再出口许可、实际收货主体和最终用户，保留设备采购、交付及使用记录；当地投资资格与受管制美国物项的使用许可应分别审查。",
+      "deadline": "12月1日国会答询；尚未公布新的名单提交期限或马方新增许可规则。",
+      "sources": [
+        {
+          "label": "路透社：马来西亚国会答询",
+          "url": "https://www.reuters.com/world/asia-pacific/malaysia-asks-us-names-firms-importing-advanced-nvidia-chips-2026-12-01/"
+        },
+        {
+          "label": "马来西亚《星报》：部长答询",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/01/us-must-list-nvidia-chip-importers-in-m039sia-to-help-monitor-export-restrictions-says-minister"
+        }
+      ]
+    },
+    {
+      "id": "us-nvidia-house",
+      "region": "美国",
+      "agency": "众议院外交事务委员会、中国问题特别委员会",
+      "date": "2026-12-01",
+      "stage": "国会监督问询，尚无新增出口管制决定",
+      "rank": 5,
+      "title": "美国众议院就英伟达芯片流向及出口合规开展闭门问询",
+      "body": "12月1日，英伟达首席执行官黄仁勋接受美国众议院两委员会闭门问询，议题涉及先进芯片涉嫌转运及公司出口管制合规。美联社报道，黄仁勋表示公司遵守美国出口管制法律，否认明知芯片被转运中国；国会及其他调查仍在进行。",
+      "scope": "先进AI芯片供应商、经销商、海外算力客户及美国出口许可审查。",
+      "impact": "相关供应商及客户应准备与许可条件、最终用户审核和设备流向有关的真实记录，审查分销合同和审计义务。国会问询本身并不改变现行许可条件或构成违法认定。",
+      "deadline": "12月1日完成首席执行官问询；总法律顾问拟于12月2日接受问询。",
+      "sources": [
+        {
+          "label": "众议院外交事务委员会：问询公告",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp"
+        },
+        {
+          "label": "美联社：12月1日问询情况",
+          "url": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e"
+        }
+      ]
+    },
+    {
+      "id": "uk-crypto-oiel",
+      "region": "英国",
+      "agency": "出口管制联合部门（ECJU）",
+      "date": "2026-12-01",
+      "stage": "新加密类开放个别出口许可证停止签发",
+      "rank": 4,
+      "title": "英国停止签发新的加密类开放个别出口许可证",
+      "body": "根据ECJU第2026/25号通知，12月1日起不再签发新的加密类开放个别出口许可证（OIEL）。出口含加密功能的受管制货物或技术，应根据物项性质申请军品或两用物项OIEL。已签发的有效加密OIEL继续有效；尚未办结的申请由ECJU另行通知过渡安排。",
+      "scope": "含受管制加密功能的网络设备、路由器、信息安全设备及相关技术。",
+      "impact": "中国采购方与英国供应商应区分既有有效许可证和新申请，核对续单及后续交付的授权范围；新申请须依主管部门要求补充物项类别和说明，合同交付期应考虑许可办理时间。",
+      "deadline": "12月1日停止签发新加密OIEL；既有有效许可证不因本次调整自动失效。",
+      "sources": [
+        {
+          "label": "英国ECJU：第2026/25号出口商通知",
+          "url": "https://www.gov.uk/government/publications/notice-to-exporters-202625-cryptographic-oiels-will-be-discontinued/notice-to-exporters-202625-cryptographic-oiels-will-be-discontinued"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "US": "12月1日联邦公报、OFAC最新行动、国会官网及媒体；另核验ICTS终局决定",
+    "UK": "ECJU通知2026/25、英国制裁更新；排除昨日清单修订重复",
+    "Malaysia": "国会答询，路透社及星报逐一打开"
+  },
   "last_error": null,
   "next_actions": [
-    "各法域及半导体专项检索",
-    "近7期事件去重",
-    "原始来源核验与终扫"
+    "核验ICTS终局决定、加拿大、墨西哥、印度、日韩欧盟澳洲",
+    "终扫及链接核对"
   ],
   "issue": "085"
 }
