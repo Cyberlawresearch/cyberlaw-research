@@ -1,8 +1,8 @@
 {
   "date": "2026-12-02",
   "base_main_sha": "2d4e19fda8cfc4e942c399fc4e452322432b95bf",
-  "phase": "deduplicated",
-  "publication_ready": false,
+  "phase": "publication_ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "my-nvidia-importers",
@@ -219,8 +219,8 @@
   },
   "last_error": null,
   "next_actions": [
-    "终扫及来源复核",
-    "正式发布"
+    "写入当期、首页和归档",
+    "main回读及Pages验证"
   ],
   "issue": "085",
   "deduplication": {
@@ -235,5 +235,11 @@
       "2026-11-24"
     ],
     "distinct": "马来西亚政府名单协作请求、国会问询、Megaspeed新增记录及企业尽调分别是新事件；加密OIEL退出不同于英国战略清单更新；加拿大保障措施本次为生效节点；其余与近8期无事件重复。排除MATCH重复表态、在华经营风险提示后续回应、印韩谈判未产生实质结果。"
+  },
+  "summary": "马来西亚推动先进芯片进口核查，美国国会问询英伟达，Megaspeed交易记录披露；美国限制RETN通信及云服务交易，墨西哥调整对华陶瓷餐具反倾销税。",
+  "source_verification": {
+    "count": 12,
+    "status": "全部逐项打开并核对对应事件、日期和法律阶段；链接均无未转义的查询分隔符。",
+    "final_sweep": "2026-12-02 北京时间晨间再次检索，各法域及芯片动态，未纳入重复或未获实质进展事项。"
   }
 }
