@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "base_main_sha": "2d4e19fda8cfc4e942c399fc4e452322432b95bf",
-  "phase": "publication_ready",
+  "phase": "main_written_pages_pending",
   "publication_ready": true,
   "items": [
     {
@@ -217,10 +217,17 @@
     "Singapore": "路透社交易记录及供应商回应",
     "Netherlands": "半导体设备政策专项，前期MATCH表态不重复"
   },
-  "last_error": null,
+  "last_error": {
+    "stage": "public_page_check",
+    "tool": "web.open",
+    "target": "issue, index, archive GitHub Pages URLs",
+    "error": "URL is not accessible via this tool",
+    "retry_count": 1,
+    "date": "2026-12-02"
+  },
   "next_actions": [
-    "写入当期、首页和归档",
-    "main回读及Pages验证"
+    "核对最终提交对应Pages结果",
+    "公开页面正文、首页入口、归档首项及来源链接验收"
   ],
   "issue": "085",
   "deduplication": {
@@ -241,5 +248,23 @@
     "count": 12,
     "status": "全部逐项打开并核对对应事件、日期和法律阶段；链接均无未转义的查询分隔符。",
     "final_sweep": "2026-12-02 北京时间晨间再次检索，各法域及芯片动态，未纳入重复或未获实质进展事项。"
+  },
+  "publication_attempt": {
+    "commit": "33d441f9dc79812691f3101661bb47b156196316",
+    "main_readback": "three files exact match; 10 cards, 12 source links, 85 archive items; URLs after attribute decoding match verified list",
+    "paths": [
+      "trade-watch/issues/2026-12-02.html",
+      "trade-watch/index.html",
+      "trade-watch/archive.html"
+    ],
+    "file_shas": [
+      "f8b9e9d181c8f718d40b923baf51366789d6f6ab",
+      "99c8f0feaac6a475879d3b3baa1d5197a22cd503",
+      "81220a69734f020cfa32f14e2d237ef824f8c1c4"
+    ],
+    "pages_run_id": 46784161413,
+    "pages_status": "in_progress",
+    "source_check": "not yet completed for final Pages deployment",
+    "public_page_check": "web.open: URL is not accessible via this tool, all three paths; retried once; no HTTP response or page content available"
   }
 }
