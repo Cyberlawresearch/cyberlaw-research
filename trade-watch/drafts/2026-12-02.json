@@ -68,17 +68,159 @@
           "url": "https://www.gov.uk/government/publications/notice-to-exporters-202625-cryptographic-oiels-will-be-discontinued/notice-to-exporters-202625-cryptographic-oiels-will-be-discontinued"
         }
       ]
+    },
+    {
+      "id": "us-retn-icts",
+      "region": "美国",
+      "agency": "商务部工业与安全局（BIS）",
+      "date": "2026-12-01",
+      "stage": "ICTS最终决定，分阶段执行",
+      "rank": 5,
+      "title": "美国禁止与RETN US开展指定通信和云基础设施交易",
+      "body": "12月1日，美国联邦公报刊登BIS对RETN US LLC的信息通信技术与服务（ICTS）交易最终决定（案号ICTS-2025-006），限制该公司及其继承人、受让人在美国境内或与美国人开展指定网络连接、私有网络、分布式计算和云及数据中心连接服务等交易。受其他联邦监管的海底电缆基础设施在规定范围内例外。",
+      "scope": "互联网连接、数据中心互联及托管、云服务和网络安全服务等指定交易。",
+      "impact": "使用该服务商的美国企业及其跨境供应链应核实合同主体和实际服务，制定替代线路、迁移和停止服务方案；中国企业与美国客户合作时应检查其网络服务供应链。该决定并非针对所有云服务商的普遍禁令。",
+      "deadline": "12月2日通知美国客户并于通知后一天内向BIS提供副本；2027年1月1日前按决定停止指定服务、交易及设备连接并提交相关记录。",
+      "sources": [
+        {
+          "label": "美国联邦公报：ICTS最终决定",
+          "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc"
+        }
+      ]
+    },
+    {
+      "id": "mx-ceramic-tableware",
+      "region": "墨西哥",
+      "agency": "经济部",
+      "date": "2026-11-30",
+      "stage": "执行法院判决的最终行政决定，12月1日生效",
+      "rank": 5,
+      "title": "墨西哥公布对华陶瓷餐具反倾销税调整决定",
+      "body": "11月30日，墨西哥经济部公布执行有关法院判决的最终行政决定，针对原产中国的瓷质及陶质餐具（无论从何地发货），明确每千克2.61美元的海关参考价格。低于参考价格的产品按差额征收反倾销税，但不得超过适用倾销幅度；达到或高于参考价格的不征收该项税。决定同时规定部分杯类产品及原产地证明条件。",
+      "scope": "税号6911.10.01、6912.00.03及6912.00.99项下符合产品定义的陶瓷餐具。",
+      "impact": "中国出口商须按产品及适用税率核算到岸成本，核实交易价格、重量与原产地文件；经第三国发货不能改变中国原产货物的适用范围。",
+      "deadline": "2026年12月1日起生效。",
+      "sources": [
+        {
+          "label": "墨西哥官方公报：最终行政决定",
+          "url": "https://sidof.segob.gob.mx/notas/docFuente/5805846"
+        }
+      ]
+    },
+    {
+      "id": "ca-id-cepa",
+      "region": "加拿大／印度尼西亚",
+      "agency": "加拿大全球事务部",
+      "date": "2026-12-01",
+      "stage": "全面经济伙伴关系协定正式生效",
+      "rank": 5,
+      "title": "加拿大与印度尼西亚全面经济伙伴关系协定生效",
+      "body": "12月1日，加拿大宣布与印度尼西亚的全面经济伙伴关系协定正式生效。加拿大政府称，按现有出口额计，超过97%的加拿大对印尼出口将获得关税取消或降低待遇；具体优惠依照协定减让表和原产地规则实施。",
+      "scope": "两国货物贸易、服务及投资，涉及制造业、农产品与供应链布局。",
+      "impact": "在印尼设厂的中国企业可按具体产品税号、减让时间表及原产地规则评估对加拿大出口机会；中国原产货物并不会因经印尼发运而自动获得优惠，须保留生产、材料及原产地证明。",
+      "deadline": "12月1日生效；不同产品适用各自减让时间表。",
+      "sources": [
+        {
+          "label": "加拿大全球事务部：协定生效公告",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-announces-entry-into-force-of-canada-indonesia-comprehensive-economic-partnership-agreement-creating-new-opportunities-for-canadian-.html"
+        }
+      ]
+    },
+    {
+      "id": "ca-canned-veg",
+      "region": "加拿大",
+      "agency": "财政部",
+      "date": "2026-12-01",
+      "stage": "最终保障措施生效，替代临时措施",
+      "rank": 4,
+      "title": "加拿大罐装蔬菜进口最终保障措施生效",
+      "body": "加拿大此前公布的罐装蔬菜最终保障措施于12月1日开始实施，替代临时措施。第一年关税配额为1300万千克，超出配额的进口适用50%附加税，后续逐步降至40%；措施设置美国、欧盟、泰国等来源的配额安排及适用例外。",
+      "scope": "规定税目及产品范围内的罐装蔬菜进口。",
+      "impact": "食品出口企业应与加拿大进口商核实具体税号、原产地、配额余额及豁免资格，分清配额内外税负，并调整报价、发运节奏及合同税费承担条款。",
+      "deadline": "2026年12月1日生效，措施持续至2029年6月17日。",
+      "sources": [
+        {
+          "label": "加拿大财政部：最终保障措施公告",
+          "url": "https://www.canada.ca/en/department-finance/news/2026/11/canada-moves-forward-with-final-safeguard-measure-on-canned-vegetables-imports-to-protect-canadian-producers.html"
+        }
+      ]
+    },
+    {
+      "id": "eu-human-rights-renewal",
+      "region": "欧盟",
+      "agency": "欧盟理事会",
+      "date": "2026-12-01",
+      "stage": "制裁框架及现有列名续期决定",
+      "rank": 4,
+      "title": "欧盟延长全球人权制裁制度及现有名单",
+      "body": "12月1日，欧盟理事会宣布将全球人权制裁制度延长五年至2031年12月8日，并将现有152名个人和49个实体的列名延长至2027年12月8日。有关措施包括资产冻结及禁止向列名对象提供资金或经济资源。本次决定属于续期，并非新增列名。",
+      "scope": "欧盟境内及受欧盟制裁规则约束的交易、资金支付和相关商业关系。",
+      "impact": "与欧盟客户、银行及物流服务商合作的企业应保持对现有列名主体及其控制实体的筛查，避免将原定到期日作为解除付款或交付限制的依据。",
+      "deadline": "框架续期至2031年12月8日，现有列名续期至2027年12月8日。",
+      "sources": [
+        {
+          "label": "欧盟理事会：12月1日制裁续期公告",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/human-rights-council-renews-eu-sanctions-regime-for-five-years/"
+        }
+      ]
+    },
+    {
+      "id": "eu-vat-rcm",
+      "region": "欧盟",
+      "agency": "欧盟理事会",
+      "date": "2026-12-01",
+      "stage": "正式指令刊登，待生效",
+      "rank": 4,
+      "title": "欧盟延长特定交易增值税反向征收及快速反应机制",
+      "body": "欧盟《2026/2653号指令》于12月1日刊登，将增值税指令第199a条的可选反向征收机制及第199b条的快速反应机制延长至2030年12月31日，用于防范增值税欺诈。具体适用仍取决于成员国选择和实施规则。",
+      "scope": "欧盟成员国内适用相关机制的特定货物和服务交易，不属于进口关税调整。",
+      "impact": "在欧盟设置销售公司、仓库或分销渠道的中国企业，应按销售所在成员国核查增值税纳税人身份、发票及申报规则，区分进口环节与后续境内B2B交易。",
+      "deadline": "11月30日通过，12月1日刊登，刊登后第20日生效；机制延长至2030年12月31日。",
+      "sources": [
+        {
+          "label": "EUR-Lex：《2026/2653号指令》",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602653"
+        }
+      ]
+    },
+    {
+      "id": "sg-megaspeed-contracts",
+      "region": "新加坡／美国",
+      "agency": "企业及媒体调查",
+      "date": "2026-12-01",
+      "stage": "新增交易记录披露及企业核查，非执法裁定",
+      "rank": 5,
+      "title": "新加坡Megaspeed先进芯片交易记录披露，英伟达核查相关供应商",
+      "body": "12月1日，路透社报道其审阅的Megaspeed在2024年至2025年的110份内部审批记录，涉及约133亿美元交易，包括海外算力供应安排。报道未证实芯片实际进入中国或远程算力最终用户身份；相关企业对部分事实或合规疑问作出回应，英伟达表示正在核查相关供应商Aivres，并无向其销售的计划。",
+      "scope": "新加坡及其他境外AI服务器采购商、数据中心、算力服务商及芯片分销渠道。",
+      "impact": "芯片采购及境外算力服务应分别核实设备实际部署地点、许可证条件、合同实际服务对象和分销商合规承诺，避免仅依据合同签署地判断适用规则。媒体披露本身不构成违法认定。",
+      "deadline": "12月1日报道及企业回应；未公布新的法定期限。",
+      "sources": [
+        {
+          "label": "路透社：Megaspeed交易记录与相关企业回应",
+          "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/"
+        }
+      ]
     }
   ],
   "coverage": {
-    "US": "12月1日联邦公报、OFAC最新行动、国会官网及媒体；另核验ICTS终局决定",
-    "UK": "ECJU通知2026/25、英国制裁更新；排除昨日清单修订重复",
-    "Malaysia": "国会答询，路透社及星报逐一打开"
+    "US": "BIS ICTS最终决定、联邦公报、国会问询及OFAC近期行动；半导体专项",
+    "UK": "ECJU第2026/25号通知及英国制裁更新",
+    "Malaysia": "国会答询，路透社及星报逐一打开",
+    "EU": "EUR-Lex 12月1日公报、理事会公告",
+    "Japan": "METI与日本政府公告检索，未发现满足窗口且可独立核验的新增重大事项；部分官方入口访问受限",
+    "Korea": "产业通商部门公告，印韩CEPA新一轮谈判尚无实质结果",
+    "India": "DGTR近期通知与案件页；已刊案件无经核验的新重大进展",
+    "Canada": "全球事务部、财政部、CBSA；货架案件未取得新裁决原文，不纳入",
+    "Australia": "澳政府、反倾销委员会公开动态检索，未获符合窗口的新增重大事项",
+    "Mexico": "官方公报经济部最终决定",
+    "Singapore": "路透社交易记录及供应商回应",
+    "Netherlands": "半导体设备政策专项，前期MATCH表态不重复"
   },
   "last_error": null,
   "next_actions": [
-    "核验ICTS终局决定、加拿大、墨西哥、印度、日韩欧盟澳洲",
-    "终扫及链接核对"
+    "近7期去重回查",
+    "最终来源及终扫"
   ],
   "issue": "085"
 }
