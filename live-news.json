@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-03T17:18:27.759Z",
-  "sources_ok": 8,
+  "checked_at": "2026-12-03T18:25:59.977Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 9,
+  "sources_failed": 3,
   "items": [
+    {
+      "id": "a874373c84227709238a",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "出口管制",
+      "published_at": "2026-12-03T08:40:00-08:00",
+      "date_kind": "published",
+      "title_zh": "黄仁勋在美国参议院听证会上解释英伟达于2025年6月停止向马来西亚Megaspeed供应芯片的原因",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "c3acc5dacdc840ae88a2",
       "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
@@ -35,16 +47,6 @@
       "source_id": "cns-scroll",
       "category": "网络安全",
       "published_at": "2026-12-03T21:57:08+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "101247f626ed7eb096e7",
-      "title": "谢娜AI写真风波：赔偿责任归摄影师，谢娜是否“全身而退”要看这一点",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742301.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-03T21:34:43+08:00",
       "date_kind": "published"
     },
     {
@@ -302,18 +304,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "28521c014aeca9755ed2",
-      "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
-      "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-02T18:30:00+00:00",
-      "date_kind": "published",
-      "title_zh": "勒索软件组织声称发动攻击后，埃森哲和富士康确认发生安全事件",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "10a8449d6c6775aa1ca6",
       "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
       "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
@@ -326,34 +316,46 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "fc8927f715533687b546",
-      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "人工智能治理",
-      "published_at": "2026-12-02T12:18:56-05:00",
+      "id": "784a761b5308b91ad7cb",
+      "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
+      "url": "https://therecord.media/spyware-pegasus-poland-israel",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-02",
       "date_kind": "published",
-      "title_zh": "人工智能智能体正在改变开放网络的访问控制方式",
+      "title_zh": "波兰总理称间谍软件供应商NSO可全面访问波兰前政府利用该软件收集的数据",
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "96077c624a785662ac38",
-      "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
-      "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+      "id": "ed545c3695111a17ab00",
+      "title": "AI cyberattacks are getting more capable, warns UK security institute",
+      "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
       "source": "The Record",
       "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-02T15:45:00+00:00",
+      "category": "人工智能治理",
+      "published_at": "2026-12-02",
       "date_kind": "published",
-      "title_zh": "大范围停电期间，俄罗斯黑客将基辅电力公司网站列为攻击目标",
+      "title_zh": "英国人工智能安全研究所发布评测结果，警示前沿模型的网络攻击能力持续增强",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "78e081df22d31bcfe384",
+      "title": "EU ban on AI ‘nudification' apps starts to apply",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "人工智能治理",
+      "published_at": "2026-12-02",
+      "date_kind": "published",
+      "title_zh": "欧盟开始实施针对未经同意生成私密或色情影像的人工智能系统的禁令",
       "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 23,
+    "translated": 23,
     "pending": 0,
     "error": null
   },
@@ -361,49 +363,25 @@
     "method": "public-source-page-review",
     "successful_source_ids": [
       "cns-scroll",
-      "cns-china",
+      "cns-law",
       "cns-finance",
-      "36kr",
+      "cns-china",
+      "cns-world",
       "ftc",
+      "doj-atr",
       "cma",
       "dsit",
       "techcrunch",
+      "bc",
       "record",
       "federal-register-bis",
       "eu-digital"
     ],
     "unconfirmed_source_ids": [
-      "cns-law",
-      "cns-world",
-      "doj-atr",
-      "cisa-news",
-      "cisa-alerts",
-      "bc"
-    ],
-    "note": "Actual source articles/news listings inspected, not a full RSS scan. Some sites unavailable; DSIT legacy organization page checked, no recent relevant news there. Date-only preserved where original page did not provide clock/timezone. No claims of exhaustive coverage."
-  },
-  "source_check": {
-    "method": "public news and agency pages; not RSS",
-    "successful_source_ids": [
-      "cns-scroll",
-      "bc",
-      "record",
-      "techcrunch",
-      "eu-digital",
-      "ftc",
-      "cma",
-      "federal-register-bis"
-    ],
-    "unverified_source_ids": [
-      "cns-law",
-      "cns-finance",
-      "cns-china",
-      "cns-world",
       "36kr",
-      "doj-atr",
       "cisa-news",
-      "cisa-alerts",
-      "dsit"
-    ]
+      "cisa-alerts"
+    ],
+    "note": "Checked public news and agency listings and opened new articles; not a full RSS scan. DSIT legacy page checked; DOJ antitrust division and general press listings checked. 36kr security challenge and CISA access failure prevented verification. Date-only items preserved as published. Older lower-priority headlines rotated out to prioritize newly verified AI regulation and export-control items."
   }
 }
