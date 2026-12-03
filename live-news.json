@@ -1,10 +1,54 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-03T08:44:46.135047+00:00",
+  "checked_at": "2026-12-03T11:53:17.840715+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
   "items": [
+    {
+      "id": "ec420abb8ae0238d2c02",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-03T06:33:14-05:00",
+      "date_kind": "published",
+      "title_zh": "英国宣布禁止向公共部门收取赎金",
+      "translation_model": "argos-en-zh-1.9"
+    },
+    {
+      "id": "1a46b3dc0bec9d200891",
+      "title": "深圳出台中国首部聚焦公共数据开放的地方立法",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742160.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-03T18:20:04+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "1957f2d003881b6020ad",
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-03T04:08:34-05:00",
+      "date_kind": "published",
+      "title_zh": "鹿特丹港管理局在网络攻击后披露数据破损情况",
+      "translation_model": "argos-en-zh-1.9"
+    },
+    {
+      "id": "5e9ebb429078aab6dcb4",
+      "title": "中国—中亚合作论坛人工智能论坛在南京举行 多项合作成果发布",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742065.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-03T16:41:11+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "ba810f439d7c20251d02",
       "title": "外交部：对于美国对华出口芯片管制的立场是一贯的",
@@ -202,18 +246,6 @@
       "translation_model": "argos-en-zh-1.9"
     },
     {
-      "id": "b5845dcfd106c8184fa0",
-      "title": "UK probes suspected AI-powered cyberattack on pensions department",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-01T14:59:41-05:00",
-      "date_kind": "published",
-      "title_zh": "英国调查养老金主管部门疑似遭遇人工智能辅助的网络攻击",
-      "translation_model": "argos-en-zh-1.9"
-    },
-    {
       "id": "1a4a41cfd9dea6d0b71b",
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
@@ -228,8 +260,8 @@
   ],
   "translation": {
     "model": "argos-en-zh-1.9",
-    "english": 15,
-    "translated": 15,
+    "english": 16,
+    "translated": 16,
     "pending": 0,
     "error": null
   }
