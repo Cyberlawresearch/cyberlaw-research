@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-03T21:22:29Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-03T22:23:44Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 5,
   "items": [
     {
       "id": "6c88cc0705e85188ea43",
@@ -146,14 +146,50 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "c7b610eb86ea2801fd59",
+      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "苹果下架19款冒充Meta广告管理工具、窃取Facebook账号的应用",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "0798c9cecb2de173ab4a",
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "美国律师协会称遭受人工智能驱动的网络攻击，网站已下线逾一周",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f991532b4282572cff74",
+      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "vBulletin论坛软件曝出高危漏洞，攻击者无需登录即可远程执行命令",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "bf09383e586b5fbbd39f",
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
       "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-03",
       "date_kind": "published",
-      "title_zh": "Linux内核被发现存在近21年的高危漏洞，攻击者可能绕过防火墙规则",
+      "title_zh": "Linux内核曝出存在近21年的高危漏洞，攻击者可能绕过IPv6防火墙规则",
       "translation_model": "assistant-zh-v1",
       "source": "BleepingComputer"
     },
@@ -179,18 +215,6 @@
       "published_at": "2026-12-03",
       "date_kind": "published",
       "title_zh": "欧盟委员会召开研讨会，讨论《数字服务法》规定的内容审核透明度义务",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ab66eb262dbb6b9eee11",
-      "title": "Safer Internet Forum to address child safety and cyberbullying",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/safer-internet-forum-address-child-safety-and-cyberbullying",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-03",
-      "date_kind": "published",
-      "title_zh": "欧盟网络安全论坛聚焦未成年人网络保护与网络欺凌治理",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -251,30 +275,6 @@
       "published_at": "2026-12-03",
       "date_kind": "updated",
       "title_zh": "英国竞争与市场管理局公布苹果移动平台NFC访问拟议行为要求的补充征求意见反馈",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "81010b3b6959fe5ed86a",
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-02T17:32:39-05:00",
-      "date_kind": "published",
-      "title_zh": "Osaic Wealth发生数据泄露事件，330万人的个人信息受到影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "692dcf944154340f356b",
-      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "人工智能治理",
-      "published_at": "2026-12-02T14:30:57-05:00",
-      "date_kind": "published",
-      "title_zh": "人工智能渗透测试工具被用于入侵互联网服务提供商的Linux服务器并窃取客户数据",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -361,7 +361,6 @@
     "method": "public-source-page-review",
     "successful_source_ids": [
       "cns-scroll",
-      "cns-law",
       "cns-finance",
       "cns-china",
       "cns-world",
@@ -375,11 +374,12 @@
       "eu-digital"
     ],
     "unconfirmed_source_ids": [
+      "cns-law",
       "36kr",
       "cisa-news",
       "cisa-alerts",
       "dsit"
     ],
-    "note": "Reviewed public source category and agency news pages, including Chinese domestic and international listings. 36kr presented a security challenge; CISA listings unavailable; DSIT legacy page confirms departmental reorganization but not an active news feed. Opened and reviewed both new articles, consolidated earlier coverage of the same Nvidia hearing into latest article, and included a previously missed BIS final determination still within 72 hours. Date-only source records retain original dates."
+    "note": "Reviewed current public article/news listing pages in China, the EU, UK and US; three newly verified BleepingComputer articles. The three pages show publication dates and clock times but do not explicitly identify the time zone in the available text; dates only are retained. Updated the Linux headline to reflect the source's explicit IPv6 correction without changing its publication date. CNS law channel was stale, 36kr and CISA were unavailable, DSIT is a legacy department; these are not counted as successful. Kept the still-current BIS final determination and applied source and total limits."
   }
 }
