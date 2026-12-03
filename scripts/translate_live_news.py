@@ -85,13 +85,13 @@ def translate_batch(titles,root):
     return texts
 
 def annotate(record,previous,translate):
-    old={(x.get("url"),x.get("title")):x.get("title_zh") for x in previous.get("items",[]) if x.get("translation_model")==MODEL_VERSION and good_translation(x.get("title_zh"))}
+    old={(x.get("url"),x.get("title")):(x.get("title_zh"),x.get("translation_model")) for x in previous.get("items",[]) if x.get("translation_model") in (MODEL_VERSION,"assistant-zh-v1") and good_translation(x.get("title_zh"))}
     pending=[]
     for x in record.get("items",[]):
         if not is_english(x.get("title","")):continue
-        value=old.get((x.get("url"),x.get("title")))
-        if good_translation(value):
-            x["title_zh"]=value;x["translation_model"]=MODEL_VERSION
+        cached=old.get((x.get("url"),x.get("title")))
+        if cached:
+            x["title_zh"],x["translation_model"]=cached
         else:
             pending.append(x)
     error=None
