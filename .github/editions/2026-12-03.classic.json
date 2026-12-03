@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-03",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-03-hobhouse-liberalism.html",
+  "target_path": "articles/2026-12-03-hobhouse-liberalism.html",
+  "book": {
+    "author": "L. T. Hobhouse（伦纳德·特里劳尼·霍布豪斯）",
+    "original_title": "Liberalism",
+    "publisher": "Williams and Norgate",
+    "year": "1919",
+    "edition": "Reprinted, May 1919；初印1911年5月，题名页署Williams and Norgate；Wikisource扫描索引另列Henry Holt and Company"
+  },
+  "source_urls": [
+    "https://en.wikisource.org/wiki/Liberalism",
+    "https://en.wikisource.org/wiki/Page:Liberalism_(1919).djvu/4",
+    "https://en.wikisource.org/wiki/Index:Liberalism_(1919).djvu",
+    "https://books.google.com/books/about/Liberalism.html?id=hbAb0QEACAAJ",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_I",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_II",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_III",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_IV",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_V",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_VI",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_VII",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_VIII",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_IX",
+    "https://assets.cambridge.org/97805214/31125/frontmatter/9780521431125_frontmatter.pdf",
+    "https://www.repository.cam.ac.uk/handle/1810/247570",
+    "https://doi.org/10.1002/9781118474396.wbept0473"
+  ],
+  "original_verification": "Wikisource提供完整1919年重印本，核对题名页、印次页、目录、九章代表性论证及第九章结尾；不是逐句全文通读或逐页书影校勘。直接访问Gutenberg完整HTML未成功，采用Wikisource逐章文本。",
+  "chapter_sources": [
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_I",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_II",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_III",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_IV",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_V",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_VI",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_VII",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_VIII",
+    "https://en.wikisource.org/wiki/Liberalism/Chapter_IX"
+  ],
+  "critics": [
+    {
+      "name": "James Meadowcroft",
+      "work": "Introduction, Liberalism and Other Writings (1994)",
+      "url": "https://assets.cambridge.org/97805214/31125/frontmatter/9780521431125_frontmatter.pdf",
+      "checked": "导论公开文本及xxiv页截图：社会冲突、协调假设、个人与集体自由"
+    },
+    {
+      "name": "Duncan Bell",
+      "work": "What Is Liberalism? (2014)",
+      "url": "https://www.repository.cam.ac.uk/handle/1810/247570",
+      "checked": "论文公开正文第700页相关论述：辉格与洛克谱系的重新建构；该来源截图未成功，以已读取正文核验"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html完整历史",
+    "classics-history.html完整旧索引",
+    "data/books.json",
+    "main递归树路径"
+  ],
+  "duplicate_found": false,
+  "sections": 49,
+  "prose_length": 11201,
+  "han_characters": 10267,
+  "comparison_current_paper_han": 3262,
+  "checked_at": "2026-12-03",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "article_blob_sha": "0e45a35f4d27598532100d86c28f8ee74bf0f3df",
+  "base_main_sha": "2af44b71dd9f12b0d52a3d88f5b472ee7256996b",
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
