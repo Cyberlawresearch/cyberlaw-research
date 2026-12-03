@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-03",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-03-new-works.html",
+  "page_blob_sha": "f467fd59030bf56cb3494f8ce4370bb61beadf49",
+  "newworks_count": 3,
+  "checked_at": "2026-12-03T20:34:40+08:00",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": true,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "archive.html",
+      "recursive main tree",
+      "GitHub code search for DOI, original title and authors"
+    ],
+    "historical_body_paths": 106,
+    "scope_note": "All history paths inventoried, DOI/title/author queried repository-wide; 18 broad title search matches checked against full historical text and did not contain Bertolini/Stracqualursi title or DOI. Individual remaining historical files not all separately read. Excluded Kalpokienė, Završnik/Krajnc, Akıncı, Favale, Chen/Huang, Raparelli et al., Rousseau/Régis due to historical matches. No exact matches for selected three.",
+    "version_distinction": "All formal journal versions; Bertolini/Stracqualursi First View with pages 1–21, no volume or issue assigned; Brey published November 2026 assigned to 2027 volume."
+  },
+  "items": [
+    {
+      "cn_title": "欧盟人工智能法的简化改革与监管指引的法律效力",
+      "author": "Andrea Bertolini、Elisa Stracqualursi",
+      "original_title": "Der Ring of European AI Regulation. Technological Neutrality and Simplification in the Digital Omnibus on AI",
+      "journal": "European Journal of Risk Regulation",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-11-27",
+      "volume": null,
+      "issue": null,
+      "pages": "1–21",
+      "article_number": null,
+      "doi": "10.1017/err.2026.10177",
+      "publisher_page": "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/article/der-ring-of-european-ai-regulation-technological-neutrality-and-simplification-in-the-digital-omnibus-on-ai/FC1EEA8079538A9ABA80A24DFBC3CC0A",
+      "version": "Published journal version of record",
+      "source_access": "Publisher full HTML text"
+    },
+    {
+      "cn_title": "法律人工智能的风险评估应如何纳入公众意见",
+      "author": "Kimon Kieslich、Sophie Morosoli、Nicholas Diakopoulos、Natali Helberger",
+      "original_title": "Trade-offs in deploying legal AI: Insights from a public opinion study to guide AI risk management",
+      "journal": "Data & Policy",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-11-19",
+      "volume": "8",
+      "issue": null,
+      "pages": null,
+      "article_number": "e60",
+      "doi": "10.1017/dap.2026.10108",
+      "publisher_page": "https://www.cambridge.org/core/journals/data-and-policy/article/tradeoffs-in-deploying-legal-ai-insights-from-a-public-opinion-study-to-guide-ai-risk-management/72EAEF0FC398EEC7C078E907C5257196",
+      "version": "Published journal version of record",
+      "source_access": "Publisher full HTML text"
+    },
+    {
+      "cn_title": "平台与区块链环境下数字财产的所有权边界",
+      "author": "Philip Brey",
+      "original_title": "Digital ownership and its limits: platforms, blockchains, and decentralization",
+      "journal": "Ethics and Information Technology",
+      "publisher": "Springer Nature",
+      "year": 2027,
+      "publication_date": "2026-11-28",
+      "volume": "29",
+      "issue": null,
+      "pages": null,
+      "article_number": "1",
+      "doi": "10.1007/s10676-026-09934-w",
+      "publisher_page": "https://link.springer.com/article/10.1007/s10676-026-09934-w",
+      "version": "Published journal version of record",
+      "source_access": "Publisher full HTML text"
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "d6da012e6778934ef1a27610b8d507dbefbe773b",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
