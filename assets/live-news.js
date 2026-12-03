@@ -14,7 +14,7 @@
   const details=document.getElementById("live-news-all");
   const motion=window.matchMedia("(prefers-reduced-motion: reduce)");
   const fmt=new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false});
-  const REFRESH=30*60*1000,MAX_AGE=72*60*60*1000,PER_SCREEN=3,ROTATE=5000;
+  const REFRESH=30*60*1000,MAX_AGE=72*60*60*1000,PER_SCREEN=3,ROTATE=10000;
   let items=[],active=0,paused=false,touching=false,busy=false,checked=null,lastTry=0,mode="fallback",failed=false,frame=null,cleanup=null;
   const stamp=value=>{const d=new Date(value);return Number.isFinite(d.valueOf())?fmt.format(d):"";};
   const safeLink=(value,local=false)=>{
@@ -86,7 +86,7 @@
     if(animate&&outgoing&&!motion.matches){
       outgoing.className="live-news-frame live-news-exit";outgoing.setAttribute("aria-hidden","true");outgoing.inert=true;
       incoming.classList.add("live-news-enter");slide.replaceChildren(outgoing,incoming);
-      cleanup=setTimeout(()=>{if(outgoing.parentNode===slide)outgoing.remove();incoming.classList.remove("live-news-enter");cleanup=null;},650);
+      cleanup=setTimeout(()=>{if(outgoing.parentNode===slide)outgoing.remove();incoming.classList.remove("live-news-enter");cleanup=null;},1250);
     }else slide.replaceChildren(incoming);
     controls();
   }
