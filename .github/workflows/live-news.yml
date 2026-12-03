@@ -8,6 +8,10 @@ on:
     paths:
       - '.github/workflows/live-news.yml'
       - 'scripts/live_news.py'
+      - 'scripts/translate_live_news.py'
+      - 'scripts/test_live_news_ui.py'
+      - 'assets/live-news.js'
+      - 'assets/live-news.css'
       - 'data/live-news-sources.json'
 
 permissions:
@@ -19,7 +23,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - name: Checkout current main
         uses: actions/checkout@v4
@@ -28,7 +32,16 @@ jobs:
       - name: Test parser and frontend syntax
         run: |
           python scripts/live_news.py --self-test
+          python scripts/translate_live_news.py --self-test
           node --check assets/live-news.js
+      - name: Cache public English-Chinese model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/cyberlaw-live-en-zh
+          key: live-news-argos-en-zh-1.9-v1
+      - name: Install local headline translation dependencies
+        continue-on-error: true
+        run: python -m pip install --disable-pip-version-check 'ctranslate2==4.6.0' 'sentencepiece==0.2.1'
       - name: Collect and publish independent news snapshot
         shell: bash
         run: |
@@ -46,6 +59,7 @@ jobs:
             git show "$parent:live-news.json" > "$old"
           fi
           python scripts/live_news.py --previous "$old" --output "$new"
+          python scripts/translate_live_news.py --input "$new" --previous "$old"
           blob="$(git hash-object -w "$new")"
           tree="$(printf '100644 blob %s\tlive-news.json\n' "$blob" | git mktree)"
           git config user.name 'github-actions[bot]'
@@ -58,3 +72,20 @@ jobs:
           # No forced updates and no main changes. A concurrent change fails safely.
           git push origin "$commit:$branch"
           git ls-remote --heads origin "$branch" | grep -F "$commit"
+
+  ui-test:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install isolated browser
+        run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+      - name: Verify three-headline autoplay on desktop and mobile
+        run: python scripts/test_live_news_ui.py
