@@ -1,32 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-03T20:17:23.871Z",
-  "sources_ok": 15,
+  "checked_at": "2026-12-03T21:22:29Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
     {
-      "id": "a874373c84227709238a",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "id": "6c88cc0705e85188ea43",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "category": "出口管制",
-      "published_at": "2026-12-03T08:40:00-08:00",
+      "published_at": "2026-12-03T11:52:00-08:00",
       "date_kind": "published",
-      "title_zh": "黄仁勋在美国参议院听证会上解释英伟达于2025年6月停止向马来西亚Megaspeed供应芯片的原因",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c3acc5dacdc840ae88a2",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "出口管制",
-      "published_at": "2026-12-03T07:48:00-08:00",
-      "date_kind": "published",
-      "title_zh": "美国参议员沃伦在听证会上批评英伟达对华芯片销售及黄仁勋与特朗普政府的关系",
+      "title_zh": "黄仁勋在美国参议院听证会上将芯片走私归因于供应链监管漏洞，称英伟达将加强境外云服务客户的GPU监测",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -348,6 +336,18 @@
       "date_kind": "published",
       "title_zh": "欧盟开始实施针对未经同意生成私密或色情影像的人工智能系统的禁令",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "30668539d0da7cacde11",
+      "title": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
+      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc",
+      "source": "美国《联邦公报》",
+      "source_id": "federal-register-bis",
+      "category": "网络安全",
+      "published_at": "2026-12-01",
+      "date_kind": "published",
+      "title_zh": "美国商务部公布对RETN US LLC的最终决定，要求其自2027年1月1日起停止向美国客户提供受禁网络及数据中心互联服务",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
@@ -365,11 +365,9 @@
       "cns-finance",
       "cns-china",
       "cns-world",
-      "36kr",
       "ftc",
       "doj-atr",
       "cma",
-      "dsit",
       "techcrunch",
       "bc",
       "record",
@@ -377,9 +375,11 @@
       "eu-digital"
     ],
     "unconfirmed_source_ids": [
+      "36kr",
       "cisa-news",
-      "cisa-alerts"
+      "cisa-alerts",
+      "dsit"
     ],
-    "note": "Reviewed public source homepages, agency news and China News category listings; opened three new articles. DSIT legacy page confirms department reorganization; not an active news feed. 36kr item is a branded release, not an independently verified government announcement. CISA news and advisories could not be opened. Date-only records retain source dates. To preserve regulatory and export-control coverage within 30 items, three lower-priority previous security/company stories were rotated out."
+    "note": "Reviewed public source category and agency news pages, including Chinese domestic and international listings. 36kr presented a security challenge; CISA listings unavailable; DSIT legacy page confirms departmental reorganization but not an active news feed. Opened and reviewed both new articles, consolidated earlier coverage of the same Nvidia hearing into latest article, and included a previously missed BIS final determination still within 72 hours. Date-only source records retain original dates."
   }
 }
