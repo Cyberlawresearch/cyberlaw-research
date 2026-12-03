@@ -1,0 +1,783 @@
+{
+  "date": "2026-12-03",
+  "column": "brief",
+  "state": "verified",
+  "page": "articles/2026-12-03-tech-law-brief.html",
+  "mode": "facts_only",
+  "updated_at": "2026-12-03T11:06:58Z",
+  "base_main_sha": "8afe25a155cc38f473347f069a9d57d3b83f7bee",
+  "phase": "ready_to_publish",
+  "items": [
+    {
+      "key": "20261203-1",
+      "jurisdiction": "中国",
+      "agency": "工业和信息化部",
+      "title": "工信部就人形机器人伦理设计等9项强制性国家标准立项征求意见",
+      "original_title": "关于公开征求《人形机器人 电气安全要求》等9项强制性国家标准制修订计划项目意见的公示",
+      "source_name": "工业和信息化部",
+      "url": "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_b95b47544ef24b11b47977ffdcab883f.html",
+      "fact": "12月2日，工业和信息化部公示人形机器人电气安全、机械安全和伦理设计等9项强制性国家标准制修订计划项目，征求意见时间为12月3日至9日。拟制定的伦理设计要求涉及全生命周期的知情授权、私密场景保护、生物特征信息加密与销毁、身份提示及情感交互限制。上述项目目前处于标准立项征求意见阶段。",
+      "legal_status": "强制性国家标准制修订项目立项公示",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "不同于12月1日简报所载科技部研发伦理指引；12月2日晚间公开后纳入本期。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        {
+          "title": "我国拟制定标准规范人形机器人伦理设计要求",
+          "url": "https://www3.xinhuanet.com/politics/20261202/b72b36502bad46bb888f47cfbda80132/c.html"
+        }
+      ],
+      "id": "research-item-1",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      },
+      "carryover": {
+        "type": "late_or_missed_prior_issue",
+        "prior_issue": "2026-12-02",
+        "first_regular_issue_carryover": "2026-12-03"
+      }
+    },
+    {
+      "key": "20261203-2",
+      "jurisdiction": "中国",
+      "agency": "住房城乡建设部等九部门",
+      "title": "九部门发布人工智能与城市治理融合发展意见，部署城市治理智能体",
+      "original_title": "住房城乡建设部等9部门关于实施“人工智能+城市治理”行动的意见",
+      "source_name": "国家数据局",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/1202/20261202193631146753972_mobile.html",
+      "fact": "12月2日，国家数据局公开九部门联合印发的《关于实施“人工智能+城市治理”行动的意见》（建办〔2026〕71号）。文件提出到2030年推进城市治理智能体建设，完善城市可信数据空间及全链条可信体系，并加强重要数据和核心模型管理。文件同时部署人工智能伦理审查、风险评估和运行监测等安全保障措施。",
+      "legal_status": "联合部门政策文件，11月19日印发、12月2日公开",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "12月2日新公开文件，当期补刊。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-2",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "carryover": {
+        "type": "late_or_missed_prior_issue",
+        "prior_issue": "2026-12-02",
+        "first_regular_issue_carryover": "2026-12-03"
+      }
+    },
+    {
+      "key": "20261203-3",
+      "jurisdiction": "中国",
+      "agency": "苏州市人大常委会",
+      "title": "苏州市人工智能产业发展和应用促进条例施行，支持人工智能一人公司",
+      "original_title": "《苏州市人工智能产业发展和应用促进条例》昨起施行",
+      "source_name": "苏州市人民政府",
+      "url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202612/ed151f3680f04baf8c9f730f93b45ec1.shtml",
+      "fact": "12月1日，《苏州市人工智能产业发展和应用促进条例》正式施行，共7章61条。条例涉及部门职责、数据算力算法供给、产业发展与场景应用，并支持人工智能一人公司（OPC）创新创业生态建设。条例对人工智能伦理审查、数据安全及数据完整性等提出要求。",
+      "legal_status": "地方性法规正式施行",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "12月2日政府网站报道，补刊生效事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-3",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "carryover": {
+        "type": "late_or_missed_prior_issue",
+        "prior_issue": "2026-12-02",
+        "first_regular_issue_carryover": "2026-12-03"
+      }
+    },
+    {
+      "key": "20261203-4",
+      "jurisdiction": "中国",
+      "agency": "北京市经济和信息化局",
+      "title": "北京发布高精尖产业数据高质量发展行动计划，部署行业模型和智能体",
+      "original_title": "北京市经济和信息化局关于印发《北京市高精尖产业数据高质量发展行动计划（2026—2028年）》的通知",
+      "source_name": "北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202612/t20261202_4962184.html",
+      "fact": "12月2日，北京市经济和信息化局公开《北京市高精尖产业数据高质量发展行动计划（2026—2028年）》。计划提出到2028年建设200个高质量数据集，打造100个行业模型和智能体应用、100个典型应用场景，建设10个模数共振空间，培育50家数据智能企业。文件部署数据资源地图和应用场景清单建设，促进产业数据开发利用。",
+      "legal_status": "地方部门行动计划，11月30日成文、12月2日发布实施",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "本期新增公开文件。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-4",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261203-5",
+      "jurisdiction": "中国",
+      "agency": "国家市场监督管理总局",
+      "title": "市场监管总局部署“十五五”反垄断工作，明确加强平台数据算法垄断监管",
+      "original_title": "“做好‘十五五’时期反垄断工作 服务经济社会高质量发展”专题新闻发布会实录",
+      "source_name": "市场监管总局",
+      "url": "https://www.samr.gov.cn/xw/xwfbt/art/2026/art_0ae2afd99b8f44a4b1104963a38279b9.html",
+      "fact": "12月2日，市场监管总局举行专题新闻发布会，提出依法规制利用数据、算法、技术、资本优势及平台规则从事垄断的行为，提高新型垄断行为识别能力。发布会还介绍涉及集成电路、具身智能等产业的经营者集中审查绿色通道安排，以及运用大数据、人工智能监测地方保护等措施。",
+      "legal_status": "监管工作部署，非具体处罚决定",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "12月2日专题发布会新部署。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        {
+          "title": "新华网相关报道",
+          "url": "https://www.xinhuanet.com/fortune/20261202/dbe3e53becfa490187e34aa3810d8d8e/c.html"
+        }
+      ],
+      "id": "research-item-5",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261203-6",
+      "jurisdiction": "中国香港",
+      "agency": "医务卫生局、卫生署",
+      "title": "香港暂停港安医院接入医健通，要求提交数据安全调查报告",
+      "original_title": "醫務衞生局暫停香港港安醫院—司徒拔道與醫健通系統的連接",
+      "source_name": "香港特区政府",
+      "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100815p.htm",
+      "fact": "12月1日，香港医务卫生局宣布暂停香港港安医院—司徒拔道与医健通系统的连接，卫生署要求医院在四周内提交调查报告。医院此前发现系统异常访问，约1244人的资料可能受影响；目前尚未发现资料被下载或披露的证据。医健通方面称，未发现其系统遭到入侵的证据。",
+      "legal_status": "监管机关采取暂停连接措施并调查",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与上期香港其他数据事件不同。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        {
+          "title": "衞生署正跟進香港港安醫院—司徒拔道資料安全事件",
+          "url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100808p.htm"
+        },
+        {
+          "title": "香港港安醫院—司徒拔道重要通知",
+          "url": "https://www.hkah.org.hk/tc/news-and-seminars/hong-kong-adventist-hospital-stubbs-road-important-notice"
+        }
+      ],
+      "id": "research-item-6",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261203-7",
+      "jurisdiction": "美国",
+      "agency": "国家网络总监办公室、NSA、CISA",
+      "title": "美国三机构联合评估前沿人工智能密码学发现，NSA要求加快后量子密码迁移",
+      "original_title": "Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "source_name": "NSA",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+      "fact": "12月2日，美国国家网络总监办公室、国家安全局和网络安全与基础设施安全局发布联合声明，评估人工智能在密码学和网络安全方面的近期进展，指出现有发现并不意味着立即出现广泛威胁。国家安全局同日另行发布通告，要求国家安全系统加快采用后量子密码，并推进符合CNSA 2.0要求的迁移工作。",
+      "legal_status": "政府联合声明和安全迁移指导",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "不同于12月1日所载Anthropic研究发现，本条为美国机关新回应。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        {
+          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        }
+      ],
+      "id": "research-item-7",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261203-8",
+      "jurisdiction": "欧盟",
+      "agency": "欧盟委员会",
+      "title": "欧盟委员会向四项平台服务发出信息请求，核查违法人工智能应用传播风险",
+      "original_title": "EU ban on AI ‘nudification' apps starts to apply",
+      "source_name": "European Commission",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "fact": "12月2日，欧盟委员会宣布依据《数字服务法》向Google Play、苹果App Store、Google Search和Meta发出信息请求，了解平台防止违法人工智能应用传播及降低未成年人风险的措施。委员会还就人工智能禁止实践指导文件草案征求意见，反馈截止日期为2027年1月8日。信息请求尚不构成违法认定。",
+      "legal_status": "监管信息请求、指南草案征求意见",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "12月2日简报已刊AI法禁令生效；本条仅报道另行发出的DSA信息请求与指南草案。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-8",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261203-9",
+      "jurisdiction": "美国",
+      "agency": "参议院财政委员会有关议员",
+      "title": "美国两名参议员要求英伟达解释新加坡收入披露及税务处理变化",
+      "original_title": "Wyden, Warren Question Nvidia Over Financial Reporting Changes that Obscured Sales to Singapore and China",
+      "source_name": "U.S. Senate Committee on Finance",
+      "url": "https://www.finance.senate.gov/ranking-members-news/wyden-warren-question-nvidia-over-financial-reporting-changes-that-obscured-sales-to-singapore-and-china/",
+      "fact": "12月2日，美国参议员罗恩·怀登和伊丽莎白·沃伦致函英伟达，要求解释按客户总部所在地而非账单地址披露地域收入、取消单列新加坡收入等变化。议员将相关问题与经第三地向中国转移先进芯片的报道以及出口管制和税收政策联系起来，要求公司提供进一步资料。上述质询尚非违法认定。",
+      "legal_status": "国会议员监督质询",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "区别于12月2日简报所载司法部传票，为独立国会动作。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-9",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261203-10",
+      "jurisdiction": "日本",
+      "agency": "最高裁判所、最高检察厅",
+      "title": "日本最高法院撤销仅要求解锁手机再由侦查机关提取数据的命令",
+      "original_title": "スマホデータの提供命令　最高裁が取り消し　検察庁は執行を一時とりやめ",
+      "source_name": "テレビ朝日",
+      "url": "https://news.tv-asahi.co.jp/news_society/articles/000552175.html",
+      "fact": "据12月2日报道，日本最高法院11月30日作出决定，撤销要求对象解锁手机后由侦查机关提取电子数据的提供命令，并驳回检察机关申请。法院认为相关制度本身并不违宪，但命令应以要求对象提供特定电子记录为限。日本检察机关随后暂缓相关命令的执行。",
+      "legal_status": "最高法院决定、检察机关后续处置",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "11月30日决定，12月2日新披露及后续执行变化。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-10",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261203-11",
+      "jurisdiction": "越南",
+      "agency": "越南政府、内务部",
+      "title": "越南公布国家社会保障数据库管理法令，规定数据共享及跨境处理条件",
+      "original_title": "Quy định về Cơ sở dữ liệu quốc gia về an sinh xã hội",
+      "source_name": "Báo Điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/quy-dinh-ve-co-so-du-lieu-quoc-gia-ve-an-sinh-xa-hoi-10226120216015946.htm",
+      "fact": "12月2日，越南政府公开关于国家社会保障数据库的第430/2026/NĐ-CP号法令，明确内务部为主管机关，规定数据库的建设、更新、连接、共享、使用和安全保障。个人可通过相关门户或国家电子身份应用查询本人信息，跨境数据处理须遵守数据和个人数据保护规定。法令自2027年1月20日起施行。",
+      "legal_status": "政府法令公布，尚未生效",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "越南语政府报道，独立新法令。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-11",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261203-12",
+      "jurisdiction": "越南",
+      "agency": "越南政府",
+      "title": "越南修订基层信息活动规定，明确个人数据与人工智能合规义务",
+      "original_title": "Quy định mới về hoạt động thông tin cơ sở cấp xã",
+      "source_name": "Báo Điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/quy-dinh-moi-ve-hoat-dong-thong-tin-co-so-cap-xa-102261202164756532.htm",
+      "fact": "12月2日，越南政府公开11月30日签署的第431/2026/NĐ-CP号法令，修订基层信息活动规定。法令要求全国基层信息系统加强数据连接和共享，处理含个人信息或行业数据的资料时遵守相关行业法、个人数据保护法和网络安全法，并将人工智能法律合规纳入基层信息活动原则。",
+      "legal_status": "政府法令公布，修订既有规定",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与第430号社会保障数据库法令为不同规范。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-12",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261203-13",
+      "jurisdiction": "欧盟",
+      "agency": "欧盟金融监管机构有关人士",
+      "title": "欧盟金融监管人士称人工智能企业未来可能纳入DORA关键第三方监管",
+      "original_title": "AI companies will likely come under EU financial supervision, regulators say",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-2026-12-02/",
+      "fact": "据路透社12月2日报道，欧盟《数字运营韧性法案》（DORA）联合监督机制负责人表示，专门提供人工智能服务的企业未来可能符合关键第三方服务提供商的认定条件，但未给出时间表。法国央行有关负责人同时提示人工智能服务中断可能影响金融机构运行。有关表态尚不代表已将特定人工智能企业列入监管名单。",
+      "legal_status": "监管人士公开表态，非正式指定决定",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "新增监管讨论。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-13",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261203-14",
+      "jurisdiction": "英国",
+      "agency": "审慎监管局",
+      "title": "英国审慎监管局要求银行为人工智能引发的密码安全风险制定应急方案",
+      "original_title": "UK watchdog urges banks to prepare for AI-driven cryptography risks",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/world/uk-watchdog-urges-banks-prepare-ai-driven-cryptography-risks-2026-12-01/",
+      "fact": "12月1日，英国审慎监管局负责人在议会财政委员会听证会上要求银行为人工智能可能加速突破现有密码技术的风险制定应急方案。相关讨论涉及金融机构密码系统迁移和运营韧性；现阶段并未确认广泛使用的RSA密码算法已被攻破。",
+      "legal_status": "监管听证表态，非新法规",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "独立于美国三机构声明及此前企业研究。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-14",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261203-15",
+      "jurisdiction": "加拿大",
+      "agency": "加拿大隐私专员办公室",
+      "title": "加拿大隐私专员在议会就未成年人网络内容访问限制法案发表意见",
+      "original_title": "Privacy Commissioner of Canada appears before parliamentary committee to discuss Bill S-209",
+      "source_name": "Office of the Privacy Commissioner of Canada",
+      "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261201/",
+      "fact": "12月1日，加拿大隐私专员出席议会委员会，讨论旨在限制未成年人访问网络色情内容的S-209号法案。隐私专员强调儿童网络安全与隐私保护应相互促进，并介绍儿童隐私规范及年龄保障措施相关工作。该法案仍处于立法审议过程中。",
+      "legal_status": "议会委员会听证，法案未通过",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "新增听证意见。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-15",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261203-16",
+      "jurisdiction": "日本",
+      "agency": "精工爱普生、个人信息保护委员会",
+      "title": "爱普生披露Notion人工智能供应商遭入侵引发个人信息泄露风险",
+      "original_title": "当社が利用する外部クラウドサービス「Notion」への不正アクセスに伴うお客さま等の情報に関するお知らせとお詫び",
+      "source_name": "セイコーエプソン",
+      "url": "https://corporate.epson/ja/news/info-261201.html",
+      "fact": "12月1日，精工爱普生披露其使用的Notion云服务的人工智能供应商Fireworks AI遭未经授权访问，10月5日至24日员工提交的部分提示词和模型回复可能涉及客户及业务伙伴信息。公司已向日本个人信息保护委员会报告，正在调查影响范围，尚未发现相关信息遭二次滥用的证据。",
+      "legal_status": "企业数据安全事件披露及监管报告",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "新披露事件。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-16",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261203-17",
+      "jurisdiction": "韩国",
+      "agency": "NH投资证券",
+      "title": "韩国NH投资证券确认5102人信息泄露并向有关机关报告",
+      "original_title": "NH투자증권 해킹에 고객·임직원 등 5천102명 정보 유출",
+      "source_name": "연합뉴스",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261201098800008",
+      "fact": "12月1日，韩国NH投资证券确认网络入侵导致5102人的信息泄露，包括5042名员工及合作方人员和60名客户。公司称未发现居民登记号码、账户信息等核心资料泄露，并已向有关机关报告。是否涉及人工智能攻击工具尚未得到证实。",
+      "legal_status": "企业确认信息泄露及监管报告",
+      "event_date": "2026-12-01",
+      "date": "2026-12-01",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "新披露事件。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-17",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261203-18",
+      "jurisdiction": "法国",
+      "agency": "Bred Banque Populaire",
+      "title": "法国Bred Banque Populaire遭网络攻击，一度暂停网上银行及部分交易",
+      "original_title": "French bank Bred Banque Populaire hit by cyberattack on December 1",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/technology/french-bank-bred-banque-populaire-hit-by-cyberattack-december-1-2026-12-02/",
+      "fact": "据路透社12月2日报道，法国Bred Banque Populaire银行于12月1日遭受网络攻击，一度暂停网上银行门户及移动应用服务，并出于防范欺诈的考虑暂停部分交易。银行表示暂未发现财务损失或欺诈情况。",
+      "legal_status": "企业网络安全事件及应急措施",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "12月2日新报道。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-18",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261203-19",
+      "jurisdiction": "美国",
+      "agency": "全国有色人种协进会（NAACP）",
+      "title": "美国全国有色人种协进会考虑就人工智能数据中心环境影响起诉至少三家企业",
+      "original_title": "NAACP eyes lawsuits against at least three AI companies, urges investment in diverse talent",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/world/naacp-eyes-lawsuits-against-least-three-ai-companies-urges-investment-diverse-2026-12-02/",
+      "fact": "12月2日，美国全国有色人种协进会负责人在路透社NEXT活动上表示，该组织正在考虑针对至少三家人工智能相关企业提起诉讼，涉及大型数据中心运营对当地社区的环境影响。该组织未公开拟起诉企业的具体名单；相关诉讼尚未正式提起。",
+      "legal_status": "社会组织公开表达拟诉意向，尚未立案",
+      "event_date": "2026-12-02",
+      "date": "2026-12-02",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "新披露拟诉事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "id": "research-item-19",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    }
+  ],
+  "news_count": 19,
+  "distribution": {
+    "domestic": 6,
+    "foreign": 13
+  },
+  "coverage": {
+    "domestic_sources": [
+      {
+        "agency": "工业和信息化部",
+        "entry_url": "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_b95b47544ef24b11b47977ffdcab883f.html",
+        "query": "关于公开征求《人形机器人 电气安全要求》等9项强制性国家标准制修订计划项目意见的公示",
+        "status": "checked_candidate",
+        "evidence": "查阅具体文件或报道并核对日期、法律状态"
+      },
+      {
+        "agency": "住房城乡建设部等九部门",
+        "entry_url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/1202/20261202193631146753972_mobile.html",
+        "query": "住房城乡建设部等9部门关于实施“人工智能+城市治理”行动的意见",
+        "status": "checked_candidate",
+        "evidence": "查阅具体文件或报道并核对日期、法律状态"
+      },
+      {
+        "agency": "苏州市人大常委会",
+        "entry_url": "https://www.suzhou.gov.cn/szsrmzf/szyw/202612/ed151f3680f04baf8c9f730f93b45ec1.shtml",
+        "query": "《苏州市人工智能产业发展和应用促进条例》昨起施行",
+        "status": "checked_candidate",
+        "evidence": "查阅具体文件或报道并核对日期、法律状态"
+      },
+      {
+        "agency": "北京市经济和信息化局",
+        "entry_url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202612/t20261202_4962184.html",
+        "query": "北京市经济和信息化局关于印发《北京市高精尖产业数据高质量发展行动计划（2026—2028年）》的通知",
+        "status": "checked_candidate",
+        "evidence": "查阅具体文件或报道并核对日期、法律状态"
+      },
+      {
+        "agency": "国家市场监督管理总局",
+        "entry_url": "https://www.samr.gov.cn/xw/xwfbt/art/2026/art_0ae2afd99b8f44a4b1104963a38279b9.html",
+        "query": "“做好‘十五五’时期反垄断工作 服务经济社会高质量发展”专题新闻发布会实录",
+        "status": "checked_candidate",
+        "evidence": "查阅具体文件或报道并核对日期、法律状态"
+      },
+      {
+        "agency": "医务卫生局、卫生署",
+        "entry_url": "https://www.info.gov.hk/gia/general/202612/01/P2026120100815p.htm",
+        "query": "醫務衞生局暫停香港港安醫院—司徒拔道與醫健通系統的連接",
+        "status": "checked_candidate",
+        "evidence": "查阅具体文件或报道并核对日期、法律状态"
+      },
+      {
+        "agency": "商务部",
+        "entry_url": "https://www.mofcom.gov.cn/",
+        "query": "最新公告、政策发布、出口管制信息",
+        "status": "checked_no_qualifying_candidate",
+        "evidence": "查阅机关发布及公告目录、出口管制信息；发现旧事项转载，未将其计为新事件。"
+      }
+    ],
+    "foreign_sources": [
+      {
+        "agency": "国家网络总监办公室、NSA、CISA",
+        "entry_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+        "query": "Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+        "status": "checked_candidate"
+      },
+      {
+        "agency": "欧盟委员会",
+        "entry_url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+        "query": "EU ban on AI ‘nudification' apps starts to apply",
+        "status": "checked_candidate"
+      },
+      {
+        "agency": "参议院财政委员会有关议员",
+        "entry_url": "https://www.finance.senate.gov/ranking-members-news/wyden-warren-question-nvidia-over-financial-reporting-changes-that-obscured-sales-to-singapore-and-china/",
+        "query": "Wyden, Warren Question Nvidia Over Financial Reporting Changes that Obscured Sales to Singapore and China",
+        "status": "checked_candidate"
+      },
+      {
+        "agency": "最高裁判所、最高检察厅",
+        "entry_url": "https://news.tv-asahi.co.jp/news_society/articles/000552175.html",
+        "query": "スマホデータの提供命令　最高裁が取り消し　検察庁は執行を一時とりやめ",
+        "status": "checked_candidate"
+      },
+      {
+        "agency": "越南政府、内务部",
+        "entry_url": "https://baochinhphu.vn/quy-dinh-ve-co-so-du-lieu-quoc-gia-ve-an-sinh-xa-hoi-10226120216015946.htm",
+        "query": "Quy định về Cơ sở dữ liệu quốc gia về an sinh xã hội",
+        "status": "checked_candidate"
+      },
+      {
+        "agency": "越南政府",
+        "entry_url": "https://baochinhphu.vn/quy-dinh-moi-ve-hoat-dong-thong-tin-co-so-cap-xa-102261202164756532.htm",
+        "query": "Quy định mới về hoạt động thông tin cơ sở cấp xã",
+        "status": "checked_candidate"
+      },
+      {
+        "agency": "欧盟金融监管机构有关人士",
+        "entry_url": "https://www.reuters.com/legal/litigation/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-2026-12-02/",
+        "query": "AI companies will likely come under EU financial supervision, regulators say",
+        "status": "checked_candidate"
+      },
+      {
+        "agency": "审慎监管局",
+        "entry_url": "https://www.reuters.com/world/uk-watchdog-urges-banks-prepare-ai-driven-cryptography-risks-2026-12-01/",
+        "query": "UK watchdog urges banks to prepare for AI-driven cryptography risks",
+        "status": "checked_candidate"
+      },
+      {
+        "agency": "加拿大隐私专员办公室",
+        "entry_url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261201/",
+        "query": "Privacy Commissioner of Canada appears before parliamentary committee to discuss Bill S-209",
+        "status": "checked_candidate"
+      },
+      {
+        "agency": "精工爱普生、个人信息保护委员会",
+        "entry_url": "https://corporate.epson/ja/news/info-261201.html",
+        "query": "当社が利用する外部クラウドサービス「Notion」への不正アクセスに伴うお客さま等の情報に関するお知らせとお詫び",
+        "status": "checked_candidate"
+      },
+      {
+        "agency": "NH投资证券",
+        "entry_url": "https://www.yna.co.kr/amp/view/AKR20261201098800008",
+        "query": "NH투자증권 해킹에 고객·임직원 등 5천102명 정보 유출",
+        "status": "checked_candidate"
+      },
+      {
+        "agency": "Bred Banque Populaire",
+        "entry_url": "https://www.reuters.com/technology/french-bank-bred-banque-populaire-hit-by-cyberattack-december-1-2026-12-02/",
+        "query": "French bank Bred Banque Populaire hit by cyberattack on December 1",
+        "status": "checked_candidate"
+      },
+      {
+        "agency": "全国有色人种协进会（NAACP）",
+        "entry_url": "https://www.reuters.com/world/naacp-eyes-lawsuits-against-least-three-ai-companies-urges-investment-diverse-2026-12-02/",
+        "query": "NAACP eyes lawsuits against at least three AI companies, urges investment in diverse talent",
+        "status": "checked_candidate"
+      }
+    ],
+    "language_searches": [
+      "日语：数字取证、最高裁、个人信息泄露",
+      "韩语：个人信息泄露、监管及人工智能",
+      "越南语：政府法令、数据共享、个人数据"
+    ],
+    "limitations": [
+      "中央机关、地方和专业媒体覆盖仍未全部逐项完成，不能认定全面遗漏复核完成。",
+      "域外监管及司法机关巡视仍有未逐项完成的来源。",
+      "补充检索已执行，最近1—2小时的系统性终检尚未完整完成。",
+      "仅将已经打开正文并核对的入选条目记为已核验。"
+    ],
+    "domestic_major_omission_review": false,
+    "final_recent_rescan": false
+  },
+  "checks": {
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "local_language_scan_korea_japan_vietnam": true,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true,
+    "prior_background_checked": false,
+    "background_outlook": false,
+    "domestic_major_omission_review": false,
+    "domestic_under_six_special_search": false,
+    "final_recent_rescan": false,
+    "all_sources_successfully_accessed": false,
+    "foreign_layout_structure": true,
+    "original_titles_final_review": true
+  },
+  "next_actions": [
+    "提交后追踪实际Pages部署及线上验收"
+  ],
+  "last_error": null,
+  "publication": {
+    "commit_sha": null,
+    "pages_run_id": null,
+    "pages_result": null,
+    "online_verified": null
+  },
+  "content_verified": true,
+  "publication_ready": true,
+  "analysis_pending": true,
+  "checked_at": "2026-12-03T11:06:58Z",
+  "last_news_scan_at": "2026-12-03T11:06:58Z",
+  "deduplication": {
+    "history_dates": [
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02"
+    ],
+    "method": "对前一日正文及前7期结构化新闻标题、事项进行事件级对照；新回应、执法动作、文件公开和生效可独立报道。"
+  },
+  "final_html_sha256": "01aaf53526a3fa00b09745e6521cc4a116e9eb5b45a06896c7bbc4ec9f57433b",
+  "freshness_72h_verified_ids": [
+    "research-item-1",
+    "research-item-2",
+    "research-item-3",
+    "research-item-4",
+    "research-item-5",
+    "research-item-6",
+    "research-item-7",
+    "research-item-8",
+    "research-item-9",
+    "research-item-10",
+    "research-item-11",
+    "research-item-12",
+    "research-item-13",
+    "research-item-14",
+    "research-item-15",
+    "research-item-16",
+    "research-item-17",
+    "research-item-18",
+    "research-item-19"
+  ]
+}
