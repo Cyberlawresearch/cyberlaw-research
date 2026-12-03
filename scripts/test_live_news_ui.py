@@ -21,11 +21,11 @@ def test():
             expect(frame.locator("a").first).to_have_text("人工智能法规快讯1")
             expect(frame.locator("a").first).to_have_attribute("title","人工智能法规快讯1\n原题：AI law headline 1")
             # No clicks or user actions before the first automatic transition.
-            expect(frame.locator("a").first).to_have_text("人工智能法规快讯4",timeout=14500)
+            expect(frame.locator("a").first).to_have_text("人工智能法规快讯4",timeout=24500)
             expect(frame.locator(".live-news-row")).to_have_count(3)
             page.locator("#live-news-pause").click()
             held=frame.locator("a").first.inner_text()
-            page.wait_for_timeout(10500)
+            page.wait_for_timeout(20500)
             expect(frame.locator("a").first).to_have_text(held)
             page.locator("#live-news-next").click()
             expect(frame.locator("a").first).to_have_text("人工智能法规快讯7")
