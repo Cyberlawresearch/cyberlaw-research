@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-03T18:25:59.977Z",
-  "sources_ok": 14,
+  "checked_at": "2026-12-03T20:17:23.871Z",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 2,
   "items": [
     {
       "id": "a874373c84227709238a",
@@ -60,6 +60,16 @@
       "date_kind": "published",
       "title_zh": "英国拟禁止公共部门及国家关键基础设施运营者向勒索软件攻击者支付赎金",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "5b6e06950dc6e6899f07",
+      "title": "央地企协同：天津东疆、中国信通院工物所联合星忆智能，共建具身智能数据跨境服务中心",
+      "url": "https://www.36kr.com/p/4096267788485126",
+      "source_id": "36kr",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-03T18:26+08:00",
+      "date_kind": "published",
+      "source": "36氪"
     },
     {
       "id": "1a46b3dc0bec9d200891",
@@ -146,6 +156,18 @@
       "date_kind": "published",
       "title_zh": "法律科技初创企业Manifest收购一家精品律师事务所，或引发更大范围的行业整合",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "bf09383e586b5fbbd39f",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "Linux内核被发现存在近21年的高危漏洞，攻击者可能绕过防火墙规则",
+      "translation_model": "assistant-zh-v1",
+      "source": "BleepingComputer"
     },
     {
       "id": "04260ad08d77a30fd426",
@@ -256,18 +278,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "637eb346f6cbfbbeabba",
-      "title": "New TZRat Android malware silently livestreams victims’ screens",
-      "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-02T15:57:23-05:00",
-      "date_kind": "published",
-      "title_zh": "新型安卓恶意软件TZRat可在用户不知情的情况下实时传输其屏幕画面",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "692dcf944154340f356b",
       "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
       "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
@@ -277,30 +287,6 @@
       "published_at": "2026-12-02T14:30:57-05:00",
       "date_kind": "published",
       "title_zh": "人工智能渗透测试工具被用于入侵互联网服务提供商的Linux服务器并窃取客户数据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "d2fdc11d0eb5e02527fe",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-02T11:29:00-08:00",
-      "date_kind": "published",
-      "title_zh": "Perplexity披露其成功阻止人工智能自主攻击工具盗用模型访问权限的事件",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "fd388567af6d55f5ce9c",
-      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-      "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-02T19:08:06+00:00",
-      "date_kind": "published",
-      "title_zh": "黑客组织向患者群发邮件，声称心理治疗服务平台LifeStance发生数据泄露",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -314,6 +300,18 @@
       "date_kind": "published",
       "title_zh": "美国联邦政府称人工智能企业披露密码学领域新发现，国家安全局呼吁加快采用抗量子密码技术",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f241d67398a8d02afbd7",
+      "title": "Proposed decision: SMS investigation into Microsoft’s business software ecosystem",
+      "url": "https://www.gov.uk/government/consultations/proposed-decision-sms-investigation-into-microsofts-business-software-ecosystem",
+      "source_id": "cma",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-02",
+      "date_kind": "updated",
+      "title_zh": "英国竞争与市场管理局公布微软商业软件生态系统战略市场地位调查的征求意见反馈，最终决定尚未作出",
+      "translation_model": "assistant-zh-v1",
+      "source": "英国竞争与市场管理局"
     },
     {
       "id": "784a761b5308b91ad7cb",
@@ -354,8 +352,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 23,
-    "translated": 23,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
   },
@@ -367,6 +365,7 @@
       "cns-finance",
       "cns-china",
       "cns-world",
+      "36kr",
       "ftc",
       "doj-atr",
       "cma",
@@ -378,10 +377,9 @@
       "eu-digital"
     ],
     "unconfirmed_source_ids": [
-      "36kr",
       "cisa-news",
       "cisa-alerts"
     ],
-    "note": "Checked public news and agency listings and opened new articles; not a full RSS scan. DSIT legacy page checked; DOJ antitrust division and general press listings checked. 36kr security challenge and CISA access failure prevented verification. Date-only items preserved as published. Older lower-priority headlines rotated out to prioritize newly verified AI regulation and export-control items."
+    "note": "Reviewed public source homepages, agency news and China News category listings; opened three new articles. DSIT legacy page confirms department reorganization; not an active news feed. 36kr item is a branded release, not an independently verified government announcement. CISA news and advisories could not be opened. Date-only records retain source dates. To preserve regulatory and export-control coverage within 30 items, three lower-priority previous security/company stories were rotated out."
   }
 }
