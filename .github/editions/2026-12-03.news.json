@@ -4,9 +4,9 @@
   "state": "verified",
   "page": "articles/2026-12-03-tech-law-brief.html",
   "mode": "facts_only",
-  "updated_at": "2026-12-03T11:06:58Z",
-  "base_main_sha": "021306f905bcf51d5b0bcc8998f961d10e5f861c",
-  "phase": "ready_to_publish",
+  "updated_at": "2026-12-03T23:53:03+08:00",
+  "base_main_sha": "b3000f199b9ca2afd378d34377de5f06df3c944f",
+  "phase": "publishing",
   "items": [
     {
       "key": "20261203-1",
@@ -243,6 +243,79 @@
         "direct_open_error": null,
         "cross_source_checked": true,
         "primary_direct_open_error": "CVERC与江苏网信网直接打开失败；已查阅具体政务转载与IT之家通报全文并交叉比对。"
+      }
+    },
+    {
+      "key": "20261203-22",
+      "id": "research-item-22",
+      "jurisdiction": "中国",
+      "agency": "中国人民银行",
+      "title": "人民银行将完善人工智能企业融资支持体系，稳妥推进金融监管中的人工智能应用",
+      "original_title": "潘功胜：进一步完善人工智能企业融资支持体系，稳妥推进人工智能在金融领域的应用",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34613607",
+      "source_name": "澎湃新闻（人民银行致辞全文转载）",
+      "fact": "12月3日，中国人民银行与国际货币基金组织共同举办人工智能、货币政策和金融稳定高级别会议。人民银行行长潘功胜表示，将继续研究人工智能对经济增长、货币政策和金融稳定的影响，完善人工智能企业融资支持体系，稳妥推动人工智能用于货币政策分析、金融风险识别及金融监管服务。他同时指出，部分国家人工智能投资依赖高风险借贷，相关金融风险可能跨境传导。",
+      "legal_status": "央行行长会议政策表态，未公布新增监管规则",
+      "event_date": "2026-12-03",
+      "date": "2026-12-03",
+      "domestic": true,
+      "additional_sources": [],
+      "deduplication_note": "对照2026-11-26至2026-12-02的七期新闻记录及本期，未见同一事件。",
+      "source_checked": true,
+      "source_checked_at": "2026-12-03T23:53:03+08:00",
+      "seven_day_dedup_checked": true,
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "carryover": {
+        "type": "missed_current_issue",
+        "first_regular_issue_carryover": "2026-12-03",
+        "actual_supplement_date": "2026-12-03"
+      }
+    },
+    {
+      "key": "20261203-23",
+      "id": "research-item-23",
+      "jurisdiction": "英国",
+      "agency": "英国内阁办公厅、英国安全事务国务大臣",
+      "title": "英国拟禁止公共部门和关键国家基础设施运营者向勒索软件攻击者支付赎金",
+      "original_title": "Government to make UK hardest place in the world to conduct ransomware cyber attacks by introducing first-of-its-kind ban",
+      "url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
+      "source_name": "英国内阁办公厅",
+      "fact": "12月3日，英国政府宣布拟在《国家安全法案》中规定，医院、学校、地方政府等公共部门机构及关键国家基础设施运营者不得在遭受勒索软件攻击后支付赎金。安全事务国务大臣向议会提交书面声明，拟要求中大型机构在发现勒索软件攻击后72小时内报告政府，并在28天后提交进一步报告；不受禁令约束的机构如支付赎金，应在付款后24小时内报告。",
+      "legal_status": "政府宣布拟议立法措施，尚未生效",
+      "event_date": "2026-12-03",
+      "date": "2026-12-03",
+      "domestic": false,
+      "additional_sources": [
+        {
+          "title": "Update on tackling cybercrime (HCWS533)",
+          "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-03/HCWS533"
+        },
+        {
+          "title": "UK announces ransomware payment ban for public sector orgs",
+          "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+        }
+      ],
+      "deduplication_note": "对照2026-11-26至2026-12-02的七期新闻记录及本期，未见同一事件。",
+      "source_checked": true,
+      "source_checked_at": "2026-12-03T23:53:03+08:00",
+      "seven_day_dedup_checked": true,
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      },
+      "carryover": {
+        "type": "missed_current_issue",
+        "first_regular_issue_carryover": "2026-12-03",
+        "actual_supplement_date": "2026-12-03"
       }
     },
     {
@@ -629,10 +702,10 @@
       }
     }
   ],
-  "news_count": 21,
+  "news_count": 23,
   "distribution": {
-    "domestic": 7,
-    "foreign": 14
+    "domestic": 8,
+    "foreign": 15
   },
   "coverage": {
     "domestic_sources": [
@@ -691,6 +764,38 @@
         "query": "12月3日个人信息专项治理通报",
         "status": "checked_candidate",
         "evidence": "直接查阅IT之家通报全文和澎湃政务转载；原官网访问受限，采用替代来源。"
+      },
+      {
+        "agency": "中国人民银行（澎湃新闻全文转载）",
+        "entry_url": "https://www.thepaper.cn/newsDetail_forward_34613607",
+        "query": "12月3日人工智能金融监管与融资",
+        "status": "checked_candidate",
+        "evidence": "实际阅读会议致辞全文，补入本期。",
+        "checked_at": "2026-12-03T23:53:03+08:00"
+      },
+      {
+        "agency": "国家数据局",
+        "entry_url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/list/index_pc_1.html",
+        "query": "政策发布",
+        "status": "checked_no_qualifying_candidate",
+        "evidence": "12月2日九部门意见已刊，11月26日征求意见超过本期72小时窗口。",
+        "checked_at": "2026-12-03T23:53:03+08:00"
+      },
+      {
+        "agency": "中央网信办",
+        "entry_url": "https://www.cac.gov.cn/wxzw/wxfb/A093702index_1.htm",
+        "query": "网信发布栏目",
+        "status": "checked_no_qualifying_candidate",
+        "evidence": "栏目最新列示11月27日，未发现本期新文件。",
+        "checked_at": "2026-12-03T23:53:03+08:00"
+      },
+      {
+        "agency": "贵州大数据规划",
+        "entry_url": "https://www.gzstv.com/a/a5f81bd5e93b4e4d916b87f19f43995d",
+        "query": "12月3日转载规划",
+        "status": "checked_no_qualifying_candidate",
+        "evidence": "10月27日已经公开，不作为新事件。",
+        "checked_at": "2026-12-03T23:53:03+08:00"
       }
     ],
     "foreign_sources": [
@@ -777,6 +882,14 @@
         "entry_url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/",
         "query": "12月3日英伟达反垄断和技术转移",
         "status": "checked_candidate"
+      },
+      {
+        "agency": "英国内阁办公厅、英国安全事务国务大臣",
+        "entry_url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
+        "query": "英国勒索软件支付禁令",
+        "status": "checked_candidate",
+        "checked_at": "2026-12-03T23:53:03+08:00",
+        "evidence": "实际阅读内阁办公厅公告、议会书面声明及专业媒体。"
       }
     ],
     "language_searches": [
@@ -789,7 +902,8 @@
       "域外监管及司法机关巡视仍有未逐项完成的来源。",
       "补充检索已执行，最近1—2小时的系统性终检尚未完整完成。",
       "仅将已经打开正文并核对的入选条目记为已核验。",
-      "发布过程再次检索发现12月3日新通报、英伟达国会披露，已追加入当期；未将全部终检完成标记为true。"
+      "发布过程再次检索发现12月3日新通报、英伟达国会披露，已追加入当期；未将全部终检完成标记为true。",
+      "本次补查人民银行、中央网信办、国家数据局、贵州规划及英国赎金禁令，未完成全量中央、地方、标准与媒体巡视，原false保留。"
     ],
     "domestic_major_omission_review": false,
     "final_recent_rescan": false
@@ -814,7 +928,8 @@
     "original_titles_final_review": true
   },
   "next_actions": [
-    "提交后追踪实际Pages部署及线上验收"
+    "本次补刊最终提交对应Pages部署和线上验收",
+    "继续国内逐项来源巡视，未完成检查保留false"
   ],
   "last_error": null,
   "publication": {
@@ -826,8 +941,8 @@
   "content_verified": true,
   "publication_ready": true,
   "analysis_pending": true,
-  "checked_at": "2026-12-03T11:06:58Z",
-  "last_news_scan_at": "2026-12-03T11:06:58Z",
+  "checked_at": "2026-12-03T23:53:03+08:00",
+  "last_news_scan_at": "2026-12-03T23:53:03+08:00",
   "deduplication": {
     "history_dates": [
       "2026-11-26",
@@ -840,7 +955,7 @@
     ],
     "method": "对前一日正文及前7期结构化新闻标题、事项进行事件级对照；新回应、执法动作、文件公开和生效可独立报道。"
   },
-  "final_html_sha256": "59070a3aae37d91e42dc0c752c8c1b9d28da4d5416615d3703f72b75fba363f4",
+  "final_html_sha256": "5adebdccb8e111a294508f35ed319fc01e5178cff87f7b2ccd7a35f86e7304ef",
   "freshness_72h_verified_ids": [
     "research-item-1",
     "research-item-2",
@@ -862,6 +977,25 @@
     "research-item-17",
     "research-item-18",
     "research-item-19",
-    "research-item-21"
-  ]
+    "research-item-21",
+    "research-item-22",
+    "research-item-23"
+  ],
+  "supplement_audit": {
+    "date": "2026-12-03",
+    "original_news_count": 21,
+    "new_count": 23,
+    "added_ids": [
+      "research-item-22",
+      "research-item-23"
+    ],
+    "original_main_sha": "b3000f199b9ca2afd378d34377de5f06df3c944f",
+    "original_pages_run": 47107854050,
+    "source_access_failure": "新华网转载打开时返回 Internal Error，采用澎湃新闻央行致辞全文转载。",
+    "previous_html_sha256_record": "59070a3aae37d91e42dc0c752c8c1b9d28da4d5416615d3703f72b75fba363f4",
+    "previous_html_sha256_actual": "82641c9cb391820789b2a0856c359d0afd65d07bee41adb1a49050ebb0c470d3",
+    "previous_digest_matched": false,
+    "previous_ids_matched": true,
+    "coverage_complete": false
+  }
 }

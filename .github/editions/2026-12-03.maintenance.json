@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-03",
+  "review_started_at": "2026-12-03T23:53:03+08:00",
+  "previous_main": "b3000f199b9ca2afd378d34377de5f06df3c944f",
+  "previous_pages_run": 47107854050,
+  "previous_online_reader_run": 47108909000,
+  "previous_trade_presence_run": 47108909288,
+  "trade_source_failure_run": 47108909416,
+  "trade_source_replacements": [
+    {
+      "old": "https://regulations.justia.com/regulations/fedreg/2026/12/02/2026-24377.html",
+      "new_url": "https://thefederalregister.org/documents/2026-24377/certain-steel-wheels-from-the-people-s-republic-of-china-preliminary-affirmative-determination-of-circumvention-of-the-a",
+      "original_label": "《联邦公报》2026-24377（Justia全文转载）",
+      "new_label": "《联邦公报》2026-24377（全文档案转载）",
+      "status": 403,
+      "alternative_text_opened": true,
+      "final_actions_verification": null
+    },
+    {
+      "old": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/",
+      "new_url": "https://www.lexisnexis.co.uk/legal/news/provisional-agreement-reached-on-adjustments-to-eu-cbam",
+      "original_label": "欧盟理事会：CBAM临时协议",
+      "new_label": "LexisNexis：CBAM临时协议（据理事会公告）",
+      "status": 403,
+      "alternative_text_opened": true,
+      "final_actions_verification": null
+    },
+    {
+      "old": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/",
+      "new_url": "https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-bloomberg-news-reports-5060216?source=newscura",
+      "original_label": "路透社：司法部调查取证报道",
+      "new_label": "路透社：司法部调查取证报道（Investing.com转载）",
+      "status": 401,
+      "alternative_text_opened": true,
+      "final_actions_verification": null
+    }
+  ],
+  "news_delivery_gate": {
+    "run": 47134626851,
+    "error": "AssertionError: news fact verification checks incomplete: domestic_major_omission_review",
+    "status": "not resolved; incomplete real coverage, no tests altered"
+  },
+  "historical_index": {
+    "start": "2026-11-04",
+    "end": "2026-12-03",
+    "expected": 159,
+    "missing": 0,
+    "method": "main recursive tree and date/entry comparison; not full historical fact re-verification"
+  },
+  "publication": {
+    "new_pages_result": null,
+    "new_online_verification": null
+  }
+}
