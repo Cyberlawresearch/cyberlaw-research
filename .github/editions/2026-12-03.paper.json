@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-03",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-03-liesenfeld-dsa-independent-research.html",
+  "selection": "The Legal Significance of Independent Research based on Article 40 DSA for the Management of Systemic Risks in the Digital Services Act",
+  "bibliography": {
+    "type": "article",
+    "author": "Anna Liesenfeld",
+    "originalTitle": "The Legal Significance of Independent Research based on Article 40 DSA for the Management of Systemic Risks in the Digital Services Act",
+    "journal": "European Journal of Risk Regulation",
+    "year": "2025",
+    "volume": "16",
+    "issue": "1",
+    "pages": "184–196",
+    "doi": "10.1017/err.2024.61",
+    "url": "https://doi.org/10.1017/err.2024.61",
+    "cnTitle": "平台能否忽视独立研究发现的系统性风险：从数据访问权到风险评估义务"
+  },
+  "versions": {
+    "full_text": "Publisher formal journal HTML, main text I–IV read, including all subsections; footnotes consulted, not every cited work independently reviewed.",
+    "publication": "Formal March 2025 special issue 1; first online 14 October 2024."
+  },
+  "sources": [
+    "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/article/legal-significance-of-independent-research-based-on-article-40-dsa-for-the-management-of-systemic-risks-in-the-digital-services-act/E3CAD9C73CA2D3D7E0048951B2DF2E1B",
+    "https://doi.org/10.1017/err.2024.61",
+    "https://eur-lex.europa.eu/eli/reg/2022/2065",
+    "https://eur-lex.europa.eu/eli/reg_del/2025/2050/oj/eng",
+    "https://digital-strategy.ec.europa.eu/en/library/delegated-act-data-access-under-digital-services-act-dsa"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "Complete papers.html and papers-history-1.html indexes and untruncated recursive main tree: no candidate match by author/title/slug.",
+  "related_reading": [],
+  "timeline": null,
+  "body_length": 2909,
+  "checked_at": "2026-12-03",
+  "publication": {
+    "content_main_sha": null,
+    "validated_main_sha": null,
+    "pages_run_id": null,
+    "pages_conclusion": null,
+    "current_columns": null,
+    "live_page": null,
+    "live_entry_points": null
+  },
+  "last_error": null
+}
