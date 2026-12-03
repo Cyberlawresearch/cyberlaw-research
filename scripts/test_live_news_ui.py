@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright, expect
 ROOT=Path(__file__).resolve().parents[1]
 def test():
     now=datetime.now(timezone.utc).isoformat()
-    sample={"schema":1,"sources_ok":1,"checked_at":now,"items":[{"id":str(i),"title":"AI law headline "+str(i),"title_zh":"人工智能法规快讯"+str(i),"url":"https://example.org/"+str(i),"source":"测试来源","category":"人工智能治理","published_at":now} for i in range(1,8)]}
+    sample={"schema":1,"sources_ok":1,"checked_at":now,"items":[{"id":str(i),"title":"AI law headline "+str(i),"title_zh":"人工智能法规快讯"+str(i),"translation_model":"assistant-zh-v1","url":"https://example.org/"+str(i),"source":"测试来源","category":"人工智能治理","published_at":now} for i in range(1,8)]}
     with sync_playwright() as p:
         browser=p.chromium.launch()
         for width in (1440,390):

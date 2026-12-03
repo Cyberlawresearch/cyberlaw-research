@@ -24,7 +24,7 @@
     if(!x||typeof x.title!=="string"||typeof x.source!=="string"||typeof x.category!=="string"||typeof x.id!=="string")return null;
     const href=safeLink(x.url),date=typeof x.published_at==="string"?x.published_at:"",time=Date.parse(date),original=x.title.trim().slice(0,350);
     if(!href||!Number.isFinite(time)||time>Date.now()+300000||Date.now()-time>MAX_AGE||!original)return null;
-    const translated=typeof x.title_zh==="string"&&/[\u3400-\u9fff]/.test(x.title_zh)?x.title_zh.trim().slice(0,350):"";
+    const translated=x.translation_model==="assistant-zh-v1"&&typeof x.title_zh==="string"&&/[\u3400-\u9fff]/.test(x.title_zh)?x.title_zh.trim().slice(0,350):"";
     const english=!/[\u3400-\u9fff]/.test(original)&&/[A-Za-z]/.test(original);
     return {id:x.id.slice(0,100),title:translated||original,original,translated:Boolean(translated&&translated!==original),pending:english&&!translated,source:x.source.slice(0,70),category:x.category.slice(0,30),url:href,published_at:date,date_kind:x.date_kind==="updated"?"updated":"published",local:false};
   }
@@ -48,7 +48,7 @@
   }
   function meta(x){
     const date=x.published_at||"",when=/^\d{4}-\d{2}-\d{2}$/.test(date)?date.slice(5).replace("-","."):stamp(date);
-    return [when+(x.date_kind==="updated"?" 更新":""),x.category,x.source,x.translated?"机器译":x.pending?"待译":""].filter(Boolean).join(" · ");
+    return [when+(x.date_kind==="updated"?" 更新":""),x.category,x.source,x.translated?"译文":x.pending?"待译":""].filter(Boolean).join(" · ");
   }
   function content(x,className){
     const a=document.createElement("a");a.className=className;a.href=x.url;a.textContent=x.title;
