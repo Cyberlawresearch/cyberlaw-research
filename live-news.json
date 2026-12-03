@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-03T22:23:44Z",
-  "sources_ok": 12,
+  "checked_at": "2026-12-03T23:21:04.784Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 4,
   "items": [
     {
       "id": "6c88cc0705e85188ea43",
@@ -16,6 +16,16 @@
       "date_kind": "published",
       "title_zh": "黄仁勋在美国参议院听证会上将芯片走私归因于供应链监管漏洞，称英伟达将加强境外云服务客户的GPU监测",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "209478627565468f0905",
+      "title": "国际刑警组织第94届全体大会在香港闭幕 通过多项重要决议",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742393.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "网络安全",
+      "published_at": "2026-12-03T23:54:46+08:00",
+      "date_kind": "published"
     },
     {
       "id": "58cd007ee2e02dae2d3f",
@@ -82,16 +92,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "5e9ebb429078aab6dcb4",
-      "title": "中国—中亚合作论坛人工智能论坛在南京举行 多项合作成果发布",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742065.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-03T16:41:11+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "ba810f439d7c20251d02",
       "title": "外交部：对于美国对华出口芯片管制的立场是一贯的",
       "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742001.shtml",
@@ -120,30 +120,6 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-03T11:26:34+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "98225834297b63c08789",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-02T18:10:00-08:00",
-      "date_kind": "published",
-      "title_zh": "OpenAI与SpaceX达成新协议，取消停止向Cursor提供模型访问的计划",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f8fba594668bc85bee97",
-      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-03T01:44:59+00:00",
-      "date_kind": "published",
-      "title_zh": "法律科技初创企业Manifest收购一家精品律师事务所，或引发更大范围的行业整合",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "c7b610eb86ea2801fd59",
@@ -278,6 +254,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "ab66eb262dbb6b9eee11",
+      "title": "Safer Internet Forum to address child safety and cyberbullying",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/safer-internet-forum-address-child-safety-and-cyberbullying",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "欧盟举办互联网安全论坛，重点讨论儿童网络安全立法提案及网络欺凌举报机制",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "10a8449d6c6775aa1ca6",
       "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
       "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
@@ -334,7 +322,19 @@
       "category": "人工智能治理",
       "published_at": "2026-12-02",
       "date_kind": "published",
-      "title_zh": "欧盟开始实施针对未经同意生成私密或色情影像的人工智能系统的禁令",
+      "title_zh": "欧盟开始实施禁令，禁止投放市场、启用或使用生成未经同意的露骨性内容、私密影像或儿童性虐待材料的人工智能系统",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "28521c014aeca9755ed2",
+      "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+      "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-02",
+      "date_kind": "published",
+      "title_zh": "勒索软件团伙声称发动攻击后，埃森哲与富士康分别确认发生网络安全事件",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -361,6 +361,7 @@
     "method": "public-source-page-review",
     "successful_source_ids": [
       "cns-scroll",
+      "cns-law",
       "cns-finance",
       "cns-china",
       "cns-world",
@@ -374,12 +375,11 @@
       "eu-digital"
     ],
     "unconfirmed_source_ids": [
-      "cns-law",
       "36kr",
       "cisa-news",
       "cisa-alerts",
       "dsit"
     ],
-    "note": "Reviewed current public article/news listing pages in China, the EU, UK and US; three newly verified BleepingComputer articles. The three pages show publication dates and clock times but do not explicitly identify the time zone in the available text; dates only are retained. Updated the Linux headline to reflect the source's explicit IPv6 correction without changing its publication date. CNS law channel was stale, 36kr and CISA were unavailable, DSIT is a legacy department; these are not counted as successful. Kept the still-current BIS final determination and applied source and total limits."
+    "note": "Reviewed current public listings and relevant articles in China, US, UK and EU. Three additional verified items (Interpol resolutions, EU online child safety forum, Accenture/Foxconn incidents); EU AI ban headline clarified from the official release. 36kr security challenge, CISA pages unavailable, DSIT legacy department; not counted as successful. Date-only articles preserve source dates; UTC midnight is used only as the existing ranking convention. Retained important regulatory items and removed three less relevant entries to respect the 30-item cap."
   }
 }
