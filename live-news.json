@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-03T12:36:25.058972+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-03T14:23:29+00:00",
+  "sources_ok": 10,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 7,
   "items": [
     {
       "id": "ec420abb8ae0238d2c02",
@@ -90,6 +90,16 @@
       "date_kind": "published"
     },
     {
+      "id": "cfd98a736a8b54d7ee71",
+      "title": "两项集装箱运输电子数据交换相关国家标准发布",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741846.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-03T10:40:51+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "f8fba594668bc85bee97",
       "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
       "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
@@ -99,6 +109,64 @@
       "published_at": "2026-12-03T01:44:59+00:00",
       "date_kind": "published",
       "title_zh": "法律科技初创企业Manifest收购一家精品律师事务所，或引发更大范围的行业整合",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "6c6f4e590341b52a0729",
+      "title": "AI数字人“卖惨”带货，精准“收割”中老年女性",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741778.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-03T09:29:45+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "04260ad08d77a30fd426",
+      "title": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会初步认定Meta未能保护Facebook和Instagram用户免受诈骗广告侵害，涉嫌违反《数字服务法》",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "bc6c157f004937075cd6",
+      "title": "Workshop on transparency obligations for content moderation under the Digital Services Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/workshop-transparency-obligations-content-moderation-under-digital-services-act",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会召开研讨会，讨论《数字服务法》规定的内容审核透明度义务",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ab66eb262dbb6b9eee11",
+      "title": "Safer Internet Forum to address child safety and cyberbullying",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/safer-internet-forum-address-child-safety-and-cyberbullying",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "欧盟网络安全论坛聚焦未成年人网络保护与网络欺凌治理",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "466a4248edb08d80526b",
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "研究人员披露Microsoft 365 Copilot零点击数据窃取风险，相关漏洞已修复",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -135,6 +203,18 @@
       "published_at": "2026-12-02T14:30:57-05:00",
       "date_kind": "published",
       "title_zh": "人工智能渗透测试工具被用于入侵互联网服务提供商的Linux服务器并窃取客户数据",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "d2fdc11d0eb5e02527fe",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-02T11:29:00-08:00",
+      "date_kind": "published",
+      "title_zh": "Perplexity披露其成功阻止人工智能自主攻击工具盗用模型访问权限的事件",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -198,18 +278,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "74a89ca21ace4c750dbf",
-      "title": "pCloud confirms hackers accessed encrypted password vaults",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-02T11:06:23-05:00",
-      "date_kind": "published",
-      "title_zh": "pCloud确认黑客曾访问加密密码库",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "96077c624a785662ac38",
       "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
       "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
@@ -244,13 +312,74 @@
       "date_kind": "published",
       "title_zh": "欧盟就禁止人工智能系统生成未经同意的私密影像及儿童性虐待材料的指南草案公开征求意见",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "784a761b5308b91ad7cb",
+      "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
+      "url": "https://therecord.media/spyware-pegasus-poland-israel",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-02",
+      "date_kind": "published",
+      "title_zh": "波兰总理称NSO集团可完全访问间谍软件收集的数据",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ed545c3695111a17ab00",
+      "title": "AI cyberattacks are getting more capable, warns UK security institute",
+      "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "人工智能治理",
+      "published_at": "2026-12-02",
+      "date_kind": "published",
+      "title_zh": "英国人工智能安全研究所警示前沿模型的网络攻击能力正在增强",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "538d77c2c7cab6702b93",
+      "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
+      "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-01",
+      "date_kind": "published",
+      "title_zh": "意大利安保公司因涉嫌秘密追踪员工地理位置被罚款210万欧元",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 15,
-    "translated": 15,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
+  },
+  "scan_scope": {
+    "method": "public-source-page-review",
+    "successful_source_ids": [
+      "cns-scroll",
+      "cns-finance",
+      "ftc",
+      "cma",
+      "dsit",
+      "techcrunch",
+      "bc",
+      "record",
+      "federal-register-bis",
+      "eu-digital"
+    ],
+    "unconfirmed_source_ids": [
+      "cns-law",
+      "cns-china",
+      "cns-world",
+      "36kr",
+      "doj-atr",
+      "cisa-news",
+      "cisa-alerts"
+    ],
+    "note": "RSS/Atom not readable via current browser; counted only configured source groups with successfully opened actual news listing or article. Date-only retained where timezone or clock unavailable."
   }
 }
