@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "base_main_sha": "b20d7d077458f77056bd81177ddd6fa9f6bffe35",
-  "phase": "ready",
+  "phase": "repository_written_pages_in_progress",
   "publication_ready": true,
   "items": [
     {
@@ -191,10 +191,14 @@
     "AU": "贸易救济公告检索，未见新候选",
     "other": "墨西哥谈判尚无实质协议，不收录"
   },
-  "last_error": null,
+  "last_error": {
+    "stage": "public_verification",
+    "message": "三条公开页面及带最终提交版本参数的三条URL均返回 Internal Error: URL is not accessible via this tool. Pages同提交仍在构建，尚未取得部署完成证据。",
+    "recovered": "首页写入首次参数错误已按最新SHA重试成功；三份main文件均已回读。"
+  },
   "next_actions": [
-    "正式写入正文、首页和归档",
-    "回读并验收Pages及来源"
+    "检查最终提交3376fa3f8f0ff5dbce928afde3442e37304b52c0的Pages工作流",
+    "公开正文、首页、归档首项和DOM来源链接验收"
   ],
   "dedup": {
     "range": "2026-11-26至2026-12-02",
@@ -209,5 +213,32 @@
     "notes": "终扫最新美国、欧盟、芯片管制及贸易动态；排除无新增法律动作的评论和未达成协议的谈判消息。"
   },
   "issue": "086",
-  "summary": "美国BIS明确境外远程算力授权过渡期，司法部据报向英伟达取证；欧盟拟扩大CBAM至417种下游商品；美国公布宝马海关和解，英国新增对俄制裁，加拿大对华钢制货架双反终裁。"
+  "summary": "美国BIS明确境外远程算力授权过渡期，司法部据报向英伟达取证；欧盟拟扩大CBAM至417种下游商品；美国公布宝马海关和解，英国新增对俄制裁，加拿大对华钢制货架双反终裁。",
+  "publication": {
+    "main_commit": "3376fa3f8f0ff5dbce928afde3442e37304b52c0",
+    "issue_count": 9,
+    "source_count": 10,
+    "archive_count": 86,
+    "files": [
+      {
+        "path": "trade-watch/issues/2026-12-03.html",
+        "sha": "3b652320d8bd5ebf7b5fbfa4261afbb4bb4fd729"
+      },
+      {
+        "path": "trade-watch/index.html",
+        "sha": "1a12a23d4c43396a2aea210edde97a6cf70ac647"
+      },
+      {
+        "path": "trade-watch/archive.html",
+        "sha": "da1f036239ccfc9d3ab658cce046ae411fcd5f5e"
+      }
+    ],
+    "main_readback": "三文件正文、日期、期号、条数、首页入口、归档首项、焦点锚点及全部来源链接文本一致",
+    "pages_run_id": 47007941535,
+    "pages_status": "in_progress",
+    "pages_step": "Build factual context index and verify matching rules",
+    "public_verified": false,
+    "public_attempts": 2,
+    "source_url_note": "泰国钢轮案Federal Register及GovInfo直达访问受限，核对Justia转载的正式公告全文。部署后DOM和来源专项验收待完成。"
+  }
 }
