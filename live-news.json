@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-03T14:23:29+00:00",
-  "sources_ok": 10,
+  "checked_at": "2026-12-03T16:20:05.696Z",
+  "sources_ok": 11,
   "sources_total": 17,
-  "sources_failed": 7,
+  "sources_failed": 6,
   "items": [
+    {
+      "id": "58cd007ee2e02dae2d3f",
+      "title": "9部门联合部署“人工智能+城市治理”行动 “城市治理智能体”要来了",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742342.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-03T22:06:56+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "101247f626ed7eb096e7",
+      "title": "谢娜AI写真风波：赔偿责任归摄影师，谢娜是否“全身而退”要看这一点",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742301.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-03T21:34:43+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "ec420abb8ae0238d2c02",
       "title": "UK announces ransomware payment ban for public sector orgs",
@@ -90,14 +110,16 @@
       "date_kind": "published"
     },
     {
-      "id": "cfd98a736a8b54d7ee71",
-      "title": "两项集装箱运输电子数据交换相关国家标准发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741846.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-03T10:40:51+08:00",
-      "date_kind": "published"
+      "id": "98225834297b63c08789",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-02T18:10:00-08:00",
+      "date_kind": "published",
+      "title_zh": "OpenAI与SpaceX达成新协议，取消停止向Cursor提供模型访问的计划",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "f8fba594668bc85bee97",
@@ -110,16 +132,6 @@
       "date_kind": "published",
       "title_zh": "法律科技初创企业Manifest收购一家精品律师事务所，或引发更大范围的行业整合",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "6c6f4e590341b52a0729",
-      "title": "AI数字人“卖惨”带货，精准“收割”中老年女性",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741778.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-03T09:29:45+08:00",
-      "date_kind": "published"
     },
     {
       "id": "04260ad08d77a30fd426",
@@ -167,6 +179,18 @@
       "published_at": "2026-12-03",
       "date_kind": "published",
       "title_zh": "研究人员披露Microsoft 365 Copilot零点击数据窃取风险，相关漏洞已修复",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "b3ffa72191ff7f963ea3",
+      "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+      "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "英国国家网络安全中心确认现用加密算法面临新威胁，与Anthropic公布的研究无关",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -324,30 +348,6 @@
       "date_kind": "published",
       "title_zh": "波兰总理称NSO集团可完全访问间谍软件收集的数据",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ed545c3695111a17ab00",
-      "title": "AI cyberattacks are getting more capable, warns UK security institute",
-      "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "人工智能治理",
-      "published_at": "2026-12-02",
-      "date_kind": "published",
-      "title_zh": "英国人工智能安全研究所警示前沿模型的网络攻击能力正在增强",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "538d77c2c7cab6702b93",
-      "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
-      "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-01",
-      "date_kind": "published",
-      "title_zh": "意大利安保公司因涉嫌秘密追踪员工地理位置被罚款210万欧元",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
@@ -361,25 +361,25 @@
     "method": "public-source-page-review",
     "successful_source_ids": [
       "cns-scroll",
+      "cns-china",
       "cns-finance",
+      "36kr",
       "ftc",
       "cma",
       "dsit",
       "techcrunch",
-      "bc",
       "record",
       "federal-register-bis",
       "eu-digital"
     ],
     "unconfirmed_source_ids": [
       "cns-law",
-      "cns-china",
       "cns-world",
-      "36kr",
       "doj-atr",
       "cisa-news",
-      "cisa-alerts"
+      "cisa-alerts",
+      "bc"
     ],
-    "note": "RSS/Atom not readable via current browser; counted only configured source groups with successfully opened actual news listing or article. Date-only retained where timezone or clock unavailable."
+    "note": "Actual source articles/news listings inspected, not a full RSS scan. Some sites unavailable; DSIT legacy organization page checked, no recent relevant news there. Date-only preserved where original page did not provide clock/timezone. No claims of exhaustive coverage."
   }
 }
