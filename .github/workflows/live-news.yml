@@ -1,0 +1,60 @@
+name: Live technology law headlines
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/live-news.yml'
+      - 'scripts/live_news.py'
+      - 'data/live-news-sources.json'
+
+permissions:
+  contents: write
+concurrency:
+  group: live-news-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Checkout current main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Test parser and frontend syntax
+        run: |
+          python scripts/live_news.py --self-test
+          node --check assets/live-news.js
+      - name: Collect and publish independent news snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=refs/heads/live-news-data
+          old="$RUNNER_TEMP/live-news-old.json"
+          new="$RUNNER_TEMP/live-news-new.json"
+          parent=""
+          remote="$(git ls-remote --heads origin "$branch")"
+          if [ -n "$remote" ]; then
+            git fetch --no-tags --depth=1 origin "$branch"
+            parent="$(git rev-parse FETCH_HEAD)"
+            # This branch is a dedicated single-file data store.
+            test "$(git ls-tree --name-only "$parent")" = "live-news.json"
+            git show "$parent:live-news.json" > "$old"
+          fi
+          python scripts/live_news.py --previous "$old" --output "$new"
+          blob="$(git hash-object -w "$new")"
+          tree="$(printf '100644 blob %s\tlive-news.json\n' "$blob" | git mktree)"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ -n "$parent" ]; then
+            commit="$(printf 'Refresh technology law headlines\n' | git commit-tree "$tree" -p "$parent")"
+          else
+            commit="$(printf 'Initialize independent live headlines\n' | git commit-tree "$tree")"
+          fi
+          # No forced updates and no main changes. A concurrent change fails safely.
+          git push origin "$commit:$branch"
+          git ls-remote --heads origin "$branch" | grep -F "$commit"

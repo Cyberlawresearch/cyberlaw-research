@@ -1,0 +1,144 @@
+[
+  {
+    "id": "cns-scroll",
+    "name": "中国新闻网",
+    "url": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+    "hosts": [
+      "chinanews.com.cn",
+      "chinanews.com"
+    ]
+  },
+  {
+    "id": "cns-law",
+    "name": "中国新闻网",
+    "url": "https://www.chinanews.com.cn/rss/fz.xml",
+    "hosts": [
+      "chinanews.com.cn",
+      "chinanews.com"
+    ]
+  },
+  {
+    "id": "cns-finance",
+    "name": "中国新闻网",
+    "url": "https://www.chinanews.com.cn/rss/finance.xml",
+    "hosts": [
+      "chinanews.com.cn",
+      "chinanews.com"
+    ]
+  },
+  {
+    "id": "cns-china",
+    "name": "中国新闻网",
+    "url": "https://www.chinanews.com.cn/rss/china.xml",
+    "hosts": [
+      "chinanews.com.cn",
+      "chinanews.com"
+    ]
+  },
+  {
+    "id": "cns-world",
+    "name": "中国新闻网",
+    "url": "https://www.chinanews.com.cn/rss/world.xml",
+    "hosts": [
+      "chinanews.com.cn",
+      "chinanews.com"
+    ]
+  },
+  {
+    "id": "36kr",
+    "name": "36氪",
+    "url": "https://36kr.com/feed",
+    "hosts": [
+      "36kr.com"
+    ]
+  },
+  {
+    "id": "ftc",
+    "name": "美国联邦贸易委员会",
+    "url": "https://www.ftc.gov/feeds/press-release.xml",
+    "hosts": [
+      "ftc.gov"
+    ]
+  },
+  {
+    "id": "doj-atr",
+    "name": "美国司法部反垄断局",
+    "url": "https://www.justice.gov/news/rss?field_component=376&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=image_gallery&type%5B1%5D=press_release&type%5B2%5D=speech&type%5B3%5D=youtube_video",
+    "hosts": [
+      "justice.gov"
+    ]
+  },
+  {
+    "id": "cisa-news",
+    "name": "美国CISA",
+    "url": "https://www.cisa.gov/news.xml",
+    "hosts": [
+      "cisa.gov"
+    ]
+  },
+  {
+    "id": "cisa-alerts",
+    "name": "美国CISA",
+    "url": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+    "hosts": [
+      "cisa.gov"
+    ]
+  },
+  {
+    "id": "cma",
+    "name": "英国竞争与市场管理局",
+    "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=competition-and-markets-authority",
+    "hosts": [
+      "gov.uk"
+    ]
+  },
+  {
+    "id": "dsit",
+    "name": "英国科学创新与技术部",
+    "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=department-for-science-innovation-and-technology",
+    "hosts": [
+      "gov.uk"
+    ]
+  },
+  {
+    "id": "techcrunch",
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/feed/",
+    "hosts": [
+      "techcrunch.com"
+    ]
+  },
+  {
+    "id": "bc",
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/feed/",
+    "hosts": [
+      "bleepingcomputer.com"
+    ]
+  },
+  {
+    "id": "record",
+    "name": "The Record",
+    "url": "https://therecord.media/feed/",
+    "hosts": [
+      "therecord.media"
+    ]
+  },
+  {
+    "id": "federal-register-bis",
+    "name": "美国《联邦公报》",
+    "url": "https://www.federalregister.gov/documents/search.rss?conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau",
+    "hosts": [
+      "federalregister.gov"
+    ]
+  },
+  {
+    "id": "eu-digital",
+    "name": "欧盟数字战略",
+    "url": "https://digital-strategy.ec.europa.eu/en/rss.xml",
+    "hosts": [
+      "digital-strategy.ec.europa.eu",
+      "ec.europa.eu"
+    ]
+  }
+]
