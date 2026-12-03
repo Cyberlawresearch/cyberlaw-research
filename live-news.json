@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-03T16:20:05.696Z",
-  "sources_ok": 11,
+  "checked_at": "2026-12-03T17:18:27.759Z",
+  "sources_ok": 8,
   "sources_total": 17,
-  "sources_failed": 6,
+  "sources_failed": 9,
   "items": [
+    {
+      "id": "c3acc5dacdc840ae88a2",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "出口管制",
+      "published_at": "2026-12-03T07:48:00-08:00",
+      "date_kind": "published",
+      "title_zh": "美国参议员沃伦在听证会上批评英伟达对华芯片销售及黄仁勋与特朗普政府的关系",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "58cd007ee2e02dae2d3f",
       "title": "9部门联合部署“人工智能+城市治理”行动 “城市治理智能体”要来了",
@@ -13,6 +25,16 @@
       "source_id": "cns-china",
       "category": "人工智能治理",
       "published_at": "2026-12-03T22:06:56+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "816ddd6e5cb13a931f17",
+      "title": "山西公安机关公布5起打击电信网络诈骗违法犯罪典型案例",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742324.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "网络安全",
+      "published_at": "2026-12-03T21:57:08+08:00",
       "date_kind": "published"
     },
     {
@@ -100,16 +122,6 @@
       "date_kind": "published"
     },
     {
-      "id": "b82b66d0d84e74b2a74c",
-      "title": "2026汽车产业与具身智能生态合作论坛在沪举办",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741871.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-03T11:23:48+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "98225834297b63c08789",
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
@@ -194,6 +206,42 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "967ac4629daa9d6473c6",
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "设备代码钓鱼攻击波及305家机构的微软Entra身份管理系统，攻击者注册大量恶意设备",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "8ba4b408d4faceb4d1f1",
+      "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+      "url": "https://therecord.media/france-cyberattack-bred-breach",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "数据安全",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "法国BRED银行遭网络攻击，客户数据泄露，部分金融交易中断",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "4a33cac79f522e9929e1",
+      "title": "Proposed NFC access conduct requirement for Apple’s mobile platform",
+      "url": "https://www.gov.uk/government/consultations/proposed-nfc-access-conduct-requirement-for-apples-mobile-platform",
+      "source": "英国竞争与市场管理局",
+      "source_id": "cma",
+      "category": "平台监管",
+      "published_at": "2026-12-03",
+      "date_kind": "updated",
+      "title_zh": "英国竞争与市场管理局公布苹果移动平台NFC访问拟议行为要求的补充征求意见反馈",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "81010b3b6959fe5ed86a",
       "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
       "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
@@ -239,18 +287,6 @@
       "published_at": "2026-12-02T11:29:00-08:00",
       "date_kind": "published",
       "title_zh": "Perplexity披露其成功阻止人工智能自主攻击工具盗用模型访问权限的事件",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "16c707b2729bdf6c9d14",
-      "title": "Foxconn confirms security breach after hackers demand $15 million",
-      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-02T14:28:48-05:00",
-      "date_kind": "published",
-      "title_zh": "黑客索要1500万美元后，富士康确认发生网络安全事件",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -312,42 +348,6 @@
       "date_kind": "published",
       "title_zh": "大范围停电期间，俄罗斯黑客将基辅电力公司网站列为攻击目标",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "78e081df22d31bcfe384",
-      "title": "EU ban on AI ‘nudification' apps starts to apply",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "人工智能治理",
-      "published_at": "2026-12-02T08:58:00+00:00",
-      "date_kind": "published",
-      "title_zh": "欧盟针对利用人工智能生成虚假裸体图像应用的禁令开始适用",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "aa0a78533bbcf7c6a005",
-      "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
-      "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "人工智能治理",
-      "published_at": "2026-12-02T01:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "欧盟就禁止人工智能系统生成未经同意的私密影像及儿童性虐待材料的指南草案公开征求意见",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "784a761b5308b91ad7cb",
-      "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
-      "url": "https://therecord.media/spyware-pegasus-poland-israel",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-02",
-      "date_kind": "published",
-      "title_zh": "波兰总理称NSO集团可完全访问间谍软件收集的数据",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
@@ -381,5 +381,29 @@
       "bc"
     ],
     "note": "Actual source articles/news listings inspected, not a full RSS scan. Some sites unavailable; DSIT legacy organization page checked, no recent relevant news there. Date-only preserved where original page did not provide clock/timezone. No claims of exhaustive coverage."
+  },
+  "source_check": {
+    "method": "public news and agency pages; not RSS",
+    "successful_source_ids": [
+      "cns-scroll",
+      "bc",
+      "record",
+      "techcrunch",
+      "eu-digital",
+      "ftc",
+      "cma",
+      "federal-register-bis"
+    ],
+    "unverified_source_ids": [
+      "cns-law",
+      "cns-finance",
+      "cns-china",
+      "cns-world",
+      "36kr",
+      "doj-atr",
+      "cisa-news",
+      "cisa-alerts",
+      "dsit"
+    ]
   }
 }
