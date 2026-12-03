@@ -5,7 +5,7 @@
   "page": "articles/2026-12-03-tech-law-brief.html",
   "mode": "facts_only",
   "updated_at": "2026-12-03T11:06:58Z",
-  "base_main_sha": "8afe25a155cc38f473347f069a9d57d3b83f7bee",
+  "base_main_sha": "021306f905bcf51d5b0bcc8998f961d10e5f861c",
   "phase": "ready_to_publish",
   "items": [
     {
@@ -202,6 +202,47 @@
         "direct_open_success": true,
         "direct_open_error": null,
         "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261203-20",
+      "id": "research-item-20",
+      "jurisdiction": "中国",
+      "agency": "国家计算机病毒应急处理中心、公安部计算机信息系统安全产品质量监督检验中心",
+      "title": "两家网络安全检测机构通报移动应用违法违规处理个人信息问题",
+      "original_title": "违法违规收集使用个人信息，40 款移动应用被通报",
+      "source_name": "IT之家（通报全文转载）",
+      "url": "https://www.ithome.com/1/036/136.htm",
+      "fact": "12月2日，国家计算机病毒应急处理中心通报86款存在违法违规收集使用个人信息问题的移动应用；12月3日，公安部计算机信息系统安全产品质量监督检验中心另行通报40款移动应用。两批问题涉及隐私政策、未经同意处理、第三方信息披露和账号注销等；两机构分别披露，上期复测仍存在问题的27款及5款应用已由相关分发平台下架。两批名单未作合并去重，不能直接将数量相加认定为涉及应用总数。",
+      "legal_status": "专项治理检测通报、上期复测下架",
+      "event_date": "2026-12-03",
+      "date": "2026-12-03",
+      "domestic": true,
+      "additional_sources": [
+        {
+          "title": "国家计算机病毒应急处理中心检测发现86款违法违规收集使用个人信息的移动应用（原通报）",
+          "url": "https://www.cverc.org.cn/zxdt/report20261202.htm"
+        },
+        {
+          "title": "违法违规，这些app赶紧卸载！（政务转载）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34612249"
+        },
+        {
+          "title": "公安部计算机信息系统安全产品质量监督检验中心检测发现40款违法违规收集使用个人信息的移动应用（江苏网信网转载）",
+          "url": "https://www.jswx.gov.cn/zhengce/zhifa/202612/t20261203_1376735.shtml"
+        }
+      ],
+      "deduplication_note": "12月2日及3日两批新通报；与近七日事件对照未见已刊。",
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true,
+        "primary_direct_open_error": "CVERC与江苏网信网直接打开失败；已查阅具体政务转载与IT之家通报全文并交叉比对。"
       }
     },
     {
@@ -559,12 +600,39 @@
         "direct_open_error": null,
         "cross_source_checked": false
       }
+    },
+    {
+      "key": "20261203-21",
+      "id": "research-item-21",
+      "jurisdiction": "美国",
+      "agency": "美国众议院中国问题特别委员会有关议员",
+      "title": "美国众议员披露英伟达收购迈络思时据称作出的技术转移承诺",
+      "original_title": "Nvidia agreed to keep key tech outside US to secure China's approval of Mellanox deal, lawmaker says",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/",
+      "fact": "路透社12月3日报道，美国众议院中国问题特别委员会主席称，英伟达总法律顾问在闭门访谈中披露，公司为取得中国对2020年收购迈络思交易的批准，曾承诺不将某些关键技术转移至美国。该议员未说明技术范围、应保留地点或承诺是否仍然有效；英伟达拒绝置评。路透社未能确认该承诺是否属于中国监管机关当年未公开的批准条件，中国有关反垄断调查尚无最终决定。",
+      "legal_status": "国会议员披露，未经企业及监管机关确认",
+      "event_date": "2026-12-03",
+      "date": "2026-12-03",
+      "domestic": false,
+      "additional_sources": [],
+      "deduplication_note": "12月3日新披露的国会访谈内容，区别于此前芯片出口调查、参议员财务质询。",
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
     }
   ],
-  "news_count": 19,
+  "news_count": 21,
   "distribution": {
-    "domestic": 6,
-    "foreign": 13
+    "domestic": 7,
+    "foreign": 14
   },
   "coverage": {
     "domestic_sources": [
@@ -616,6 +684,13 @@
         "query": "最新公告、政策发布、出口管制信息",
         "status": "checked_no_qualifying_candidate",
         "evidence": "查阅机关发布及公告目录、出口管制信息；发现旧事项转载，未将其计为新事件。"
+      },
+      {
+        "agency": "国家计算机病毒应急处理中心、公安部计算机信息系统安全产品质量监督检验中心",
+        "entry_url": "https://www.ithome.com/1/036/136.htm",
+        "query": "12月3日个人信息专项治理通报",
+        "status": "checked_candidate",
+        "evidence": "直接查阅IT之家通报全文和澎湃政务转载；原官网访问受限，采用替代来源。"
       }
     ],
     "foreign_sources": [
@@ -696,6 +771,12 @@
         "entry_url": "https://www.reuters.com/world/naacp-eyes-lawsuits-against-least-three-ai-companies-urges-investment-diverse-2026-12-02/",
         "query": "NAACP eyes lawsuits against at least three AI companies, urges investment in diverse talent",
         "status": "checked_candidate"
+      },
+      {
+        "agency": "美国众议院中国问题特别委员会有关议员",
+        "entry_url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/",
+        "query": "12月3日英伟达反垄断和技术转移",
+        "status": "checked_candidate"
       }
     ],
     "language_searches": [
@@ -707,7 +788,8 @@
       "中央机关、地方和专业媒体覆盖仍未全部逐项完成，不能认定全面遗漏复核完成。",
       "域外监管及司法机关巡视仍有未逐项完成的来源。",
       "补充检索已执行，最近1—2小时的系统性终检尚未完整完成。",
-      "仅将已经打开正文并核对的入选条目记为已核验。"
+      "仅将已经打开正文并核对的入选条目记为已核验。",
+      "发布过程再次检索发现12月3日新通报、英伟达国会披露，已追加入当期；未将全部终检完成标记为true。"
     ],
     "domestic_major_omission_review": false,
     "final_recent_rescan": false
@@ -758,7 +840,7 @@
     ],
     "method": "对前一日正文及前7期结构化新闻标题、事项进行事件级对照；新回应、执法动作、文件公开和生效可独立报道。"
   },
-  "final_html_sha256": "01aaf53526a3fa00b09745e6521cc4a116e9eb5b45a06896c7bbc4ec9f57433b",
+  "final_html_sha256": "59070a3aae37d91e42dc0c752c8c1b9d28da4d5416615d3703f72b75fba363f4",
   "freshness_72h_verified_ids": [
     "research-item-1",
     "research-item-2",
@@ -766,6 +848,7 @@
     "research-item-4",
     "research-item-5",
     "research-item-6",
+    "research-item-20",
     "research-item-7",
     "research-item-8",
     "research-item-9",
@@ -778,6 +861,7 @@
     "research-item-16",
     "research-item-17",
     "research-item-18",
-    "research-item-19"
+    "research-item-19",
+    "research-item-21"
   ]
 }
