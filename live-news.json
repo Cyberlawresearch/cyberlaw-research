@@ -1,20 +1,54 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-03T23:21:04.784Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-04T00:25:48Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 5,
   "items": [
     {
-      "id": "6c88cc0705e85188ea43",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "id": "c6dce45c9dc9ce301af5",
+      "title": "高校给师生发“Token”，会改变什么",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742422.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04T07:17:07+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "8b993fb8bb0ebe5e7c01",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
       "source": "TechCrunch",
       "source_id": "techcrunch",
-      "category": "出口管制",
-      "published_at": "2026-12-03T11:52:00-08:00",
+      "category": "芯片与算力",
+      "published_at": "2026-12-03T14:46:00-08:00",
       "date_kind": "published",
-      "title_zh": "黄仁勋在美国参议院听证会上将芯片走私归因于供应链监管漏洞，称英伟达将加强境外云服务客户的GPU监测",
+      "title_zh": "特朗普表态支持国会调查英伟达及其首席执行官黄仁勋，美国司法部称英伟达目前并非刑事调查对象",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "b13ba83398a69013c209",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-03T14:22:00-08:00",
+      "date_kind": "published",
+      "title_zh": "AI编程平台拓展自动化广告投放业务，低质网站泛滥及广告欺诈风险引发关注",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "9533042bc91df9210068",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-03T14:10:00-08:00",
+      "date_kind": "published",
+      "title_zh": "研究人员发现美国多家银行向Reddit、X等广告平台共享开户申请人的社会保障号码等个人信息",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -290,18 +324,6 @@
       "source": "英国竞争与市场管理局"
     },
     {
-      "id": "784a761b5308b91ad7cb",
-      "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
-      "url": "https://therecord.media/spyware-pegasus-poland-israel",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-02",
-      "date_kind": "published",
-      "title_zh": "波兰总理称间谍软件供应商NSO可全面访问波兰前政府利用该软件收集的数据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "ed545c3695111a17ab00",
       "title": "AI cyberattacks are getting more capable, warns UK security institute",
       "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
@@ -324,36 +346,12 @@
       "date_kind": "published",
       "title_zh": "欧盟开始实施禁令，禁止投放市场、启用或使用生成未经同意的露骨性内容、私密影像或儿童性虐待材料的人工智能系统",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "28521c014aeca9755ed2",
-      "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
-      "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-02",
-      "date_kind": "published",
-      "title_zh": "勒索软件团伙声称发动攻击后，埃森哲与富士康分别确认发生网络安全事件",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "30668539d0da7cacde11",
-      "title": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
-      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc",
-      "source": "美国《联邦公报》",
-      "source_id": "federal-register-bis",
-      "category": "网络安全",
-      "published_at": "2026-12-01",
-      "date_kind": "published",
-      "title_zh": "美国商务部公布对RETN US LLC的最终决定，要求其自2027年1月1日起停止向美国客户提供受禁网络及数据中心互联服务",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   },
@@ -366,7 +364,6 @@
       "cns-china",
       "cns-world",
       "ftc",
-      "doj-atr",
       "cma",
       "techcrunch",
       "bc",
@@ -376,10 +373,11 @@
     ],
     "unconfirmed_source_ids": [
       "36kr",
+      "doj-atr",
       "cisa-news",
       "cisa-alerts",
       "dsit"
     ],
-    "note": "Reviewed current public listings and relevant articles in China, US, UK and EU. Three additional verified items (Interpol resolutions, EU online child safety forum, Accenture/Foxconn incidents); EU AI ban headline clarified from the official release. 36kr security challenge, CISA pages unavailable, DSIT legacy department; not counted as successful. Date-only articles preserve source dates; UTC midnight is used only as the existing ranking convention. Retained important regulatory items and removed three less relevant entries to respect the 30-item cap."
+    "note": "Opened current CNS channel listings, FTC, CMA, Federal Register BIS, EU Digital Strategy, TechCrunch, BleepingComputer and The Record. Four newly verified articles; consolidated the Nvidia hearing with the later congressional investigation development. The DOJ and CISA current listings were not accessible, 36kr returned a security challenge, and DSIT is a legacy department. Retained source dates, used midnight solely for ranking date-only items, and applied 72h, total and source limits; existing reviewed translations reused."
   }
 }
