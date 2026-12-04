@@ -1,8 +1,8 @@
 {
   "date": "2026-12-04",
   "base_main_sha": "cc337931681aa61d7dd4f2f6a1402eaa7382a9cc",
-  "phase": "researching",
-  "publication_ready": false,
+  "phase": "verified",
+  "publication_ready": true,
   "items": [
     {
       "id": "us-nvidia-congress",
@@ -83,16 +83,16 @@
       "deadline": "12月3日适用；符合紧急情形条件的进口可能追溯90天暂停清算。中国、越南案终裁延期至初裁公告后135天内，临时措施延长至不超过六个月。",
       "sources": [
         {
-          "label": "中国案：联邦公报2026-24455全文",
-          "url": "https://regulations.justia.com/regulations/fedreg/2026/12/03/2026-24455.html"
+          "label": "中国案：联邦公报官方预公开文本",
+          "url": "https://public-inspection.federalregister.gov/2026-24455.pdf"
         },
         {
-          "label": "越南案：联邦公报2026-24457全文",
-          "url": "https://regulations.justia.com/regulations/fedreg/2026/12/03/2026-24457.html"
+          "label": "越南案：联邦公报官方预公开文本",
+          "url": "https://public-inspection.federalregister.gov/2026-24457.pdf"
         },
         {
-          "label": "马来西亚案：联邦公报2026-24456全文",
-          "url": "https://regulations.justia.com/regulations/fedreg/2026/12/03/2026-24456.html"
+          "label": "马来西亚案：联邦公报官方预公开文本",
+          "url": "https://public-inspection.federalregister.gov/2026-24456.pdf"
         }
       ]
     },
@@ -148,8 +148,8 @@
       "deadline": "公告12月3日刊登，适用日期为11月18日。",
       "sources": [
         {
-          "label": "联邦公报2026-24454全文",
-          "url": "https://regulations.justia.com/regulations/fedreg/2026/12/03/2026-24454.html"
+          "label": "美国商务部：联邦公报官方预公开文本",
+          "url": "https://public-inspection.federalregister.gov/2026-24454.pdf"
         }
       ]
     },
@@ -164,11 +164,49 @@
       "body": "12月3日公布的USITC通知涉及701-TA-813及731-TA-1815案，调查泰国原产燃油动力高压清洗机进口是否存在造成美国产业实质损害或损害威胁的合理迹象，涉及美国税则8424.30.90。立案基于申诉，尚未确定倾销、补贴或损害。",
       "scope": "泰国高压清洗机制造和出口商、美国进口商及其供应链。",
       "impact": "在泰国设厂的相关中国企业应与进口商核对涉案产品范围、订单及生产销售记录，安排调查应诉并评估未来可能新增的保证金成本。",
-      "deadline": "调查自11月30日启动，除非商务部延长立案时间，USITC应在2027年1月14日前作出初裁，并于1月22日前向商务部提交意见。",
+      "deadline": "12月18日工作人员会议；12月23日提交书面意见；如无延期，2027年1月14日前作出损害初裁，1月22日前向商务部提交意见。",
       "sources": [
         {
-          "label": "联邦公报2026-24471案公告全文",
-          "url": "https://regulations.justia.com/regulations/fedreg/2026/12/03/2026-24471.html"
+          "label": "美国国际贸易委员会：立案公告官方预公开文本",
+          "url": "https://public-inspection.federalregister.gov/2026-24471.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "kr-ecuador-seca",
+      "region": "韩国",
+      "agency": "国会、产业通商部",
+      "date": "2026-12-03",
+      "stage": "国内批准程序完成，协定尚未生效",
+      "rank": 4,
+      "title": "韩国国会批准韩厄战略经济合作协定，双方将商定生效日期",
+      "body": "韩国 12 月 2 日国会全体会议通过韩厄战略经济合作协定（SECA）批准同意案，产业通商部于 12 月 3 日公布。厄瓜多尔已于今年 4 月完成国内程序。协定安排厄方对 92.8% 的税目取消关税（按进口额计 97.6%），涉及汽车、家电、化妆品及食品，并开放部分服务及政府采购市场。",
+      "scope": "汽车、家电、消费品、政府采购及铜等矿产供应链。",
+      "impact": "对厄瓜多尔出口的中国企业应重新比较韩国产品降税后的竞争成本；在韩设厂的企业须逐项核对产品特定原产地规则，不能仅凭韩国发货取得优惠税率。",
+      "deadline": "韩国将通知厄方并争取年内生效；协定原则上在完成国内程序的书面通知后 60 日或双方另行商定的日期生效。",
+      "sources": [
+        {
+          "label": "韩国产业通商部：国会批准公告",
+          "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172494/view?mno=&pageIndex=1"
+        }
+      ]
+    },
+    {
+      "id": "au-welded-mesh",
+      "region": "澳大利亚",
+      "agency": "贸易救济委员会",
+      "date": "2026-12-03",
+      "stage": "部分终止调查决定，对华调查继续",
+      "rank": 4,
+      "title": "澳大利亚终止对马来西亚焊接钢网反倾销调查，对华调查继续",
+      "body": "澳大利亚贸易救济委员会发布第 2026/161 号通知，在第 692 号调查中认定马来西亚 Dynamic Mesh and Wire、Kamen Steel、Wei Dat Steel 不存在倾销；Southern Steel Mesh 及其他马来西亚出口商的倾销幅度低于 2%，据此终止针对马来西亚出口商的调查。中国出口货物仍在调查范围内。",
+      "scope": "特定焊接钢网，涉及中国和马来西亚建筑用钢材供应链。",
+      "impact": "马来西亚出口商不因本案终止决定承担新的反倾销税；中国出口商仍应保存成本、销售和出口记录，不能将马来西亚案件结果视为中国货物的免税依据。",
+      "deadline": "终止决定于 12 月 3 日公布；申请人可在公告发布后 30 日内申请复审。对华调查报告原定于 12 月 3 日提交部长，尚待后续决定。",
+      "sources": [
+        {
+          "label": "澳大利亚贸易救济委员会：2026/161号通知",
+          "url": "https://www.industry.gov.au/sites/default/files/atrc/public-record/2026-12/692-83-notice-trn-2026-161-termination-of-part-of-investigation-no-692.pdf"
         }
       ]
     }
@@ -178,16 +216,20 @@
     "UK": "政府出口商通知及贸易救济公告",
     "EU": "理事会、委员会、EUR-Lex相关检索，车辆检验临时协议",
     "JP": "日本经产省日英公告及芯片管制专项搜索，未取得符合条件的新增事项",
-    "KR": "韩国产业通商部12月3日公告，待核韩厄协定",
+    "KR": "产业通商部12月3日韩厄协定批准公告",
     "IN": "DGTR案件页面及正式通知",
     "CA": "CBSA案件目录及贸易救济搜索，钢架终裁已报道",
-    "AU": "澳大利亚贸易救济委员会公告目录，待核钢网部分终止",
+    "AU": "贸易救济委员会2026/161原文",
     "other": "泰国、越南、马来西亚贸易救济及荷兰半导体检索"
   },
   "last_error": null,
   "next_actions": [
-    "澳大利亚及韩国候选复核",
-    "终扫和最终链接核对",
-    "正式发布"
-  ]
+    "正式写入三份main文件",
+    "Pages部署和公开页面验收"
+  ],
+  "dedup": {
+    "issues": "2026-11-27至2026-12-03七期完整正文",
+    "notes": "英伟达为新公开听证和总法律顾问问询披露；英国和解新增两起大额决定，明确前期已报道金额；其余独立监管动作。终扫排除同一事件转载。"
+  },
+  "summary": "美国国会芯片出口管制听证、三国空压机反倾销初裁、英国出口管制和解、欧盟车辆检验规则临时协议等十项动态。"
 }
