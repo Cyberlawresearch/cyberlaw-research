@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-04",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-04-new-works.html",
+  "page_blob_sha": "f78444fd58161217ebbd28579200c8f6128c5dd6",
+  "newworks_count": 3,
+  "checked_at": "2026-12-04",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": true,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "archive.html",
+      "recursive main tree",
+      "All 107 historical research-work HTML files",
+      "GitHub code search for DOI, title and authors"
+    ],
+    "historical_body_paths": 107,
+    "scope_note": "Read all 107 historical body files and checked normalized title/author/DOI patterns for the three candidates; nine repository code searches found no matches. No duplicates found.",
+    "version_distinction": "Two formal journal articles and one newly published seventh edition of a legal reference book."
+  },
+  "items": [
+    {
+      "cn_title": "中国数据资产证券化的法律基础与制度限度",
+      "author": "Yuxin Zhao",
+      "original_title": "How law codes data as capital: China’s data securitization practice, challenges, and prospects",
+      "journal": "International Data Privacy Law",
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "publication_date": "2026-11-12",
+      "volume": "16",
+      "issue": "4",
+      "pages": null,
+      "article_number": "ipag027",
+      "doi": "10.1093/idpl/ipag027",
+      "publisher_page": "https://academic.oup.com/idpl/article/16/4/ipag027/9036197",
+      "version": "Published journal version of record",
+      "source_access": "Publisher full-text sections and bibliographic metadata retrieved via web search extraction; subsequent direct page and DOI opening failed; not merely search abstract"
+    },
+    {
+      "cn_title": "欧盟个人信息保护规则如何兼顾环境保护目标",
+      "author": "Anna Capellà i Ricart、Andrés Chomczyk Penedo",
+      "original_title": "Reconciling GDPR principles with EU green objectives: Balancing digitalisation, data protection, and sustainability",
+      "journal": "Data & Policy",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-11-26",
+      "volume": "8",
+      "issue": null,
+      "pages": null,
+      "article_number": "e62",
+      "doi": "10.1017/dap.2026.10111",
+      "publisher_page": "https://www.cambridge.org/core/journals/data-and-policy/article/reconciling-gdpr-principles-with-eu-green-objectives-balancing-digitalisation-data-protection-and-sustainability/B9F96101CED62ED2AD728367EAB34C1C",
+      "version": "Published journal version of record",
+      "source_access": "Publisher full HTML text, open access"
+    },
+    {
+      "cn_title": "《英国数据保护法实务指南》（第七版）",
+      "author": "Peter Carey（主编）",
+      "original_title": "Data Protection: A Practical Guide to UK Law (Seventh edition)",
+      "journal": null,
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "publication_date": "2026-10-22",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "article_number": null,
+      "doi": "10.1093/9780197904039.001.0001",
+      "publisher_page": "https://academic.oup.com/oxford-law-pro/book/63549",
+      "version": "Seventh edition, published online October 22; print November 19",
+      "source_access": "Publisher book record, abstract and full chapter list; subscription-only chapters not read"
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "924d7afec6b66e8176c513b60368dddf0da54a07",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
