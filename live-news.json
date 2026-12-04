@@ -13,7 +13,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T02:37:14-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "Acronis Backup新漏洞已遭实际攻击利用，厂商发布修复补丁，美国CISA要求联邦民事行政机构限期修复",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "b153657783db084230c4",
@@ -88,16 +90,6 @@
       "date_kind": "published"
     },
     {
-      "id": "09f97178847ad06cf894",
-      "title": "英国将禁止公共部门支付勒索软件赎金",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742415.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "网络安全",
-      "published_at": "2026-12-04T07:09:04+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "9533042bc91df9210068",
       "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
       "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
@@ -129,7 +121,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-03T14:21:39-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "Linux内核曝出存在近21年的严重漏洞，攻击者可绕过IPv6防火墙规则",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "8ba4b408d4faceb4d1f1",
@@ -178,28 +172,6 @@
       "date_kind": "published",
       "title_zh": "英国拟禁止公共部门及关键基础设施运营者向勒索软件攻击者支付赎金，同时缩小强制事件报告范围",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "d76a77e192dd094aa812",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-03T12:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国CISA将Acronis Backup一项已知遭利用漏洞纳入目录",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ec420abb8ae0238d2c02",
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-03T06:33:14-05:00",
-      "date_kind": "published"
     },
     {
       "id": "5b6e06950dc6e6899f07",
@@ -342,9 +314,9 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 17,
-    "pending": 3,
+    "english": 18,
+    "translated": 18,
+    "pending": 0,
     "error": null
   }
 }
