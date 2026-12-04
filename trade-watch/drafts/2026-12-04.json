@@ -3,12 +3,80 @@
   "base_main_sha": "cc337931681aa61d7dd4f2f6a1402eaa7382a9cc",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "us-nvidia-congress",
+      "region": "美国",
+      "agency": "参议院银行委员会、众议院外交事务委员会",
+      "date": "2026-12-03",
+      "stage": "国会公开监督听证及问询材料披露",
+      "rank": 5,
+      "title": "美国参议院举行先进芯片出口管制听证，众议院披露英伟达许可合规问询结果",
+      "body": "12月3日，英伟达首席执行官黄仁勋出席参议院银行委员会公开听证。众议院外交事务委员会此前于12月2日公布对英伟达总法律顾问Tim Teter的闭门问询摘要，称公司曾向美国政府转达中国客户对H200销售条件的意见，并可能未将停止向Megaspeed供货的内部决定传达给东南亚的设备制造商。是否采纳相关意见及是否存在违法行为尚无最终认定。本次新增事实为公开听证及总法律顾问问询内容披露。",
+      "scope": "先进计算芯片、服务器整机厂商、境外分销商、数据中心和中国采购方。",
+      "impact": "供应商应把最终用户审查结果、停止供货通知及许可条件落实至分销商和整机厂，并留存通知回执、交付及售后核验记录；采购方需逐笔核对现有许可证条件，不宜将参与政策意见反馈视为取得授权。",
+      "deadline": "12月2日披露问询摘要，12月3日举行公开听证；尚未形成新的生效义务或新的许可期限。",
+      "sources": [
+        {
+          "label": "美国参议院：公开听证会",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls?ftag=YHF4eb9d17"
+        },
+        {
+          "label": "美国众议院：总法律顾问问询摘要",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+        },
+        {
+          "label": "路透社：许可条件反馈及问询细节",
+          "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/"
+        }
+      ]
+    },
+    {
+      "id": "uk-export-settlements",
+      "region": "英国",
+      "agency": "税务海关总署（HMRC）、出口管制联合处（ECJU）",
+      "date": "2026-12-03",
+      "stage": "已支付和解款的执法结果披露",
+      "rank": 5,
+      "title": "英国披露第三季度出口管制及制裁违法和解款合计1431.8万英镑",
+      "body": "英国12月3日发布出口商通知2026/26，公布三家企业第三季度支付的和解款合计14,318,081.53英镑。其中7月一笔6,409,388英镑涉及多次违反2008年出口管制令；8月一笔7,438,840.13英镑涉及对俄制裁；另有一笔469,853.40英镑涉及无证出口两用物项，已于11月27日本刊报道。本次重点为两项大额和解的正式季度披露。",
+      "scope": "英国出口商、跨国集团及涉及受控货物和技术的供应链。",
+      "impact": "与英国企业开展受控物项采购、维修和转售的企业应核验出口许可证、最终用途、再出口安排及制裁条款；集团内部交易同样需要审查。对已发现的违法线索应及时保全记录并评估主动披露。",
+      "deadline": "和解款于2026年7月至8月支付，12月3日公布季度通知；没有新增统一申报期限。",
+      "sources": [
+        {
+          "label": "英国政府：出口商通知2026/26",
+          "url": "https://www.gov.uk/government/publications/notice-to-exporters-202626-update-on-compound-settlements/notice-to-exporters-202626-update-on-compound-settlements"
+        }
+      ]
+    },
+    {
+      "id": "uk-coated-steel-register",
+      "region": "英国",
+      "agency": "商业、创新、科学和贸易部",
+      "date": "2026-12-03",
+      "stage": "进口登记决定，尚未确定反倾销税",
+      "rank": 4,
+      "title": "英国对印度、中国台湾地区、土耳其和越南镀层钢材启动进口登记",
+      "body": "英国12月3日公布贸易救济通知2026/34，对原产于上述四个经济体的涉案镀锌或镀铝等钢板产品实施进口登记，涉及税则7210、7212、7225和7226项下指定编码。登记用于保留在符合法定条件时追溯征税的可能，并不意味着已经作出倾销终裁。",
+      "scope": "涉案镀层钢材及在相关地区生产并向英国供货的企业。",
+      "impact": "英国进口商应核对货物原产地和税号，保存报关单、加工及生产记录；在相关地区设厂的中国企业应测算潜在追溯税负，并明确合同中的税款承担。",
+      "deadline": "12月4日起实施登记，至调查结束时终止。",
+      "sources": [
+        {
+          "label": "英国政府：贸易救济通知2026/34",
+          "url": "https://www.gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping/trade-remedies-notice-202634-registration-of-imports-of-coated-steel-products-from-india-taiwan-turkey-and-vietnam"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "US": "联邦公报、国会、BIS及媒体检索",
+    "UK": "政府出口商通知及贸易救济公告"
+  },
   "last_error": null,
   "next_actions": [
-    "规定法域巡视与半导体专项检索",
-    "近7期事件级去重",
-    "来源核验和正式发布"
+    "核对空压机初裁税率、其他法域巡视",
+    "来源最终复核与发布"
   ]
 }
