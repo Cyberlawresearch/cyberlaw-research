@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-04",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-04-pfluecke-financial-data-access.html",
+  "selection": "Data Access and Automated Decision-Making in European Financial Law",
+  "bibliography": {
+    "type": "article",
+    "author": "Felix Pflücke",
+    "originalTitle": "Data Access and Automated Decision-Making in European Financial Law",
+    "journal": "European Journal of Risk Regulation",
+    "year": "2025",
+    "volume": "16",
+    "issue": "Special Issue 1",
+    "pages": "11–23",
+    "doi": "10.1017/err.2024.60",
+    "url": "https://doi.org/10.1017/err.2024.60",
+    "cnTitle": "金融数据开放之后，如何规制自动化决策：欧洲开放金融的制度难题"
+  },
+  "versions": {
+    "full_text": "Publisher formal HTML, full substantive text I–V read; selected footnotes consulted, not every cited work independently checked.",
+    "publication": "First published online 8 October 2024; formal March 2025 special issue."
+  },
+  "sources": [
+    "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/article/data-access-and-automated-decisionmaking-in-european-financial-law/A47996A53D546BF2A9060590D9CED6CE",
+    "https://doi.org/10.1017/err.2024.60",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52023PC0360",
+    "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023%2F0205%28COD%29",
+    "https://commission.europa.eu/publications/2027-commission-work-programme-and-annexes_en",
+    "https://juris.curia.europa.eu/juris/document/document.jsf?cid=1505002&docid=280426&doclang=EN&mode=lst&occ=first&pageIndex=0&part=1"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "papers.html and papers-history-1.html; recursive main tree, no match by author/title/slug.",
+  "related_reading": [],
+  "timeline": null,
+  "body_length": 3173,
+  "checked_at": "2026-12-04",
+  "publication": {
+    "content_main_sha": null,
+    "validated_main_sha": null,
+    "pages_run_id": null,
+    "pages_conclusion": null,
+    "current_columns": null,
+    "live_page": null,
+    "live_entry_points": null
+  },
+  "last_error": null
+}
