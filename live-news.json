@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T03:52:17.214986+00:00",
+  "checked_at": "2026-12-04T05:23:00.528Z",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
@@ -23,16 +23,6 @@
       "source_id": "cns-finance",
       "category": "数字政府",
       "published_at": "2026-12-04T10:47:40+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "29f3c6ed786e4c2f9cad",
-      "title": "抢滩具身智能“心脏”：欣旺达机器人电池首秀，以“系统级”方案重塑行业标准",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742518.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04T10:03:20+08:00",
       "date_kind": "published"
     },
     {
@@ -68,6 +58,16 @@
       "date_kind": "published"
     },
     {
+      "id": "c1a76270c7e7b9767c3c",
+      "title": "圣诞节还没到，会说话的AI玩具先被撤下货架",
+      "url": "https://www.36kr.com/p/4097196956026114",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04T09:03+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "c6dce45c9dc9ce301af5",
       "title": "高校给师生发“Token”，会改变什么",
       "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742422.shtml",
@@ -75,16 +75,6 @@
       "source_id": "cns-scroll",
       "category": "人工智能治理",
       "published_at": "2026-12-04T07:17:07+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "7e150060d8d43ea423d6",
-      "title": "AI“找”新材料，会取代科学家吗",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742407.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04T06:40:39+08:00",
       "date_kind": "published"
     },
     {
@@ -218,6 +208,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "48ba49ed49e3778bb05e",
+      "title": "违法违规收集使用个人信息 40款移动应用被点名",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741883.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-03T11:26:34+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "c7b610eb86ea2801fd59",
       "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
       "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
@@ -312,12 +312,44 @@
       "date_kind": "published",
       "title_zh": "美国联邦政府称人工智能企业披露密码学领域新发现，国家安全局呼吁加快采用抗量子密码技术",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "05e16e0db503bf13d389",
+      "title": "我国拟制定标准规范人形机器人伦理设计要求",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-02T23:38:23+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "e53d4605e749cd22f2e6",
+      "title": "我国将实施“人工智能+城市治理”行动",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741436.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-02T17:19:12+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "78e081df22d31bcfe384",
+      "title": "EU ban on AI ‘nudification' apps starts to apply",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "人工智能治理",
+      "published_at": "2026-12-02",
+      "date_kind": "published",
+      "title_zh": "欧盟人工智能禁令开始适用，禁止生成未经同意的露骨性内容、私密影像及儿童性虐待材料的人工智能系统",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
