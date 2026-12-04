@@ -13,7 +13,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T10:00:10-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "人工智能降低设备改造和网络攻击的技术门槛",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "1a4371454a0dc7216b20",
@@ -55,7 +57,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T09:15:23-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "安全研究人员发现黑客利用820条YouTube视频传播针对Roblox用户的恶意软件",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "d9ca08f8c3a473983bf5",
@@ -325,7 +329,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-03T16:39:06-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国律师协会称遭遇利用人工智能的网络攻击，网站已停止服务逾一周",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "b3ffa72191ff7f963ea3",
@@ -343,8 +349,8 @@
   "translation": {
     "model": "assistant-zh-v1",
     "english": 20,
-    "translated": 17,
-    "pending": 3,
+    "translated": 20,
+    "pending": 0,
     "error": null
   }
 }
