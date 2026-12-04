@@ -1,10 +1,62 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T16:26:55.894Z",
-  "sources_ok": 14,
+  "checked_at": "2026-12-04T16:53:36.218646+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "b34a9440190f07701779",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04T10:00:10-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "1a4371454a0dc7216b20",
+      "title": "Texas investigating cyberattack on state environmental agency",
+      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "date_kind": "published",
+      "title_zh": "美国得克萨斯州调查州环境质量委员会遭受的网络攻击，部分政务系统及服务中断",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "8af984a2a19518f446ff",
+      "title": "珠海奕源半导体材料产业基地二期开工 总投资约50亿元",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743113.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "芯片与算力",
+      "published_at": "2026-12-04T22:41:53+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "c5c9053ef4ad2927741d",
+      "title": "云南算力金属产业如何发展？院士专家与行业代表出谋划策",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743106.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "芯片与算力",
+      "published_at": "2026-12-04T22:31:08+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "529eb14ae2c212f98df0",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04T09:15:23-05:00",
+      "date_kind": "published"
+    },
     {
       "id": "d9ca08f8c3a473983bf5",
       "title": "从“应用市场”到“东盟出海口” 南宁AI产业加速起势",
@@ -22,7 +74,7 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "category": "芯片与算力",
-      "published_at": "2026-12-04T06:14:00-08:00",
+      "published_at": "2026-12-04T14:14:01+00:00",
       "date_kind": "published",
       "title_zh": "据报道，美国新许可审批法已签署成法，禁止数据中心将电网接入及发电成本转嫁给其他电力用户",
       "translation_model": "assistant-zh-v1"
@@ -48,6 +100,28 @@
       "date_kind": "published"
     },
     {
+      "id": "0a488363bf8006af8cc9",
+      "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
+      "url": "https://therecord.media/china-hackers-russia-belarus",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-04T13:15:00+00:00",
+      "date_kind": "published",
+      "title_zh": "卡巴斯基披露，使用中文的黑客对俄罗斯和白俄罗斯数十家机构开展网络间谍活动",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "1a4c9d742eaed70582a2",
+      "title": "郑州传感产业向“新”而行 链接人工智能新赛道",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743007.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04T20:49:31+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "329365e1d51d04ee4e03",
       "title": "吉林发力“人工智能+” 2030年产业规模欲达千亿元",
       "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742965.shtml",
@@ -68,6 +142,18 @@
       "date_kind": "published"
     },
     {
+      "id": "1157dacd31f196fe6ca6",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04T05:50:25-05:00",
+      "date_kind": "published",
+      "title_zh": "加拿大网络安全中心警告，Veeam于8月修复的两项严重漏洞已遭实际攻击利用",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "dff36e5722020aad332d",
       "title": "红果AI短剧上线量锐减，UGC创作者和中腰部公司承压",
       "url": "https://www.36kr.com/p/4097605259625735",
@@ -78,24 +164,16 @@
       "date_kind": "published"
     },
     {
-      "id": "e724302b2e16caa5f38d",
-      "title": "工信部：规范互联网数据中心业务计费管理工作",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742833.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-04T16:39:15+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "40b0b748f9b5457efb4f",
-      "title": "“净网为民 共治共享”2026网络执法成效主题宣传活动在天津举行",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-04/10742826.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-04T16:33:43+08:00",
-      "date_kind": "published"
+      "id": "0b41cbeabbbbc73946b4",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-04T03:38:40-05:00",
+      "date_kind": "published",
+      "title_zh": "澳大利亚零售商Woolworths披露数据泄露事件，涉事数据库含约1400万条客户及会员记录，实际受影响人数仍在核查",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "213cace9a09f6bd047b4",
@@ -108,16 +186,6 @@
       "date_kind": "published",
       "title_zh": "Acronis Backup新漏洞已遭实际攻击利用，厂商发布修复补丁，美国CISA要求联邦民事行政机构限期修复",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "350c149b95ccc2d573db",
-      "title": "国务院食安办发布强化食品安全全链条监管创新案例（第五批）",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742667.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04T14:30:30+08:00",
-      "date_kind": "published"
     },
     {
       "id": "2c2996ac7b32f567a99f",
@@ -138,7 +206,7 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "category": "芯片与算力",
-      "published_at": "2026-12-03T16:35-08:00",
+      "published_at": "2026-12-03T16:35:00-08:00",
       "date_kind": "published",
       "title_zh": "美国参议员质疑黄仁勋就芯片对华流转所作证词，参议院委员会授权必要时传唤商务部长",
       "translation_model": "assistant-zh-v1"
@@ -180,18 +248,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "0a488363bf8006af8cc9",
-      "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
-      "url": "https://therecord.media/china-hackers-russia-belarus",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "卡巴斯基披露，使用中文的黑客对俄罗斯和白俄罗斯数十家机构开展网络间谍活动",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "2f747c531c990e8b753e",
       "title": "Commission seeks feedback on Digital Services Act",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
@@ -213,18 +269,6 @@
       "published_at": "2026-12-04",
       "date_kind": "published",
       "title_zh": "欧盟委员会执行副主席维尔库宁向半导体行业介绍《芯片法案2.0》提案，呼吁欧盟立法机构尽快达成一致",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1157dacd31f196fe6ca6",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "加拿大网络安全中心警告，Veeam于8月修复的两项严重漏洞已遭实际攻击利用",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -252,37 +296,13 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "0b41cbeabbbbc73946b4",
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "澳大利亚零售商Woolworths披露数据泄露事件，涉事数据库含约1400万条客户及会员记录，实际受影响人数仍在核查",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1a4371454a0dc7216b20",
-      "title": "Texas investigating cyberattack on state environmental agency",
-      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "美国得克萨斯州调查州环境质量委员会遭受的网络攻击，部分政务系统及服务中断",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "7de0201a15d18df8680f",
       "title": "DeepSeek改写规则，不是所有模型都能开源",
       "url": "https://www.36kr.com/p/4097103784330247",
       "source": "36氪",
       "source_id": "36kr",
       "category": "人工智能治理",
-      "published_at": "2026-12-04T07:51+08:00",
+      "published_at": "2026-12-04T07:51:00+08:00",
       "date_kind": "published"
     },
     {
@@ -298,6 +318,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "0798c9cecb2de173ab4a",
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-03T16:39:06-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "b3ffa72191ff7f963ea3",
       "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
       "url": "https://therecord.media/uk-cryptography-cyber-encryption",
@@ -308,47 +338,13 @@
       "date_kind": "published",
       "title_zh": "英国国家网络安全中心确认现用加密算法面临新威胁，与Anthropic公布的研究无关",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ad898d1486f37db86a29",
-      "title": "UK moves forward on ransomware ban, waters down reporting requirements",
-      "url": "https://therecord.media/ransomware-united-kingdom-ban",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-03T13:30:00+00:00",
-      "date_kind": "published",
-      "title_zh": "英国拟禁止公共部门及关键基础设施运营者向勒索软件攻击者支付赎金，同时缩小强制事件报告范围",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "5b6e06950dc6e6899f07",
-      "title": "央地企协同：天津东疆、中国信通院工物所联合星忆智能，共建具身智能数据跨境服务中心",
-      "url": "https://www.36kr.com/p/4096267788485126",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-03T18:26:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "04260ad08d77a30fd426",
-      "title": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-03",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会初步认定Meta未能保护Facebook和Instagram用户免受诈骗广告侵害，涉嫌违反《数字服务法》",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
-    "pending": 0,
+    "english": 20,
+    "translated": 17,
+    "pending": 3,
     "error": null
   }
 }
