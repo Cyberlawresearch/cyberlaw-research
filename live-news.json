@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T12:22:17.257Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-04T13:17:44.000Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 5,
   "items": [
     {
       "id": "329365e1d51d04ee4e03",
@@ -13,6 +13,16 @@
       "source_id": "cns-finance",
       "category": "人工智能治理",
       "published_at": "2026-12-04T19:53:30+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "90ee04a384f88f016280",
+      "title": "“谢娜AI写真风波”引热议，艺人是否需要承担法律责任？律师解读",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742967.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04T19:49:38+08:00",
       "date_kind": "published"
     },
     {
@@ -119,6 +129,30 @@
       "published_at": "2026-12-03T16:35-08:00",
       "date_kind": "published",
       "title_zh": "美国参议员质疑黄仁勋就芯片对华流转所作证词，参议院委员会授权必要时传唤商务部长",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2f747c531c990e8b753e",
+      "title": "Commission seeks feedback on Digital Services Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会启动《数字服务法》实施评估并公开征求意见，意见征集截至2027年1月22日",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "32450541b8f9ce412d98",
+      "title": "Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "芯片与算力",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会执行副主席维尔库宁向半导体行业介绍《芯片法案2.0》提案，呼吁欧盟立法机构尽快达成一致",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -250,16 +284,6 @@
       "date_kind": "published"
     },
     {
-      "id": "746442379430ed8f10f8",
-      "title": "潘功胜：进一步完善人工智能企业融资支持体系",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742143.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-03T17:57:17+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "1957f2d003881b6020ad",
       "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
@@ -317,30 +341,6 @@
       "published_at": "2026-12-03",
       "date_kind": "updated",
       "title_zh": "英国竞争与市场管理局公布苹果移动平台NFC访问拟议行为要求的补充征求意见反馈",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ab66eb262dbb6b9eee11",
-      "title": "Safer Internet Forum to address child safety and cyberbullying",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/safer-internet-forum-address-child-safety-and-cyberbullying",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-03",
-      "date_kind": "published",
-      "title_zh": "欧盟举办互联网安全论坛，重点讨论儿童网络安全立法提案及网络欺凌举报机制",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "81010b3b6959fe5ed86a",
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-02T17:32:39-05:00",
-      "date_kind": "published",
-      "title_zh": "美国证券经纪及投资顾问机构Osaic Wealth发生数据泄露，涉及约330万人个人信息",
       "translation_model": "assistant-zh-v1"
     }
   ],
