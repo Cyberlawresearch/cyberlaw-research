@@ -1,22 +1,10 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T16:53:36.218646+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-04T18:23:35+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
-    {
-      "id": "b34a9440190f07701779",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T10:00:10-05:00",
-      "date_kind": "published",
-      "title_zh": "人工智能降低设备改造和网络攻击的技术门槛",
-      "translation_model": "assistant-zh-v1"
-    },
     {
       "id": "1a4371454a0dc7216b20",
       "title": "Texas investigating cyberattack on state environmental agency",
@@ -27,38 +15,6 @@
       "published_at": "2026-12-04T15:00:00+00:00",
       "date_kind": "published",
       "title_zh": "美国得克萨斯州调查州环境质量委员会遭受的网络攻击，部分政务系统及服务中断",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "8af984a2a19518f446ff",
-      "title": "珠海奕源半导体材料产业基地二期开工 总投资约50亿元",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743113.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "芯片与算力",
-      "published_at": "2026-12-04T22:41:53+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "c5c9053ef4ad2927741d",
-      "title": "云南算力金属产业如何发展？院士专家与行业代表出谋划策",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743106.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "芯片与算力",
-      "published_at": "2026-12-04T22:31:08+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "529eb14ae2c212f98df0",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T09:15:23-05:00",
-      "date_kind": "published",
-      "title_zh": "安全研究人员发现黑客利用820条YouTube视频传播针对Roblox用户的恶意软件",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -116,16 +72,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "1a4c9d742eaed70582a2",
-      "title": "郑州传感产业向“新”而行 链接人工智能新赛道",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743007.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04T20:49:31+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "329365e1d51d04ee4e03",
       "title": "吉林发力“人工智能+” 2030年产业规模欲达千亿元",
       "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742965.shtml",
@@ -133,16 +79,6 @@
       "source_id": "cns-finance",
       "category": "人工智能治理",
       "published_at": "2026-12-04T19:53:30+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "90ee04a384f88f016280",
-      "title": "“谢娜AI写真风波”引热议，艺人是否需要承担法律责任？律师解读",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742967.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04T19:49:38+08:00",
       "date_kind": "published"
     },
     {
@@ -168,6 +104,16 @@
       "date_kind": "published"
     },
     {
+      "id": "e724302b2e16caa5f38d",
+      "title": "工信部：规范互联网数据中心业务计费管理工作",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742833.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-04T16:39:15+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "0b41cbeabbbbc73946b4",
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
       "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
@@ -178,6 +124,16 @@
       "date_kind": "published",
       "title_zh": "澳大利亚零售商Woolworths披露数据泄露事件，涉事数据库含约1400万条客户及会员记录，实际受影响人数仍在核查",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "40b0b748f9b5457efb4f",
+      "title": "“净网为民 共治共享”2026网络执法成效主题宣传活动在天津举行",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-04/10742826.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-04T16:33:43+08:00",
+      "date_kind": "published"
     },
     {
       "id": "213cace9a09f6bd047b4",
@@ -300,6 +256,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "5bbff2bc93b6c3f09b6f",
+      "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+      "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "美国司法部发布企业人工智能合规评估指引，明确不承担人工智能部署的一般监管职责，也不新增法律义务",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "7de0201a15d18df8680f",
       "title": "DeepSeek改写规则，不是所有模型都能开源",
       "url": "https://www.36kr.com/p/4097103784330247",
@@ -344,12 +312,48 @@
       "date_kind": "published",
       "title_zh": "英国国家网络安全中心确认现用加密算法面临新威胁，与Anthropic公布的研究无关",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "04260ad08d77a30fd426",
+      "title": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会初步认定Meta未能保护Instagram和Facebook用户免受诈骗广告侵害，违反《数字服务法》",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ad898d1486f37db86a29",
+      "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+      "url": "https://therecord.media/ransomware-united-kingdom-ban",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "英国拟禁止公共部门及国家关键基础设施运营者向勒索软件攻击者支付赎金，并缩小强制事件报告义务的适用范围",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "78e081df22d31bcfe384",
+      "title": "EU ban on AI ‘nudification' apps starts to apply",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "人工智能治理",
+      "published_at": "2026-12-02",
+      "date_kind": "published",
+      "title_zh": "欧盟开始实施对未经同意生成裸体等性私密内容及儿童性虐待材料的人工智能系统的禁令",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 20,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
   }
