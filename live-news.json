@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T10:27:17.853Z",
-  "sources_ok": 11,
+  "checked_at": "2026-12-04T12:22:17.257Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 6,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "329365e1d51d04ee4e03",
+      "title": "吉林发力“人工智能+” 2030年产业规模欲达千亿元",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742965.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04T19:53:30+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "e724302b2e16caa5f38d",
       "title": "工信部：规范互联网数据中心业务计费管理工作",
@@ -109,6 +119,42 @@
       "published_at": "2026-12-03T16:35-08:00",
       "date_kind": "published",
       "title_zh": "美国参议员质疑黄仁勋就芯片对华流转所作证词，参议院委员会授权必要时传唤商务部长",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "1157dacd31f196fe6ca6",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "加拿大网络安全中心警告，Veeam于8月修复的两项严重漏洞已遭实际攻击利用",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "96a2d76bea6e9fcf1cf0",
+      "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "欧盟修订《数字欧洲计划》工作方案，加强网络安全、未成年人年龄核验及自主可信人工智能建设",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "8152f1d5ba8351d50fba",
+      "title": "GDS Responsible AI Advisory Panel: meeting summaries",
+      "url": "https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries",
+      "source": "英国科学创新与技术部",
+      "source_id": "dsit",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04",
+      "date_kind": "updated",
+      "title_zh": "英国政府数字服务局公布12月1日负责任人工智能咨询小组会议纪要",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -226,16 +272,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "48ba49ed49e3778bb05e",
-      "title": "违法违规收集使用个人信息 40款移动应用被点名",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741883.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-03T11:26:34+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "04260ad08d77a30fd426",
       "title": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
@@ -305,42 +341,6 @@
       "published_at": "2026-12-02T17:32:39-05:00",
       "date_kind": "published",
       "title_zh": "美国证券经纪及投资顾问机构Osaic Wealth发生数据泄露，涉及约330万人个人信息",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "10a8449d6c6775aa1ca6",
-      "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
-      "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "人工智能治理",
-      "published_at": "2026-12-02T17:55:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国联邦政府称人工智能企业披露密码学领域新发现，国家安全局呼吁加快采用抗量子密码技术",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "78e081df22d31bcfe384",
-      "title": "EU ban on AI ‘nudification' apps starts to apply",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "人工智能治理",
-      "published_at": "2026-12-02T08:58:00+00:00",
-      "date_kind": "published",
-      "title_zh": "欧盟对生成未经同意的露骨性内容、私密影像或儿童性虐待材料的人工智能系统实施禁令，禁止在欧盟投放市场、投入服务或使用",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f241d67398a8d02afbd7",
-      "title": "Proposed decision: SMS investigation into Microsoft’s business software ecosystem",
-      "url": "https://www.gov.uk/government/consultations/proposed-decision-sms-investigation-into-microsofts-business-software-ecosystem",
-      "source": "英国竞争与市场管理局",
-      "source_id": "cma",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-02",
-      "date_kind": "updated",
-      "title_zh": "英国竞争与市场管理局公布微软商业软件生态系统战略市场地位调查的征求意见反馈，拟于2027年2月13日前作出最终决定",
       "translation_model": "assistant-zh-v1"
     }
   ],
