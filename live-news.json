@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T15:19:53.714Z",
+  "checked_at": "2026-12-04T16:26:55.894Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -14,6 +14,18 @@
       "category": "芯片与算力",
       "published_at": "2026-12-04T22:14:31+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "27729823abe24643551d",
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-04T06:14:00-08:00",
+      "date_kind": "published",
+      "title_zh": "据报道，美国新许可审批法已签署成法，禁止数据中心将电网接入及发电成本转嫁给其他电力用户",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "94dff14c2c4d3478aa5d",
@@ -120,16 +132,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "c1a76270c7e7b9767c3c",
-      "title": "圣诞节还没到，会说话的AI玩具先被撤下货架",
-      "url": "https://www.36kr.com/p/4097196956026114",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04T09:03:00+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "458d16cbba8b2a9d7539",
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
@@ -163,18 +165,6 @@
       "published_at": "2026-12-04",
       "date_kind": "published",
       "title_zh": "谷歌计划自2027年3月15日起停止Chrome默认信任使用ECDSA P-256密钥的证书颁发机构",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "529eb14ae2c212f98df0",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "安全研究人员发现，黑客利用820条YouTube视频传播针对Roblox用户的恶意软件",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -274,6 +264,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "1a4371454a0dc7216b20",
+      "title": "Texas investigating cyberattack on state environmental agency",
+      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "美国得克萨斯州调查州环境质量委员会遭受的网络攻击，部分政务系统及服务中断",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "7de0201a15d18df8680f",
       "title": "DeepSeek改写规则，不是所有模型都能开源",
       "url": "https://www.36kr.com/p/4097103784330247",
@@ -344,8 +346,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 18,
-    "translated": 18,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
