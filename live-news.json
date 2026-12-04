@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T07:26:35.692Z",
-  "sources_ok": 11,
+  "checked_at": "2026-12-04T07:48:10.657773+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 6,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "213cace9a09f6bd047b4",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04T02:37:14-05:00",
+      "date_kind": "published"
+    },
     {
       "id": "b153657783db084230c4",
       "title": "专家称，中国—东盟自贸区3.0版为区域合作提供更稳定预期",
@@ -74,7 +84,17 @@
       "source": "36氪",
       "source_id": "36kr",
       "category": "人工智能治理",
-      "published_at": "2026-12-04T09:03+08:00",
+      "published_at": "2026-12-04T09:03:00+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "09f97178847ad06cf894",
+      "title": "英国将禁止公共部门支付勒索软件赎金",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742415.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "网络安全",
+      "published_at": "2026-12-04T07:09:04+08:00",
       "date_kind": "published"
     },
     {
@@ -100,6 +120,16 @@
       "date_kind": "published",
       "title_zh": "美国律师协会称遭受人工智能驱动的网络攻击，网站已下线逾一周",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "bf09383e586b5fbbd39f",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-03T14:21:39-05:00",
+      "date_kind": "published"
     },
     {
       "id": "8ba4b408d4faceb4d1f1",
@@ -160,6 +190,16 @@
       "date_kind": "published",
       "title_zh": "美国CISA将Acronis Backup一项已知遭利用漏洞纳入目录",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ec420abb8ae0238d2c02",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-03T06:33:14-05:00",
+      "date_kind": "published"
     },
     {
       "id": "5b6e06950dc6e6899f07",
@@ -254,6 +294,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "81010b3b6959fe5ed86a",
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-02T17:32:39-05:00",
+      "date_kind": "published",
+      "title_zh": "美国证券经纪及投资顾问机构Osaic Wealth发生数据泄露，涉及约330万人个人信息",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "10a8449d6c6775aa1ca6",
       "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
       "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
@@ -276,81 +328,23 @@
       "date_kind": "published"
     },
     {
-      "id": "e53d4605e749cd22f2e6",
-      "title": "我国将实施“人工智能+城市治理”行动",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741436.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-02T17:19:12+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "78e081df22d31bcfe384",
       "title": "EU ban on AI ‘nudification' apps starts to apply",
       "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
       "source": "欧盟数字战略",
       "source_id": "eu-digital",
       "category": "人工智能治理",
-      "published_at": "2026-12-02",
+      "published_at": "2026-12-02T08:58:00+00:00",
       "date_kind": "published",
       "title_zh": "欧盟对生成未经同意的露骨性内容、私密影像或儿童性虐待材料的人工智能系统实施禁令，禁止在欧盟投放市场、投入服务或使用",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "919f0257532e583ead21",
-      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-02",
-      "date_kind": "published",
-      "title_zh": "Perplexity披露遭自主人工智能智能体攻击，攻击者试图窃取云服务凭证但未成功",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "81010b3b6959fe5ed86a",
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-02",
-      "date_kind": "published",
-      "title_zh": "美国证券经纪及投资顾问机构Osaic Wealth发生数据泄露，涉及约330万人个人信息",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ed545c3695111a17ab00",
-      "title": "AI cyberattacks are getting more capable, warns UK security institute",
-      "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "人工智能治理",
-      "published_at": "2026-12-02",
-      "date_kind": "published",
-      "title_zh": "英国人工智能安全研究所警告，最新模型的网络攻击能力增强",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "784a761b5308b91ad7cb",
-      "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
-      "url": "https://therecord.media/spyware-pegasus-poland-israel",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-02",
-      "date_kind": "published",
-      "title_zh": "波兰总理称NSO集团可完整访问此前政府利用间谍软件收集的个人数据",
       "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 20,
-    "translated": 20,
-    "pending": 0,
+    "translated": 17,
+    "pending": 3,
     "error": null
   }
 }
