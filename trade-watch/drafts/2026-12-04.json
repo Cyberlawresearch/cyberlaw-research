@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "base_main_sha": "cc337931681aa61d7dd4f2f6a1402eaa7382a9cc",
-  "phase": "verified",
+  "phase": "repository_written_pending_pages",
   "publication_ready": true,
   "items": [
     {
@@ -222,14 +222,33 @@
     "AU": "贸易救济委员会2026/161原文",
     "other": "泰国、越南、马来西亚贸易救济及荷兰半导体检索"
   },
-  "last_error": null,
+  "last_error": "公开页面访问受限；最终提交对应的 Actions 运行尚未返回，不能确认 Pages 已部署。",
   "next_actions": [
-    "正式写入三份main文件",
-    "Pages部署和公开页面验收"
+    "复查当前main或包含该提交的Pages运行",
+    "核对公开正文、首页最新入口、归档首项及全部来源链接"
   ],
   "dedup": {
     "issues": "2026-11-27至2026-12-03七期完整正文",
     "notes": "英伟达为新公开听证和总法律顾问问询披露；英国和解新增两起大额决定，明确前期已报道金额；其余独立监管动作。终扫排除同一事件转载。"
   },
-  "summary": "美国国会芯片出口管制听证、三国空压机反倾销初裁、英国出口管制和解、欧盟车辆检验规则临时协议等十项动态。"
+  "summary": "美国国会芯片出口管制听证、三国空压机反倾销初裁、英国出口管制和解、欧盟车辆检验规则临时协议等十项动态。",
+  "publication": {
+    "final_commit": "14fa05f7c131fc994089be5912aad87972010369",
+    "repository_verified": true,
+    "issue_sha": "d0cd5de35d7a1ca85a95388bbf187a8ad1e20287",
+    "index_sha": "e5eb169f074a60394a75ef6cd5df5b6f9cf852b4",
+    "archive_sha": "346e748feddea23674e430a3e829a27062c94a6f",
+    "issue_no": "087",
+    "count": 10,
+    "source_links": 14,
+    "source_url_roundtrip": true,
+    "archive_entries": 87,
+    "pages_status": "unconfirmed",
+    "workflow_checks": [
+      "按最终提交查询两次均返回 total_count=0",
+      "最新运行列表尚未包含最终提交"
+    ],
+    "public_check": "两次访问正文、首页及归档均返回 URL is not accessible via this tool；不能确认上线。",
+    "source_postdeploy_check": "pending"
+  }
 }
