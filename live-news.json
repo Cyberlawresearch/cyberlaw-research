@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T14:22:28.390Z",
+  "checked_at": "2026-12-04T15:19:53.714Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "d9ca08f8c3a473983bf5",
+      "title": "从“应用市场”到“东盟出海口” 南宁AI产业加速起势",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10743078.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "芯片与算力",
+      "published_at": "2026-12-04T22:14:31+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "94dff14c2c4d3478aa5d",
+      "title": "中国自然资源部：持续推动人工智能更好服务资源安全保障",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743069.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04T22:09:47+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "f4c4708f7fbd762f9560",
       "title": "浙江上线“法问”法律服务智能体 数智赋能普惠法治服务",
@@ -78,16 +98,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "b153657783db084230c4",
-      "title": "专家称，中国—东盟自贸区3.0版为区域合作提供更稳定预期",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10742678.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-04T14:33:50+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "350c149b95ccc2d573db",
       "title": "国务院食安办发布强化食品安全全链条监管创新案例（第五批）",
       "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742667.shtml",
@@ -95,16 +105,6 @@
       "source_id": "cns-scroll",
       "category": "人工智能治理",
       "published_at": "2026-12-04T14:30:30+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "9a1efde36b9a1898e299",
-      "title": "AI破解“抗量子密码” 网络安全何以保障",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742515.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "网络安全",
-      "published_at": "2026-12-04T09:57:02+08:00",
       "date_kind": "published"
     },
     {
@@ -139,6 +139,42 @@
       "published_at": "2026-12-03T16:35-08:00",
       "date_kind": "published",
       "title_zh": "美国参议员质疑黄仁勋就芯片对华流转所作证词，参议院委员会授权必要时传唤商务部长",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "c479cb44db15c7532a94",
+      "title": "Polish public health institute restricts IT access after cyber incident",
+      "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "波兰国家公共卫生研究所发生网络安全事件，限制信息系统访问并通报数据保护监管机构",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "294996e8aa9e77209ecc",
+      "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+      "url": "https://therecord.media/cryptography-google-chrome-security",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "谷歌计划自2027年3月15日起停止Chrome默认信任使用ECDSA P-256密钥的证书颁发机构",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "529eb14ae2c212f98df0",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "安全研究人员发现，黑客利用820条YouTube视频传播针对Roblox用户的恶意软件",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -260,30 +296,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "0798c9cecb2de173ab4a",
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-03T16:39:06-05:00",
-      "date_kind": "published",
-      "title_zh": "美国律师协会称遭受人工智能驱动的网络攻击，网站已下线逾一周",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "8ba4b408d4faceb4d1f1",
-      "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
-      "url": "https://therecord.media/france-cyberattack-bred-breach",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-03T16:15:00+00:00",
-      "date_kind": "published",
-      "title_zh": "法国BRED银行遭网络攻击，客户数据泄露，部分金融交易中断",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "b3ffa72191ff7f963ea3",
       "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
       "url": "https://therecord.media/uk-cryptography-cyber-encryption",
@@ -316,18 +328,6 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-03T18:26:00+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "1957f2d003881b6020ad",
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-03T04:08:34-05:00",
-      "date_kind": "published",
-      "title_zh": "鹿特丹港务局披露遭受网络攻击后的数据泄露事件",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "04260ad08d77a30fd426",
