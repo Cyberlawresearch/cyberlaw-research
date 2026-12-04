@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T05:23:00.528Z",
-  "sources_ok": 15,
+  "checked_at": "2026-12-04T06:24:12.188Z",
+  "sources_ok": 9,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 8,
   "items": [
+    {
+      "id": "f99e1f0741cb26be409a",
+      "title": "AI员工开始“三班倒”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742648.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04T13:34:59+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "8524be6c2120f714288b",
       "title": "标准共识提速工业场景6G技术验证",
@@ -68,28 +78,6 @@
       "date_kind": "published"
     },
     {
-      "id": "c6dce45c9dc9ce301af5",
-      "title": "高校给师生发“Token”，会改变什么",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742422.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04T07:17:07+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "b13ba83398a69013c209",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-03T14:22:00-08:00",
-      "date_kind": "published",
-      "title_zh": "AI编程平台拓展自动化广告投放业务，低质网站泛滥及广告欺诈风险引发关注",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "9533042bc91df9210068",
       "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
       "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
@@ -111,18 +99,6 @@
       "published_at": "2026-12-03T16:39:06-05:00",
       "date_kind": "published",
       "title_zh": "美国律师协会称遭受人工智能驱动的网络攻击，网站已下线逾一周",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "bf09383e586b5fbbd39f",
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-03T14:21:39-05:00",
-      "date_kind": "published",
-      "title_zh": "Linux内核曝出存在近21年的高危漏洞，攻击者可能绕过IPv6防火墙规则",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -216,30 +192,6 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-03T11:26:34+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "c7b610eb86ea2801fd59",
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-03",
-      "date_kind": "published",
-      "title_zh": "苹果下架19款冒充Meta广告管理工具、窃取Facebook账号的应用",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f991532b4282572cff74",
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-03",
-      "date_kind": "published",
-      "title_zh": "vBulletin论坛软件曝出高危漏洞，攻击者无需登录即可远程执行命令",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "04260ad08d77a30fd426",
@@ -343,6 +295,54 @@
       "published_at": "2026-12-02",
       "date_kind": "published",
       "title_zh": "欧盟人工智能禁令开始适用，禁止生成未经同意的露骨性内容、私密影像及儿童性虐待材料的人工智能系统",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "919f0257532e583ead21",
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-02",
+      "date_kind": "published",
+      "title_zh": "Perplexity披露遭自主人工智能智能体攻击，攻击者试图窃取云服务凭证但未成功",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "81010b3b6959fe5ed86a",
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-02",
+      "date_kind": "published",
+      "title_zh": "美国证券经纪及投资顾问机构Osaic Wealth发生数据泄露，涉及约330万人个人信息",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ed545c3695111a17ab00",
+      "title": "AI cyberattacks are getting more capable, warns UK security institute",
+      "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "人工智能治理",
+      "published_at": "2026-12-02",
+      "date_kind": "published",
+      "title_zh": "英国人工智能安全研究所警告，最新模型的网络攻击能力增强",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "784a761b5308b91ad7cb",
+      "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
+      "url": "https://therecord.media/spyware-pegasus-poland-israel",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-02",
+      "date_kind": "published",
+      "title_zh": "波兰总理称NSO集团可完整访问此前政府利用间谍软件收集的个人数据",
       "translation_model": "assistant-zh-v1"
     }
   ],
