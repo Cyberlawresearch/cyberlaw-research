@@ -1,10 +1,32 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T00:25:48Z",
-  "sources_ok": 12,
+  "checked_at": "2026-12-04T02:18:22Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 3,
   "items": [
+    {
+      "id": "0da478b12e91cd659695",
+      "title": "“2026人工智能合作与治理国际论坛”在香港举行",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742440.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04T09:04:59+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "e8cc8d69a1654c133c3b",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-03T16:14:00-08:00",
+      "date_kind": "published",
+      "title_zh": "美国参议员沃伦指称黄仁勋就芯片对华走私问题向国会作虚假陈述，拟推动移交司法部追诉",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "c6dce45c9dc9ce301af5",
       "title": "高校给师生发“Token”，会改变什么",
@@ -14,18 +36,6 @@
       "category": "人工智能治理",
       "published_at": "2026-12-04T07:17:07+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "8b993fb8bb0ebe5e7c01",
-      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-03T14:46:00-08:00",
-      "date_kind": "published",
-      "title_zh": "特朗普表态支持国会调查英伟达及其首席执行官黄仁勋，美国司法部称英伟达目前并非刑事调查对象",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "b13ba83398a69013c209",
@@ -146,14 +156,16 @@
       "date_kind": "published"
     },
     {
-      "id": "48ba49ed49e3778bb05e",
-      "title": "违法违规收集使用个人信息 40款移动应用被点名",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741883.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
+      "id": "2c2996ac7b32f567a99f",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
       "category": "个人信息与数据",
-      "published_at": "2026-12-03T11:26:34+08:00",
-      "date_kind": "published"
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "美国外卖平台DoorDash披露数据泄露事件，攻击者利用自动化人工智能工具入侵系统",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "c7b610eb86ea2801fd59",
@@ -249,18 +261,6 @@
       "published_at": "2026-12-03",
       "date_kind": "published",
       "title_zh": "英国国家网络安全中心确认现用加密算法面临新威胁，与Anthropic公布的研究无关",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "967ac4629daa9d6473c6",
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-03",
-      "date_kind": "published",
-      "title_zh": "设备代码钓鱼攻击波及305家机构的微软Entra身份管理系统，攻击者注册大量恶意设备",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -364,7 +364,9 @@
       "cns-china",
       "cns-world",
       "ftc",
+      "doj-atr",
       "cma",
+      "dsit",
       "techcrunch",
       "bc",
       "record",
@@ -373,11 +375,9 @@
     ],
     "unconfirmed_source_ids": [
       "36kr",
-      "doj-atr",
       "cisa-news",
-      "cisa-alerts",
-      "dsit"
+      "cisa-alerts"
     ],
-    "note": "Opened current CNS channel listings, FTC, CMA, Federal Register BIS, EU Digital Strategy, TechCrunch, BleepingComputer and The Record. Four newly verified articles; consolidated the Nvidia hearing with the later congressional investigation development. The DOJ and CISA current listings were not accessible, 36kr returned a security challenge, and DSIT is a legacy department. Retained source dates, used midnight solely for ranking date-only items, and applied 72h, total and source limits; existing reviewed translations reused."
+    "note": "Opened current CNS rolling, law, finance, China and world listings; FTC, DOJ Antitrust, CMA, legacy DSIT, TechCrunch, BleepingComputer, The Record, Federal Register BIS and EU Digital Strategy pages. Three new articles verified individually. 36kr returned a security challenge, both CISA feeds unavailable. Consolidated Nvidia hearing coverage with subsequent Warren referral proposal; retained source dates and used midnight only for ranking date-only items; no timezone inferred for DoorDash. Existing approved translations reused. DSIT is a legacy department; public listing was checked."
   }
 }
