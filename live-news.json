@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T02:18:22Z",
+  "checked_at": "2026-12-04T03:24:00.454Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "8524be6c2120f714288b",
+      "title": "标准共识提速工业场景6G技术验证",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742545.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "数字技术标准",
+      "published_at": "2026-12-04T11:06:39+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "005f84ab211e4a9090ee",
+      "title": "黑龙江实行“亮码入企” 让涉企执法更透明",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742551.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "数字政府",
+      "published_at": "2026-12-04T10:47:40+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "0da478b12e91cd659695",
       "title": "“2026人工智能合作与治理国际论坛”在香港举行",
@@ -16,15 +36,15 @@
       "date_kind": "published"
     },
     {
-      "id": "e8cc8d69a1654c133c3b",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "id": "458d16cbba8b2a9d7539",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "category": "芯片与算力",
-      "published_at": "2026-12-03T16:14:00-08:00",
+      "published_at": "2026-12-03T16:35:00-08:00",
       "date_kind": "published",
-      "title_zh": "美国参议员沃伦指称黄仁勋就芯片对华走私问题向国会作虚假陈述，拟推动移交司法部追诉",
+      "title_zh": "美国参议员质疑黄仁勋有关芯片对华流转的证词，参议院委员会授权必要时传唤商务部长",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -134,26 +154,6 @@
       "date_kind": "published",
       "title_zh": "鹿特丹港务局披露遭受网络攻击后的数据泄露事件",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ba810f439d7c20251d02",
-      "title": "外交部：对于美国对华出口芯片管制的立场是一贯的",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742001.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "芯片与算力",
-      "published_at": "2026-12-03T15:21:48+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "fc4b41ef8f815647eedf",
-      "title": "央行：将进一步完善人工智能企业融资支持体系",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741959.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-03T14:25:09+08:00",
-      "date_kind": "published"
     },
     {
       "id": "2c2996ac7b32f567a99f",
@@ -378,6 +378,6 @@
       "cisa-news",
       "cisa-alerts"
     ],
-    "note": "Opened current CNS rolling, law, finance, China and world listings; FTC, DOJ Antitrust, CMA, legacy DSIT, TechCrunch, BleepingComputer, The Record, Federal Register BIS and EU Digital Strategy pages. Three new articles verified individually. 36kr returned a security challenge, both CISA feeds unavailable. Consolidated Nvidia hearing coverage with subsequent Warren referral proposal; retained source dates and used midnight only for ranking date-only items; no timezone inferred for DoorDash. Existing approved translations reused. DSIT is a legacy department; public listing was checked."
+    "note": "Reviewed current CNS rolling/law/finance/domestic/international listings, FTC releases, DOJ Antitrust Division current news, CMA, legacy DSIT public page, TechCrunch, BleepingComputer, The Record, Federal Register BIS, EU digital news. 36kr showed a security challenge; CISA pages unavailable. Two new domestic reports verified in full; replaced earlier Warren hearing item with comprehensive later hearing report including committee authorization of conditional subpoena. Retained accurate reviewed translations; date-only items ranked at midnight without changing source date. CNS source cap applied. DSIT is a legacy department, not a current active news feed."
   }
 }
