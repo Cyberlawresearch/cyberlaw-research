@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T09:24:24.560Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-04T10:27:17.853Z",
+  "sources_ok": 11,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 6,
   "items": [
     {
       "id": "e724302b2e16caa5f38d",
@@ -90,16 +90,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "0da478b12e91cd659695",
-      "title": "“2026人工智能合作与治理国际论坛”在香港举行",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742440.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04T09:04:59+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "c1a76270c7e7b9767c3c",
       "title": "圣诞节还没到，会说话的AI玩具先被撤下货架",
       "url": "https://www.36kr.com/p/4097196956026114",
@@ -110,16 +100,38 @@
       "date_kind": "published"
     },
     {
+      "id": "458d16cbba8b2a9d7539",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-03T16:35-08:00",
+      "date_kind": "published",
+      "title_zh": "美国参议员质疑黄仁勋就芯片对华流转所作证词，参议院委员会授权必要时传唤商务部长",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "0b41cbeabbbbc73946b4",
-      "title": "Woolworths discloses data breach affecting 14 million Australians",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
       "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
       "source": "BleepingComputer",
       "source_id": "bc",
       "category": "个人信息与数据",
       "published_at": "2026-12-04",
       "date_kind": "published",
-      "title_zh": "澳大利亚零售商Woolworths披露数据泄露事件，遭入侵的数据库包含约1400万条客户及会员记录，实际受影响人数尚在核查",
+      "title_zh": "澳大利亚零售商Woolworths披露数据泄露事件，涉事数据库含约1400万条客户及会员记录，实际受影响人数仍在核查",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "7de0201a15d18df8680f",
+      "title": "DeepSeek改写规则，不是所有模型都能开源",
+      "url": "https://www.36kr.com/p/4097103784330247",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04T07:51+08:00",
+      "date_kind": "published"
     },
     {
       "id": "9533042bc91df9210068",
@@ -146,18 +158,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "bf09383e586b5fbbd39f",
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-03T14:21:39-05:00",
-      "date_kind": "published",
-      "title_zh": "Linux内核曝出存在近21年的严重漏洞，攻击者可绕过IPv6防火墙规则",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "8ba4b408d4faceb4d1f1",
       "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
       "url": "https://therecord.media/france-cyberattack-bred-breach",
@@ -167,18 +167,6 @@
       "published_at": "2026-12-03T16:15:00+00:00",
       "date_kind": "published",
       "title_zh": "法国BRED银行遭网络攻击，客户数据泄露，部分金融交易中断",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c3acc5dacdc840ae88a2",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-03T15:48:02+00:00",
-      "date_kind": "published",
-      "title_zh": "美国参议员沃伦在听证会上批评黄仁勋对华芯片销售及其与特朗普政府的关系",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -213,6 +201,16 @@
       "source_id": "36kr",
       "category": "个人信息与数据",
       "published_at": "2026-12-03T18:26:00+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "746442379430ed8f10f8",
+      "title": "潘功胜：进一步完善人工智能企业融资支持体系",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742143.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-03T17:57:17+08:00",
       "date_kind": "published"
     },
     {
@@ -348,8 +346,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 20,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
