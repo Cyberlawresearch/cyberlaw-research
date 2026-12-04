@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T19:25:25+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-04T21:17:31+00:00",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 3,
   "items": [
     {
       "id": "1a4371454a0dc7216b20",
@@ -246,6 +246,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "759baee8b3a13bdf6832",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "安全研究人员发现，攻击者尝试利用JetBrains TeamCity严重漏洞接管软件构建代理，厂商已发布修复补丁",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "7de0201a15d18df8680f",
       "title": "DeepSeek改写规则，不是所有模型都能开源",
       "url": "https://www.36kr.com/p/4097103784330247",
@@ -328,32 +340,22 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "7f41da6d82ad74d4f374",
-      "title": "我国将实施“人工智能+城市治理”行动",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741541.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-02T18:51:15+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "78e081df22d31bcfe384",
-      "title": "EU ban on AI ‘nudification' apps starts to apply",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "人工智能治理",
-      "published_at": "2026-12-02",
+      "id": "3a38bde4fefa12ea32c9",
+      "title": "Port of Rotterdam investigating theft of employee data",
+      "url": "https://therecord.media/rotterdam-port-cyberattack-data",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-03",
       "date_kind": "published",
-      "title_zh": "欧盟开始实施对未经同意生成裸体等性私密内容及儿童性虐待材料的人工智能系统的禁令",
+      "title_zh": "荷兰鹿特丹港调查网络攻击导致的员工个人信息泄露事件，港口航运业务未受影响",
       "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 23,
+    "translated": 23,
     "pending": 0,
     "error": null
   }
