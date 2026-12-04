@@ -14,32 +14,38 @@
   const details=document.getElementById("live-news-all");
   const motion=window.matchMedia("(prefers-reduced-motion: reduce)");
   const fmt=new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false});
-  const REFRESH=5*60*1000,MAX_AGE=72*60*60*1000,PER_SCREEN=3,ROTATE=20000;
-  let items=[],active=0,paused=false,touching=false,busy=false,checked=null,lastTry=0,mode="fallback",failed=false,frame=null,cleanup=null;
+  const REFRESH=5*60*1000,MAX_AGE=24*60*60*1000,PER_SCREEN=3,ROTATE=20000;
+  let items=[],active=0,paused=false,touching=false,busy=false,checked=null,lastTry=0,mode="loading",failed=false,frame=null,cleanup=null,expiryTimer=null;
   const stamp=value=>{const d=new Date(value);return Number.isFinite(d.valueOf())?fmt.format(d):"";};
   const safeLink=(value,local=false)=>{
     try{const u=new URL(value,location.href);if(u.username||u.password)return null;if(local)return u.origin===location.origin&&u.pathname.includes("/articles/")?u.href:null;return u.protocol==="https:"?u.href:null;}catch{return null;}
   };
+  // A date-only item is retained only if even the beginning of the source's
+  // publication date is within 24 hours. Unknown source zones use UTC+14
+  // as a conservative earliest possible instant, not an invented publish time.
+  function publicationInstant(date,sourceId){
+    if(/^\d{4}-\d{2}-\d{2}$/.test(date)){
+      const zone=/^(cns-|36kr$)/.test(sourceId||"")?"+08:00":"+14:00";
+      return Date.parse(date+"T00:00:00"+zone);
+    }
+    // Require an explicit timezone for a timestamp (no browser-local guesses).
+    return /(?:Z|[+-]\d{2}:\d{2})$/i.test(date)?Date.parse(date):NaN;
+  }
+  function isFresh(x,now=Date.now()){
+    return Number.isFinite(x.time)&&x.time<=now&&now-x.time<MAX_AGE;
+  }
   function clean(x){
     if(!x||typeof x.title!=="string"||typeof x.source!=="string"||typeof x.category!=="string"||typeof x.id!=="string")return null;
-    const href=safeLink(x.url),date=typeof x.published_at==="string"?x.published_at:"",time=Date.parse(date),original=x.title.trim().slice(0,350);
-    if(!href||!Number.isFinite(time)||time>Date.now()+300000||Date.now()-time>MAX_AGE||!original)return null;
+    const href=safeLink(x.url),date=typeof x.published_at==="string"?x.published_at:"",time=publicationInstant(date,x.source_id),original=x.title.trim().slice(0,350);
+    if(!href||!isFresh({time})||!original)return null;
     const translated=x.translation_model==="assistant-zh-v1"&&typeof x.title_zh==="string"&&/[\u3400-\u9fff]/.test(x.title_zh)?x.title_zh.trim().slice(0,350):"";
     const english=!/[\u3400-\u9fff]/.test(original)&&/[A-Za-z]/.test(original);
-    return {id:x.id.slice(0,100),title:translated||original,original,translated:Boolean(translated&&translated!==original),pending:english&&!translated,source:x.source.slice(0,70),category:x.category.slice(0,30),url:href,published_at:date,date_kind:x.date_kind==="updated"?"updated":"published",local:false};
-  }
-  function fallback(){
-    const card=document.querySelector(".portal-brief");
-    if(!card)return [];
-    return Array.from(card.querySelectorAll(".brief-home-link")).map((a,i)=>{
-      const h=a.querySelector("h4"),t=a.querySelector("time"),href=safeLink(a.getAttribute("href"),true);
-      return h&&t&&href?{id:"brief-"+i,title:h.textContent.trim(),source:"全球科技法简报",category:"往期简报",url:href,published_at:t.getAttribute("datetime"),date_kind:"published",local:true}:null;
-    }).filter(Boolean).slice(0,8);
+    return {id:x.id.slice(0,100),title:translated||original,original,translated:Boolean(translated&&translated!==original),pending:english&&!translated,source:x.source.slice(0,70),category:x.category.slice(0,30),url:href,published_at:date,time,date_kind:x.date_kind==="updated"?"updated":"published",local:false};
   }
   function updateStatus(){
     panel.dataset.state=mode;
-    if(mode==="fallback")status.textContent="快讯暂未就绪 · 显示最近简报";
-    else if(mode==="empty")status.textContent=(checked?"最近检索 "+stamp(checked)+" · ":"")+"暂无新快讯";
+    if(mode==="loading")status.textContent="正在加载快讯";
+    else if(mode==="empty")status.textContent=(failed?"更新暂缓 · ":checked?"最近检索 "+stamp(checked)+" · ":"")+"暂无24小时内快讯";
     else{
       const old=failed||!checked||Date.now()-Date.parse(checked)>75*60000;
       panel.dataset.state=old?"stale":"live";
@@ -80,7 +86,7 @@
     const incoming=document.createElement("div");incoming.className="live-news-frame";
     const count=Math.min(PER_SCREEN,items.length);
     viewport.style.setProperty("--live-news-visible",String(Math.max(1,count)));
-    if(!count){const p=document.createElement("p");p.className="live-news-headline";p.textContent="暂无符合主题的近期快讯";incoming.append(p);}
+    if(!count){const p=document.createElement("p");p.className="live-news-headline";p.textContent=mode==="loading"?"正在加载快讯":"暂无24小时内的快讯";incoming.append(p);}
     else for(let i=0;i<count;i++)incoming.append(row(items[(active+i)%items.length]));
     const outgoing=frame;frame=incoming;
     if(animate&&outgoing&&!motion.matches){
@@ -92,11 +98,25 @@
   }
   function setItems(data,newMode){
     const id=items[active]?.id;
-    items=data;active=Math.max(0,items.findIndex(x=>x.id===id));mode=newMode;
+    items=data.filter(x=>isFresh(x));active=Math.max(0,items.findIndex(x=>x.id===id));mode=items.length?newMode:newMode==="loading"?"loading":"empty";
     list.replaceChildren();for(const x of items)list.append(row(x,true));
-    details.hidden=!items.length;updateStatus();render();
+    details.hidden=!items.length;
+    if(!items.length)details.open=false;
+    updateStatus();render();scheduleExpiry();
+  }
+  function scheduleExpiry(){
+    if(expiryTimer!==null){clearTimeout(expiryTimer);expiryTimer=null;}
+    if(!items.length)return;
+    const due=Math.min(...items.map(x=>x.time+MAX_AGE));
+    expiryTimer=setTimeout(pruneExpired,Math.max(1,due-Date.now()));
+  }
+  function pruneExpired(){
+    const fresh=items.filter(x=>isFresh(x));
+    if(fresh.length!==items.length)setItems(fresh,fresh.length?mode:"empty");
+    else scheduleExpiry();
   }
   function step(direction){
+    pruneExpired();
     if(items.length<=PER_SCREEN)return;
     active=(active+direction*PER_SCREEN+items.length)%items.length;render(true);
   }
@@ -119,18 +139,20 @@
       setItems(fresh,fresh.length?"live":"empty");
     }catch{
       failed=true;
-      if(mode==="fallback"||mode==="empty")setItems(fallback(),"fallback");
-      else{const fresh=items.filter(x=>Date.now()-Date.parse(x.published_at)<=MAX_AGE);if(fresh.length!==items.length)setItems(fresh,fresh.length?"live":"empty");}
+      if(mode==="loading")setItems([],"empty");
+      else pruneExpired();
       updateStatus();
     }finally{clearTimeout(timeout);busy=false;}
   }
-  setItems(fallback(),"fallback");
+  setItems([],"loading");
   // Start immediately without a click. Only explicit pause, active link
   // interaction, expanded archive, touch gesture, or a hidden tab stops it.
   setInterval(()=>{
     if(!paused&&!touching&&!details.open&&!document.hidden&&!viewport.contains(document.activeElement)&&!viewport.querySelector("a:hover"))step(1);
   },ROTATE);
-  setInterval(refresh,REFRESH);setInterval(updateStatus,60000);
-  document.addEventListener("visibilitychange",()=>{if(!document.hidden&&Date.now()-lastTry>=REFRESH)refresh();});
+  setInterval(refresh,REFRESH);
+  setInterval(()=>{pruneExpired();updateStatus();},60000);
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden){pruneExpired();if(Date.now()-lastTry>=REFRESH)refresh();}});
+  window.addEventListener("pageshow",()=>pruneExpired());
   refresh();
 })();
