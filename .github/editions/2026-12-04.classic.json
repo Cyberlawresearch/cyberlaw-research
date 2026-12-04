@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-04",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-04-engels-origin-family-private-property-state.html",
+  "target_path": "articles/2026-12-04-engels-origin-family-private-property-state.html",
+  "book": {
+    "author": "Friedrich Engels（弗里德里希·恩格斯）",
+    "original_title": "Der Ursprung der Familie, des Privateigenthums und des Staats. Im Anschluss an Lewis H. Morgan's Forschungen",
+    "publisher": "J. H. W. Dietz",
+    "year": "1892",
+    "edition": "第四版（1891年序言；1892年题名页出版年份）；主要据MIA完整修订英译电子本，德文第四版目录及书目交叉核对"
+  },
+  "source_urls": [
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/index.htm",
+    "https://marx.works/me21/me21_025.htm",
+    "https://books.google.com/books/about/Der_ursprung_der_familie.html?id=070XR3iQ-0sC",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/preface.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/preface2.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch01.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch02.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch02b.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch02c.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch02d.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch03.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch04.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch05.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch06.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch07.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch08.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch09.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/appen.htm",
+    "https://www.marxistschool.org/classdocs/LeacockIntro.pdf",
+    "https://plato.stanford.edu/ENTRiES/engels/",
+    "https://wolfgangstreeck.com/2021/01/07/engelss-second-theory-technology-warfare-and-the-growth-of-the-state/"
+  ],
+  "original_verification": "查阅MIA完整目录、1884和1891序言、九章逐章代表性论证（第二章四类家庭分节）及附录；德文第四版电子目录和1892年书目核对。非逐句全文通读，未作逐页德文校勘。",
+  "chapter_sources": [
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/preface.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/preface2.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch01.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch02.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch02b.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch02c.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch02d.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch03.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch04.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch05.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch06.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch07.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch08.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/ch09.htm",
+    "https://www.marxists.org/archive/marx/works/1884/origin-family/appen.htm"
+  ],
+  "critics": [
+    {
+      "name": "Eleanor Burke Leacock",
+      "work": "Introduction to Origin of the Family, Private Property and the State (1972)",
+      "url": "https://www.marxistschool.org/classdocs/LeacockIntro.pdf",
+      "checked": "导论公开文本及转录第3、6页截图：亲属称谓的社会意义、阶段概念与历史解释的区别"
+    },
+    {
+      "name": "Matt Shafer",
+      "work": "Friedrich Engels, Stanford Encyclopedia of Philosophy (2026), §§5.3–5.4",
+      "url": "https://plato.stanford.edu/ENTRiES/engels/",
+      "checked": "核对具体原文，关于历史分期、必然性和晚年反机械决定论的张力"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html完整历史",
+    "classics-history.html完整旧索引",
+    "data/books.json",
+    "最新main递归树路径"
+  ],
+  "duplicate_found": false,
+  "sections": 52,
+  "prose_length": 11476,
+  "han_characters": 10620,
+  "comparison_current_paper_han": 3404,
+  "checked_at": "2026-12-04",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "article_blob_sha": "7008a00e2d75db0ab98601d13387d66e5ef1de75",
+  "base_main_sha": "24a7b7fa6055f9a57c7e9ff085c87fc8980cb2d5",
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
