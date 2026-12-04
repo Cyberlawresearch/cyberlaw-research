@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T21:17:31+00:00",
-  "sources_ok": 14,
+  "checked_at": "2026-12-04T22:21:56+00:00",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 5,
   "items": [
+    {
+      "id": "01d91e532b58ddf318b4",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04T13:02:00-08:00",
+      "date_kind": "published",
+      "title_zh": "Apollo Research研究负责人称，OpenAI限制独立安全评估人员的访问权限，评估范围仅涉及一个模型的部分训练过程",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "1a4371454a0dc7216b20",
       "title": "Texas investigating cyberattack on state environmental agency",
@@ -126,6 +138,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "350c149b95ccc2d573db",
+      "title": "国务院食安办发布强化食品安全全链条监管创新案例（第五批）",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742667.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04T14:30:30+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "2c2996ac7b32f567a99f",
       "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
@@ -235,14 +257,14 @@
     },
     {
       "id": "5bbff2bc93b6c3f09b6f",
-      "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+      "title": "DOJ issues guidance on use of AI, saying it will not be a ‘general regulator’ of its deployment",
       "url": "https://therecord.media/artificial-intelligence-doj-regulation",
       "source": "The Record",
       "source_id": "record",
       "category": "人工智能治理",
       "published_at": "2026-12-04",
       "date_kind": "published",
-      "title_zh": "美国司法部发布企业人工智能合规评估指引，明确不承担人工智能部署的一般监管职责，也不新增法律义务",
+      "title_zh": "美国司法部发布企业人工智能使用合规指引，明确不承担人工智能部署的一般监管职责，也不新增法律义务",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -255,6 +277,18 @@
       "published_at": "2026-12-04",
       "date_kind": "published",
       "title_zh": "安全研究人员发现，攻击者尝试利用JetBrains TeamCity严重漏洞接管软件构建代理，厂商已发布修复补丁",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2fe91a352c37e6905e1c",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "芝奇（G.SKILL）官网遭入侵，软件官方下载链接被篡改并传播恶意软件",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -314,48 +348,12 @@
       "date_kind": "published",
       "title_zh": "欧盟举办互联网安全论坛，讨论未成年人网络保护及网络欺凌治理",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "04260ad08d77a30fd426",
-      "title": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-03",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会初步认定Meta未能保护Instagram和Facebook用户免受诈骗广告侵害，违反《数字服务法》",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ad898d1486f37db86a29",
-      "title": "UK moves forward on ransomware ban, waters down reporting requirements",
-      "url": "https://therecord.media/ransomware-united-kingdom-ban",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-03",
-      "date_kind": "published",
-      "title_zh": "英国拟禁止公共部门及国家关键基础设施运营者向勒索软件攻击者支付赎金，并缩小强制事件报告义务的适用范围",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "3a38bde4fefa12ea32c9",
-      "title": "Port of Rotterdam investigating theft of employee data",
-      "url": "https://therecord.media/rotterdam-port-cyberattack-data",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-03",
-      "date_kind": "published",
-      "title_zh": "荷兰鹿特丹港调查网络攻击导致的员工个人信息泄露事件，港口航运业务未受影响",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 23,
-    "translated": 23,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
   }
