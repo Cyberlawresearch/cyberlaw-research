@@ -68,18 +68,6 @@
       "date_kind": "published"
     },
     {
-      "id": "458d16cbba8b2a9d7539",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-03T16:35:00-08:00",
-      "date_kind": "published",
-      "title_zh": "美国参议员质疑黄仁勋有关芯片对华流转的证词，参议院委员会授权必要时传唤商务部长",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "c6dce45c9dc9ce301af5",
       "title": "高校给师生发“Token”，会改变什么",
       "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742422.shtml",
@@ -87,16 +75,6 @@
       "source_id": "cns-scroll",
       "category": "人工智能治理",
       "published_at": "2026-12-04T07:17:07+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "09f97178847ad06cf894",
-      "title": "英国将禁止公共部门支付勒索软件赎金",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742415.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "网络安全",
-      "published_at": "2026-12-04T07:09:04+08:00",
       "date_kind": "published"
     },
     {
@@ -177,7 +155,9 @@
       "source_id": "techcrunch",
       "category": "芯片与算力",
       "published_at": "2026-12-03T15:48:02+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国参议员沃伦在听证会上批评黄仁勋对华芯片销售及其与特朗普政府的关系",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "b3ffa72191ff7f963ea3",
@@ -199,7 +179,9 @@
       "source_id": "record",
       "category": "网络安全",
       "published_at": "2026-12-03T13:30:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "英国推进公共部门及关键基础设施勒索软件赎金禁令，同时缩小强制事件报告范围",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "d76a77e192dd094aa812",
@@ -209,18 +191,8 @@
       "source_id": "cisa-alerts",
       "category": "网络安全",
       "published_at": "2026-12-03T12:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "ec420abb8ae0238d2c02",
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-03T06:33:14-05:00",
       "date_kind": "published",
-      "title_zh": "英国拟禁止公共部门及国家关键基础设施运营者向勒索软件攻击者支付赎金",
+      "title_zh": "美国CISA将Acronis Backup一项已知遭利用漏洞纳入目录",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -344,9 +316,9 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 18,
-    "pending": 3,
+    "english": 19,
+    "translated": 19,
+    "pending": 0,
     "error": null
   }
 }
