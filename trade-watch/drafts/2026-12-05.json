@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "base_main_sha": "939cba21f1a213fd5b17b43ea7bf96dd4f845a4c",
-  "phase": "publication_ready",
+  "phase": "main_written_pages_pending",
   "publication_ready": true,
   "items": [
     {
@@ -256,8 +256,8 @@
   },
   "last_error": null,
   "next_actions": [
-    "写入正文、首页、归档",
-    "部署与公开页面核验"
+    "核查最终提交对应的Pages部署结果",
+    "公开当期、首页和归档内容及来源专项验收"
   ],
   "issue": "088",
   "summary": "美国国会据报推进三项芯片管制法案，美国多晶硅及光伏衍生品第232条关税正式适用；欧盟对华轮胎、热敏纸反补贴终裁，美国发布纸盘反规避及镀锡镀铬钢板双反终裁，加拿大启动低压电缆双反调查。",
@@ -278,5 +278,58 @@
   "final_sweep": {
     "completed": true,
     "notes": "终扫12月4日晚间至5日早间检索，新增BIS多晶硅税则澄清及CBP具体申报指引；英伟达再次听证预约、延迟披露和内部审查新闻不额外单列；MATCH国会新协商与荷兰反馈合并，融资实际受阻独立收录。"
+  },
+  "publication": {
+    "date": "2026-12-05",
+    "issue": "088",
+    "item_count": 11,
+    "source_count": 18,
+    "main_final_commit": "e069d94e4c46354e8079e563dcaded4625b1a7fa",
+    "main_readback": {
+      "issue": {
+        "path": "trade-watch/issues/2026-12-05.html",
+        "sha": "2c787eba5bcf3d48e5589c28db89d4ab2dc386cf"
+      },
+      "index": {
+        "path": "trade-watch/index.html",
+        "sha": "2367af3badf359e41c5f21e41a7dadbee55dd069"
+      },
+      "archive": {
+        "path": "trade-watch/archive.html",
+        "sha": "1db4c350bdf80b2514398e82a235724bd509519c",
+        "entries": 88
+      },
+      "passed": true,
+      "source_urls_match": true
+    },
+    "pages": {
+      "run_id": 47459129213,
+      "head_sha": "e069d94e4c46354e8079e563dcaded4625b1a7fa",
+      "status": "in_progress",
+      "conclusion": null,
+      "latest_job": "in_progress"
+    },
+    "public_check": {
+      "attempts": 2,
+      "passed": false,
+      "error": "URL is not accessible via this tool.",
+      "paths": [
+        "/trade-watch/issues/2026-12-05.html",
+        "/trade-watch/",
+        "/trade-watch/archive.html"
+      ],
+      "retry": "cache-busting query and explicit index.html also inaccessible"
+    },
+    "source_diagnostics": {
+      "status": "skipped",
+      "run_ids": [
+        47459135312,
+        47459146727
+      ]
+    },
+    "guard": {
+      "run_id": 47459146736,
+      "status": "in_progress"
+    }
   }
 }
