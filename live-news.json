@@ -133,7 +133,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T10:00:10-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "人工智能降低设备自主改造和网络攻击的技术门槛（赞助文章）",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "1a4371454a0dc7216b20",
@@ -155,7 +157,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T09:15:23-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "黑客利用820个YouTube视频传播以Roblox游戏为幌子的恶意软件",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "27729823abe24643551d",
@@ -189,7 +193,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T05:50:25-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "加拿大网络安全中心警告：攻击者正利用Veeam于8月已修复的两项严重漏洞",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e724302b2e16caa5f38d",
@@ -231,7 +237,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T02:37:14-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "Acronis备份插件新漏洞已遭实际攻击利用，美国CISA要求联邦民事行政机构限期修复",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "2c2996ac7b32f567a99f",
@@ -345,8 +353,8 @@
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 18,
-    "pending": 4,
+    "translated": 22,
+    "pending": 0,
     "error": null
   }
 }
