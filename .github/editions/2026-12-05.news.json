@@ -3,7 +3,7 @@
   "column": "brief",
   "state": "draft",
   "page": "articles/2026-12-05-tech-law-brief.html",
-  "updated_at": "2026-12-05T11:06:17.431Z",
+  "updated_at": "2026-12-05T11:07:43.001Z",
   "base_main_sha": "e069d94e4c46354e8079e563dcaded4625b1a7fa",
   "phase": "research",
   "news_count": 0,
@@ -16,7 +16,7 @@
       "title": "工信部发布道路机动车辆创新技术准入试行办法",
       "original_title": "工业和信息化部关于印发《道路机动车辆生产企业及产品应用新技术、新工艺、新材料准入管理办法（试行）》的通知",
       "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5adc87567b0d45458cb8c0e59b3fe903.html",
-      "fact": "12月4日，工信部公布道路机动车辆生产企业及产品应用新技术、新工艺、新材料准入管理试行办法，文件成文于11月24日。办法自2027年1月1日起施行。",
+      "fact": "12月4日，工信部公布道路机动车辆生产企业及产品应用新技术、新工艺、新材料准入管理试行办法，文件成文于11月24日。办法自2027年1月1日起施行。办法引入技术评估、附条件准入及退出机制，要求企业履行告知义务，并持续监测产品使用情况。",
       "legal_status": "正式公布，尚未施行",
       "source_reviewed": true,
       "deduplication": "对照11月28日至12月4日各期标题，未发现同一新增事件；相关历史正文进一步复核待完成",
@@ -25,7 +25,10 @@
       "analysis": "",
       "think_tank": "",
       "paper": "",
-      "status": "candidate_verified_source"
+      "status": "candidate_verified_source",
+      "additional_sources": [
+        "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_ff591bebc48e4b199dcc4ab93ccd1915.html"
+      ]
     },
     {
       "id": "wuhan-compute-voucher",
@@ -178,6 +181,120 @@
       "think_tank": "",
       "paper": "",
       "status": "candidate_verified_source"
+    },
+    {
+      "id": "dpc-agents",
+      "event_date": "2026-12-04",
+      "jurisdiction": "爱尔兰",
+      "institution": "数据保护委员会",
+      "title": "爱尔兰数据保护委员会要求企业停止利用私人通信训练人工智能模型",
+      "original_title": "DPC statement on AI agents, other personalised intelligence tools and AI model training",
+      "url": "https://dataprotection.ie/en/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training",
+      "fact": "12月4日，爱尔兰数据保护委员会公布与多家科技企业就智能体、个性化工具及模型训练进行监管沟通的情况。委员会认为，利用私人邮件及即时通信训练模型不符合《通用数据保护条例》，涉及未授权智能体访问其信息的通信相对方权益。多家企业已承诺不以私人通信训练模型，委员会还将继续监督特殊类别数据的处理。",
+      "legal_status": "监管声明及企业承诺",
+      "source_reviewed": true,
+      "deduplication": "近7日各期标题未发现同一新增事件；相关历史正文复核待完成",
+      "background": "",
+      "outlook": "",
+      "analysis": "",
+      "think_tank": "",
+      "paper": "",
+      "status": "candidate_verified_source"
+    },
+    {
+      "id": "ico-reddit-appeal",
+      "event_date": "2026-12-04",
+      "jurisdiction": "英国",
+      "institution": "信息专员办公室",
+      "title": "Reddit撤回上诉，1447万英镑儿童隐私罚款正式确定",
+      "original_title": "Reddit withdraws appeal and accepts £14.47m fine for children's privacy failures",
+      "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/reddit-withdraws-appeal-and-accepts-1447m-fine-for-childrens-privacy-failures/",
+      "fact": "12月4日，英国信息专员办公室宣布Reddit撤回对1447万英镑罚款的上诉，处罚决定至此成为终局。监管机构于今年2月认定该平台未建立有效年龄核验措施，且未充分评估儿童个人信息处理风险；Reddit于4月提出上诉。",
+      "legal_status": "撤诉、处罚终局",
+      "source_reviewed": true,
+      "deduplication": "近7日各期标题未发现同一新增事件；相关历史正文复核待完成",
+      "background": "",
+      "outlook": "",
+      "analysis": "",
+      "think_tank": "",
+      "paper": "",
+      "status": "candidate_verified_source"
+    },
+    {
+      "id": "wechat-live-fake-orders",
+      "event_date": "2026-12-03",
+      "jurisdiction": "中国",
+      "institution": "微信视频号",
+      "title": "微信视频号宣布整治直播间伪造下单信息等行为",
+      "original_title": "微信视频号整治直播间“下单贴片”等乱象，情节严重者将封禁账号",
+      "url": "https://news.10jqka.com.cn/20261203/c682519127.shtml",
+      "fact": "据蓝鲸财经12月3日报道，微信视频创作安全中心当日发布公告，整治直播画面中伪造平台标识、功能提示及交易热度的行为。平台将依据违规情节采取减少推荐、中断直播、禁播或封禁账号等措施。",
+      "legal_status": "平台治理公告；报道19:57发布，公告精确时间待核",
+      "source_reviewed": true,
+      "deduplication": "近7日各期标题未发现同一新增事件；相关历史正文复核待完成",
+      "background": "",
+      "outlook": "",
+      "analysis": "",
+      "think_tank": "",
+      "paper": "",
+      "status": "candidate_verified_source"
+    },
+    {
+      "id": "senate-nvidia-hearing",
+      "event_date": "2026-12-03",
+      "jurisdiction": "美国",
+      "institution": "参议院银行委员会",
+      "title": "美国参议院举行人工智能芯片出口管制监督听证会",
+      "original_title": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "fact": "12月3日，美国参议院银行、住房和城市事务委员会举行出口管制监督听证会，英伟达首席执行官黄仁勋出席作证。议题集中于美国人工智能竞争优势和出口管制执行；本次听证会属于国会监督程序。",
+      "legal_status": "国会监督听证",
+      "source_reviewed": true,
+      "deduplication": "近7日各期标题未发现同一新增事件；相关历史正文复核待完成",
+      "background": "",
+      "outlook": "",
+      "analysis": "",
+      "think_tank": "",
+      "paper": "",
+      "status": "candidate_verified_source"
+    },
+    {
+      "id": "cma-legal-sandbox",
+      "event_date": "2026-12-04",
+      "jurisdiction": "英国",
+      "institution": "竞争与市场管理局",
+      "title": "英国竞争与市场管理局支持苏格兰法律服务监管沙盒机制",
+      "original_title": "CMA response to Lord President of the Court of Session’s Draft Regulatory Statement",
+      "url": "https://www.gov.uk/government/publications/cma-response-to-lord-president-of-the-court-of-sessions-draft-regulatory-statement/cma-response-to-lord-president-of-the-court-of-sessions-draft-regulatory-statement",
+      "fact": "12月4日，英国竞争与市场管理局公布对苏格兰法律服务监管声明草案的意见，支持依照法律授权，在监管监督下暂时豁免有关规则，以试验新的法律服务方式。该局建议在促进法律科技创新和保护消费者之间保持平衡，并推动降低市场准入障碍。",
+      "legal_status": "征求意见反馈",
+      "source_reviewed": true,
+      "deduplication": "近7日各期标题未发现同一新增事件；相关历史正文复核待完成",
+      "background": "",
+      "outlook": "",
+      "analysis": "",
+      "think_tank": "",
+      "paper": "",
+      "status": "candidate_verified_source"
+    },
+    {
+      "id": "gskill-supply-chain",
+      "event_date": "2026-12-04",
+      "jurisdiction": "国际",
+      "institution": "G.SKILL、BleepingComputer",
+      "title": "安全媒体披露芝奇官网软件下载链接遭篡改",
+      "original_title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "fact": "12月4日，安全媒体BleepingComputer披露并独立验证，电脑配件厂商芝奇官方网站部分软件下载链接被替换，下载文件含有恶意程序。事件发生时间及受影响用户数量尚未确认。",
+      "legal_status": "媒体技术调查披露",
+      "source_reviewed": true,
+      "deduplication": "近7日各期标题未发现同一新增事件；相关历史正文复核待完成",
+      "background": "",
+      "outlook": "",
+      "analysis": "",
+      "think_tank": "",
+      "paper": "",
+      "status": "candidate_verified_source"
     }
   ],
   "coverage": {
@@ -201,6 +318,11 @@
       {
         "source": "中国新闻网",
         "entry_url": "https://www.chinanews.com/sh/2026/12-04/10743049.shtml",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "蓝鲸财经（同花顺转载）",
+        "entry_url": "https://news.10jqka.com.cn/20261203/c682519127.shtml",
         "status": "checked_with_candidates"
       }
     ],
@@ -229,6 +351,37 @@
         "source": "TechCrunch",
         "entry_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
         "status": "checked_with_candidates"
+      },
+      {
+        "source": "数据保护委员会",
+        "entry_url": "https://dataprotection.ie/en/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "信息专员办公室",
+        "entry_url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/reddit-withdraws-appeal-and-accepts-1447m-fine-for-childrens-privacy-failures/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "参议院银行委员会",
+        "entry_url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "竞争与市场管理局",
+        "entry_url": "https://www.gov.uk/government/publications/cma-response-to-lord-president-of-the-court-of-sessions-draft-regulatory-statement/cma-response-to-lord-president-of-the-court-of-sessions-draft-regulatory-statement",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "G.SKILL、BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "日本数字厅",
+        "entry_url": "https://www.digital.go.jp/news",
+        "status": "checked_with_candidates",
+        "notes": "12月3日AI・デジタル改革推進専門調査会；待核验具体议程"
       }
     ],
     "history_titles_reviewed": [
@@ -239,7 +392,20 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-04"
-    ]
+    ],
+    "search_groups_attempted": [
+      "中央机关及标准评测",
+      "地方数据算力",
+      "国内综合财经科技媒体",
+      "美国联邦及州",
+      "欧盟及成员国",
+      "英国",
+      "日本（日语）",
+      "韩国（韩语）",
+      "越南（越语）",
+      "新加坡及其他法域（英语）"
+    ],
+    "unfinished": "多项检索仅返回过时或不相关结果，尚未逐项打开全部来源；国内专项复核及终检未完成。"
   },
   "checks": {
     "sources": false,
