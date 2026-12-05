@@ -83,18 +83,111 @@
           "url": "https://www.industry.gov.au/australian-trade-remedies-commission/current-cases-and-electronic-public-record-epr/731"
         }
       ]
+    },
+    {
+      "id": "us-paper-plates",
+      "region": "美国",
+      "agency": "商务部",
+      "date": "2026-12-04",
+      "stage": "两项反规避肯定性终裁",
+      "rank": 5,
+      "title": "美国认定马来西亚和柬埔寨加工中国纸板制成纸盘规避双反税令",
+      "body": "12月4日刊登的两项终裁认定，使用中国原产纸板在马来西亚或柬埔寨加工纸盘并出口美国，构成对中国纸盘双反税令的规避，两项裁定均适用于有关国家全国范围。马来西亚案对不满足认证及文件要求的进口适用515.40%反倾销和10.61%反补贴保证金。",
+      "scope": "两国纸盘加工出口商、中国纸板供应商及美国进口商。",
+      "impact": "企业须保存纸板来源、生产与销售记录及符合公告要求的进出口认证；进口商应检查未最终清算的历史货物是否需要更正报关类型并补交保证金。",
+      "deadline": "12月4日适用；马来西亚案涉及2025年8月22日起尚未清算的进口。",
+      "sources": [
+        {
+          "label": "联邦公报马来西亚终裁（2026-24566，全文转载）",
+          "url": "https://thefederalregister.org/documents/2026-24566/certain-paper-plates-from-the-people-s-republic-of-china-final-affirmative-determination-of-circumvention-of-the-antidum"
+        },
+        {
+          "label": "联邦公报柬埔寨终裁（2026-24565，全文转载）",
+          "url": "https://thefederalregister.org/documents/2026-24565/certain-paper-plates-from-the-people-s-republic-of-china-final-affirmative-determination-of-circumvention-of-the-antidum"
+        }
+      ]
+    },
+    {
+      "id": "ca-lvpc",
+      "region": "加拿大",
+      "agency": "边境服务局（CBSA）",
+      "date": "2026-12-04",
+      "stage": "双反调查正式立案",
+      "rank": 5,
+      "title": "加拿大对中国低压铝及铜电力电缆启动双反调查",
+      "body": "12月4日，加拿大边境服务局应三家本国生产商申请启动针对中国低压铝及铜电力电缆的反倾销及反补贴调查。加拿大国际贸易法庭将同步审查产业损害，尚未确定倾销、补贴幅度或税率。",
+      "scope": "住宅、商业及工业设施配电用电缆，中国生产及出口商、加拿大进口商。",
+      "impact": "出口企业应按产品结构核对是否属于本案范围，准备出口价格、生产成本、关联交易及补贴资料；进口商应在供货合同中约定未来临时税和最终税的承担。本案与此前非铠装建筑电缆损害终裁为不同案件。",
+      "deadline": "2027年2月2日前作出初步损害决定，3月4日前作出倾销及补贴初裁；立案理由15日内公布。",
+      "sources": [
+        {
+          "label": "加拿大边境服务局：双反调查立案公告",
+          "url": "https://www.canada.ca/en/border-services-agency/news/2026/12/the-cbsa-launches-investigations-into-the-alleged-dumping-and-subsidizing-of-low-voltage-aluminum-and-copper-electric-power-cables-from-china.html"
+        }
+      ]
+    },
+    {
+      "id": "us-ubl-iran",
+      "region": "美国",
+      "agency": "财政部金融犯罪执法网络（FinCEN）、外国资产控制办公室（OFAC）",
+      "date": "2026-12-04",
+      "stage": "代理银行限制拟议规则；个人制裁已经指定",
+      "rank": 5,
+      "title": "美国拟切断巴基斯坦联合银行阿联酋分支美元代理银行渠道",
+      "body": "美国财政部12月2日宣布，FinCEN拟根据《美国爱国者法》第311条禁止美国金融机构为United Bank Limited阿联酋分支开立或维持代理账户，并要求对外国代理账户实施特别尽职调查；同日OFAC将该行相关人员Omer Farooq Butt列入SDN名单。12月4日拟议规则刊登，银行限制尚未最终确定。",
+      "scope": "通过阿联酋办理贸易融资、美元结算及代理银行业务的金融机构和贸易企业。",
+      "impact": "中东贸易企业应核实收付款银行及中间行，识别已列名人员及其受控实体，评估信用证、预付款和合同付款路线是否面临中断；不能将拟议银行限制等同于已生效的全面禁令。",
+      "deadline": "个人指定12月2日实施；银行拟议规则12月4日刊登，公开意见期为刊登后30日，最终实施日期未定。",
+      "sources": [
+        {
+          "label": "FinCEN：拟议措施公告",
+          "url": "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-uae-branches-pakistan-based-bank"
+        },
+        {
+          "label": "OFAC：12月2日SDN名单更新",
+          "url": "https://ofac.treasury.gov/recent-actions/20261202"
+        },
+        {
+          "label": "美国财政部：两项措施说明",
+          "url": "https://home.treasury.gov/news/press-releases/sb0702"
+        }
+      ]
+    },
+    {
+      "id": "nl-match-update",
+      "region": "荷兰、美国",
+      "agency": "荷兰政府、美国国会（据彭博报道）",
+      "date": "2026-12-04",
+      "stage": "法案协商进展，尚未通过",
+      "rank": 5,
+      "title": "荷兰拒绝美国议员对MATCH芯片设备管制法案的让步方案",
+      "body": "12月4日，荷兰贸易部长向彭博表示，荷兰政府拒绝美国议员试图放宽MATCH法案的方案，认为拟议限制仍不可接受。彭博报道本周美国国会一名关键议员同意将该法案纳入立法安排。相较此前荷兰及欧盟公开反对法案，本次新增事实是对让步方案的明确拒绝及国会协商进展。",
+      "scope": "ASML等半导体制造设备供应商、中国晶圆厂及设备维修服务商。",
+      "impact": "企业应区分既有荷兰和美国出口许可要求与尚在审议的法案，梳理设备订单、备件及维修服务合同中许可变更、延迟交付和终止条件。",
+      "deadline": "12月4日公开回应；尚无新增许可义务或生效日期。",
+      "sources": [
+        {
+          "label": "彭博：荷兰拒绝MATCH法案让步方案",
+          "url": "https://news.bloomberglaw.com/international-trade/dutch-reject-us-concessions-on-asml-export-curbs-in-match-act"
+        }
+      ]
     }
   ],
   "coverage": {
     "EU": "EUR-Lex两项终裁已打开",
     "UK": "巴黎部长级联合声明已打开，既有钢材登记不重复",
     "AU": "委员会案件729、731已打开",
-    "KR": "产业通商部12月4日公告列表，贸易愿景不作为监管变化"
+    "KR": "产业通商部12月4日公告列表，贸易愿景不作为监管变化",
+    "US": "联邦公报12月4日目录、纸盘反规避终裁全文、财政部FinCEN与OFAC公告",
+    "CA": "CBSA正式立案公告",
+    "NL": "彭博12月4日采访新增法案协商事实",
+    "IN": "DGTR个案12月4日条目存在日期顺序异常，暂不收录",
+    "JP": "METI日期及出口管制检索，未获合格新增规则"
   },
   "last_error": null,
   "next_actions": [
-    "美国与加拿大候选原始链接核验",
-    "芯片专题终扫",
-    "日本印度巡视及最终去重"
+    "核验镀锡板双反终裁",
+    "芯片专题终扫、法域补查",
+    "保存最终版并发布"
   ]
 }
