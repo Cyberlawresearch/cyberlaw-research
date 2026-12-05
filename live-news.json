@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T07:22:34.471Z",
+  "checked_at": "2026-12-05T07:29:13.775674+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
   "items": [
+    {
+      "id": "0ff5cee727c689845567",
+      "title": "英国多项社保线上服务逐步恢复 网络攻击事件仍在排查",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743229.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "网络安全",
+      "published_at": "2026-12-05T13:25:49+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "5deaf53fb937965d0a9c",
       "title": "武汉升级算力券政策 年度补贴总额提至1亿元",
@@ -86,6 +96,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "b34a9440190f07701779",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04T10:00:10-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "1a4371454a0dc7216b20",
       "title": "Texas investigating cyberattack on state environmental agency",
       "url": "https://therecord.media/texas-cyberattack-environmental-outage",
@@ -96,6 +116,16 @@
       "date_kind": "published",
       "title_zh": "美国得克萨斯州调查州环境质量委员会遭受的网络攻击，部分政务系统及服务中断",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "8af984a2a19518f446ff",
+      "title": "珠海奕源半导体材料产业基地二期开工 总投资约50亿元",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743113.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-04T22:41:53+08:00",
+      "date_kind": "published"
     },
     {
       "id": "529eb14ae2c212f98df0",
@@ -246,18 +276,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "759baee8b3a13bdf6832",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "安全研究人员发现攻击者尝试利用JetBrains TeamCity严重漏洞接管软件构建代理，厂商已提供修复补丁",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "f9d22bbd0a96111e3fc5",
       "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
       "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
@@ -328,37 +346,13 @@
       "date_kind": "published",
       "title_zh": "欧盟修订《数字欧洲计划》工作方案，加强网络安全、未成年人年龄核验及自主可信人工智能建设",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "8152f1d5ba8351d50fba",
-      "title": "GDS Responsible AI Advisory Panel: meeting summaries",
-      "url": "https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries",
-      "source": "英国科学创新与技术部",
-      "source_id": "dsit",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04",
-      "date_kind": "updated",
-      "title_zh": "英国政府数字服务局公布12月1日负责任人工智能咨询小组会议纪要",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "81e76ba0e0e00cbc0671",
-      "title": "CMA response to Lord President of the Court of Session’s Draft Regulatory Statement",
-      "url": "https://www.gov.uk/government/publications/cma-response-to-lord-president-of-the-court-of-sessions-draft-regulatory-statement/cma-response-to-lord-president-of-the-court-of-sessions-draft-regulatory-statement",
-      "source": "英国竞争与市场管理局",
-      "source_id": "cma",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "英国竞争与市场管理局就苏格兰法律服务监管草案提出意见，支持利用监管沙盒在保护消费者的同时试验法律科技等创新服务",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 24,
-    "translated": 24,
-    "pending": 0,
+    "english": 22,
+    "translated": 21,
+    "pending": 1,
     "error": null
   }
 }
