@@ -1,8 +1,8 @@
 {
   "date": "2026-12-05",
   "base_main_sha": "939cba21f1a213fd5b17b43ea7bf96dd4f845a4c",
-  "phase": "sources_verified",
-  "publication_ready": false,
+  "phase": "publication_ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "nl-match-update",
@@ -256,7 +256,6 @@
   },
   "last_error": null,
   "next_actions": [
-    "最终草稿回读后标记可发布",
     "写入正文、首页、归档",
     "部署与公开页面核验"
   ],
