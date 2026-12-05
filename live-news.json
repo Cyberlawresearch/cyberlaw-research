@@ -13,7 +13,9 @@
       "source_id": "techcrunch",
       "category": "网络安全",
       "published_at": "2026-12-05T20:22:40+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "OpenAI与Anthropic称新发现的密码算法弱点尚未对公众构成紧迫威胁，支持加快向后量子密码技术过渡",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "5b5935909a68680576d4",
@@ -136,18 +138,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "58f33c5158d0277e41c8",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-05",
-      "date_kind": "published",
-      "title_zh": "Anthropic与OpenAI证实未发布模型发现互联网加密算法弱点，已报告美国政府并将加快迁移至后量子密码技术",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "2fe91a352c37e6905e1c",
       "title": "G.SKILL website hacked to distribute malware in software downloads",
       "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
@@ -155,7 +145,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T16:56:42-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "内存厂商芝奇官网遭入侵，软件官方下载链接被篡改并用于传播恶意软件",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "01d91e532b58ddf318b4",
@@ -189,7 +181,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T10:00:10-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "人工智能降低设备自主改造和网络攻击的技术门槛（赞助文章）",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "1a4371454a0dc7216b20",
@@ -199,7 +193,9 @@
       "source_id": "record",
       "category": "网络安全",
       "published_at": "2026-12-04T15:00:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国得克萨斯州环境质量委员会遭网络攻击，部分系统和服务中断，州政府正开展调查",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "529eb14ae2c212f98df0",
@@ -209,7 +205,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T09:15:23-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "黑客利用820个YouTube视频传播以Roblox游戏为幌子的恶意软件",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "27729823abe24643551d",
@@ -231,7 +229,9 @@
       "source_id": "cisa-alerts",
       "category": "网络安全",
       "published_at": "2026-12-04T12:00:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国CISA将3项漏洞纳入已知遭利用漏洞目录，涉及PingIDM和微软Azure API管理服务",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "1157dacd31f196fe6ca6",
@@ -241,7 +241,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T05:50:25-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "加拿大网络安全中心警告：攻击者正利用Veeam于8月已修复的两项严重漏洞",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e724302b2e16caa5f38d",
@@ -338,9 +340,9 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 15,
-    "pending": 7,
+    "english": 21,
+    "translated": 21,
+    "pending": 0,
     "error": null
   }
 }
