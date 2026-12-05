@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T10:22:39Z",
+  "checked_at": "2026-12-05T11:25:00.077Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "6fc5ed1bc4d4a1e3b7d3",
+      "title": "首个信息通信行业反诈自律公约发布",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743386.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "网络安全",
+      "published_at": "2026-12-05T18:11:00+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "77c0d76f8be096ad26e7",
       "title": "直播间用“下单贴片”营造爆单假象 是“烘托氛围”还是虚假宣传？",
@@ -126,16 +136,6 @@
       "date_kind": "published",
       "title_zh": "据报道，美国新许可审批法已签署成法，禁止数据中心将电网接入及发电成本转嫁给其他电力用户",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "94dff14c2c4d3478aa5d",
-      "title": "中国自然资源部：持续推动人工智能更好服务资源安全保障",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743069.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04T22:09:47+08:00",
-      "date_kind": "published"
     },
     {
       "id": "f4c4708f7fbd762f9560",
