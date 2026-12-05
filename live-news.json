@@ -103,7 +103,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T10:00:10-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "人工智能降低设备自主改造和网络攻击的技术门槛（赞助文章）",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "1a4371454a0dc7216b20",
@@ -351,8 +353,8 @@
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 21,
-    "pending": 1,
+    "translated": 22,
+    "pending": 0,
     "error": null
   }
 }
