@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-05",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-05-new-works.html",
+  "page_blob_sha": "a33eacaef073c911da79c3e58c603eab4bf4db9c",
+  "newworks_count": 3,
+  "checked_at": "2026-12-05",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": true,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "archive.html",
+      "recursive main tree",
+      "repository code search for each selected DOI, original title and lead author"
+    ],
+    "historical_body_paths": 108,
+    "scope_note": "Both history lists and recursive main tree checked. Repository-wide DOI, title and lead-author searches found no matches for the final three items; six previously indexed candidates excluded. Attempt to retrieve all 108 historical body files exceeded per-call tool limit, so exhaustive individual-page scan not confirmed.",
+    "version_distinction": "Three published journal articles; health-data article version of record 2026-12-05 confirmed on publisher page."
+  },
+  "items": [
+    {
+      "cn_title": "企业如何披露人工智能的使用及其能力",
+      "author": "Akshaya Kamalnath、Felix Archibald",
+      "original_title": "How not to talk about AI: A corporate law perspective",
+      "journal": "Cambridge Forum on AI: Law and Governance",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "volume": "2",
+      "issue": null,
+      "pages": null,
+      "article_number": "e25",
+      "doi": "10.1017/cfl.2026.10068",
+      "publisher_page": "https://www.cambridge.org/core/journals/cambridge-forum-on-ai-law-and-governance/article/how-not-to-talk-about-ai-a-corporate-law-perspective/C498EF6E3E6EBDF8CA24CD9C8FC9D2FC",
+      "version": "Published journal article",
+      "source_access": "Publisher open-access HTML; abstract, substantive analysis and conclusions or corresponding discussion read."
+    },
+    {
+      "cn_title": "人工智能辅助服装设计的著作权独创性判断：欧美比较",
+      "author": "Ioanna Lapatoura、Mark Jetsaphon Niyompatama",
+      "original_title": "Can Copyright Law Protect AI-Assisted Fashion? The EU and US Perspectives on Originality",
+      "journal": "IIC - International Review of Intellectual Property and Competition Law",
+      "publisher": "Springer Nature",
+      "year": 2026,
+      "publication_date": "2026-12-03",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "article_number": null,
+      "doi": "10.1007/s40319-026-01800-y",
+      "publisher_page": "https://link.springer.com/article/10.1007/s40319-026-01800-y",
+      "version": "Published journal article",
+      "source_access": "Publisher open-access HTML; abstract, substantive analysis and conclusions or corresponding discussion read."
+    },
+    {
+      "cn_title": "医疗健康数据科研利用中的利益分享机制",
+      "author": "Dirk Lanzerath、Tade M. Spranger",
+      "original_title": "Autonomy and Public Spirit in the Use of Health Data in Research—Towards an Access-and-benefit-sharing-based Research Ethics",
+      "journal": "Ethics and Society",
+      "publisher": "Springer Nature",
+      "year": 2026,
+      "publication_date": "2026-12-04",
+      "volume": "20",
+      "issue": null,
+      "pages": null,
+      "article_number": "36",
+      "doi": "10.1007/s11569-026-00531-1",
+      "publisher_page": "https://link.springer.com/article/10.1007/s11569-026-00531-1",
+      "version": "Published version of record dated 2026-12-05; first online 2026-12-04",
+      "source_access": "Publisher open-access HTML; abstract, substantive analysis and conclusions or corresponding discussion read."
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "693420db0db888931e12f105ab4d03dc5b4e64a4",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
