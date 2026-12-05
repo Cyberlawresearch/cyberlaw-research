@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T05:30:12.636Z",
+  "checked_at": "2026-12-05T07:22:34.471Z",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
@@ -35,6 +35,18 @@
       "published_at": "2026-12-04T17:29:00-08:00",
       "date_kind": "published",
       "title_zh": "英伟达向美国证监会披露高管内控失职，继续调查潜在出口管制违规并重新审查台湾地区部分受管制产品的出货合规性",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "805c523ed4bf278e4599",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-04T14:07:00-08:00",
+      "date_kind": "published",
+      "title_zh": "台积电宣布向美国亚利桑那州芯片制造基地追加1000亿美元投资",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -330,32 +342,22 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "9533042bc91df9210068",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-03T14:10:00-08:00",
+      "id": "81e76ba0e0e00cbc0671",
+      "title": "CMA response to Lord President of the Court of Session’s Draft Regulatory Statement",
+      "url": "https://www.gov.uk/government/publications/cma-response-to-lord-president-of-the-court-of-sessions-draft-regulatory-statement/cma-response-to-lord-president-of-the-court-of-sessions-draft-regulatory-statement",
+      "source": "英国竞争与市场管理局",
+      "source_id": "cma",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-04",
       "date_kind": "published",
-      "title_zh": "研究人员发现美国多家银行向Reddit、X等广告平台共享开户申请人的社会保障号码等个人信息",
+      "title_zh": "英国竞争与市场管理局就苏格兰法律服务监管草案提出意见，支持利用监管沙盒在保护消费者的同时试验法律科技等创新服务",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "48ba49ed49e3778bb05e",
-      "title": "违法违规收集使用个人信息 40款移动应用被点名",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741883.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-03T11:26:34+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 23,
-    "translated": 23,
+    "english": 24,
+    "translated": 24,
     "pending": 0,
     "error": null
   }
