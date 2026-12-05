@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T20:16:47.246Z",
+  "checked_at": "2026-12-05T21:18:25.056Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "5b5935909a68680576d4",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-05T10:51:00-08:00",
+      "date_kind": "published",
+      "title_zh": "YouTube宣布将完全由人工智能生成的音乐排除在订阅收入分配范围之外",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "d713d88d2fef15b8559f",
       "title": "Jensen Huang does not recall",
@@ -80,6 +92,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "d82a403de19bd83fdeea",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-05",
+      "date_kind": "published",
+      "title_zh": "数据分析平台Mixpanel披露新一起网络安全事件，第三方开源软件漏洞导致部分客户受影响，数据泄露范围尚未明确",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "2f1e07f4ee29d656fb08",
       "title": "GL.iNet admits using reverse shells on routers during breach response",
       "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
@@ -128,18 +152,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "1a4371454a0dc7216b20",
-      "title": "Texas investigating cyberattack on state environmental agency",
-      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-04T15:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国得克萨斯州调查州环境质量委员会遭受的网络攻击，部分政务系统及服务中断",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "27729823abe24643551d",
       "title": "Data centers and startups face big changes with new permitting bill",
       "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
@@ -149,18 +161,6 @@
       "published_at": "2026-12-04T14:14:01+00:00",
       "date_kind": "published",
       "title_zh": "据报道，美国新许可审批法已签署成法，禁止数据中心将电网接入及发电成本转嫁给其他电力用户",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "b9e90edbbeed782f4681",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-04T12:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国网络安全和基础设施安全局将3项已知遭利用漏洞纳入目录",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -196,18 +196,6 @@
       "date_kind": "published"
     },
     {
-      "id": "213cace9a09f6bd047b4",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T02:37:14-05:00",
-      "date_kind": "published",
-      "title_zh": "Acronis备份插件新漏洞已遭实际攻击利用，美国CISA要求联邦民事行政机构限期修复",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "2c2996ac7b32f567a99f",
       "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
@@ -229,6 +217,18 @@
       "published_at": "2026-12-03T16:35:00-08:00",
       "date_kind": "published",
       "title_zh": "美国参议员质疑黄仁勋就芯片对华流转所作证词，参议院委员会授权必要时传唤商务部长",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f9d22bbd0a96111e3fc5",
+      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "美国律师协会称人工智能驱动的恶意活动导致其网站已中断服务10天",
       "translation_model": "assistant-zh-v1"
     },
     {
