@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-05",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-05-laski-authority-modern-state.html",
+  "target_path": "articles/2026-12-05-laski-authority-modern-state.html",
+  "book": {
+    "author": "Harold J. Laski（哈罗德·J. 拉斯基）",
+    "original_title": "Authority in the Modern State",
+    "publisher": "Yale University Press",
+    "year": "1919",
+    "edition": "1919年3月初版；所据1919年11月第二次印刷本（非修订第二版）"
+  },
+  "source_urls": [
+    "https://device.report/m/54638b21a8c3129131567da5e24584cb4dcdf2ce13f7dd746009244aae567516",
+    "https://sclqld.org.au/catalogue/records/55165",
+    "https://books.google.com/books?id=9AFbAAAAIAAJ",
+    "https://www.routledge.com/Authority-in-the-Modern-State-Works-of-Harold-J-Laski/Various/p/book/9781315742687",
+    "https://doi.org/10.1111/1467-9248.12065",
+    "https://www.jstor.org/stable/1945966"
+  ],
+  "original_verification": "据完整1919年11月第二次印刷英文数字化转录核对题名页、版权页、序言、五章目录及各章代表性原文、第五章结尾和拉梅内书目附录；跨五章抽查30余处原文位置，不是逐句全文通读，未作逐页书影校勘；转录存在OCR讹误，不据讹字引文。",
+  "chapter_sources": [
+    "https://device.report/m/54638b21a8c3129131567da5e24584cb4dcdf2ce13f7dd746009244aae567516"
+  ],
+  "critics": [
+    {
+      "name": "Víctor M. Muñiz-Fraticelli",
+      "work": "The Problem of Pluralist Authority, Political Studies 62(3), 2014, 556–572",
+      "url": "https://doi.org/10.1111/1467-9248.12065",
+      "checked": "期刊公开摘要，关于拉斯基对团体自身权威解释不足的批评与一阶、二阶权威重构；未声称阅读全文"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html完整历史",
+    "classics-history.html完整旧索引",
+    "data/books.json",
+    "发布前最新main递归树（无Laski候选、无当日经典正文或记录）"
+  ],
+  "duplicate_found": false,
+  "sections": 54,
+  "prose_length": 11773,
+  "han_characters": 10817,
+  "comparison_current_paper_han": 3659,
+  "checked_at": "2026-12-05",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "article_blob_sha": "8b7567bb25159eec824834eb797eaeb6c7c743df",
+  "base_main_sha": "ef34feaae08fe01f5fb199c72649e5113a9edcb1",
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
