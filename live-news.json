@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T14:26:28.994Z",
-  "sources_ok": 14,
+  "checked_at": "2026-12-05T16:23:56Z",
+  "sources_ok": 11,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 6,
   "items": [
     {
       "id": "6fc5ed1bc4d4a1e3b7d3",
@@ -56,16 +56,6 @@
       "date_kind": "published"
     },
     {
-      "id": "43fa1ae7486e1f41c815",
-      "title": "OpenAI与马斯克官宣复合！从放话断供到上架最强GPT，只用了96天",
-      "url": "https://www.36kr.com/p/4098562313454597",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "人工智能治理",
-      "published_at": "2026-12-05T10:39:00+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "39c310c23ba3fb012435",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -75,6 +65,18 @@
       "published_at": "2026-12-04T17:29:00-08:00",
       "date_kind": "published",
       "title_zh": "英伟达向美国证监会披露高管内控失职，继续调查潜在出口管制违规并重新审查台湾地区部分受管制产品的出货合规性",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2f1e07f4ee29d656fb08",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-05",
+      "date_kind": "published",
+      "title_zh": "路由器厂商GL.iNet承认在处置网络安全事件时远程访问客户设备，是否获得用户授权尚不明确",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -350,8 +352,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
   }
