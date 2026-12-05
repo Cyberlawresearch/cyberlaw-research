@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T02:24:57.419Z",
+  "checked_at": "2026-12-05T04:18:51.628Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "5deaf53fb937965d0a9c",
+      "title": "武汉升级算力券政策 年度补贴总额提至1亿元",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743181.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-05T11:05:39+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "39c310c23ba3fb012435",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -78,16 +88,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "d9ca08f8c3a473983bf5",
-      "title": "从“应用市场”到“东盟出海口” 南宁AI产业加速起势",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10743078.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "芯片与算力",
-      "published_at": "2026-12-04T22:14:31+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "27729823abe24643551d",
       "title": "Data centers and startups face big changes with new permitting bill",
       "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
@@ -130,16 +130,6 @@
       "date_kind": "published",
       "title_zh": "美国网络安全和基础设施安全局将3项已知遭利用漏洞纳入目录",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "329365e1d51d04ee4e03",
-      "title": "吉林发力“人工智能+” 2030年产业规模欲达千亿元",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742965.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04T19:53:30+08:00",
-      "date_kind": "published"
     },
     {
       "id": "1157dacd31f196fe6ca6",
@@ -219,6 +209,18 @@
       "published_at": "2026-12-03T16:35:00-08:00",
       "date_kind": "published",
       "title_zh": "美国参议员质疑黄仁勋就芯片对华流转所作证词，参议院委员会授权必要时传唤商务部长",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "7a0e181a647a3cbd10a4",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "开源电子病历系统OpenEMR多项漏洞遭利用，攻击者窃取登录凭据",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -318,16 +320,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "7de0201a15d18df8680f",
-      "title": "DeepSeek改写规则，不是所有模型都能开源",
-      "url": "https://www.36kr.com/p/4097103784330247",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04T07:51:00+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "9533042bc91df9210068",
       "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
       "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
@@ -338,6 +330,16 @@
       "date_kind": "published",
       "title_zh": "研究人员发现美国多家银行向Reddit、X等广告平台共享开户申请人的社会保障号码等个人信息",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "48ba49ed49e3778bb05e",
+      "title": "违法违规收集使用个人信息 40款移动应用被点名",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741883.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-03T11:26:34+08:00",
+      "date_kind": "published"
     },
     {
       "id": "04260ad08d77a30fd426",
@@ -354,8 +356,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 23,
-    "translated": 23,
+    "english": 24,
+    "translated": 24,
     "pending": 0,
     "error": null
   }
