@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T09:24:58Z",
+  "checked_at": "2026-12-05T10:22:39Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -65,18 +65,6 @@
       "published_at": "2026-12-04T17:29:00-08:00",
       "date_kind": "published",
       "title_zh": "英伟达向美国证监会披露高管内控失职，继续调查潜在出口管制违规并重新审查台湾地区部分受管制产品的出货合规性",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "805c523ed4bf278e4599",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-04T14:07:00-08:00",
-      "date_kind": "published",
-      "title_zh": "台积电宣布向美国亚利桑那州芯片制造基地追加1000亿美元投资",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -230,18 +218,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "7a0e181a647a3cbd10a4",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "开源电子病历系统OpenEMR多项漏洞遭利用，攻击者窃取登录凭据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "f9d22bbd0a96111e3fc5",
       "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
       "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
@@ -251,18 +227,6 @@
       "published_at": "2026-12-04",
       "date_kind": "published",
       "title_zh": "美国律师协会称遭遇利用人工智能的网络攻击，网站已停止服务10天",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c479cb44db15c7532a94",
-      "title": "Polish public health institute restricts IT access after cyber incident",
-      "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "波兰国家公共卫生研究所发生网络安全事件，限制信息系统访问并通报数据保护监管机构",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -326,6 +290,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "55e0d79dc34f1318e3e7",
+      "title": "GDS Responsible AI Advisory Panel summary: 1 December 2026",
+      "url": "https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries/gds-responsible-ai-advisory-panel-summary-1-december-2026",
+      "source": "英国科学创新与技术部",
+      "source_id": "dsit",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04",
+      "date_kind": "updated",
+      "title_zh": "英国政府数字服务局公布负责任人工智能咨询小组会议纪要，讨论公共部门AI应用责任、个人智能体及医疗数据主权",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "9533042bc91df9210068",
       "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
       "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
@@ -338,6 +314,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "48ba49ed49e3778bb05e",
+      "title": "违法违规收集使用个人信息 40款移动应用被点名",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741883.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-03T11:26:34+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "04260ad08d77a30fd426",
       "title": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
@@ -348,12 +334,24 @@
       "date_kind": "published",
       "title_zh": "欧盟委员会初步认定Meta未能有效保护Instagram和Facebook用户免受诈骗广告侵害，违反《数字服务法》",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ec420abb8ae0238d2c02",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "英国拟禁止公共部门及国家关键基础设施运营者向勒索软件攻击者支付赎金",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
