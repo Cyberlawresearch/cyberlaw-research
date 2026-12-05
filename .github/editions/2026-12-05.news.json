@@ -3,14 +3,243 @@
   "column": "brief",
   "state": "draft",
   "page": "articles/2026-12-05-tech-law-brief.html",
-  "updated_at": "2026-12-05T19:03:48+08:00",
+  "updated_at": "2026-12-05T11:06:17.431Z",
   "base_main_sha": "e069d94e4c46354e8079e563dcaded4625b1a7fa",
   "phase": "research",
   "news_count": 0,
-  "items": [],
+  "items": [
+    {
+      "id": "miit-vehicle-admission",
+      "event_date": "2026-12-04",
+      "jurisdiction": "中国",
+      "institution": "工业和信息化部",
+      "title": "工信部发布道路机动车辆创新技术准入试行办法",
+      "original_title": "工业和信息化部关于印发《道路机动车辆生产企业及产品应用新技术、新工艺、新材料准入管理办法（试行）》的通知",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5adc87567b0d45458cb8c0e59b3fe903.html",
+      "fact": "12月4日，工信部公布道路机动车辆生产企业及产品应用新技术、新工艺、新材料准入管理试行办法，文件成文于11月24日。办法自2027年1月1日起施行。",
+      "legal_status": "正式公布，尚未施行",
+      "source_reviewed": true,
+      "deduplication": "对照11月28日至12月4日各期标题，未发现同一新增事件；相关历史正文进一步复核待完成",
+      "background": "",
+      "outlook": "",
+      "analysis": "",
+      "think_tank": "",
+      "paper": "",
+      "status": "candidate_verified_source"
+    },
+    {
+      "id": "wuhan-compute-voucher",
+      "event_date": "2026-12-04",
+      "jurisdiction": "中国",
+      "institution": "武汉市数据局",
+      "title": "武汉公布新版算力券实施进展，首批兑付材料12月8日截止",
+      "original_title": "武汉算力券首次惠及“一人公司”，单个主体市级补贴最高可达300万元",
+      "url": "https://www.wuhan.gov.cn/sy/whyw/202612/t20261205_2889766.shtml",
+      "fact": "12月4日，武汉市政府新闻办介绍新版算力券实施情况，首批兑付材料于12月1日至8日提交。已于10月29日施行的办法将年度补贴资金提高至1亿元，单个主体年度市级补贴上限为300万元，并纳入人工智能一人公司、科研机构和医疗机构等主体。自主可控算力按实际消费额的30%补贴，国产模型词元服务按20%补贴。",
+      "legal_status": "政策实施进展；报道12月5日",
+      "source_reviewed": true,
+      "deduplication": "对照11月28日至12月4日各期标题，未发现同一新增事件；相关历史正文进一步复核待完成",
+      "background": "",
+      "outlook": "",
+      "analysis": "",
+      "think_tank": "",
+      "paper": "",
+      "status": "candidate_verified_source"
+    },
+    {
+      "id": "mnr-ai",
+      "event_date": "2026-12-04",
+      "jurisdiction": "中国",
+      "institution": "自然资源部",
+      "title": "自然资源部介绍人工智能赋能自然资源管理实施安排",
+      "original_title": "中国自然资源部：持续推动人工智能更好服务资源安全保障",
+      "url": "https://www.chinanews.com/cj/2026/12-04/10743069.shtml",
+      "fact": "12月4日，自然资源部在发布会上介绍与国家发改委联合印发的《关于“人工智能+自然资源”的实施意见》。有关部门将推动中试平台、典型场景和智能底座建设，并探索设立人工智能应用科技支撑项目。实施意见提出，到2030年推动人工智能融入自然资源管理全链条。",
+      "legal_status": "政策解读及实施安排",
+      "source_reviewed": true,
+      "deduplication": "对照11月28日至12月4日各期标题，未发现同一新增事件；相关历史正文进一步复核待完成",
+      "background": "",
+      "outlook": "",
+      "analysis": "",
+      "think_tank": "",
+      "paper": "",
+      "status": "candidate_verified_source"
+    },
+    {
+      "id": "zhejiang-legal-agent",
+      "event_date": "2026-12-04",
+      "jurisdiction": "中国",
+      "institution": "浙江省司法厅",
+      "title": "浙江上线公共法律服务智能体“法问”",
+      "original_title": "浙江上线“法问”法律服务智能体 数智赋能普惠法治服务",
+      "url": "https://www.chinanews.com/sh/2026/12-04/10743049.shtml",
+      "fact": "12月4日，浙江上线由省司法厅牵头指导的法律服务智能体“法问”。系统依托12348浙江法网及省法治知识中心，为公众提供咨询、文书起草和线上申办，为企业提供合同审查、合规指导等服务，同时支持法律服务人员及政府部门开展相关工作。",
+      "legal_status": "服务上线",
+      "source_reviewed": true,
+      "deduplication": "对照11月28日至12月4日各期标题，未发现同一新增事件；相关历史正文进一步复核待完成",
+      "background": "",
+      "outlook": "",
+      "analysis": "",
+      "think_tank": "",
+      "paper": "",
+      "status": "candidate_verified_source"
+    },
+    {
+      "id": "doj-si-compliance",
+      "event_date": "2026-12-03",
+      "jurisdiction": "美国",
+      "institution": "司法部",
+      "title": "美国司法部发布超级智能企业合规指引",
+      "original_title": "Department of Justice Super Intelligence Task Force Issues Guidance for Corporate Compliance",
+      "url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+      "fact": "12月3日，美国司法部超级智能工作组发布企业合规指引，说明检察机关如何依据现有法律评估企业使用人工智能的合规情况。指引关注智能体授权范围、风险监测、管理层监督及独立测试，并明确不会创设新的法律义务。",
+      "legal_status": "检察合规指引",
+      "source_reviewed": true,
+      "deduplication": "对照11月28日至12月4日各期标题，未发现同一新增事件；相关历史正文进一步复核待完成",
+      "background": "",
+      "outlook": "",
+      "analysis": "",
+      "think_tank": "",
+      "paper": "",
+      "status": "candidate_verified_source"
+    },
+    {
+      "id": "us-permitting",
+      "event_date": "2026-12-03",
+      "jurisdiction": "美国",
+      "institution": "国会、总统",
+      "title": "美国新基础设施许可法涉及数据中心供电成本分担",
+      "original_title": "Data centers and startups face big changes with new permitting bill",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "fact": "据12月4日报道，美国总统于12月3日签署《两党美国可负担性与就业法》。报道指出，该法调整基础设施许可程序，并限制数据中心将电网接入及发电成本转嫁给其他电力用户。",
+      "legal_status": "媒体报道已签署成法；国会链接未能打开，需追加一手核查",
+      "source_reviewed": true,
+      "deduplication": "对照11月28日至12月4日各期标题，未发现同一新增事件；相关历史正文进一步复核待完成",
+      "background": "",
+      "outlook": "",
+      "analysis": "",
+      "think_tank": "",
+      "paper": "",
+      "status": "candidate"
+    },
+    {
+      "id": "texas-environment-cyber",
+      "event_date": "2026-12-03",
+      "jurisdiction": "美国",
+      "institution": "得克萨斯州环境质量委员会",
+      "title": "得克萨斯州环境监管机构确认遭网络攻击",
+      "original_title": "Texas investigating cyberattack on state environmental agency",
+      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "fact": "12月3日，得克萨斯州环境质量委员会网站及电话服务出现中断，次日该机构确认遭遇网络攻击。州网络安全部门参与调查，环境调查与许可办理仍继续开展，攻击性质尚未公布。",
+      "legal_status": "事件调查中；报道12月4日",
+      "source_reviewed": true,
+      "deduplication": "对照11月28日至12月4日各期标题，未发现同一新增事件；相关历史正文进一步复核待完成",
+      "background": "",
+      "outlook": "",
+      "analysis": "",
+      "think_tank": "",
+      "paper": "",
+      "status": "candidate_verified_source"
+    },
+    {
+      "id": "aba-cyber",
+      "event_date": "2026-12-04",
+      "jurisdiction": "美国",
+      "institution": "美国律师协会",
+      "title": "美国律师协会披露网站因人工智能辅助攻击持续停运",
+      "original_title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "fact": "12月4日，美国律师协会表示，其网站自11月24日起关闭，原因是大量利用人工智能的恶意活动。会员续费服务暂停，协会尚未公布恢复时间，也未确认是否有敏感资料泄露。",
+      "legal_status": "机构声明及事件处置",
+      "source_reviewed": true,
+      "deduplication": "对照11月28日至12月4日各期标题，未发现同一新增事件；相关历史正文进一步复核待完成",
+      "background": "",
+      "outlook": "",
+      "analysis": "",
+      "think_tank": "",
+      "paper": "",
+      "status": "candidate_verified_source"
+    },
+    {
+      "id": "apollo-openai",
+      "event_date": "2026-12-04",
+      "jurisdiction": "美国",
+      "institution": "Apollo Research、OpenAI",
+      "title": "Apollo Research研究负责人称OpenAI限制独立安全评估范围",
+      "original_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "fact": "12月4日，Apollo Research研究负责人公开表示，OpenAI将独立评估试点的范围限定为一个模型训练过程中的部分环节。有关争议涉及前沿模型第三方安全评估的实际访问范围。",
+      "legal_status": "评估机构负责人声明",
+      "source_reviewed": true,
+      "deduplication": "对照11月28日至12月4日各期标题，未发现同一新增事件；相关历史正文进一步复核待完成",
+      "background": "",
+      "outlook": "",
+      "analysis": "",
+      "think_tank": "",
+      "paper": "",
+      "status": "candidate_verified_source"
+    }
+  ],
   "coverage": {
     "live_news_snapshot": "2026-12-05T10:22:39Z",
-    "domestic_sources": []
+    "domestic_sources": [
+      {
+        "source": "工业和信息化部",
+        "entry_url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5adc87567b0d45458cb8c0e59b3fe903.html",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "武汉市政府",
+        "entry_url": "https://www.wuhan.gov.cn/sy/whyw/202612/t20261205_2889766.shtml",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com/cj/2026/12-04/10743069.shtml",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com/sh/2026/12-04/10743049.shtml",
+        "status": "checked_with_candidates"
+      }
+    ],
+    "international_sources": [
+      {
+        "source": "美国司法部",
+        "entry_url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "TechCrunch",
+        "entry_url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/texas-cyberattack-environmental-outage",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "TechCrunch",
+        "entry_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "status": "checked_with_candidates"
+      }
+    ],
+    "history_titles_reviewed": [
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+    ]
   },
   "checks": {
     "sources": false,
@@ -24,7 +253,9 @@
     "natural_chinese_reviewed": false
   },
   "next_actions": [
-    "逐条打开快讯及独立检索原文，核验并去重"
+    "继续逐来源巡视与国内不足6条专项复核",
+    "复核相关历史正文及原始法律文件",
+    "补足至少10条合格新闻并完成终检"
   ],
   "last_error": null,
   "publication": {
