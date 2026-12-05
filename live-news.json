@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T12:26:03.416Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-05T14:26:28.994Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 3,
   "items": [
     {
       "id": "6fc5ed1bc4d4a1e3b7d3",
@@ -206,18 +206,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "294996e8aa9e77209ecc",
-      "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
-      "url": "https://therecord.media/cryptography-google-chrome-security",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "谷歌计划自2027年3月15日起停止Chrome默认信任使用ECDSA P-256密钥的证书颁发机构",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "2f747c531c990e8b753e",
       "title": "Commission seeks feedback on Digital Services Act",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
@@ -299,6 +287,18 @@
       "published_at": "2026-12-04",
       "date_kind": "published",
       "title_zh": "安全研究人员发现攻击者正利用JetBrains TeamCity严重漏洞试图劫持软件构建代理",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2fe91a352c37e6905e1c",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "内存厂商芝奇官网遭入侵，软件官方下载链接被篡改并用于传播恶意软件",
       "translation_model": "assistant-zh-v1"
     },
     {
