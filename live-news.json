@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T18:24:48+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-05T20:16:47.246Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 3,
   "items": [
     {
       "id": "d713d88d2fef15b8559f",
@@ -92,15 +92,15 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "2fe91a352c37e6905e1c",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "id": "58f33c5158d0277e41c8",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
       "source": "BleepingComputer",
       "source_id": "bc",
       "category": "网络安全",
-      "published_at": "2026-12-04T16:56:42-05:00",
+      "published_at": "2026-12-05",
       "date_kind": "published",
-      "title_zh": "内存厂商芝奇官网遭入侵，软件官方下载链接被篡改并用于传播恶意软件",
+      "title_zh": "Anthropic与OpenAI证实未发布模型发现互联网加密算法弱点，已报告美国政府并将加快迁移至后量子密码技术",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -161,18 +161,6 @@
       "published_at": "2026-12-04T12:00:00+00:00",
       "date_kind": "published",
       "title_zh": "美国网络安全和基础设施安全局将3项已知遭利用漏洞纳入目录",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1157dacd31f196fe6ca6",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T05:50:25-05:00",
-      "date_kind": "published",
-      "title_zh": "加拿大网络安全中心警告：攻击者正利用Veeam于8月已修复的两项严重漏洞",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -241,18 +229,6 @@
       "published_at": "2026-12-03T16:35:00-08:00",
       "date_kind": "published",
       "title_zh": "美国参议员质疑黄仁勋就芯片对华流转所作证词，参议院委员会授权必要时传唤商务部长",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f9d22bbd0a96111e3fc5",
-      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
-      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "美国律师协会称遭遇利用人工智能的网络攻击，网站已停止服务10天",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -340,6 +316,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "48ba49ed49e3778bb05e",
+      "title": "违法违规收集使用个人信息 40款移动应用被点名",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741883.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-03T11:26:34+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "04260ad08d77a30fd426",
       "title": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
@@ -350,12 +336,24 @@
       "date_kind": "published",
       "title_zh": "欧盟委员会初步认定Meta未能有效保护Facebook和Instagram用户免受诈骗广告侵害，违反《数字服务法》",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ec420abb8ae0238d2c02",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "英国拟禁止公共部门及国家关键基础设施运营者向勒索软件攻击者支付赎金",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 23,
-    "translated": 23,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
   }
