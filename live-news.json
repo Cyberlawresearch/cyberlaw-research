@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T09:24:33+08:00",
+  "checked_at": "2026-12-05T02:24:57.419Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "39c310c23ba3fb012435",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-04T17:29:00-08:00",
+      "date_kind": "published",
+      "title_zh": "英伟达向美国证监会披露高管内控失职，继续调查潜在出口管制违规并重新审查台湾地区部分受管制产品的出货合规性",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "2fe91a352c37e6905e1c",
       "title": "G.SKILL website hacked to distribute malware in software downloads",
@@ -39,18 +51,6 @@
       "published_at": "2026-12-04T17:30:00+00:00",
       "date_kind": "published",
       "title_zh": "美国司法部发布企业人工智能合规评估指引，明确不对人工智能部署实施普遍监管",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "b34a9440190f07701779",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T10:00:10-05:00",
-      "date_kind": "published",
-      "title_zh": "观点：人工智能降低设备自主改造和网络攻击的技术门槛",
       "translation_model": "assistant-zh-v1"
     },
     {
