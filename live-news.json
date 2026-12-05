@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T16:23:56Z",
-  "sources_ok": 11,
+  "checked_at": "2026-12-05T17:04:02.670398+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 6,
+  "sources_failed": 2,
   "items": [
     {
       "id": "6fc5ed1bc4d4a1e3b7d3",
@@ -26,11 +26,21 @@
       "date_kind": "published"
     },
     {
+      "id": "6ad193077ee996943acd",
+      "title": "2026中国人工智能大会在成都开幕 聚焦前沿技术与人才培养",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743321.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-05T16:11:44+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "0ff5cee727c689845567",
       "title": "英国多项社保线上服务逐步恢复 网络攻击事件仍在排查",
       "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743229.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-scroll",
+      "source_id": "cns-world",
       "category": "网络安全",
       "published_at": "2026-12-05T13:25:49+08:00",
       "date_kind": "published"
@@ -80,6 +90,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "2fe91a352c37e6905e1c",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04T16:56:42-05:00",
+      "date_kind": "published",
+      "title_zh": "内存厂商芝奇官网遭入侵，软件官方下载链接被篡改并用于传播恶意软件",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "01d91e532b58ddf318b4",
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
@@ -104,6 +126,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "b34a9440190f07701779",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04T10:00:10-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "1a4371454a0dc7216b20",
       "title": "Texas investigating cyberattack on state environmental agency",
       "url": "https://therecord.media/texas-cyberattack-environmental-outage",
@@ -114,6 +146,16 @@
       "date_kind": "published",
       "title_zh": "美国得克萨斯州调查州环境质量委员会遭受的网络攻击，部分政务系统及服务中断",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "529eb14ae2c212f98df0",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04T09:15:23-05:00",
+      "date_kind": "published"
     },
     {
       "id": "27729823abe24643551d",
@@ -138,6 +180,16 @@
       "date_kind": "published",
       "title_zh": "美国网络安全和基础设施安全局将3项已知遭利用漏洞纳入目录",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "1157dacd31f196fe6ca6",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04T05:50:25-05:00",
+      "date_kind": "published"
     },
     {
       "id": "e724302b2e16caa5f38d",
@@ -169,6 +221,16 @@
       "source_id": "cns-law",
       "category": "平台与数字竞争",
       "published_at": "2026-12-04T16:33:43+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "213cace9a09f6bd047b4",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04T02:37:14-05:00",
       "date_kind": "published"
     },
     {
@@ -278,83 +340,13 @@
       "date_kind": "published",
       "title_zh": "波兰国家公共卫生研究所发生网络安全事件，限制信息系统访问并向数据保护监管机构报告",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "759baee8b3a13bdf6832",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "安全研究人员发现攻击者正利用JetBrains TeamCity严重漏洞试图劫持软件构建代理",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "2fe91a352c37e6905e1c",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "内存厂商芝奇官网遭入侵，软件官方下载链接被篡改并用于传播恶意软件",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "9533042bc91df9210068",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-03T14:10:00-08:00",
-      "date_kind": "published",
-      "title_zh": "安全研究人员发现，美国多家银行通过网站追踪工具向Reddit、X等广告平台传输开户申请人的社会保障号码等个人信息",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "48ba49ed49e3778bb05e",
-      "title": "违法违规收集使用个人信息 40款移动应用被点名",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741883.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-03T11:26:34+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "04260ad08d77a30fd426",
-      "title": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-03",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会初步认定Meta未能有效保护Instagram和Facebook用户免受诈骗广告侵害，违反《数字服务法》",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ec420abb8ae0238d2c02",
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-03",
-      "date_kind": "published",
-      "title_zh": "英国拟禁止公共部门及国家关键基础设施运营者向勒索软件攻击者支付赎金",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 22,
-    "pending": 0,
+    "translated": 18,
+    "pending": 4,
     "error": null
   }
 }
