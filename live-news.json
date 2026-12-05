@@ -37,7 +37,9 @@
       "source_id": "record",
       "category": "人工智能治理",
       "published_at": "2026-12-04T17:30:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国司法部发布企业人工智能合规评估指引，明确不对人工智能部署实施普遍监管",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "b34a9440190f07701779",
@@ -47,7 +49,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T10:00:10-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "观点：人工智能降低设备自主改造和网络攻击的技术门槛",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "1a4371454a0dc7216b20",
@@ -79,7 +83,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T09:15:23-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "安全研究人员发现，黑客利用820条YouTube视频向Roblox玩家传播窃取信息的恶意软件",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "d9ca08f8c3a473983bf5",
@@ -141,7 +147,9 @@
       "source_id": "cisa-alerts",
       "category": "网络安全",
       "published_at": "2026-12-04T12:00:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国网络安全和基础设施安全局将3项已知遭利用漏洞纳入目录",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "329365e1d51d04ee4e03",
@@ -343,8 +351,8 @@
   "translation": {
     "model": "assistant-zh-v1",
     "english": 21,
-    "translated": 17,
-    "pending": 4,
+    "translated": 21,
+    "pending": 0,
     "error": null
   }
 }
