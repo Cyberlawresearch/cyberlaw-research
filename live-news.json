@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T23:49:48.605414+00:00",
-  "sources_ok": 14,
+  "checked_at": "2026-12-05T09:24:33+08:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 4,
   "items": [
     {
       "id": "2fe91a352c37e6905e1c",
@@ -66,16 +66,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "8af984a2a19518f446ff",
-      "title": "珠海奕源半导体材料产业基地二期开工 总投资约50亿元",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743113.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-04T22:41:53+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "529eb14ae2c212f98df0",
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
@@ -127,16 +117,6 @@
       "source_id": "cns-scroll",
       "category": "人工智能治理",
       "published_at": "2026-12-04T21:24:39+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "1a4c9d742eaed70582a2",
-      "title": "郑州传感产业向“新”而行 链接人工智能新赛道",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743007.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04T20:49:31+08:00",
       "date_kind": "published"
     },
     {
@@ -242,6 +222,30 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "759baee8b3a13bdf6832",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "安全研究人员发现攻击者尝试利用JetBrains TeamCity严重漏洞接管软件构建代理，厂商已提供修复补丁",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f9d22bbd0a96111e3fc5",
+      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "美国律师协会称遭遇利用人工智能的网络攻击，网站已停止服务10天",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "c479cb44db15c7532a94",
       "title": "Polish public health institute restricts IT access after cyber incident",
       "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
@@ -263,18 +267,6 @@
       "published_at": "2026-12-04",
       "date_kind": "published",
       "title_zh": "谷歌计划自2027年3月15日起停止Chrome默认信任使用ECDSA P-256密钥的证书颁发机构",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "7a0e181a647a3cbd10a4",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "开源电子病历系统OpenEMR多项漏洞遭实际利用，攻击者窃取登录凭证",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -346,12 +338,24 @@
       "date_kind": "published",
       "title_zh": "研究人员发现美国多家银行向Reddit、X等广告平台共享开户申请人的社会保障号码等个人信息",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "04260ad08d77a30fd426",
+      "title": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-03",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会初步认定Meta未能有效保护Instagram和Facebook用户免受诈骗广告侵害，违反《数字服务法》",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 23,
+    "translated": 23,
     "pending": 0,
     "error": null
   }
