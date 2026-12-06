@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T00:25:02.337Z",
+  "checked_at": "2026-12-06T02:19:49.130Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "667330fdd47123a3119d",
+      "title": "哪些情形算跨境赌博？新防治条例明确了→",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743574.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-06T08:31:32+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "eb8474a4dbc12f5846f9",
       "title": "英国扶持量子科技企业 助推新一轮再工业化",
@@ -69,6 +79,16 @@
       "source_id": "cns-china",
       "category": "网络安全",
       "published_at": "2026-12-05T18:11:00+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "2144798ad034c7dbb0cd",
+      "title": "国家级脑机接口数据中心启动筹建",
+      "url": "https://www.36kr.com/newsflashes/4098968222598408",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-05T16:32:00+08:00",
       "date_kind": "published"
     },
     {
@@ -326,16 +346,6 @@
       "date_kind": "published",
       "title_zh": "欧盟修订《数字欧洲计划》工作方案，加强网络安全、未成年人年龄核验及自主可信人工智能建设",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "48ba49ed49e3778bb05e",
-      "title": "违法违规收集使用个人信息 40款移动应用被点名",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741883.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-03T11:26:34+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
