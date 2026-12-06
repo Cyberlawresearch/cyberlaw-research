@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T21:25:11+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-06T22:23:10+00:00",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 3,
   "items": [
+    {
+      "id": "2a85c7e34ed3dd7f116b",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-06T13:42:00-08:00",
+      "date_kind": "published",
+      "title_zh": "AI应用开发平台Anything宣布停止应用构建及托管服务，用户须在2027年3月4日前迁移或导出项目数据",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "5a04c1dedaceb89b51d9",
       "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
@@ -113,6 +125,18 @@
       "published_at": "2026-12-06",
       "date_kind": "published",
       "title_zh": "美国信安金融集团遭遇网络攻击后主动关闭全部系统，暂未发现客户数据或账户受到影响",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "674808351629a9f07b01",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-06",
+      "date_kind": "published",
+      "title_zh": "研究人员利用ARTEX人工智能渗透测试工具的漏洞开发反击型蜜罐，提醒未经授权的网络反击存在法律风险",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -319,30 +343,6 @@
       "published_at": "2026-12-04",
       "date_kind": "published",
       "title_zh": "美国外卖平台DoorDash称攻击者利用人工智能工具窃取客户及员工信息",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "96a2d76bea6e9fcf1cf0",
-      "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "欧盟修订《数字欧洲计划》工作方案，加大对网络安全、未成年人年龄验证及自主人工智能的支持",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "55e0d79dc34f1318e3e7",
-      "title": "GDS Responsible AI Advisory Panel summary: 1 December 2026",
-      "url": "https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries/gds-responsible-ai-advisory-panel-summary-1-december-2026",
-      "source": "英国科学创新与技术部",
-      "source_id": "dsit",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04",
-      "date_kind": "updated",
-      "title_zh": "英国政府数字服务局公布负责任人工智能咨询委员会会议纪要，讨论公共服务智能体应用及责任机制",
       "translation_model": "assistant-zh-v1"
     }
   ],
