@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T12:25:51.399Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-06T13:25:02.072Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 3,
   "items": [
     {
       "id": "d77a3009a28a1a002074",
@@ -13,16 +13,6 @@
       "source_id": "cns-finance",
       "category": "网络安全",
       "published_at": "2026-12-06T17:31:55+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "3f7b01634a03e0b2c34a",
-      "title": "摩尔线程：面向大模型训练的20000卡全功能GPU产品交付",
-      "url": "https://www.36kr.com/newsflashes/4100539372061957",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "芯片与算力",
-      "published_at": "2026-12-06T17:24:00+08:00",
       "date_kind": "published"
     },
     {
@@ -83,16 +73,6 @@
       "source_id": "36kr",
       "category": "人工智能治理",
       "published_at": "2026-12-06T10:21:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "667330fdd47123a3119d",
-      "title": "哪些情形算跨境赌博？新防治条例明确了→",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743574.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-06T08:31:32+08:00",
       "date_kind": "published"
     },
     {
@@ -338,12 +318,36 @@
       "date_kind": "published",
       "title_zh": "波兰国家公共卫生研究所遭遇网络安全事件后限制信息系统访问，并向数据保护监管机构报告",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "edc2f3c402fc8b8b6c46",
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会初步认定Meta未能充分防范Facebook和Instagram诈骗广告，最高可能处以全球年营业额6%的罚款",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "7a0e181a647a3cbd10a4",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "开源电子病历系统OpenEMR多项漏洞已遭实际攻击利用，攻击者窃取登录凭据",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 17,
-    "translated": 17,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
