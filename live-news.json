@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T07:16:45.957424+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-06T08:23:19+00:00",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 3,
   "items": [
     {
       "id": "04fadff8e5fc043a98a2",
@@ -13,16 +13,6 @@
       "source_id": "cns-scroll",
       "category": "人工智能治理",
       "published_at": "2026-12-06T14:23:46+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "1c94faaafa25a4904007",
-      "title": "矿产资源转化提高 药物筛选效率提升……人工智能助力多产业提质升级",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743674.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-06T14:18:24+08:00",
       "date_kind": "published"
     },
     {
@@ -56,16 +46,6 @@
       "date_kind": "published"
     },
     {
-      "id": "1494966487a227d0c13b",
-      "title": "从“算力网”到“裁判舞” 年度学科热词里的时代镜像",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743614.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "芯片与算力",
-      "published_at": "2026-12-06T10:35:20+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "f0bf41dc38dc2ead494f",
       "title": "多地出台智能网联汽车产业新政，加速布局L3、L4级高阶自动驾驶",
       "url": "https://www.36kr.com/newsflashes/4100124058665987",
@@ -73,16 +53,6 @@
       "source_id": "36kr",
       "category": "人工智能治理",
       "published_at": "2026-12-06T10:21:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "c1c67939c087ccddad31",
-      "title": "“算力金属”爆发，价格大涨350%！",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743578.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-06T08:49:04+08:00",
       "date_kind": "published"
     },
     {
@@ -159,6 +129,16 @@
       "source_id": "36kr",
       "category": "个人信息与数据",
       "published_at": "2026-12-05T16:32:00+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "77c0d76f8be096ad26e7",
+      "title": "直播间用“下单贴片”营造爆单假象 是“烘托氛围”还是虚假宣传？",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-05/10743340.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-05T16:18:48+08:00",
       "date_kind": "published"
     },
     {
@@ -306,6 +286,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "40b0b748f9b5457efb4f",
+      "title": "“净网为民 共治共享”2026网络执法成效主题宣传活动在天津举行",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-04/10742826.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "网络安全",
+      "published_at": "2026-12-04T16:33:43+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "213cace9a09f6bd047b4",
       "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
       "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
@@ -328,12 +318,36 @@
       "date_kind": "published",
       "title_zh": "美国参议员质疑黄仁勋就芯片对华流转所作证词，参议院委员会授权必要时传唤商务部长",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2f747c531c990e8b753e",
+      "title": "Commission seeks feedback on Digital Services Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会就《数字服务法》实施情况启动公开征求意见，拟于2027年11月完成评估",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "32450541b8f9ce412d98",
+      "title": "Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "芯片与算力",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会执行副主席介绍《芯片法案2.0》提案，呼吁欧洲议会与理事会尽快达成一致",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 17,
-    "translated": 17,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
