@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T15:23:12Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-06T16:19:54Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 3,
   "items": [
     {
       "id": "3ad522e9b0871d78d488",
@@ -54,6 +54,18 @@
       "category": "人工智能治理",
       "published_at": "2026-12-06T10:21:00+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "e0730224fe35111a2f5a2",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-06",
+      "date_kind": "published",
+      "title_zh": "澳大利亚辅助生殖医疗机构Monash IVF披露患者健康及生育治疗信息泄露，已向监管机构报告",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "30dcb36e482c6904992c",
@@ -309,18 +321,6 @@
       "published_at": "2026-12-04",
       "date_kind": "published",
       "title_zh": "开源电子病历系统OpenEMR多项漏洞已遭实际攻击利用，攻击者窃取登录凭据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1a4371454a0dc7216b20",
-      "title": "Texas investigating cyberattack on state environmental agency",
-      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "美国得克萨斯州调查州环境监管机构遭受的网络攻击，部分系统和服务中断",
       "translation_model": "assistant-zh-v1"
     },
     {
