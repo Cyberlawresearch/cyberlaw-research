@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T23:09:13.006858+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-06T00:25:02.337Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 3,
   "items": [
+    {
+      "id": "eb8474a4dbc12f5846f9",
+      "title": "英国扶持量子科技企业 助推新一轮再工业化",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743559.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "芯片与算力",
+      "published_at": "2026-12-06T07:17:30+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "00f3e01a8baf426cea5b",
+      "title": "纯玩团变购物团，网络平台“低价游”套路重重",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743554.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-06T06:42:54+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "30dcb36e482c6904992c",
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -59,26 +79,6 @@
       "source_id": "cns-law",
       "category": "平台与数字竞争",
       "published_at": "2026-12-05T16:18:48+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "6ad193077ee996943acd",
-      "title": "2026中国人工智能大会在成都开幕 聚焦前沿技术与人才培养",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743321.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-05T16:11:44+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "0ff5cee727c689845567",
-      "title": "英国多项社保线上服务逐步恢复 网络攻击事件仍在排查",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743229.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "网络安全",
-      "published_at": "2026-12-05T13:25:49+08:00",
       "date_kind": "published"
     },
     {
@@ -174,18 +174,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "b34a9440190f07701779",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T10:00:10-05:00",
-      "date_kind": "published",
-      "title_zh": "人工智能降低设备自主改造和网络攻击的技术门槛（赞助文章）",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "1a4371454a0dc7216b20",
       "title": "Texas investigating cyberattack on state environmental agency",
       "url": "https://therecord.media/texas-cyberattack-environmental-outage",
@@ -268,16 +256,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "40b0b748f9b5457efb4f",
-      "title": "“净网为民 共治共享”2026网络执法成效主题宣传活动在天津举行",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-04/10742826.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-04T16:33:43+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "458d16cbba8b2a9d7539",
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
@@ -287,6 +265,18 @@
       "published_at": "2026-12-03T16:35:00-08:00",
       "date_kind": "published",
       "title_zh": "美国参议员质疑黄仁勋就芯片对华流转所作证词，参议院委员会授权必要时传唤商务部长",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "e638f08d564599268838",
+      "title": "DoorDash says AI tools used to steal user data",
+      "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "美国外卖平台DoorDash称攻击者利用人工智能工具窃取客户及员工信息",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -336,6 +326,16 @@
       "date_kind": "published",
       "title_zh": "欧盟修订《数字欧洲计划》工作方案，加强网络安全、未成年人年龄核验及自主可信人工智能建设",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "48ba49ed49e3778bb05e",
+      "title": "违法违规收集使用个人信息 40款移动应用被点名",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741883.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-03T11:26:34+08:00",
+      "date_kind": "published"
     }
   ],
   "translation": {
