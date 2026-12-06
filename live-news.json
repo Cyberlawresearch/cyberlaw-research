@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T18:25:33+00:00",
-  "sources_ok": 14,
+  "checked_at": "2026-12-06T19:25:20+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 4,
   "items": [
     {
       "id": "91ae6dc2d53c57a88fdd",
@@ -79,6 +79,18 @@
       "published_at": "2026-12-06",
       "date_kind": "published",
       "title_zh": "美国联邦调查局建议政府和企业采用自动化防御措施，应对人工智能驱动的网络攻击",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "0b5574bdcccb362504cc",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-06",
+      "date_kind": "published",
+      "title_zh": "美国信安金融集团遭遇网络攻击后主动关闭全部系统，暂未发现客户数据或账户受到影响",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -181,18 +193,6 @@
       "published_at": "2026-12-05",
       "date_kind": "published",
       "title_zh": "路由器厂商GL.iNet承认在处置网络安全事件时远程访问客户设备，是否获得用户授权尚不明确",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "2fe91a352c37e6905e1c",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T16:56:42-05:00",
-      "date_kind": "published",
-      "title_zh": "芝奇（G.SKILL）官网遭入侵，攻击者篡改软件下载链接传播恶意软件",
       "translation_model": "assistant-zh-v1"
     },
     {
