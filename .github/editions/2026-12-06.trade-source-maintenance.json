@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-06",
+  "scope": "trade-watch external source link corrections",
+  "baseline_main": "72bcdb52821c5a46a804de39f52caa596699dbbe",
+  "diagnostic_run": 47650372389,
+  "diagnostic_job": 146084789426,
+  "original_errors": [
+    {
+      "url": "https://www.consilium.europa.eu/en/meetings/compet/2026/12/03/",
+      "error": "403 Client Error: Forbidden for url: https://www.consilium.europa.eu/en/meetings/compet/2026/12/03/",
+      "replacement": "https://irish-presidency.consilium.europa.eu/en/news/results-of-the-competitiveness-council-internal-market-and-industry-03-december-2026/",
+      "verified": "Opened independent published full text or official meeting results; content and document identity compared",
+      "actions_recheck": "pending"
+    },
+    {
+      "url": "https://regulations.justia.com/regulations/fedreg/2026/12/04/2026-24568.html",
+      "error": "403 Client Error: Forbidden for url: https://regulations.justia.com/regulations/fedreg/2026/12/04/2026-24568.html",
+      "replacement": "https://thefederalregister.org/documents/2026-24568/chromium-trioxide-from-india-and-the-republic-of-t-rkiye-antidumping-duty-orders",
+      "verified": "Opened independent published full text or official meeting results; content and document identity compared",
+      "actions_recheck": "pending"
+    },
+    {
+      "url": "https://regulations.justia.com/regulations/fedreg/2026/12/04/2026-24663.html",
+      "error": "403 Client Error: Forbidden for url: https://regulations.justia.com/regulations/fedreg/2026/12/04/2026-24663.html",
+      "replacement": "https://thefederalregister.org/documents/2026-24663/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-the-people-s-republic-of-china-final-results-of-the",
+      "verified": "Opened independent published full text or official meeting results; content and document identity compared",
+      "actions_recheck": "pending"
+    },
+    {
+      "url": "https://regulations.justia.com/regulations/fedreg/2026/12/04/2026-24668.html",
+      "error": "403 Client Error: Forbidden for url: https://regulations.justia.com/regulations/fedreg/2026/12/04/2026-24668.html",
+      "replacement": "https://thefederalregister.org/documents/2026-24668/certain-paper-plates-from-the-people-s-republic-of-china-preliminary-results-and-rescission-in-part-of-antidumping-duty-",
+      "verified": "Opened independent published full text or official meeting results; content and document identity compared",
+      "actions_recheck": "pending"
+    }
+  ],
+  "additional_corroboration": "https://agenceurope.eu/en/bulletin/article/13996/4/industrial-accelerator-act-eu27-ministers-express-remaining-concerns-ahead-of-new-compromise-text",
+  "validation": "Exactly four source URLs and one source label changed; seven news cards and all non-source text preserved. Original denied destinations not retried.",
+  "publication": "pending",
+  "note": "No change to tests, schedule, account data or other reader pages."
+}
