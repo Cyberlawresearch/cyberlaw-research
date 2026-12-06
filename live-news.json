@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T19:25:20+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-06T20:25:55+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 2,
   "items": [
     {
       "id": "91ae6dc2d53c57a88fdd",
@@ -160,6 +160,16 @@
       "date_kind": "published"
     },
     {
+      "id": "5deaf53fb937965d0a9c",
+      "title": "武汉升级算力券政策 年度补贴总额提至1亿元",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743181.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-05T11:05:39+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "39c310c23ba3fb012435",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -220,18 +230,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "1a4371454a0dc7216b20",
-      "title": "Texas investigating cyberattack on state environmental agency",
-      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-04T15:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国得克萨斯州调查州环境监管机构遭受的网络攻击，部分系统和服务中断",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "27729823abe24643551d",
       "title": "Data centers and startups face big changes with new permitting bill",
       "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
@@ -242,6 +240,16 @@
       "date_kind": "published",
       "title_zh": "据报道，美国新许可审批法已签署成法，禁止数据中心将电网接入及发电成本转嫁给其他电力用户",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f4c4708f7fbd762f9560",
+      "title": "浙江上线“法问”法律服务智能体 数智赋能普惠法治服务",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743049.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04T21:24:39+08:00",
+      "date_kind": "published"
     },
     {
       "id": "b9e90edbbeed782f4681",
@@ -278,26 +286,6 @@
       "date_kind": "published",
       "title_zh": "澳大利亚零售商Woolworths披露数据泄露事件，涉事数据库含约1400万条客户及会员记录，实际受影响人数仍在核查",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "40b0b748f9b5457efb4f",
-      "title": "“净网为民 共治共享”2026网络执法成效主题宣传活动在天津举行",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-04/10742826.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "网络安全",
-      "published_at": "2026-12-04T16:33:43+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "0fdf9eece9b121edcd3c",
-      "title": "国务院食安办发布强化食品安全全链条监管创新案例",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742666.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04T14:11:33+08:00",
-      "date_kind": "published"
     },
     {
       "id": "2f747c531c990e8b753e",
@@ -345,6 +333,18 @@
       "published_at": "2026-12-04",
       "date_kind": "published",
       "title_zh": "欧盟修订《数字欧洲计划》工作方案，加大对网络安全、未成年人年龄验证及自主人工智能的支持",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "55e0d79dc34f1318e3e7",
+      "title": "GDS Responsible AI Advisory Panel summary: 1 December 2026",
+      "url": "https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries/gds-responsible-ai-advisory-panel-summary-1-december-2026",
+      "source": "英国科学创新与技术部",
+      "source_id": "dsit",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04",
+      "date_kind": "updated",
+      "title_zh": "英国政府数字服务局公布负责任人工智能咨询委员会会议纪要，讨论公共服务智能体应用及责任机制",
       "translation_model": "assistant-zh-v1"
     }
   ],
