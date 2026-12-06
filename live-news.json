@@ -187,7 +187,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T16:56:42-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "芝奇（G.SKILL）官网遭入侵，攻击者篡改软件下载链接传播恶意软件",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "01d91e532b58ddf318b4",
@@ -214,16 +216,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "b34a9440190f07701779",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T10:00:10-05:00",
-      "date_kind": "published"
-    },
-    {
       "id": "1a4371454a0dc7216b20",
       "title": "Texas investigating cyberattack on state environmental agency",
       "url": "https://therecord.media/texas-cyberattack-environmental-outage",
@@ -231,7 +223,9 @@
       "source_id": "record",
       "category": "网络安全",
       "published_at": "2026-12-04T15:00:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国得克萨斯州调查州环境监管机构遭受的网络攻击，部分系统和服务中断",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "529eb14ae2c212f98df0",
@@ -241,7 +235,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T09:15:23-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "攻击者利用820段YouTube视频传播伪装成Roblox游戏工具的恶意软件",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "27729823abe24643551d",
@@ -275,7 +271,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T05:50:25-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "加拿大网络安全中心警告，Veeam服务商管理平台两项已于8月修复的严重漏洞正遭实际攻击利用",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "0b41cbeabbbbc73946b4",
@@ -338,9 +336,9 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 15,
-    "pending": 5,
+    "english": 19,
+    "translated": 19,
+    "pending": 0,
     "error": null
   }
 }
