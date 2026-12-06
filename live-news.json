@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T03:24:58.000Z",
+  "checked_at": "2026-12-06T04:26:31.592Z",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
@@ -13,6 +13,16 @@
       "source_id": "cns-finance",
       "category": "平台与数字竞争",
       "published_at": "2026-12-06T11:19:19+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "c685f1ee39a36647f61e",
+      "title": "凯迪拉克：已对“虚假召回”诈骗行为取证，将追责",
+      "url": "https://www.36kr.com/newsflashes/4100180698023172",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-06T11:19:00+08:00",
       "date_kind": "published"
     },
     {
@@ -236,18 +246,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "529eb14ae2c212f98df0",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T09:15:23-05:00",
-      "date_kind": "published",
-      "title_zh": "黑客利用820个YouTube视频传播以Roblox游戏为幌子的恶意软件",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "27729823abe24643551d",
       "title": "Data centers and startups face big changes with new permitting bill",
       "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
@@ -308,6 +306,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "294996e8aa9e77209ecc",
+      "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+      "url": "https://therecord.media/cryptography-google-chrome-security",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "谷歌Chrome将于2027年3月停止信任使用P-256算法签名的相关证书，具体密码学漏洞尚未证实",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "e638f08d564599268838",
       "title": "DoorDash says AI tools used to steal user data",
       "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
@@ -317,18 +327,6 @@
       "published_at": "2026-12-04",
       "date_kind": "published",
       "title_zh": "美国外卖平台DoorDash称攻击者利用人工智能工具窃取客户及员工信息",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f9d22bbd0a96111e3fc5",
-      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
-      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "美国律师协会称人工智能驱动的恶意活动导致其网站已中断服务10天",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -346,8 +344,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 18,
+    "translated": 18,
     "pending": 0,
     "error": null
   }
