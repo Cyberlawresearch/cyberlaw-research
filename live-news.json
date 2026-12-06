@@ -1,10 +1,40 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T02:19:49.130Z",
-  "sources_ok": 14,
+  "checked_at": "2026-12-06T03:24:58.000Z",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "35abe1112526cbe4ea93",
+      "title": "二手平台卖闲置要交税？官方给说法了！",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743624.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-06T11:19:19+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "06c185b7a8567b027790",
+      "title": "渣打银行数字银行服务出现大范围故障",
+      "url": "https://www.36kr.com/newsflashes/4100106862511105",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "网络安全",
+      "published_at": "2026-12-06T10:41+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "f0bf41dc38dc2ead494f",
+      "title": "多地出台智能网联汽车产业新政，加速布局L3、L4级高阶自动驾驶",
+      "url": "https://www.36kr.com/newsflashes/4100124058665987",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "人工智能治理",
+      "published_at": "2026-12-06T10:21+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "667330fdd47123a3119d",
       "title": "哪些情形算跨境赌博？新防治条例明确了→",
@@ -254,16 +284,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "e724302b2e16caa5f38d",
-      "title": "工信部：规范互联网数据中心业务计费管理工作",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742833.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-04T16:39:15+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "0b41cbeabbbbc73946b4",
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
       "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
@@ -322,36 +342,12 @@
       "date_kind": "published",
       "title_zh": "欧盟委员会启动《数字服务法》实施评估并公开征求意见，意见征集截至2027年1月22日",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "32450541b8f9ce412d98",
-      "title": "Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "芯片与算力",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会执行副主席维尔库宁向半导体行业介绍《芯片法案2.0》提案，呼吁欧盟立法机构尽快达成一致",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "96a2d76bea6e9fcf1cf0",
-      "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "欧盟修订《数字欧洲计划》工作方案，加强网络安全、未成年人年龄核验及自主可信人工智能建设",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
