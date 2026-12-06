@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T20:25:55+00:00",
+  "checked_at": "2026-12-06T21:25:11+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
   "items": [
     {
-      "id": "91ae6dc2d53c57a88fdd",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "id": "5a04c1dedaceb89b51d9",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
       "source": "TechCrunch",
       "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-06T08:32:00-08:00",
+      "category": "芯片与算力",
+      "published_at": "2026-12-06T12:29:00-08:00",
       "date_kind": "published",
-      "title_zh": "Pangram首席执行官承认AI文本检测工具可能误判，人机混合创作内容的识别准确性仍需提高",
+      "title_zh": "美国司法部长称目前没有证据表明英伟达违反刑事法律，司法部仍在调查受管制服务器如何流入中国",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -50,6 +50,16 @@
       "date_kind": "published"
     },
     {
+      "id": "1c94faaafa25a4904007",
+      "title": "矿产资源转化提高 药物筛选效率提升……人工智能助力多产业提质升级",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743674.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-06T14:18:24+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "35abe1112526cbe4ea93",
       "title": "二手平台卖闲置要交税？官方给说法了！",
       "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743624.shtml",
@@ -68,6 +78,18 @@
       "category": "人工智能治理",
       "published_at": "2026-12-06T10:21:00+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "af75c21e0ebf65af7405",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-06",
+      "date_kind": "published",
+      "title_zh": "美国利宝互助保险公司调查第三方服务商数据泄露事件，黑客声称已公开客户信息及住宅照片",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "94f3bf2a7f05b04edc73",
@@ -252,30 +274,6 @@
       "date_kind": "published"
     },
     {
-      "id": "b9e90edbbeed782f4681",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-04T12:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国CISA将3项漏洞纳入已知遭利用漏洞目录，涉及PingIDM和微软Azure API管理服务",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1157dacd31f196fe6ca6",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T05:50:25-05:00",
-      "date_kind": "published",
-      "title_zh": "加拿大网络安全中心警告，Veeam服务商管理平台两项已于8月修复的严重漏洞正遭实际攻击利用",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "0b41cbeabbbbc73946b4",
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
       "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
@@ -350,8 +348,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
