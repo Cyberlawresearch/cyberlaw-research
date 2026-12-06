@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T22:23:10+00:00",
+  "checked_at": "2026-12-06T23:14:20.126603+00:00",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -18,6 +18,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "af75c21e0ebf65af7405",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-06T16:01:30-05:00",
+      "date_kind": "published",
+      "title_zh": "美国利宝互助保险公司调查第三方服务商数据泄露事件，黑客声称已公开客户信息及住宅照片",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "5a04c1dedaceb89b51d9",
       "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
       "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
@@ -27,6 +39,30 @@
       "published_at": "2026-12-06T12:29:00-08:00",
       "date_kind": "published",
       "title_zh": "美国司法部长称目前没有证据表明英伟达违反刑事法律，司法部仍在调查受管制服务器如何流入中国",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "0b5574bdcccb362504cc",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-06T13:36:49-05:00",
+      "date_kind": "published",
+      "title_zh": "美国信安金融集团遭遇网络攻击后主动关闭全部系统，暂未发现客户数据或账户受到影响",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "94f3bf2a7f05b04edc73",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "人工智能治理",
+      "published_at": "2026-12-06T12:23:14-05:00",
+      "date_kind": "published",
+      "title_zh": "美国联邦调查局建议政府和企业采用自动化防御措施，应对人工智能驱动的网络攻击",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -49,6 +85,16 @@
       "source_id": "cns-china",
       "category": "人工智能治理",
       "published_at": "2026-12-06T19:58:20+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "9da0080a7380e0360fc5",
+      "title": "专家齐聚云南腾冲共议脑机接口：连接碳基智慧与硅基算力",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743850.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "芯片与算力",
+      "published_at": "2026-12-06T19:54:48+08:00",
       "date_kind": "published"
     },
     {
@@ -90,42 +136,6 @@
       "category": "人工智能治理",
       "published_at": "2026-12-06T10:21:00+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "af75c21e0ebf65af7405",
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-06",
-      "date_kind": "published",
-      "title_zh": "美国利宝互助保险公司调查第三方服务商数据泄露事件，黑客声称已公开客户信息及住宅照片",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "94f3bf2a7f05b04edc73",
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-06",
-      "date_kind": "published",
-      "title_zh": "美国联邦调查局建议政府和企业采用自动化防御措施，应对人工智能驱动的网络攻击",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "0b5574bdcccb362504cc",
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-06",
-      "date_kind": "published",
-      "title_zh": "美国信安金融集团遭遇网络攻击后主动关闭全部系统，暂未发现客户数据或账户受到影响",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "674808351629a9f07b01",
@@ -252,6 +262,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "2fe91a352c37e6905e1c",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04T16:56:42-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "01d91e532b58ddf318b4",
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
@@ -276,6 +296,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "1a4371454a0dc7216b20",
+      "title": "Texas investigating cyberattack on state environmental agency",
+      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "27729823abe24643551d",
       "title": "Data centers and startups face big changes with new permitting bill",
       "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
@@ -298,59 +328,21 @@
       "date_kind": "published"
     },
     {
-      "id": "0b41cbeabbbbc73946b4",
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-04T03:38:40-05:00",
-      "date_kind": "published",
-      "title_zh": "澳大利亚零售商Woolworths披露数据泄露事件，涉事数据库含约1400万条客户及会员记录，实际受影响人数仍在核查",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "2f747c531c990e8b753e",
-      "title": "Commission seeks feedback on Digital Services Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会就《数字服务法》实施情况启动公开征求意见，拟于2027年11月完成评估",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "32450541b8f9ce412d98",
-      "title": "Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "芯片与算力",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会执行副主席介绍《芯片法案2.0》提案，呼吁欧洲议会与理事会尽快达成一致",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e638f08d564599268838",
-      "title": "DoorDash says AI tools used to steal user data",
-      "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "美国外卖平台DoorDash称攻击者利用人工智能工具窃取客户及员工信息",
-      "translation_model": "assistant-zh-v1"
+      "id": "b9e90edbbeed782f4681",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "美国CISA",
+      "source_id": "cisa-alerts",
+      "category": "网络安全",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 20,
-    "pending": 0,
+    "english": 19,
+    "translated": 16,
+    "pending": 3,
     "error": null
   }
 }
