@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T13:25:02.072Z",
-  "sources_ok": 14,
+  "checked_at": "2026-12-06T14:25:37.302Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "3ad522e9b0871d78d488",
+      "title": "脑机接口专利如何申请？国家知识产权局发布指引强调伦理等问题",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743856.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-06T19:58:20+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "d77a3009a28a1a002074",
       "title": "内生安全技术迈向产业应用 智能网联量产汽车在南京发布",
@@ -23,16 +33,6 @@
       "source_id": "36kr",
       "category": "智能汽车监管",
       "published_at": "2026-12-06T16:25:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "04fadff8e5fc043a98a2",
-      "title": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743676.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-06T14:23:46+08:00",
       "date_kind": "published"
     },
     {
@@ -296,18 +296,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "f9d22bbd0a96111e3fc5",
-      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
-      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "美国律师协会称人工智能驱动的恶意活动已导致其网站瘫痪10天",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "c479cb44db15c7532a94",
       "title": "Polish public health institute restricts IT access after cyber incident",
       "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
@@ -341,6 +329,18 @@
       "published_at": "2026-12-04",
       "date_kind": "published",
       "title_zh": "开源电子病历系统OpenEMR多项漏洞已遭实际攻击利用，攻击者窃取登录凭据",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "1a4371454a0dc7216b20",
+      "title": "Texas investigating cyberattack on state environmental agency",
+      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "美国得克萨斯州调查州环境监管机构遭受的网络攻击，部分系统和服务中断",
       "translation_model": "assistant-zh-v1"
     }
   ],
