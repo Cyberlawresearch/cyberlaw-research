@@ -1,0 +1,734 @@
+{
+  "date": "2026-12-05",
+  "column": "brief",
+  "state": "verified",
+  "page": "articles/2026-12-05-tech-law-brief.html",
+  "mode": "facts_only",
+  "updated_at": "2026-12-06T08:55:43Z",
+  "base_main_sha": "cc9b6a19fdf10c32416afc32b0107a1a7bec4b92",
+  "phase": "ready_to_publish",
+  "items": [
+    {
+      "key": "20261205-1",
+      "id": "research-item-1",
+      "jurisdiction": "中国",
+      "agency": "工业和信息化部",
+      "title": "工信部建立汽车创新技术附条件准入机制",
+      "original_title": "工业和信息化部关于印发《道路机动车辆生产企业及产品应用新技术、新工艺、新材料准入管理办法（试行）》的通知",
+      "source_name": "工业和信息化部",
+      "url": "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5adc87567b0d45458cb8c0e59b3fe903.html",
+      "fact": "12月4日，工信部公布《道路机动车辆生产企业及产品应用新技术、新工艺、新材料准入管理办法（试行）》，自2027年1月1日起施行。办法允许符合条件的创新技术产品经过评估、审查后附条件取得准入，要求企业履行告知义务、跟踪监测产品使用情况并承担质量安全责任。",
+      "legal_status": "正式公布，尚未施行",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月28日至12月4日正式核验记录逐事件对照，未见相同新增事项；采用原期时效窗口。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        {
+          "title": "《道路机动车辆生产企业及产品应用新技术、新工艺、新材料准入管理办法（试行）》解读",
+          "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_ff591bebc48e4b199dcc4ab93ccd1915.html"
+        }
+      ],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      },
+      "draft_candidate_id": "miit-vehicle-admission",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-2",
+      "id": "research-item-2",
+      "jurisdiction": "中国",
+      "agency": "信息通信行业反诈中心、中国通信学会",
+      "title": "信息通信行业发布首个反诈自律公约",
+      "original_title": "首个信息通信行业反诈自律公约发布",
+      "source_name": "证券时报（央视新闻转载）",
+      "url": "https://www.stcn.com/article/detail/4368272.html",
+      "fact": "12月5日，《防范治理电信网络诈骗自律公约》在广州发布，24家基础电信、移动智能终端和互联网企业共同签署。公约提出加强产品和业务全流程风险管理、向用户发送涉诈风险提示、保护用户信息，并运用人工智能和大数据技术开展反诈，推进企业间涉诈信息共享与联动处置。",
+      "legal_status": "行业自律公约",
+      "event_date": "2026-12-05",
+      "date": "2026-12-05",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月28日至12月4日正式核验记录逐事件对照，未见相同新增事项；采用原期时效窗口。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        {
+          "title": "首个信息通信行业反诈自律公约发布",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743386.shtml"
+        }
+      ],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "china-antifraud-pledge",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-3",
+      "id": "research-item-3",
+      "jurisdiction": "中国",
+      "agency": "临港实验室",
+      "title": "国家级脑机接口数据中心启动筹建",
+      "original_title": "国家级脑机接口数据中心启动筹建",
+      "source_name": "每日经济新闻（第一财经消息）",
+      "url": "https://www.nbd.com.cn/articles/2026-12-05/4669601.html",
+      "fact": "12月5日，浦江创新论坛脑机接口大会启动国家级脑机接口数据中心筹建。项目由临港实验室牵头，拟依托可信数据空间汇聚多模态临床及科研数据，提供数据全生命周期管理、隐私计算协同分析和脑机接口基座模型训练等服务。",
+      "legal_status": "启动筹建，非已建成或正式投入运营",
+      "event_date": "2026-12-05",
+      "date": "2026-12-05",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月28日至12月4日正式核验记录逐事件对照，未见相同新增事项；采用原期时效窗口。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "bci-data-center",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-4",
+      "id": "research-item-4",
+      "jurisdiction": "中国",
+      "agency": "武汉市数据局",
+      "title": "武汉公布新版算力券实施进展，首批兑付材料12月8日截止",
+      "original_title": "武汉算力券首次惠及“一人公司”，单个主体市级补贴最高可达300万元",
+      "source_name": "武汉市人民政府门户网站（长江日报）",
+      "url": "https://www.wuhan.gov.cn/sy/whyw/202612/t20261205_2889766.shtml",
+      "fact": "12月4日，武汉市政府新闻办介绍新版算力券实施进展，首批兑付资料提交期限为12月1日至8日。10月29日起施行的办法将年度资金总额提高至1亿元，单个主体市级补贴上限提高至300万元，并将人工智能一人公司、高校、医疗机构等纳入支持范围。自主可控算力服务按实际消费金额的30%补贴，国产大模型词元服务按20%补贴。",
+      "legal_status": "已施行政策的首批兑付安排和实施进展",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月28日至12月4日正式核验记录逐事件对照，未见相同新增事项；采用原期时效窗口。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "wuhan-compute-voucher",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-5",
+      "id": "research-item-5",
+      "jurisdiction": "中国",
+      "agency": "浙江省司法厅",
+      "title": "浙江上线公共法律服务智能体“法问”",
+      "original_title": "浙江上线“法问”法律服务智能体 数智赋能普惠法治服务",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com/sh/2026/12-04/10743049.shtml",
+      "fact": "12月4日，浙江上线由省司法厅牵头指导的法律服务智能体“法问”。该系统依托12348浙江法网及省法治知识中心，为公众提供法律咨询、文书起草和线上申办服务，为企业提供合同审查、合规指导等服务，并面向法律服务人员和政府部门提供专业辅助工具。",
+      "legal_status": "服务上线",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月28日至12月4日正式核验记录逐事件对照，未见相同新增事项；采用原期时效窗口。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "zhejiang-legal-agent",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-6",
+      "id": "research-item-6",
+      "jurisdiction": "中国",
+      "agency": "自然资源部",
+      "title": "自然资源部介绍人工智能赋能自然资源管理实施安排",
+      "original_title": "中国自然资源部：持续推动人工智能更好服务资源安全保障",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com/cj/2026/12-04/10743069.shtml",
+      "fact": "12月4日，自然资源部召开新闻发布会，介绍与国家发展改革委联合印发的《关于“人工智能+自然资源”的实施意见》。文件提出到2030年将人工智能深度融入自然资源管理全链条，建设智能化国土空间治理基础平台，推进海洋资源开发、生态保护和灾害风险防范等领域的应用。",
+      "legal_status": "政策解读及实施安排",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月28日至12月4日正式核验记录逐事件对照，未见相同新增事项；采用原期时效窗口。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "mnr-ai",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-7",
+      "id": "research-item-7",
+      "jurisdiction": "中国",
+      "agency": "微信视频号",
+      "title": "微信视频号宣布整治直播间伪造下单信息等行为",
+      "original_title": "微信视频号整治直播间“下单贴片”等乱象，情节严重者将封禁账号",
+      "source_name": "蓝鲸财经（同花顺转载）",
+      "url": "https://news.10jqka.com.cn/20261203/c682519127.shtml",
+      "fact": "据蓝鲸财经12月3日报道，微信视频创作安全中心发布公告，整治直播画面中伪造平台标识或功能提示、虚构商品热销和限时抢购等行为。平台将视违规情节采取提醒、减少推荐、中断直播、禁播或封禁账号等措施。",
+      "legal_status": "平台治理公告，12月3日公开报道",
+      "event_date": "2026-12-03",
+      "date": "2026-12-03",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月28日至12月4日正式核验记录逐事件对照，未见相同新增事项；采用原期时效窗口。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "wechat-live-fake-orders",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-8",
+      "id": "research-item-8",
+      "jurisdiction": "美国",
+      "agency": "司法部",
+      "title": "美国司法部发布超级智能企业合规指引",
+      "original_title": "Department of Justice Super Intelligence Task Force Issues Guidance for Corporate Compliance",
+      "source_name": "美国司法部",
+      "url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+      "fact": "12月3日，美国司法部超级智能工作组公布企业合规指引，供检察官评估开发、部署或使用超级智能的企业合规体系。司法部强调在适用现行法律的过程中考察智能体授权范围、实时风险监测和独立测试，以明确企业采用相关技术时的合规预期。",
+      "legal_status": "检察机关合规评估指引",
+      "event_date": "2026-12-03",
+      "date": "2026-12-03",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月28日至12月4日正式核验记录逐事件对照，未见相同新增事项；采用原期时效窗口。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "doj-si-compliance",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-9",
+      "id": "research-item-9",
+      "jurisdiction": "爱尔兰",
+      "agency": "数据保护委员会",
+      "title": "爱尔兰数据保护委员会取得多家企业不以私人通信训练AI模型的承诺",
+      "original_title": "DPC statement on AI agents, other personalised intelligence tools and AI model training",
+      "source_name": "爱尔兰数据保护委员会",
+      "url": "https://dataprotection.ie/en/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training",
+      "fact": "12月4日，爱尔兰数据保护委员会披露其与多家科技企业围绕智能体接入私人通信及模型训练开展监管沟通。该委员会认为，以私人邮件或即时通信内容训练模型会严重侵入用户和非用户的隐私空间，不符合《通用数据保护条例》；多家企业已承诺不进行此类训练。委员会将监督承诺履行，并在必要时采取进一步监管行动。",
+      "legal_status": "监管声明及企业承诺",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月28日至12月4日正式核验记录逐事件对照，未见相同新增事项；采用原期时效窗口。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "dpc-agents",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-10",
+      "id": "research-item-10",
+      "jurisdiction": "英国",
+      "agency": "信息专员办公室",
+      "title": "Reddit撤回上诉，1447万英镑儿童隐私罚款正式确定",
+      "original_title": "Reddit withdraws appeal and accepts £14.47m fine for children's privacy failures",
+      "source_name": "英国信息专员办公室",
+      "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/reddit-withdraws-appeal-and-accepts-1447m-fine-for-childrens-privacy-failures/",
+      "fact": "12月4日，英国信息专员办公室宣布Reddit撤回对1447万英镑罚款的上诉，相关处罚决定确定，罚款须全额缴纳。该机构于2026年2月作出处罚，认定Reddit未有效核验儿童年龄，也未充分评估其个人信息处理活动对儿童造成的风险。",
+      "legal_status": "上诉撤回，原处罚决定确定",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月28日至12月4日正式核验记录逐事件对照，未见相同新增事项；采用原期时效窗口。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "ico-reddit-appeal",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-11",
+      "id": "research-item-11",
+      "jurisdiction": "美国",
+      "agency": "英伟达",
+      "title": "英伟达延迟披露季度报告，披露内控缺陷及出口管制合规调查",
+      "original_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "source_name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "fact": "据TechCrunch 12月4日报道，英伟达提交季度报告延迟申报通知，披露财务报告内部控制存在重大缺陷。公司正在调查潜在出口管制违规，并重新评估部分受管制产品在中国台湾地区的出货合规性及近期国会听证相关披露。",
+      "legal_status": "媒体报道公司申报及内部调查，尚无最终违法认定",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "区别于12月2日司法部传票报道及12月3日国会质询，本次为12月4日公司延迟申报通知及内控披露。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "nvidia-sec-late-filing",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-12",
+      "id": "research-item-12",
+      "jurisdiction": "美国",
+      "agency": "参议院银行委员会",
+      "title": "美国参议院举行人工智能芯片出口管制监督听证会",
+      "original_title": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls",
+      "source_name": "美国参议院银行委员会",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "fact": "12月3日，美国参议院银行、住房和城市事务委员会举行人工智能竞争优势与美国出口管制监督听证会，英伟达首席执行官黄仁勋为听证会证人。该听证属于国会监督程序，并非新的出口管制决定。",
+      "legal_status": "国会监督听证",
+      "event_date": "2026-12-03",
+      "date": "2026-12-03",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "12月3日参议院银行委员会听证，与既刊参议员致函、众议员披露迈络思承诺不同。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "senate-nvidia-hearing",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-13",
+      "id": "research-item-13",
+      "jurisdiction": "英国",
+      "agency": "竞争与市场管理局",
+      "title": "英国CMA支持苏格兰法律服务监管沙盒机制",
+      "original_title": "CMA response to Lord President of the Court of Session’s Draft Regulatory Statement",
+      "source_name": "英国竞争与市场管理局",
+      "url": "https://www.gov.uk/government/publications/cma-response-to-lord-president-of-the-court-of-sessions-draft-regulatory-statement",
+      "fact": "12月4日，英国竞争与市场管理局公布对苏格兰法律服务监管声明草案的意见。该局支持监管者在监督下豁免部分监管规则、试验新型法律服务模式，并建议在促进法律科技创新与竞争的同时保障消费者权益，改善服务价格和质量信息的透明度。",
+      "legal_status": "征求意见反馈，非新规",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月28日至12月4日正式核验记录逐事件对照，未见相同新增事项；采用原期时效窗口。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "cma-legal-sandbox",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-14",
+      "id": "research-item-14",
+      "jurisdiction": "美国",
+      "agency": "Apollo Research、OpenAI",
+      "title": "Apollo Research研究负责人称OpenAI限制独立安全评估范围",
+      "original_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "source_name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "fact": "据TechCrunch 12月4日报道，Apollo Research研究负责人称，OpenAI将拟开展的独立安全评估范围限定为一个模型的部分训练环节。OpenAI研究负责人对此提出异议，称有关说法未准确反映拟开放的初始访问权限，双方仍在讨论。",
+      "legal_status": "独立评估试点参与方公开表态，尚非监管调查结论",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月28日至12月4日正式核验记录逐事件对照，未见相同新增事项；采用原期时效窗口。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "apollo-openai",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-15",
+      "id": "research-item-15",
+      "jurisdiction": "美国",
+      "agency": "得克萨斯州环境质量委员会",
+      "title": "得克萨斯州环境监管机构确认遭网络攻击",
+      "original_title": "Texas investigating cyberattack on state environmental agency",
+      "source_name": "The Record",
+      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "fact": "12月3日，美国得克萨斯州环境质量委员会确认遭遇网络攻击，州网络安全部门、州长办公室等参与处置。12月4日报道显示，部分政务系统服务中断，环境调查与许可工作仍继续开展；有关部门尚未确认攻击性质。",
+      "legal_status": "事件调查中；报道12月4日",
+      "event_date": "2026-12-03",
+      "date": "2026-12-03",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月28日至12月4日正式核验记录逐事件对照，未见相同新增事项；采用原期时效窗口。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "texas-environment-cyber",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-16",
+      "id": "research-item-16",
+      "jurisdiction": "美国",
+      "agency": "美国律师协会",
+      "title": "美国律师协会披露网站因人工智能辅助攻击持续停运",
+      "original_title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "source_name": "The Record",
+      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "fact": "12月4日，美国律师协会披露其网站因大量人工智能辅助的恶意活动自11月24日起停运。协会表示须完成修复和安全测试后才能恢复服务，尚未公布明确恢复时间。",
+      "legal_status": "机构声明及事件处置",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月28日至12月4日正式核验记录逐事件对照，未见相同新增事项；采用原期时效窗口。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "aba-cyber",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    },
+    {
+      "key": "20261205-17",
+      "id": "research-item-17",
+      "jurisdiction": "国际",
+      "agency": "G.SKILL、BleepingComputer",
+      "title": "安全媒体披露芝奇官网软件下载链接遭篡改",
+      "original_title": "G.SKILL website hacked to distribute malware in software downloads",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "fact": "12月4日，BleepingComputer披露并核实电脑配件厂商芝奇官方网站部分软件下载链接被篡改，相关下载文件含有恶意程序。事件涉及软件分发供应链安全，实际受影响用户数量尚未明确。",
+      "legal_status": "媒体技术调查披露",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与11月28日至12月4日正式核验记录逐事件对照，未见相同新增事项；采用原期时效窗口。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      },
+      "draft_candidate_id": "gskill-supply-chain",
+      "recheck_batch_completed_at": "2026-12-06T08:55:43Z"
+    }
+  ],
+  "news_count": 17,
+  "distribution": {
+    "domestic": 7,
+    "foreign": 10
+  },
+  "coverage": {
+    "live_news_snapshot": "2026-12-05T10:22:39Z",
+    "domestic_sources": [
+      {
+        "source": "工业和信息化部",
+        "entry_url": "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_5adc87567b0d45458cb8c0e59b3fe903.html",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "证券时报（央视新闻转载）",
+        "entry_url": "https://www.stcn.com/article/detail/4368272.html",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "每日经济新闻（第一财经消息）",
+        "entry_url": "https://www.nbd.com.cn/articles/2026-12-05/4669601.html",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "武汉市人民政府门户网站（长江日报）",
+        "entry_url": "https://www.wuhan.gov.cn/sy/whyw/202612/t20261205_2889766.shtml",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com/sh/2026/12-04/10743049.shtml",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com/cj/2026/12-04/10743069.shtml",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "蓝鲸财经（同花顺转载）",
+        "entry_url": "https://news.10jqka.com.cn/20261203/c682519127.shtml",
+        "status": "checked_with_candidates"
+      }
+    ],
+    "international_sources": [
+      {
+        "source": "美国司法部",
+        "entry_url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "爱尔兰数据保护委员会",
+        "entry_url": "https://dataprotection.ie/en/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "英国信息专员办公室",
+        "entry_url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/reddit-withdraws-appeal-and-accepts-1447m-fine-for-childrens-privacy-failures/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "TechCrunch",
+        "entry_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "美国参议院银行委员会",
+        "entry_url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "英国竞争与市场管理局",
+        "entry_url": "https://www.gov.uk/government/publications/cma-response-to-lord-president-of-the-court-of-sessions-draft-regulatory-statement",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "TechCrunch",
+        "entry_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/texas-cyberattack-environmental-outage",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+        "status": "checked_with_candidates"
+      }
+    ],
+    "history_titles_reviewed": [
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+    ],
+    "search_groups_attempted": [
+      "中央机关及标准评测",
+      "地方数据算力",
+      "国内综合财经科技媒体",
+      "美国联邦及州",
+      "欧盟及成员国",
+      "英国",
+      "日本（日语）",
+      "韩国（韩语）",
+      "越南（越语）",
+      "新加坡及其他法域（英语）"
+    ],
+    "unfinished": "多项检索仅返回过时或不相关结果，尚未逐项打开全部来源；国内专项复核及终检未完成。",
+    "resume_review": {
+      "prior_draft_commit": "33db15f19f5552ade7b5a8733010d301739f08d0",
+      "reopened_accepted_draft_items": 16,
+      "excluded": [
+        "us-permitting"
+      ],
+      "newly_verified_items": 1,
+      "history_reviewed": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "live_news_snapshot": "2026-12-06T08:23:19+00:00",
+      "checked_at": "2026-12-06T08:55:43Z"
+    },
+    "limitations": [
+      "12月5日19点及23点两次任务保存候选稿但未发布；本次于12月6日续作，按原期窗口收录，不纳入12月6日新发生事项。",
+      "原草稿17条，逐条重新打开16条拟入选的具体原文或可靠报道，修正法律状态、事实和外文题名；美国许可改革法候选尚待原文复核，剔除不阻塞其他新闻。",
+      "复用实时快讯快照，新增12月5日国家级脑机接口数据中心筹建，已打开当日《每日经济新闻》报道。",
+      "此前已开展核心来源组及主题检索，仍未完整逐项巡视全部中央、地方、标准及域外监管机构；未将完整遗漏审计、地方语言全覆盖或终扫设为true。",
+      "历史补发采取用户12月6日明确要求的及时发布优先规则：实际17条合格新闻，不为凑齐18—20条、不可访问的个别来源或未覆盖扩展来源拖延。"
+    ]
+  },
+  "checks": {
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "local_language_scan_korea_japan_vietnam": false,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true,
+    "prior_background_checked": false,
+    "background_outlook": false,
+    "domestic_major_omission_review": false,
+    "domestic_under_six_special_search": false,
+    "final_recent_rescan": false,
+    "all_sources_successfully_accessed": false,
+    "foreign_layout_structure": true,
+    "original_titles_final_review": true
+  },
+  "next_actions": [
+    "跟踪本次正式提交的Pages部署及线上验收；尚未覆盖的重大新闻按当前期补刊机制补查。"
+  ],
+  "last_error": null,
+  "publication": {
+    "commit_sha": null,
+    "pages_run_id": null,
+    "pages_result": null,
+    "online_verified": null
+  },
+  "content_verified": true,
+  "publication_ready": true,
+  "analysis_pending": true,
+  "checked_at": "2026-12-06T08:55:43Z",
+  "last_news_scan_at": null,
+  "deduplication": {
+    "history_dates": [
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+    ],
+    "note": "重新读取七期正式核验记录，对照事件及相关事实，保留有实质区别的英伟达新增监管和公司披露。"
+  },
+  "final_html_sha256": "34ce65c0d9664c6780b1afded82f78162c8b0d16d6f389b23d2ff9773441c2ac",
+  "freshness_72h_verified_ids": [
+    "research-item-1",
+    "research-item-2",
+    "research-item-3",
+    "research-item-4",
+    "research-item-5",
+    "research-item-6",
+    "research-item-7",
+    "research-item-8",
+    "research-item-9",
+    "research-item-10",
+    "research-item-11",
+    "research-item-12",
+    "research-item-13",
+    "research-item-14",
+    "research-item-15",
+    "research-item-16",
+    "research-item-17"
+  ],
+  "supplement_audit": {
+    "original_issue": "2026-12-05",
+    "actual_supplement_date": "2026-12-06",
+    "verification_completed_at": "2026-12-06T08:55:43Z",
+    "prior_draft": "news-drafts/.github/editions/2026-12-05.news.json",
+    "original_window": "12月5日当期运行及补查窗口；不倒填12月6日事后新闻",
+    "excluded_candidate": "美国基础设施许可改革法，未完成法案原文复核"
+  }
+}
