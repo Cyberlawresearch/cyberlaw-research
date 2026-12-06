@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T16:59:03.444687+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-06T18:25:33+00:00",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 3,
   "items": [
+    {
+      "id": "91ae6dc2d53c57a88fdd",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-06T08:32:00-08:00",
+      "date_kind": "published",
+      "title_zh": "Pangram首席执行官承认AI文本检测工具可能误判，人机混合创作内容的识别准确性仍需提高",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "e0730224fe35111a2f5a",
       "title": "Monash IVF data breach exposes fertility, patient data",
@@ -25,26 +37,6 @@
       "source_id": "cns-china",
       "category": "人工智能治理",
       "published_at": "2026-12-06T19:58:20+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "9da0080a7380e0360fc5",
-      "title": "专家齐聚云南腾冲共议脑机接口：连接碳基智慧与硅基算力",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743850.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "芯片与算力",
-      "published_at": "2026-12-06T19:54:48+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "d77a3009a28a1a002074",
-      "title": "内生安全技术迈向产业应用 智能网联量产汽车在南京发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743757.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "网络安全",
-      "published_at": "2026-12-06T17:31:55+08:00",
       "date_kind": "published"
     },
     {
@@ -76,6 +68,18 @@
       "category": "人工智能治理",
       "published_at": "2026-12-06T10:21:00+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "94f3bf2a7f05b04edc73",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-06",
+      "date_kind": "published",
+      "title_zh": "美国联邦调查局建议政府和企业采用自动化防御措施，应对人工智能驱动的网络攻击",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "30dcb36e482c6904992c",
@@ -228,18 +232,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "529eb14ae2c212f98df0",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T09:15:23-05:00",
-      "date_kind": "published",
-      "title_zh": "攻击者利用820段YouTube视频传播伪装成Roblox游戏工具的恶意软件",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "27729823abe24643551d",
       "title": "Data centers and startups face big changes with new permitting bill",
       "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
@@ -298,6 +290,16 @@
       "date_kind": "published"
     },
     {
+      "id": "0fdf9eece9b121edcd3c",
+      "title": "国务院食安办发布强化食品安全全链条监管创新案例",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742666.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04T14:11:33+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "2f747c531c990e8b753e",
       "title": "Commission seeks feedback on Digital Services Act",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
@@ -332,12 +334,24 @@
       "date_kind": "published",
       "title_zh": "美国外卖平台DoorDash称攻击者利用人工智能工具窃取客户及员工信息",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "96a2d76bea6e9fcf1cf0",
+      "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "欧盟修订《数字欧洲计划》工作方案，加大对网络安全、未成年人年龄验证及自主人工智能的支持",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
