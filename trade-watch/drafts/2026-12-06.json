@@ -1,8 +1,8 @@
 {
   "date": "2026-12-06",
   "base_main_sha": "c89a1c98120d5978ab073242a1be039bec9836a6",
-  "phase": "sources_verified",
-  "publication_ready": false,
+  "phase": "ready_to_publish",
+  "publication_ready": true,
   "items": [
     {
       "id": "eu-iaa",
@@ -172,8 +172,8 @@
   },
   "last_error": null,
   "next_actions": [
-    "完成事件去重和来源复核",
-    "发布并验收"
+    "写入正式正文、首页和归档",
+    "回读主分支并验收Pages及来源"
   ],
   "dedup": {
     "checked": [
@@ -214,5 +214,7 @@
       "https://thefederalregister.org/documents/2026-24664/certain-hot-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and-rescission-in-part-of-antidump",
       "https://thefederalregister.org/documents/2026-24666/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-the-republic-of-korea-preliminary-results-and-intent-t"
     ]
-  }
+  },
+  "issue": "089",
+  "summary": "欧盟讨论工业加速器法案中的欧洲产品优先采购；美国续期两家俄罗斯航空公司出口权拒绝令，对华无缝钢管及纸盘贸易救济取得新进展，韩国披露转运油品混配出口程序首次应用。"
 }
