@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T08:23:19+00:00",
+  "checked_at": "2026-12-06T09:22:33+00:00",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -13,6 +13,16 @@
       "source_id": "cns-scroll",
       "category": "人工智能治理",
       "published_at": "2026-12-06T14:23:46+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "1c94faaafa25a4904007",
+      "title": "矿产资源转化提高 药物筛选效率提升……人工智能助力多产业提质升级",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743674.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-06T14:18:24+08:00",
       "date_kind": "published"
     },
     {
@@ -178,18 +188,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "2fe91a352c37e6905e1c",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T16:56:42-05:00",
-      "date_kind": "published",
-      "title_zh": "内存及电脑外设厂商芝奇（G.SKILL）官网遭入侵，攻击者篡改软件下载链接传播恶意软件",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "01d91e532b58ddf318b4",
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
@@ -226,18 +224,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "529eb14ae2c212f98df0",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T09:15:23-05:00",
-      "date_kind": "published",
-      "title_zh": "攻击者利用820段YouTube视频传播伪装成Roblox游戏工具的恶意软件",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "27729823abe24643551d",
       "title": "Data centers and startups face big changes with new permitting bill",
       "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
@@ -262,18 +248,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "1157dacd31f196fe6ca6",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T05:50:25-05:00",
-      "date_kind": "published",
-      "title_zh": "加拿大网络安全中心警告：攻击者正利用Veeam于8月已修复的两项严重漏洞",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "0b41cbeabbbbc73946b4",
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
       "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
@@ -294,18 +268,6 @@
       "category": "网络安全",
       "published_at": "2026-12-04T16:33:43+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "213cace9a09f6bd047b4",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T02:37:14-05:00",
-      "date_kind": "published",
-      "title_zh": "Acronis备份插件新漏洞已遭实际攻击利用，厂商发布修复补丁",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "458d16cbba8b2a9d7539",
@@ -342,12 +304,48 @@
       "date_kind": "published",
       "title_zh": "欧盟委员会执行副主席介绍《芯片法案2.0》提案，呼吁欧洲议会与理事会尽快达成一致",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f9d22bbd0a96111e3fc5",
+      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "美国律师协会称遭遇大量借助人工智能实施的恶意活动，网站已关闭10天",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "e638f08d564599268838",
+      "title": "DoorDash says AI tools used to steal user data",
+      "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "美国外卖平台DoorDash称攻击者利用人工智能工具窃取客户及员工信息",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "96a2d76bea6e9fcf1cf0",
+      "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "欧盟修订《数字欧洲计划》工作方案，增加网络安全、未成年人年龄验证及可信自主人工智能支持措施",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 18,
+    "translated": 18,
     "pending": 0,
     "error": null
   }
