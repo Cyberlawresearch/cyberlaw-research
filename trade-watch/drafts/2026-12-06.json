@@ -3,13 +3,122 @@
   "base_main_sha": "c89a1c98120d5978ab073242a1be039bec9836a6",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "us-seamless-sunset",
+      "region": "美国",
+      "agency": "商务部",
+      "date": "2026-12-04",
+      "stage": "第三次期满复审终裁，尚待产业损害复审",
+      "rank": 5,
+      "title": "美国对华无缝钢管双反期满复审作出肯定性终裁",
+      "body": "12月4日，美国商务部公布A-570-956及C-570-957两项第三次加速期满复审结果，认定撤销现行措施可能导致倾销及补贴持续或再度发生。预计倾销幅度最高98.74%，补贴率为8.24%至49.56%，其他企业为28.90%。",
+      "scope": "中国原产碳钢及合金钢无缝标准管、管线管、压力管。",
+      "impact": "现有双反措施继续适用，出口商应按既有适用税率报价，并与进口商核对供应商身份、规格及报关保证金。复审所列可能再现的幅度并非新设税率。",
+      "deadline": "12月4日公布；是否继续维持税令仍待美国国际贸易委员会损害复审结果。",
+      "sources": [
+        {
+          "label": "《联邦公报》反倾销复审公告2026-24663（全文转载）",
+          "url": "https://thefederalregister.org/documents/2026-24663/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-the-peoples-republic-of-china-final-results-of-the"
+        },
+        {
+          "label": "《联邦公报》反补贴复审公告2026-24673（全文转载）",
+          "url": "https://thefederalregister.org/documents/2026-24673/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-china-final-results-of-the-expedited-third-sunset-r"
+        }
+      ]
+    },
+    {
+      "id": "us-paper-review",
+      "region": "美国",
+      "agency": "商务部",
+      "date": "2026-12-04",
+      "stage": "反倾销行政复审初裁及部分终止",
+      "rank": 5,
+      "title": "美国对华纸盘反倾销行政复审初裁，216家企业复审终止",
+      "body": "12月4日公布的A-570-164案初裁涉及2024年6月7日至2026年2月28日的进口。商务部因复审申请撤回终止216家企业的复审，并初步认定其余被审查企业未取得单独税率，中国统一税率仍为515.40%。与上期东南亚纸盘反规避裁定不同，本次为中国出口企业行政复审。",
+      "scope": "中国原产涉案纸盘生产商、出口商及美国进口商。",
+      "impact": "被终止复审的企业应与进口商核对入境时保证金税率；仍在复审的企业如终裁维持初裁，将面临按515.40%核算有关进口税款的风险。进口商应及时提交未获税款补偿的证明。",
+      "deadline": "12月4日适用；对终止复审企业的清算指令预计不早于公告后35日发出；其余企业税率待终裁。",
+      "sources": [
+        {
+          "label": "《联邦公报》行政复审初裁2026-24668（全文转载）",
+          "url": "https://thefederalregister.org/documents/2026-24668/certain-paper-plates-from-the-peoples-republic-of-china-preliminary-results-and-rescission-in-part-of-antidumping-duty-"
+        }
+      ]
+    },
+    {
+      "id": "us-chromium-orders",
+      "region": "美国",
+      "agency": "商务部",
+      "date": "2026-12-04",
+      "stage": "反倾销及反补贴税令正式发布",
+      "rank": 4,
+      "title": "美国对印度和土耳其三氧化铬发布正式反倾销税令，并对印度征收反补贴税",
+      "body": "在11月23日产业损害肯定性终裁后，美国商务部于12月4日刊登A-533-944、A-489-856及C-533-945案正式税令。印度反倾销保证金率经补贴抵扣为11.82%，土耳其为40.88%；印度另适用反补贴措施。与11月29日本刊报道的损害裁定相比，本次新增正式征税命令。",
+      "scope": "印度和土耳其原产三氧化铬，包括符合范围规定的固态、溶液及混合物。",
+      "impact": "采购印度或土耳其原料向美国供应的化工和电镀企业需核对原产地、产品成分以及相应双反保证金；与进口商核查临时措施届满至损害终裁刊登之间的进口是否属于免征窗口。",
+      "deadline": "税令12月4日刊登适用；反倾销临时措施窗口于11月18日结束，损害终裁刊登前的间隔进口不征相应反倾销税。",
+      "sources": [
+        {
+          "label": "《联邦公报》反倾销税令2026-24568（全文转载）",
+          "url": "https://regulations.justia.com/regulations/fedreg/2026/12/04/2026-24568.html"
+        },
+        {
+          "label": "《联邦公报》反补贴税令2026-24567（全文转载）",
+          "url": "https://thefederalregister.org/documents/2026-24567/chromium-trioxide-from-india-countervailing-duty-order"
+        }
+      ]
+    },
+    {
+      "id": "us-s7-tdo",
+      "region": "美国",
+      "agency": "商务部工业与安全局（BIS）",
+      "date": "2026-12-04",
+      "stage": "临时出口权拒绝令续期，已生效",
+      "rank": 5,
+      "title": "美国延长俄罗斯S7航空公司临时出口权拒绝令一年",
+      "body": "12月4日，《联邦公报》刊登BIS于12月1日签署的续期命令（2026-24588）。BIS认为有必要防止迫近的违反《出口管理条例》（EAR）的行为，并据反复出现的涉嫌违规情况将对S7航空公司的临时出口权拒绝令续期一年。",
+      "scope": "S7航空公司及涉及其受EAR管辖的物项交易、运输、维修和其他受禁止的协助行为。",
+      "impact": "向航空公司或维修商提供受EAR管辖的零部件、软件和技术服务的企业，应重新核验终端客户、飞机运营方和维修委托关系，避免直接或间接参与拒绝令禁止的交易。",
+      "deadline": "12月1日签署即生效，期限一年；12月4日正式刊登。",
+      "sources": [
+        {
+          "label": "《联邦公报》BIS拒绝令续期2026-24588（全文转载）",
+          "url": "https://thefederalregister.org/documents/2026-24588/order-renewing-temporary-denial-of-export-privileges-siberian-airlines-d-b-a-s7-airlines-633104-russia-novosibirskaya-ob"
+        }
+      ]
+    },
+    {
+      "id": "eu-iaa",
+      "region": "欧盟",
+      "agency": "欧盟竞争力理事会",
+      "date": "2026-12-03",
+      "stage": "部长政策辩论，普通立法程序尚未完成",
+      "rank": 5,
+      "title": "欧盟部长讨论《工业加速器法案》的欧洲产品优先采购范围",
+      "body": "12月3日，竞争力理事会就《工业加速器法案》举行政策辩论，部长们讨论欧洲产品优先待遇的适用范围，强调汽车产业等重点行业的特点。草案拟通过公共采购和公共支持机制扩大对低碳、欧盟制造产品的需求，并调整工业投资及外国直接投资相关制度。欧洲议会立法程序仍处于等待委员会决定阶段。",
+      "scope": "汽车、钢铁、化工、建材等战略产业及公共采购和公共资助项目。",
+      "impact": "向欧盟公共项目供货或计划在欧盟投资的企业，应按草案涉及的产品来源、低碳性能和投资条件测算采购资格及本地生产成本；现阶段仍适用既有采购与投资规则。",
+      "deadline": "12月3日举行部长政策辩论；尚无最终立法通过日期或新要求生效日期。",
+      "sources": [
+        {
+          "label": "欧盟理事会：12月3日会议结果",
+          "url": "https://www.consilium.europa.eu/en/meetings/compet/2026/12/03/"
+        },
+        {
+          "label": "欧洲议会：2026/0068(COD)立法程序",
+          "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "US": "联邦公报12月4日目录及公告、BIS法规列表、OFAC近期行动、司法部及芯片新闻；已排除12月5日重复事项",
+    "EU": "贸易总司、理事会会议及立法程序；轮胎和热敏纸已收录"
+  },
   "last_error": null,
   "next_actions": [
-    "法域巡视",
-    "近7期去重",
-    "来源核验",
-    "正式发布"
+    "继续英国、日本、韩国、印度、加拿大、澳大利亚及其他法域专项巡视",
+    "完成终扫与来源核验"
   ]
 }
