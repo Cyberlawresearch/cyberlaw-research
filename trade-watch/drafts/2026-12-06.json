@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "base_main_sha": "c89a1c98120d5978ab073242a1be039bec9836a6",
-  "phase": "ready_to_publish",
+  "phase": "repository_written_public_verification_pending",
   "publication_ready": true,
   "items": [
     {
@@ -170,10 +170,31 @@
     "Other": "墨西哥及其他供应链动态检索；无达到收录标准的新增事项",
     "Semiconductor": "BIS、国会、荷兰及媒体专项复核；前期已刊法案进展、听证及荷方表态，未核实独立新增动作"
   },
-  "last_error": null,
+  "last_error": {
+    "stage": "public_page_verification",
+    "tool": "web.open",
+    "targets": [
+      "https://cyberlawresearch.github.io/cyberlaw-research/trade-watch/issues/2026-12-06.html",
+      "https://cyberlawresearch.github.io/cyberlaw-research/trade-watch/",
+      "https://cyberlawresearch.github.io/cyberlaw-research/trade-watch/archive.html"
+    ],
+    "error": "URL is not accessible via this tool",
+    "attempts": 3,
+    "refs": [
+      "turn217279view0",
+      "turn217279view1",
+      "turn217279view2",
+      "turn700642view0",
+      "turn700642view1",
+      "turn700642view2",
+      "turn548090view1",
+      "turn548090view2",
+      "turn548090view3"
+    ]
+  },
   "next_actions": [
-    "写入正式正文、首页和归档",
-    "回读主分支并验收Pages及来源"
+    "检查最终提交对应Pages部署结果",
+    "验收公开当期正文、首页及归档首项，检查当期来源专项工作流或实际链接"
   ],
   "dedup": {
     "checked": [
@@ -216,5 +237,66 @@
     ]
   },
   "issue": "089",
-  "summary": "欧盟讨论工业加速器法案中的欧洲产品优先采购；美国续期两家俄罗斯航空公司出口权拒绝令，对华无缝钢管及纸盘贸易救济取得新进展，韩国披露转运油品混配出口程序首次应用。"
+  "summary": "欧盟讨论工业加速器法案中的欧洲产品优先采购；美国续期两家俄罗斯航空公司出口权拒绝令，对华无缝钢管及纸盘贸易救济取得新进展，韩国披露转运油品混配出口程序首次应用。",
+  "final_sweep": {
+    "status": "completed",
+    "result": "新增Nordwind续期命令（12月4日公开供查阅），合并入S7续期事项；未发现应另行收录的新增半导体管制动作"
+  },
+  "publication_attempt": {
+    "final_commit": "cc9b6a19fdf10c32416afc32b0107a1a7bec4b92",
+    "main_readback": {
+      "issue": "b450ae143f3fa343edcaaa86518bc02f3c49d36f",
+      "index": "e5f7a5e27a74dacebc7cf6319e47081942a956a9",
+      "archive": "c23999f50a0c26aced46c77319cb59e6cf427f85",
+      "news_count": 7,
+      "archive_count": 89,
+      "source_count": 12,
+      "source_urls_match": true,
+      "query_parameter_dom_parse": "韩国关税厅href经BeautifulSoup实际解析与核验URL一致，重新打开成功"
+    },
+    "workflow_runs": [
+      {
+        "id": 47591506934,
+        "name": "Trade Watch source diagnostics",
+        "status": "completed",
+        "conclusion": "skipped",
+        "head_sha": "cc9b6a19fdf10c32416afc32b0107a1a7bec4b92",
+        "url": "https://github.com/Cyberlawresearch/cyberlaw-research/actions/runs/47591506934"
+      },
+      {
+        "id": 47591506979,
+        "name": "每日推送发布保障",
+        "status": "completed",
+        "conclusion": "skipped",
+        "head_sha": "cc9b6a19fdf10c32416afc32b0107a1a7bec4b92",
+        "url": "https://github.com/Cyberlawresearch/cyberlaw-research/actions/runs/47591506979"
+      },
+      {
+        "id": 47591506957,
+        "name": "网信法研究每日测评与维护",
+        "status": "completed",
+        "conclusion": "skipped",
+        "head_sha": "cc9b6a19fdf10c32416afc32b0107a1a7bec4b92",
+        "url": "https://github.com/Cyberlawresearch/cyberlaw-research/actions/runs/47591506957"
+      },
+      {
+        "id": 47591506980,
+        "name": "Trade Watch publication guard",
+        "status": "completed",
+        "conclusion": "success",
+        "head_sha": "cc9b6a19fdf10c32416afc32b0107a1a7bec4b92",
+        "url": "https://github.com/Cyberlawresearch/cyberlaw-research/actions/runs/47591506980"
+      },
+      {
+        "id": 47591485116,
+        "name": "Deploy static site to Pages",
+        "status": "in_progress",
+        "conclusion": null,
+        "head_sha": "cc9b6a19fdf10c32416afc32b0107a1a7bec4b92",
+        "url": "https://github.com/Cyberlawresearch/cyberlaw-research/actions/runs/47591485116"
+      }
+    ],
+    "public_pages_verified": false,
+    "source_diagnostics_verified": false
+  }
 }
