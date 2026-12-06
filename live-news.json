@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T04:26:31.592Z",
+  "checked_at": "2026-12-06T06:22:56.434Z",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
@@ -63,16 +63,6 @@
       "source_id": "cns-world",
       "category": "芯片与算力",
       "published_at": "2026-12-06T07:17:30+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "00f3e01a8baf426cea5b",
-      "title": "纯玩团变购物团，网络平台“低价游”套路重重",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743554.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-06T06:42:54+08:00",
       "date_kind": "published"
     },
     {
@@ -198,18 +188,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "2fe91a352c37e6905e1c",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04T16:56:42-05:00",
-      "date_kind": "published",
-      "title_zh": "内存厂商芝奇官网遭入侵，软件官方下载链接被篡改并用于传播恶意软件",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "01d91e532b58ddf318b4",
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
@@ -294,6 +272,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "40b0b748f9b5457efb4f",
+      "title": "“净网为民 共治共享”2026网络执法成效主题宣传活动在天津举行",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-04/10742826.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04T16:33:43+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "458d16cbba8b2a9d7539",
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
@@ -303,18 +291,6 @@
       "published_at": "2026-12-03T16:35:00-08:00",
       "date_kind": "published",
       "title_zh": "美国参议员质疑黄仁勋就芯片对华流转所作证词，参议院委员会授权必要时传唤商务部长",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "294996e8aa9e77209ecc",
-      "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
-      "url": "https://therecord.media/cryptography-google-chrome-security",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "谷歌Chrome将于2027年3月停止信任使用P-256算法签名的相关证书，具体密码学漏洞尚未证实",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -339,6 +315,30 @@
       "published_at": "2026-12-04",
       "date_kind": "published",
       "title_zh": "欧盟委员会启动《数字服务法》实施评估并公开征求意见，意见征集截至2027年1月22日",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "32450541b8f9ce412d98",
+      "title": "Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "芯片与算力",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会执行副主席维尔库宁介绍《芯片法案2.0》提案，呼吁欧洲议会与理事会尽快达成一致",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "96a2d76bea6e9fcf1cf0",
+      "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "人工智能治理",
+      "published_at": "2026-12-04",
+      "date_kind": "published",
+      "title_zh": "欧盟修订《数字欧洲计划》工作方案，增加网络安全、未成年人年龄验证及可信自主人工智能支持措施",
       "translation_model": "assistant-zh-v1"
     }
   ],
