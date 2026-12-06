@@ -1,0 +1,635 @@
+{
+  "date": "2026-12-06",
+  "column": "brief",
+  "state": "verified",
+  "phase": "ready_to_publish",
+  "page": "articles/2026-12-06-tech-law-brief.html",
+  "mode": "facts_only",
+  "news_count": 15,
+  "items": [
+    {
+      "key": "20261206-1",
+      "id": "research-item-1",
+      "event_date": "2026-12-06",
+      "date": "2026-12-06",
+      "jurisdiction": "中国",
+      "agency": "公安部网安局",
+      "title": "公安部网安局通报大模型安全检查，逾六成受检企业训练数据存在问题",
+      "original_title": "中国公安部网安局：逾六成受检企业AI训练数据存在合规问题",
+      "source_name": "联合早报",
+      "url": "https://www.zaobao.com.sg/news/china/story20261206-10113079",
+      "fact": "12月6日，公安部网安局公布2026年对已备案登记的人工智能大模型及服务开展监督检查的情况，逾六成受检企业在训练数据来源、标注或使用环节存在问题，200余款服务未落实网络安全等级保护制度。网安局指出，调用已备案基础模型并向公众提供服务的企业仍需独立履行相应登记、安全评估义务，并要求企业完善数据来源追溯、用途管理、外包监督及系统安全控制。",
+      "legal_status": "监督检查情况与执法提示",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已与11月29日至12月5日七期核验记录对照；未见同一事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261206-2",
+      "id": "research-item-2",
+      "event_date": "2026-12-05",
+      "date": "2026-12-05",
+      "jurisdiction": "中国",
+      "agency": "天津市网信办等",
+      "title": "天津《企业数据出境安全合规管理指南》地方标准正式实施",
+      "original_title": "全国首个数据出境地方标准：天津《企业数据出境安全合规管理指南》实施",
+      "source_name": "IDC机房网（北方网报道）",
+      "url": "https://www.idcjifang.com/news/detail/policy-tianjin-data-export-compliance-2026",
+      "fact": "12月5日，天津市地方标准《企业数据出境安全合规管理指南》（DB12/T 1469-2026）开始实施。该推荐性地方标准将数据出境安全评估、个人信息出境标准合同及认证与自贸试验区负面清单衔接，明确出境行为识别、豁免条件判断、合规路径选择及备案申报流程，并提供数据分类分级参考。",
+      "legal_status": "推荐性地方标准实施",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已与11月29日至12月5日七期核验记录对照；未见同一事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": false,
+        "direct_open_error": "直接URL访问失败，精确题名检索返回具体报道全文（非摘要），复核日期和正文。",
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261206-3",
+      "id": "research-item-3",
+      "event_date": "2026-12-06",
+      "date": "2026-12-06",
+      "jurisdiction": "中国",
+      "agency": "天津东疆综保区",
+      "title": "天津完成基于负面清单的首个电池ID数据场景出境备案",
+      "original_title": "12个工作日 电池ID数据出境备案完成",
+      "source_name": "天津政务网（天津日报）",
+      "url": "https://www.tj.gov.cn/sy/tjxw/202612/t20261206_7681749.html",
+      "fact": "天津日报12月6日报道，东疆综保区近日完成全国首个基于负面清单的电池ID数据场景出境备案，服务于新能源汽车及电池企业的全球研发协同。东疆数据跨境服务中心提供负面清单适用判断、数据分类分级及备案材料预审，备案办理用时12个工作日。此次探索以东南亚产业合作场景为切入点。",
+      "legal_status": "备案进展，报道日期12月6日，具体完成日期未披露",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已与11月29日至12月5日七期核验记录对照；电池ID出境备案与12月4日期具身智能服务中心建设事项不同。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": false,
+        "direct_open_error": "直接URL访问失败，精确题名检索返回具体报道全文（非摘要），复核日期和正文。",
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261206-4",
+      "id": "research-item-4",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "jurisdiction": "中国",
+      "agency": "国家知识产权局",
+      "title": "国家知识产权局发布人工智能与脑机接口专利申请指引",
+      "original_title": "“人工智能+”战略性新兴产业和未来产业专利申请系列指引——“人工智能+”脑机接口",
+      "source_name": "国家知识产权局",
+      "url": "https://www.cnipa.gov.cn/art/2026/12/4/art_66_209563.html",
+      "fact": "12月4日，国家知识产权局发布人工智能与脑机接口相关专利申请指引，解释现行专利法律框架下的审查标准。12月6日央视报道，指引针对伦理、动物品种、疾病诊断与治疗方法、外科手术方法、说明书充分公开等五类问题，结合申请注意事项和案例作出说明。",
+      "legal_status": "专利审查申请指引",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已与11月29日至12月5日七期核验记录对照；未见同一事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        {
+          "title": "央视新闻报道",
+          "url": "https://www.chinanews.com/cj/2026/12-06/10743676.shtml"
+        }
+      ],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261206-5",
+      "id": "research-item-5",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "jurisdiction": "中国",
+      "agency": "DeepSeek",
+      "title": "DeepSeek披露系统性风险管理框架，对前沿模型开放权重设置条件",
+      "original_title": "DeepSeek为开源划分“门槛”",
+      "source_name": "新京报",
+      "url": "https://www.bjnews.com.cn/detail/1796370001129008.html",
+      "fact": "新京报12月4日报道，DeepSeek于12月3日公开人工智能系统性风险管理政策摘要，将网络攻击、化学或生物风险、有害操纵及模型失控列为评估领域。该框架按模型能力分档，要求对拟开放权重的模型开展移除服务层防护后的评测；能力达到前沿水平的模型只有在证明剩余风险与安全红线之间有充分余量等条件下才可公开权重。",
+      "legal_status": "企业内部风险框架公开摘要；报道12月4日",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已与11月29日至12月5日七期核验记录对照；未见同一事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261206-6",
+      "id": "research-item-6",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "jurisdiction": "中国",
+      "agency": "税务部门",
+      "title": "税务部门明确个人闲置物品折价出售与平台经营所得的区分",
+      "original_title": "二手平台卖个人闲置品要交税？税务部门回应来了",
+      "source_name": "每日经济新闻（东方财富转载）",
+      "url": "https://finance.eastmoney.com/a/202612043947650693.html",
+      "fact": "12月4日，税务部门通过12366热点问答说明，个人在二手平台折价出售自用闲置物品通常无须缴纳个人所得税，产生财产转让收益的应依法申报。专门通过平台经营二手商品取得的收入则按经营所得处理；纳税人可在个人所得税应用中区分平台报送的经营收入与个人闲置物品转让收入。",
+      "legal_status": "税务政策解答",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已与11月29日至12月5日七期核验记录对照；未见同一事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261206-7",
+      "id": "research-item-7",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "jurisdiction": "中国",
+      "agency": "最高人民法院、中央广播电视总台",
+      "title": "最高法年度典型案件遴选启动，人工智能劳动争议与换脸侵权等案件入围",
+      "original_title": "北京法院9个案例入围！“新时代推动法治进程2026年度十大案件”宣传活动正式启动",
+      "source_name": "北京日报客户端",
+      "url": "https://xinwen.bjd.com.cn/content/s6b12d02ad5def922be2f5383.html",
+      "fact": "12月4日，最高人民法院与中央广播电视总台启动2026年度十大案件遴选活动，50件候选案件进入公开展示阶段。北京法院入围案例包括涉人工智能辅助办公劳动争议、人工智能短剧换脸侵权、利用社工库侵犯个人信息以及游戏账号继承等案件，最终入选结果将经专家复评后公布。",
+      "legal_status": "典型案件遴选与公开展示",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已与11月29日至12月5日七期核验记录对照；未见同一事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        {
+          "title": "最高人民法院活动公告",
+          "url": "https://www.court.gov.cn/zixun/xiangqing/519401.html"
+        }
+      ],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261206-8",
+      "id": "research-item-8",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "jurisdiction": "中国",
+      "agency": "外交部、联合国大会",
+      "title": "联合国大会通过促进科技和平利用国际合作决议，外交部回应技术出口限制",
+      "original_title": "2026年12月4日外交部发言人郭嘉昆主持例行记者会",
+      "source_name": "外交部",
+      "url": "https://www.fmprc.gov.cn/fyrbt_673021/202612/t20261204_12073436.shtml",
+      "fact": "12月4日，外交部介绍第81届联合国大会当日通过中国提交的促进和平利用国际合作决议。外交部表示，决议关注人工智能等新兴技术发展造成的南北科技与发展差距，提出促进和平利用国际合作、取消不当限制的要求，并重申反对滥用出口管制。",
+      "legal_status": "联合国大会决议及外交部回应",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已与11月29日至12月5日七期核验记录对照；未见同一事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261206-9",
+      "id": "research-item-9",
+      "event_date": "2026-12-06",
+      "date": "2026-12-06",
+      "jurisdiction": "中国",
+      "agency": "广东省有关立法机构",
+      "title": "广东智能网联汽车发展促进条例草案拟举行听证会",
+      "original_title": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶",
+      "source_name": "证券时报（人民财讯）",
+      "url": "https://www.stcn.com/article/detail/4368387.html",
+      "fact": "12月6日，人民财讯报道称，《广东省智能网联汽车发展促进条例（征求意见稿）》听证会拟于12月8日召开，多家自动驾驶及整车企业将参加。草案拟推动自动驾驶算法、智能传感器、车规级芯片及车路云协同等技术发展。",
+      "legal_status": "地方立法征求意见及听证安排",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已与11月29日至12月5日七期核验记录对照；未见同一事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261206-10",
+      "id": "research-item-10",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "jurisdiction": "英国",
+      "agency": "迪奇利基金会",
+      "title": "英国发布邓弗里斯庄园人工智能原则",
+      "original_title": "Ditchley launches the Dumfries House Principles on AI",
+      "source_name": "Ditchley Foundation",
+      "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+      "fact": "12月4日，迪奇利基金会发布《邓弗里斯庄园人工智能原则》，有关原则源于英国国王9月召集科技界、政府和社会各方代表开展的讨论。原则强调人工智能应服务于人类福祉和环境保护，审慎发展前沿技术，维持人类控制与问责，并公平分配技术发展的收益与负担。OpenAI、Anthropic、谷歌DeepMind等企业代表参与相关工作。",
+      "legal_status": "非约束性治理原则",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已与11月29日至12月5日七期核验记录对照；未见同一事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261206-11",
+      "id": "research-item-11",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "jurisdiction": "美国",
+      "agency": "YouTube",
+      "title": "YouTube宣布将完全由人工智能生成的音乐排除在订阅收入分配之外",
+      "original_title": "How we're protecting and rewarding artists as AI changes music",
+      "source_name": "YouTube Blog",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "fact": "12月4日，YouTube宣布调整音乐创作者权益保护措施，将完全由人工智能生成的音乐作品排除在向艺术家分配订阅收入的范围之外。平台还将推出工具，帮助参与该计划的艺术家识别涉嫌仿冒其歌唱声音的作品并提出移除请求。",
+      "legal_status": "平台政策及工具公告",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已与11月29日至12月5日七期核验记录对照；未见同一事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261206-12",
+      "id": "research-item-12",
+      "event_date": "2026-12-05",
+      "date": "2026-12-05",
+      "jurisdiction": "美国",
+      "agency": "众议院外交事务委员会等",
+      "title": "美国众议院公布英伟达负责人闭门作证记录，议员推动出口管制立法",
+      "original_title": "Jensen Huang does not recall",
+      "source_name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "fact": "12月5日，TechCrunch报道，美国众议院外交事务委员会与众议院中国问题特别委员会相关负责人公布英伟达首席执行官黄仁勋此前闭门作证的记录。议员就英伟达与Megaspeed的业务记录等事项提出质询，并呼吁国会在年底前通过出口管制立法。此次公开的是众议院访谈记录，与12月3日参议院银行委员会听证属于不同监督程序。",
+      "legal_status": "国会监督记录公开与立法倡议",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已与11月29日至12月5日七期核验记录对照；新增众议院记录公开，与12月5日期已刊参议院听证不同。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        {
+          "title": "众议院委员会公告",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0"
+        }
+      ],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261206-13",
+      "id": "research-item-13",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "jurisdiction": "美国",
+      "agency": "Mixpanel",
+      "title": "数据分析平台Mixpanel披露第三方软件漏洞引发安全事件",
+      "original_title": "Mixpanel discloses new security breach impacting customers",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "fact": "据12月5日报道，数据分析服务商Mixpanel于12月4日发布安全事件更新，称第三方开源软件的漏洞导致其部分客户受到影响。公司已修复漏洞、阻断异常访问、调整接口认证方式并通知确认受影响的客户，尚未公布具体影响人数及可能外泄的数据类型。",
+      "legal_status": "企业安全事件披露",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已与11月29日至12月5日七期核验记录对照；未见同一事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261206-14",
+      "id": "research-item-14",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "jurisdiction": "国际",
+      "agency": "GL.iNet",
+      "title": "路由器厂商GL.iNet确认曾在安全事件处置中远程访问客户设备",
+      "original_title": "GL.iNet admits using reverse shells on routers during breach response",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "fact": "据BleepingComputer 12月5日报道，GL.iNet于12月4日发布安全事件更新，确认11月曾在处理云管理平台入侵事件时主动远程连接部分客户路由器。企业未说明远程访问是否取得设备所有者授权，已聘请独立安全机构开展审查，并安排进一步取证调查。",
+      "legal_status": "安全事件新增披露；涉及客户设备远程访问",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已与11月29日至12月5日七期核验记录对照；未见同一事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261206-15",
+      "id": "research-item-15",
+      "event_date": "2026-12-04",
+      "date": "2026-12-04",
+      "jurisdiction": "新加坡",
+      "agency": "网络安全局（CSA）",
+      "title": "新加坡建议企业提前完成抗量子密码迁移",
+      "original_title": "CSA urges S’pore firms to adopt quantum-safe encryption ahead of deadlines amid AI concerns",
+      "source_name": "The Straits Times",
+      "url": "https://www.straitstimes.com/tech/csa-urges-spore-firms-to-adopt-quantum-safe-encryption-ahead-of-deadlines-amid-ai-concerns",
+      "fact": "12月4日，新加坡网络安全局就人工智能辅助密码学研究可能带来的风险发布建议，鼓励有条件的机构提前完成抗量子密码迁移。既定迁移期限保持不变，即关键信息基础设施业主应在2031年底前完成迁移，其他面临风险的机构目标为2035年。",
+      "legal_status": "监管机构安全建议",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已与11月29日至12月5日七期核验记录对照；新加坡监管机构本国迁移建议，与已刊美英监管行动不同。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    }
+  ],
+  "distribution": {
+    "domestic": 9,
+    "foreign": 6
+  },
+  "coverage": {
+    "live_news_snapshot": "2026-12-06T10:25:45.331Z",
+    "domestic_sources": [
+      {
+        "source": "联合早报",
+        "entry_url": "https://www.zaobao.com.sg/news/china/story20261206-10113079",
+        "status": "checked_with_candidates",
+        "notes": "具体正文核对"
+      },
+      {
+        "source": "IDC机房网（北方网报道）",
+        "entry_url": "https://www.idcjifang.com/news/detail/policy-tianjin-data-export-compliance-2026",
+        "status": "checked_with_candidates",
+        "notes": "直接URL访问失败，精确题名检索返回具体报道全文（非摘要），复核日期和正文。"
+      },
+      {
+        "source": "天津政务网（天津日报）",
+        "entry_url": "https://www.tj.gov.cn/sy/tjxw/202612/t20261206_7681749.html",
+        "status": "checked_with_candidates",
+        "notes": "直接URL访问失败，精确题名检索返回具体报道全文（非摘要），复核日期和正文。"
+      },
+      {
+        "source": "国家知识产权局",
+        "entry_url": "https://www.cnipa.gov.cn/art/2026/12/4/art_66_209563.html",
+        "status": "checked_with_candidates",
+        "notes": "具体正文核对"
+      },
+      {
+        "source": "新京报",
+        "entry_url": "https://www.bjnews.com.cn/detail/1796370001129008.html",
+        "status": "checked_with_candidates",
+        "notes": "具体正文核对"
+      },
+      {
+        "source": "每日经济新闻（东方财富转载）",
+        "entry_url": "https://finance.eastmoney.com/a/202612043947650693.html",
+        "status": "checked_with_candidates",
+        "notes": "具体正文核对"
+      },
+      {
+        "source": "北京日报客户端",
+        "entry_url": "https://xinwen.bjd.com.cn/content/s6b12d02ad5def922be2f5383.html",
+        "status": "checked_with_candidates",
+        "notes": "具体正文核对"
+      },
+      {
+        "source": "外交部",
+        "entry_url": "https://www.fmprc.gov.cn/fyrbt_673021/202612/t20261204_12073436.shtml",
+        "status": "checked_with_candidates",
+        "notes": "具体正文核对"
+      },
+      {
+        "source": "证券时报（人民财讯）",
+        "entry_url": "https://www.stcn.com/article/detail/4368387.html",
+        "status": "checked_with_candidates",
+        "notes": "具体正文核对"
+      }
+    ],
+    "international_sources": [
+      {
+        "source": "Ditchley Foundation",
+        "entry_url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "YouTube Blog",
+        "entry_url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "TechCrunch",
+        "entry_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "The Straits Times",
+        "entry_url": "https://www.straitstimes.com/tech/csa-urges-spore-firms-to-adopt-quantum-safe-encryption-ahead-of-deadlines-amid-ai-concerns",
+        "status": "checked_with_candidates"
+      }
+    ],
+    "additional_checks": [
+      {
+        "source": "工信部",
+        "entry_url": "https://www.miit.gov.cn/jgsj/xgj/APPqhyhqyzxzzxd/tzgg/art/2026/art_09706c7d061348c899224a2eaa3529df.html",
+        "status": "checked_no_qualifying_item",
+        "notes": "34款APP已刊"
+      },
+      {
+        "source": "国家计算机病毒应急处理中心",
+        "entry_url": "https://www.cverc.org.cn/index.htm",
+        "status": "checked_no_qualifying_item",
+        "notes": "86款通报原始日期12月2日，12月3日已刊相关事项；未采用12月5日报道作新进展"
+      },
+      {
+        "source": "日本数字厅",
+        "entry_url": "https://www.digital.go.jp/news?page=0",
+        "status": "checked_no_qualifying_item",
+        "notes": "检索列表，未充分核验单项，不收录"
+      },
+      {
+        "source": "日本个人信息保护委员会",
+        "entry_url": "https://www.ppc.go.jp/information/",
+        "status": "checked_no_qualifying_item"
+      },
+      {
+        "source": "韩国个人信息保护委员会",
+        "entry_url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C010010000&nttId=12459",
+        "status": "checked_no_qualifying_item",
+        "notes": "旧闻"
+      },
+      {
+        "source": "越南数字技术和人工智能局",
+        "entry_url": "https://dda.gov.vn/khung-phap-ly-ai",
+        "status": "checked_no_qualifying_item",
+        "notes": "旧法框架"
+      },
+      {
+        "source": "新加坡金融管理局",
+        "entry_url": "https://www.mas.gov.sg/news/media-releases/2026/mas-statement-in-response-to-media-queries-regarding-cybersecurity-incidents-at-fis",
+        "status": "checked_no_qualifying_item",
+        "notes": "12月3日未核实具体时刻，排除"
+      }
+    ],
+    "limitations": "已进行国内外核心及主题检索；扩展部委、地方、国际机构逐一巡视未完，不宣称完整。对两项直接访问失败的天津报道使用精确题名检索返回的全文，未把检索摘要当正文。 12月6日19时前后已使用实时快讯并反向检索12月6日17—18时国内重大科技法动态，补入公安部网安局当日监管通报；尚未完成全部国际来源终扫。排除已刊86款应用通报、跨境赌博旧闻及重复的美英密码迁移动向。"
+  },
+  "checks": {
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "local_language_scan_korea_japan_vietnam": false,
+    "domestic_major_omission_review": false,
+    "natural_chinese_reviewed": true,
+    "background_outlook": false,
+    "foreign_layout": true,
+    "final_recent_rescan": false,
+    "prior_background_checked": false,
+    "domestic_under_six_special_search": false,
+    "all_sources_successfully_accessed": false,
+    "foreign_layout_structure": true,
+    "original_titles_final_review": true
+  },
+  "content_verified": true,
+  "publication_ready": true,
+  "publication": {
+    "commit_sha": null,
+    "pages_run_id": null,
+    "pages_result": null,
+    "online_verified": null
+  },
+  "updated_at": "2026-12-06T19:03:40+08:00",
+  "checked_at": "2026-12-06T19:03:40+08:00",
+  "last_news_scan_at": "2026-12-06T19:03:40+08:00",
+  "base_main_sha": "d4260ea5a5278a65a11edd81c9c1c19c7a048a0f",
+  "analysis_pending": true,
+  "deduplication": {
+    "history_dates": [
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05"
+    ],
+    "note": "已读七期正式核验记录标题和当前候选，排除重复事项；保留新国别监管行动、不同国会监督程序和独立出境备案等增量。"
+  },
+  "final_html_sha256": "16768ebb11399700961e41726990e5f08a607abb3867429044059be17685a9d6",
+  "freshness_72h_verified_ids": [
+    "research-item-1",
+    "research-item-2",
+    "research-item-3",
+    "research-item-4",
+    "research-item-5",
+    "research-item-6",
+    "research-item-7",
+    "research-item-8",
+    "research-item-9",
+    "research-item-10",
+    "research-item-11",
+    "research-item-12",
+    "research-item-13",
+    "research-item-14",
+    "research-item-15"
+  ],
+  "next_actions": [
+    "正式提交后跟踪Pages部署及线上验收；覆盖缺口后续补查。"
+  ]
+}
