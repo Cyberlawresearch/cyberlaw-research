@@ -1,10 +1,40 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T09:22:33+00:00",
+  "checked_at": "2026-12-06T10:25:45.331Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "d77a3009a28a1a002074",
+      "title": "内生安全技术迈向产业应用 智能网联量产汽车在南京发布",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743757.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "网络安全",
+      "published_at": "2026-12-06T17:31:55+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "3f7b01634a03e0b2c34a",
+      "title": "摩尔线程：面向大模型训练的20000卡全功能GPU产品交付",
+      "url": "https://www.36kr.com/newsflashes/4100539372061957",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "芯片与算力",
+      "published_at": "2026-12-06T17:24:00+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "8e4c2ccdc38b051891ad",
+      "title": "美国监管机构驳回涉及220万辆特斯拉汽车的召回申请，认为异常加速更可能源于驾驶员操作失误",
+      "url": "https://www.36kr.com/newsflashes/4100377433162760",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "智能汽车监管",
+      "published_at": "2026-12-06T16:25:00+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "04fadff8e5fc043a98a2",
       "title": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引",
@@ -13,16 +43,6 @@
       "source_id": "cns-scroll",
       "category": "人工智能治理",
       "published_at": "2026-12-06T14:23:46+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "1c94faaafa25a4904007",
-      "title": "矿产资源转化提高 药物筛选效率提升……人工智能助力多产业提质升级",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743674.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-06T14:18:24+08:00",
       "date_kind": "published"
     },
     {
@@ -212,18 +232,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "1a4371454a0dc7216b20",
-      "title": "Texas investigating cyberattack on state environmental agency",
-      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-04T15:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国得克萨斯州环境质量委员会遭网络攻击，部分系统和服务中断，州政府正开展调查",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "27729823abe24643551d",
       "title": "Data centers and startups face big changes with new permitting bill",
       "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
@@ -306,18 +314,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "f9d22bbd0a96111e3fc5",
-      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
-      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "美国律师协会称遭遇大量借助人工智能实施的恶意活动，网站已关闭10天",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "e638f08d564599268838",
       "title": "DoorDash says AI tools used to steal user data",
       "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
@@ -344,8 +340,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 18,
-    "translated": 18,
+    "english": 16,
+    "translated": 16,
     "pending": 0,
     "error": null
   }
