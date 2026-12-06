@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-06",
+  "baseline_main": "7de98cda9b589fc329e7495b44545c04b5b4e2c6",
+  "archive": {
+    "old": "最新：2026.11.29 · 第18期（25篇）",
+    "new": "最新：2026.12.06 · 第20期（21篇）",
+    "verified_against": [
+      "index.html",
+      "media-ai.html",
+      "articles/2026-12-06-ai-media-digest.html"
+    ],
+    "actual_article_count": 21
+  },
+  "historical_trade": {
+    "issue": "2026-12-05",
+    "diagnostic_run": 47521412938,
+    "diagnostic_job": 145678390426,
+    "replaced": {
+      "old": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493",
+      "error": "403 Client Error: Forbidden",
+      "new": "https://international.astroawani.com/technology-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing",
+      "evidence": "Read independent Reuters republication, verified Zankore $3.1bn, stalled syndication, no drawdown, and Korean project license questions."
+    },
+    "timeouts": [
+      {
+        "url": "https://www.industry.gov.au/australian-trade-remedies-commission/current-cases-and-electronic-public-record-epr/729",
+        "original_error": "HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=60)",
+        "current_status": "Opened official case page; applicant, commodity and dates confirmed; original URL retained. CI historical link recheck not yet performed."
+      },
+      {
+        "url": "https://www.industry.gov.au/australian-trade-remedies-commission/current-cases-and-electronic-public-record-epr/731",
+        "original_error": "HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=60)",
+        "current_status": "Opened official case page; applicant, commodity and dates confirmed; original URL retained. CI historical link recheck not yet performed."
+      }
+    ]
+  },
+  "validation": "Only archive summary and one historic source link/label changed; reader content and counts unchanged; no changes to tests or schedules.",
+  "deployment": "pending"
+}
