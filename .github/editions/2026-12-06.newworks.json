@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-06",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-06-new-works.html",
+  "page_blob_sha": "d7a63ed4ca7726d09f1487e60e17bc20cf165246",
+  "newworks_count": 3,
+  "checked_at": "2026-12-06",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": true,
+    "exhaustive_historical_body_scan": false,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "archive.html",
+      "recursive main tree",
+      "repository-wide code search for DOI, original title and author"
+    ],
+    "historical_body_paths": 108,
+    "scope_note": "All historical listing paths enumerated; individual full-text scan of all historical bodies not performed. Repository code searches returned no matches for the three selected DOIs, original titles and authors. Previously indexed Moruzzi, Walsh, Rousseau/Régis, Murad, Cauffman and other candidates excluded.",
+    "version_distinction": "Three journal publications, including Oxford advance article; no working paper substituted."
+  },
+  "items": [
+    {
+      "cn_title": "澳大利亚企业使用机器学习系统时董事的勤勉义务",
+      "author": "James Schnee、Rangika Palliyaarachchi",
+      "original_title": "Use of machine learning systems in Australian corporations and the directors’ duty of care, skill and diligence",
+      "journal": "Cambridge Forum on AI: Law and Governance",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-12-03",
+      "volume": "2",
+      "issue": null,
+      "pages": null,
+      "article_number": "e27",
+      "doi": "10.1017/cfl.2026.10067",
+      "publisher_page": "https://www.cambridge.org/core/journals/cambridge-forum-on-ai-law-and-governance/latest-issue?pageNum=1",
+      "version": "Published journal article",
+      "source_access": "Publisher journal volume 2 table of contents and article abstract read; DOI corroborated by Scilit; direct DOI open failed; no full text read."
+    },
+    {
+      "cn_title": "员工数字孪生用于绩效评价的劳动法限制",
+      "author": "Zihang Lan",
+      "original_title": "The Doppelgänger’s Tribunal: Employee Digital Twins, Possible-World Labour, and the Jurisprudence of Adverse Simulation",
+      "journal": "Industrial Law Journal",
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "publication_date": "2026-11-24",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "article_number": "dwag043",
+      "doi": "10.1093/indlaw/dwag043",
+      "publisher_page": "https://academic.oup.com/ilj/advance-article-abstract/doi/10.1093/indlaw/dwag043/9121497",
+      "version": "Published advance article",
+      "source_access": "Original Oxford Academic article page opened; metadata and abstract read; full text subscription restricted."
+    },
+    {
+      "cn_title": "公共安全领域人工智能研发中的法律与社会风险评估",
+      "author": "Marc Steen、Marlon Kruizinga、Nanou Van Iersel、Majsa Storbeck、Michael Grauwde",
+      "original_title": "ELSA in the field: studying ethical, legal, societal, and technological aspects of artificial intelligence in practice",
+      "journal": "AI and Ethics",
+      "publisher": "Springer Nature",
+      "year": 2026,
+      "publication_date": "2026-11-26",
+      "volume": "6",
+      "issue": null,
+      "pages": null,
+      "article_number": "699",
+      "doi": "10.1007/s43681-026-01535-z",
+      "publisher_page": "https://link.springer.com/article/10.1007/s43681-026-01535-z",
+      "version": "Published journal article",
+      "source_access": "Springer Nature published open-access article opened; abstract, methods, fieldwork and discussion read."
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "de07ebe5858a674588f89da5385225bf437f260f",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
