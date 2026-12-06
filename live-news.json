@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T16:19:54Z",
-  "sources_ok": 14,
+  "checked_at": "2026-12-06T16:59:03.444687+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "e0730224fe35111a2f5a",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-06T10:13:25-05:00",
+      "date_kind": "published",
+      "title_zh": "澳大利亚辅助生殖医疗机构Monash IVF披露患者健康及生育治疗信息泄露，已向监管机构报告",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "3ad522e9b0871d78d488",
       "title": "脑机接口专利如何申请？国家知识产权局发布指引强调伦理等问题",
@@ -13,6 +25,16 @@
       "source_id": "cns-china",
       "category": "人工智能治理",
       "published_at": "2026-12-06T19:58:20+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "9da0080a7380e0360fc5",
+      "title": "专家齐聚云南腾冲共议脑机接口：连接碳基智慧与硅基算力",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743850.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "芯片与算力",
+      "published_at": "2026-12-06T19:54:48+08:00",
       "date_kind": "published"
     },
     {
@@ -54,18 +76,6 @@
       "category": "人工智能治理",
       "published_at": "2026-12-06T10:21:00+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "e0730224fe35111a2f5a2",
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-06",
-      "date_kind": "published",
-      "title_zh": "澳大利亚辅助生殖医疗机构Monash IVF披露患者健康及生育治疗信息泄露，已向监管机构报告",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "30dcb36e482c6904992c",
@@ -170,6 +180,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "2fe91a352c37e6905e1c",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04T16:56:42-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "01d91e532b58ddf318b4",
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
@@ -194,6 +214,36 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "b34a9440190f07701779",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04T10:00:10-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "1a4371454a0dc7216b20",
+      "title": "Texas investigating cyberattack on state environmental agency",
+      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "529eb14ae2c212f98df0",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04T09:15:23-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "27729823abe24643551d",
       "title": "Data centers and startups face big changes with new permitting bill",
       "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
@@ -216,6 +266,16 @@
       "date_kind": "published",
       "title_zh": "美国CISA将3项漏洞纳入已知遭利用漏洞目录，涉及PingIDM和微软Azure API管理服务",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "1157dacd31f196fe6ca6",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-04T05:50:25-05:00",
+      "date_kind": "published"
     },
     {
       "id": "0b41cbeabbbbc73946b4",
@@ -274,85 +334,13 @@
       "date_kind": "published",
       "title_zh": "美国外卖平台DoorDash称攻击者利用人工智能工具窃取客户及员工信息",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "96a2d76bea6e9fcf1cf0",
-      "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "欧盟修订《数字欧洲计划》工作方案，增加网络安全、未成年人年龄验证及可信自主人工智能支持措施",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c479cb44db15c7532a94",
-      "title": "Polish public health institute restricts IT access after cyber incident",
-      "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "波兰国家公共卫生研究所遭遇网络安全事件后限制信息系统访问，并向数据保护监管机构报告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "edc2f3c402fc8b8b6c46",
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会初步认定Meta未能充分防范Facebook和Instagram诈骗广告，最高可能处以全球年营业额6%的罚款",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "7a0e181a647a3cbd10a4",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "开源电子病历系统OpenEMR多项漏洞已遭实际攻击利用，攻击者窃取登录凭据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "294996e8aa9e77209ecc",
-      "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
-      "url": "https://therecord.media/cryptography-google-chrome-security",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-04",
-      "date_kind": "published",
-      "title_zh": "谷歌Chrome将于2027年3月停止信任使用P-256密钥签发的证书，推动向后量子密码技术过渡",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "9533042bc91df9210068",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-03T14:10:00-08:00",
-      "date_kind": "published",
-      "title_zh": "研究人员发现美国多家银行通过广告追踪工具向第三方共享开户申请人敏感信息，部分涉及Reddit和X",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
-    "pending": 0,
+    "english": 20,
+    "translated": 15,
+    "pending": 5,
     "error": null
   }
 }
