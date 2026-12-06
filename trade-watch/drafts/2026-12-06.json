@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "base_main_sha": "c89a1c98120d5978ab073242a1be039bec9836a6",
-  "phase": "researched",
+  "phase": "deduplicated",
   "publication_ready": false,
   "items": [
     {
@@ -65,7 +65,7 @@
       "sources": [
         {
           "label": "《联邦公报》反倾销复审公告2026-24663（全文转载）",
-          "url": "https://thefederalregister.org/documents/2026-24663/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-the-peoples-republic-of-china-final-results-of-the"
+          "url": "https://regulations.justia.com/regulations/fedreg/2026/12/04/2026-24663.html"
         },
         {
           "label": "《联邦公报》反补贴复审公告2026-24673（全文转载）",
@@ -88,7 +88,7 @@
       "sources": [
         {
           "label": "《联邦公报》行政复审初裁2026-24668（全文转载）",
-          "url": "https://thefederalregister.org/documents/2026-24668/certain-paper-plates-from-the-peoples-republic-of-china-preliminary-results-and-rescission-in-part-of-antidumping-duty-"
+          "url": "https://regulations.justia.com/regulations/fedreg/2026/12/04/2026-24668.html"
         }
       ]
     },
@@ -174,5 +174,27 @@
   "next_actions": [
     "完成事件去重和来源复核",
     "发布并验收"
-  ]
+  ],
+  "dedup": {
+    "checked": [
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05"
+    ],
+    "updates": [
+      "三氧化铬：11月29日损害裁定后新增12月4日正式税令",
+      "纸盘：不同于12月5日第三国反规避裁定，本次为对华行政复审初裁"
+    ],
+    "excluded": [
+      "芯片法案协商及荷兰立场",
+      "英国等影子船队政策",
+      "欧盟轮胎、热敏纸终裁",
+      "加拿大低压电缆立案",
+      "澳大利亚729/731复审"
+    ]
+  }
 }
