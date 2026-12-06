@@ -269,7 +269,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-04T16:56:42-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "芝奇（G.SKILL）官网遭入侵，攻击者篡改软件下载链接传播恶意软件",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "01d91e532b58ddf318b4",
@@ -303,7 +305,9 @@
       "source_id": "record",
       "category": "网络安全",
       "published_at": "2026-12-04T15:00:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国得克萨斯州调查州环境监管机构遭受的网络攻击，部分系统和服务中断",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "27729823abe24643551d",
@@ -335,14 +339,16 @@
       "source_id": "cisa-alerts",
       "category": "网络安全",
       "published_at": "2026-12-04T12:00:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国CISA将PingIDM和微软Azure API管理服务的三项漏洞纳入已知遭利用漏洞目录，要求联邦行政部门相关机构于12月7日前修复",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 19,
-    "translated": 16,
-    "pending": 3,
+    "translated": 19,
+    "pending": 0,
     "error": null
   }
 }
