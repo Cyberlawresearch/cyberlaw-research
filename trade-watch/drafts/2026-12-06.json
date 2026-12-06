@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "base_main_sha": "c89a1c98120d5978ab073242a1be039bec9836a6",
-  "phase": "deduplicated",
+  "phase": "sources_verified",
   "publication_ready": false,
   "items": [
     {
@@ -195,6 +195,24 @@
       "欧盟轮胎、热敏纸终裁",
       "加拿大低压电缆立案",
       "澳大利亚729/731复审"
+    ]
+  },
+  "source_checks": {
+    "count": 12,
+    "status": "逐条打开并核对公告、案件和日期；部分美国官方刊登入口不可访问，采用对应联邦公报公告全文转载；两条转载链接重复访问失败，已换成实际打开的Justia全文",
+    "urls": [
+      "https://www.consilium.europa.eu/en/meetings/compet/2026/12/03/",
+      "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29",
+      "https://thefederalregister.org/documents/2026-24588/order-renewing-temporary-denial-of-export-privileges-siberian-airlines-d-b-a-s7-airlines-633104-russia-novosibirskaya-ob",
+      "https://public-inspection.federalregister.gov/2026-24774.pdf",
+      "https://regulations.justia.com/regulations/fedreg/2026/12/04/2026-24663.html",
+      "https://thefederalregister.org/documents/2026-24673/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-china-final-results-of-the-expedited-third-sunset-r",
+      "https://regulations.justia.com/regulations/fedreg/2026/12/04/2026-24668.html",
+      "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10185566&nttSnUrl=c54eb91f0a0b208da9d33bf812864339",
+      "https://regulations.justia.com/regulations/fedreg/2026/12/04/2026-24568.html",
+      "https://thefederalregister.org/documents/2026-24567/chromium-trioxide-from-india-countervailing-duty-order",
+      "https://thefederalregister.org/documents/2026-24664/certain-hot-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and-rescission-in-part-of-antidump",
+      "https://thefederalregister.org/documents/2026-24666/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-the-republic-of-korea-preliminary-results-and-intent-t"
     ]
   }
 }
