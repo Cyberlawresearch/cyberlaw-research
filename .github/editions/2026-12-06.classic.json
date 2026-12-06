@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-06",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-06-brownson-american-republic.html",
+  "target_path": "articles/2026-12-06-brownson-american-republic.html",
+  "book": {
+    "author": "Orestes Augustus Brownson（奥雷斯特斯·奥古斯塔斯·布朗森）",
+    "original_title": "The American Republic: Its Constitution, Tendencies, and Destiny",
+    "publisher": "P. O'Shea",
+    "year": "1866",
+    "edition": "1866年题名页版本；1865年版权登记、序言"
+  },
+  "source_urls": [
+    "https://www.gutenberg.org/cache/epub/2053/pg2053-images.html",
+    "https://www.gutenberg.org/ebooks/2053",
+    "https://constitution.org/2-Authors/oab/am_rep.htm",
+    "https://doi.org/10.1017/S0034670500003260",
+    "https://doi.org/10.1017/S0034670500009098",
+    "https://philpapers.org/browse/contractarianism-about-political-authority",
+    "https://doi.org/10.1086/708733"
+  ],
+  "original_verification": "使用Project Gutenberg完整电子文本实际系统核对题名页、版权登记、序言、十五章目录和各章代表性论证，具体核对政府与公共权威、八种政府起源学说、社会契约、自然法、国家宪制与政府宪法、联邦形成、分离、重建、政治趋势和政教关系；以Constitution Society章节转录交叉核对部分原文。非逐句全文通读或原版书影校勘。",
+  "chapter_sources": [
+    "https://www.gutenberg.org/cache/epub/2053/pg2053-images.html",
+    "https://constitution.org/2-Authors/oab/am_rep.htm"
+  ],
+  "critics": [
+    {
+      "name": "Scott McDermott",
+      "work": "Orestes Brownson and the Contract of Government, Catholic Social Science Review 14 (2009), 245–269",
+      "url": "https://philpapers.org/browse/contractarianism-about-political-authority",
+      "checked": "公开摘要；关于社会契约与政府契约未充分区分的批评"
+    },
+    {
+      "name": "Elliot Bartky and Stephen Clouse",
+      "work": "Orestes Brownson on the Democratic Principle and the Fourteenth Amendment",
+      "url": "https://doi.org/10.1086/708733",
+      "checked": "公开摘要；后来的第十四修正案争议，与原书年代区别"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html完整历史索引",
+    "classics-history.html完整旧索引",
+    "data/books.json",
+    "最新main递归树完整检查"
+  ],
+  "duplicate_found": false,
+  "sections": 44,
+  "prose_length": 9338,
+  "han_characters": 8561,
+  "comparison_current_paper_han": 3633,
+  "checked_at": "2026-12-06",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "article_blob_sha": "c7ffeb17a9faa2f7c678d1080ac5658c5f56a2d8",
+  "base_main_sha": "b39f55db9da7ff392eb81539b8560e4e01ff51a9",
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
