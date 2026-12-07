@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "base_main_sha": "e75fcef71c24312485745ebf700b9f38618a8b97",
-  "phase": "research_verified",
+  "phase": "repository_published_pages_unverified",
   "publication_ready": true,
   "items": [
     {
@@ -153,9 +153,13 @@
     "AU": "ATRC最新公告，钢筋和镀铝锌钢已收录",
     "other": "东南亚芯片、墨西哥及巴西关税新闻检索"
   },
-  "last_error": null,
+  "last_error": {
+    "stage": "public_pages_verification",
+    "message": "URL is not accessible via this tool；部署状态 in_progress；来源专项工作流 skipped；三份 main 文件均已写入回读核验。"
+  },
   "next_actions": [
-    "发布正文、首页、归档并验收"
+    "核对最终提交对应 Pages 完成结果",
+    "验收公开正文、首页、归档和来源专项"
   ],
   "issue": "090",
   "dedup": {
@@ -174,5 +178,36 @@
     "completed": true,
     "notes": "12月6日至7日终扫新增台湾地区主管部门研议与司法调查进展；NDAA三法案未查得正式新文本，不重复刊载。"
   },
-  "summary": "美国公布多晶硅本土投资关税减免程序，国会推进芯片出口监管问询；中国台湾地区研议扩大先进芯片管制；欧盟对华三羟甲基丙烷立案，美国对华皮卡车货厢盖作出反补贴损害终裁。"
+  "summary": "美国公布多晶硅本土投资关税减免程序，国会推进芯片出口监管问询；中国台湾地区研议扩大先进芯片管制；欧盟对华三羟甲基丙烷立案，美国对华皮卡车货厢盖作出反补贴损害终裁。",
+  "publication": {
+    "final_commit": "e22063b54d44c87d5517d0d63a24ff4117279f3b",
+    "repository_verified": true,
+    "issue": "090",
+    "count": 7,
+    "archive_count": 90,
+    "source_count": 8,
+    "blobs": {
+      "issue": "dd7a61b12434308e7900cccbc029cd9821fdc80f",
+      "index": "58e64f5ce4fc55e93b024ed5b5383e5417fa1b71",
+      "archive": "07210ea81f382177dc0c8126db23ada3ff0fa4dc"
+    },
+    "source_urls_readback_match": true,
+    "all_sources_reopened": true,
+    "pages": {
+      "id": 47726962731,
+      "head_sha": "e22063b54d44c87d5517d0d63a24ff4117279f3b",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    "guard": {
+      "id": 47726980354,
+      "conclusion": "success"
+    },
+    "public_verification": {
+      "attempts": 3,
+      "verified": false,
+      "error": "URL is not accessible via this tool（正文、首页、归档三轮均如此）",
+      "source_diagnostics": "skipped"
+    }
+  }
 }
