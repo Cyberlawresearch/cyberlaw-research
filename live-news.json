@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T23:14:20.126603+00:00",
-  "sources_ok": 14,
+  "checked_at": "2026-12-07T00:18:51.000Z",
+  "sources_ok": 11,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 6,
   "items": [
+    {
+      "id": "5056dccf94229da058eb",
+      "title": "当买算力和充话费一样简单，普通人该不该“囤Token”？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10743968.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-07T07:51:32+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "2a85c7e34ed3dd7f116b",
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -320,16 +330,6 @@
       "date_kind": "published",
       "title_zh": "据报道，美国新许可审批法已签署成法，禁止数据中心将电网接入及发电成本转嫁给其他电力用户",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f4c4708f7fbd762f9560",
-      "title": "浙江上线“法问”法律服务智能体 数智赋能普惠法治服务",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743049.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-04T21:24:39+08:00",
-      "date_kind": "published"
     },
     {
       "id": "b9e90edbbeed782f4681",
