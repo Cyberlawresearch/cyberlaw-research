@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T04:21:21.954Z",
-  "sources_ok": 14,
+  "checked_at": "2026-12-07T05:22:17Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 4,
   "items": [
     {
       "id": "99739b14b7909fee62d4",
@@ -34,6 +34,18 @@
       "category": "网络安全",
       "published_at": "2026-12-07T08:12:35+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "4e888be319a9b4979cda",
+      "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
+      "source": "美国《联邦公报》",
+      "source_id": "federal-register-bis",
+      "category": "芯片与算力",
+      "published_at": "2026-12-07",
+      "date_kind": "published",
+      "title_zh": "美国商务部发布多晶硅及其衍生品进口关税执行细则，明确部分豁免及不叠加301关税的条件",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "5056dccf94229da058eb",
@@ -329,18 +341,6 @@
       "published_at": "2026-12-04T14:14:01+00:00",
       "date_kind": "published",
       "title_zh": "据报道，美国新许可审批法已签署成法，禁止数据中心将电网接入及发电成本转嫁给其他电力用户",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "b9e90edbbeed782f4681",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-04T12:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国CISA将PingIDM和微软Azure API管理服务的三项漏洞纳入已知遭利用漏洞目录，要求联邦行政部门相关机构于12月7日前修复",
       "translation_model": "assistant-zh-v1"
     }
   ],
