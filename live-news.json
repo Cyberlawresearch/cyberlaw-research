@@ -13,7 +13,9 @@
       "source_id": "techcrunch",
       "category": "人工智能治理",
       "published_at": "2026-12-07T21:23:35+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "媒体披露英伟达收购Mellanox时与中国监管机构达成的未公开协议，引发对其出口管制合规性的进一步关注",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "cb0155aefa4ac046e99d",
@@ -23,7 +25,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-07T15:30:40-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "韩国LG新能源遭网络攻击后已有15家工厂中的10家恢复生产，公司正配合有关部门调查",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "1b18eba09f40c9d52f32",
@@ -57,7 +61,9 @@
       "source_id": "techcrunch",
       "category": "人工智能治理",
       "published_at": "2026-12-07T15:47:33+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "新公开的诉讼文件显示，OpenAI请求法院驳回校园枪击案相关诉讼，否认负有向警方预警的法律义务",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "ba472f60314b6bc5cecf",
@@ -72,16 +78,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "5664a50dc610879701ec",
-      "title": "DoorDash data breach leaks over 273M users’ addresses",
-      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-07T14:33:53+00:00",
-      "date_kind": "published"
-    },
-    {
       "id": "4e49900a328429828f28",
       "title": "Greece takes tax portal offline amid investigation into cyberattack",
       "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
@@ -92,26 +88,6 @@
       "date_kind": "published",
       "title_zh": "希腊政府调查国家信息系统遭网络攻击事件，在线税务服务曾短暂停运",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "2ccbebb931499ed7c3dc",
-      "title": "LG’s battery business resumes partial production after cyberattack",
-      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-07T14:18:44+00:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "df13495928656a614f2a",
-      "title": "中印尼携手探索人工智能赋能国际中文教育",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744545.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-07T21:58:35+08:00",
-      "date_kind": "published"
     },
     {
       "id": "0ad29bd2793eae653f66",
@@ -134,18 +110,6 @@
       "date_kind": "published"
     },
     {
-      "id": "8467936eb776ceaafb93",
-      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-      "url": "https://therecord.media/lg-energy-cyberattack-factories",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-07T13:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "韩国LG新能源因网络攻击暂停全球生产后，逐步恢复部分工厂运行",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "0e3642a4ec95bde4f42a",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -153,6 +117,16 @@
       "source_id": "cisa-alerts",
       "category": "网络安全",
       "published_at": "2026-12-07T12:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "277ce3c1c9e2c8cc7216f",
+      "title": "韩国发布公共机构考试防AI作弊指南：金属探测扫考生，智能眼镜等都收",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744446.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "人工智能治理",
+      "published_at": "2026-12-07T19:52:41+08:00",
       "date_kind": "published"
     },
     {
@@ -185,16 +159,6 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-07T04:34:17-05:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "9c2be9c0187fbe4eb31c",
-      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-07T04:34:00-05:00",
       "date_kind": "published",
       "title_zh": "美国CISA要求联邦行政机构处置微软Azure已遭利用的安全漏洞",
       "translation_model": "assistant-zh-v1"
@@ -227,6 +191,40 @@
       "source_id": "cns-china",
       "category": "网络安全",
       "published_at": "2026-12-07T08:12:35+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "2a85c7e34ed3dd7f116b",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-06T13:42:00-08:00",
+      "date_kind": "published",
+      "title_zh": "AI应用开发平台Anything宣布停止应用构建及托管服务，用户须在2027年3月4日前迁移或导出项目数据",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "5a04c1dedaceb89b51d9",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-06T12:29:00-08:00",
+      "date_kind": "published",
+      "title_zh": "美国司法部长称目前没有证据表明英伟达违反刑事法律，司法部仍在调查受管制服务器如何流入中国",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "3ad522e9b0871d78d488",
+      "title": "脑机接口专利如何申请？国家知识产权局发布指引强调伦理等问题",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743856.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-06T19:58:20+08:00",
       "date_kind": "published"
     },
     {
@@ -290,40 +288,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "2a85c7e34ed3dd7f116b",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-06T13:42:00-08:00",
-      "date_kind": "published",
-      "title_zh": "AI应用开发平台Anything宣布停止应用构建及托管服务，用户须在2027年3月4日前迁移或导出项目数据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "5a04c1dedaceb89b51d9",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-06T12:29:00-08:00",
-      "date_kind": "published",
-      "title_zh": "美国司法部长称目前没有证据表明英伟达违反刑事法律，司法部仍在调查受管制服务器如何流入中国",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "3ad522e9b0871d78d488",
-      "title": "脑机接口专利如何申请？国家知识产权局发布指引强调伦理等问题",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743856.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-06T19:58:20+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "3f7b01634a03e0b2c34a",
       "title": "摩尔线程：面向大模型训练的20000卡全功能GPU产品交付",
       "url": "https://www.36kr.com/newsflashes/4100539372061957",
@@ -336,9 +300,9 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 14,
-    "pending": 7,
+    "english": 17,
+    "translated": 16,
+    "pending": 1,
     "error": null
   }
 }
