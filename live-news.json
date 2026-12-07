@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T03:19:42.749Z",
+  "checked_at": "2026-12-07T04:21:21.954Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "99739b14b7909fee62d4",
+      "title": "医保钱包2.0上线新功能 全面支持跨省使用",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744112.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "数字政务",
+      "published_at": "2026-12-07T12:04:01+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "4e7e71fe6ca385c5bf66",
       "title": "“幽灵药房”秒开处方药，线上售药乱象惹人忧",
@@ -118,16 +128,6 @@
       "date_kind": "published"
     },
     {
-      "id": "9da0080a7380e0360fc5",
-      "title": "专家齐聚云南腾冲共议脑机接口：连接碳基智慧与硅基算力",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743850.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "芯片与算力",
-      "published_at": "2026-12-06T19:54:48+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "8e4c2ccdc38b051891ad",
       "title": "美国监管机构驳回涉及220万辆特斯拉汽车的召回申请，认为异常加速更可能源于驾驶员操作失误",
       "url": "https://www.36kr.com/newsflashes/4100377433162760",
@@ -145,16 +145,6 @@
       "source_id": "cns-china",
       "category": "人工智能治理",
       "published_at": "2026-12-06T14:18:24+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "35abe1112526cbe4ea93",
-      "title": "二手平台卖闲置要交税？官方给说法了！",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743624.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-06T11:19:19+08:00",
       "date_kind": "published"
     },
     {
@@ -233,6 +223,16 @@
       "source_id": "36kr",
       "category": "个人信息与数据",
       "published_at": "2026-12-05T16:32:00+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "0ff5cee727c689845567",
+      "title": "英国多项社保线上服务逐步恢复 网络攻击事件仍在排查",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743229.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "网络安全",
+      "published_at": "2026-12-05T13:25:49+08:00",
       "date_kind": "published"
     },
     {
