@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T20:22:11+00:00",
-  "sources_ok": 14,
+  "checked_at": "2026-12-07T21:45:20.326887+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "25e08989eeb469a03d4b",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-07T21:23:35+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "cb0155aefa4ac046e99d",
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-07T15:30:40-05:00",
+      "date_kind": "published"
+    },
     {
       "id": "1b18eba09f40c9d52f32",
       "title": "Reddit tightens teens’ access to chat, mature content, and more",
@@ -18,16 +38,26 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "75bb98afc2d2c0c10f8c",
+      "title": "UN Refugee Agency says 660,000 impacted by data breach",
+      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-07T16:22:00+00:00",
+      "date_kind": "published",
+      "title_zh": "联合国难民署披露数据泄露事件，涉及66万人个人信息",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "659e4dfa9d3fb8ce6c26",
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
       "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "category": "人工智能治理",
-      "published_at": "2026-12-07T07:47:00-08:00",
-      "date_kind": "published",
-      "title_zh": "法院驳回ChatGPT对话记录封存申请后，OpenAI请求驳回校园枪击事件相关诉讼",
-      "translation_model": "assistant-zh-v1"
+      "published_at": "2026-12-07T15:47:33+00:00",
+      "date_kind": "published"
     },
     {
       "id": "ba472f60314b6bc5cecf",
@@ -40,6 +70,48 @@
       "date_kind": "published",
       "title_zh": "DoorDash数据泄露事件据称涉及2.74亿个电子邮箱地址，公司尚未确认受影响人数",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "5664a50dc610879701ec",
+      "title": "DoorDash data breach leaks over 273M users’ addresses",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-07T14:33:53+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "4e49900a328429828f28",
+      "title": "Greece takes tax portal offline amid investigation into cyberattack",
+      "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-07T14:32:00+00:00",
+      "date_kind": "published",
+      "title_zh": "希腊政府调查国家信息系统遭网络攻击事件，在线税务服务曾短暂停运",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2ccbebb931499ed7c3dc",
+      "title": "LG’s battery business resumes partial production after cyberattack",
+      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-07T14:18:44+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "df13495928656a614f2a",
+      "title": "中印尼携手探索人工智能赋能国际中文教育",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744545.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-07T21:58:35+08:00",
+      "date_kind": "published"
     },
     {
       "id": "0ad29bd2793eae653f66",
@@ -62,13 +134,35 @@
       "date_kind": "published"
     },
     {
+      "id": "8467936eb776ceaafb93",
+      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+      "url": "https://therecord.media/lg-energy-cyberattack-factories",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-07T13:00:00+00:00",
+      "date_kind": "published",
+      "title_zh": "韩国LG新能源因网络攻击暂停全球生产后，逐步恢复部分工厂运行",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "0e3642a4ec95bde4f42a",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "美国CISA",
+      "source_id": "cisa-alerts",
+      "category": "网络安全",
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "b8d919b7dd6471d619c6",
       "title": "NRG Energy discloses data breach exposing customer information",
       "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
       "source": "BleepingComputer",
       "source_id": "bc",
       "category": "个人信息与数据",
-      "published_at": "2026-12-07T06:18:00-05:00",
+      "published_at": "2026-12-07T06:18:27-05:00",
       "date_kind": "published",
       "title_zh": "美国能源企业NRG披露客户个人信息泄露事件，已向监管和执法机构报告",
       "translation_model": "assistant-zh-v1"
@@ -81,6 +175,16 @@
       "source_id": "cns-law",
       "category": "网络安全",
       "published_at": "2026-12-07T17:44:38+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "ec032da732ad5af81615",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-07T04:34:17-05:00",
       "date_kind": "published"
     },
     {
@@ -99,8 +203,8 @@
       "id": "2a50032fd1664a4da777",
       "title": "东盟加快数字经济一体化建设",
       "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744348.shtml",
-      "source_id": "cns-scroll",
       "source": "中国新闻网",
+      "source_id": "cns-scroll",
       "category": "个人信息与数据",
       "published_at": "2026-12-07T17:05:32+08:00",
       "date_kind": "published"
@@ -150,42 +254,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "4e49900a328429828f28",
-      "title": "Greece takes tax portal offline amid investigation into cyberattack",
-      "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-07",
-      "date_kind": "published",
-      "title_zh": "希腊政府调查国家信息系统遭网络攻击事件，在线税务服务曾短暂停运",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "75bb98afc2d2c0c10f8c",
-      "title": "UN Refugee Agency says 660,000 impacted by data breach",
-      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-07",
-      "date_kind": "published",
-      "title_zh": "联合国难民署披露数据泄露事件，涉及66万人个人信息",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "8467936eb776ceaafb93",
-      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-      "url": "https://therecord.media/lg-energy-cyberattack-factories",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-07",
-      "date_kind": "published",
-      "title_zh": "韩国LG新能源因网络攻击暂停全球生产后，逐步恢复部分工厂运行",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "7902961a7a9a25565cec",
       "title": "TeamViewer urges customers to patch max severity RCE chain",
       "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
@@ -201,8 +269,8 @@
       "id": "25b12c711f53d1ec3838",
       "title": "HashiCorp GitHub breach exposes keys used to publish software",
       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "source_id": "bc",
       "source": "BleepingComputer",
+      "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-07",
       "date_kind": "published",
@@ -213,8 +281,8 @@
       "id": "948a6179fce41629d0ca",
       "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "source_id": "bc",
       "source": "BleepingComputer",
+      "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-07",
       "date_kind": "published",
@@ -234,18 +302,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "af75c21e0ebf65af7405",
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-06T16:01:30-05:00",
-      "date_kind": "published",
-      "title_zh": "美国利宝互助保险公司调查第三方服务商数据泄露事件，黑客声称已公开客户信息及住宅照片",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "5a04c1dedaceb89b51d9",
       "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
       "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
@@ -255,18 +311,6 @@
       "published_at": "2026-12-06T12:29:00-08:00",
       "date_kind": "published",
       "title_zh": "美国司法部长称目前没有证据表明英伟达违反刑事法律，司法部仍在调查受管制服务器如何流入中国",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "0b5574bdcccb362504cc",
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-06T13:36:49-05:00",
-      "date_kind": "published",
-      "title_zh": "美国信安金融集团遭遇网络攻击后主动关闭全部系统，暂未发现客户数据或账户受到影响",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -288,69 +332,13 @@
       "category": "芯片与算力",
       "published_at": "2026-12-06T17:24:00+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "8e4c2ccdc38b051891ad",
-      "title": "美国监管机构驳回涉及220万辆特斯拉汽车的召回申请，认为异常加速更可能源于驾驶员操作失误",
-      "url": "https://www.36kr.com/newsflashes/4100377433162760",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "智能汽车监管",
-      "published_at": "2026-12-06T16:25:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "f0bf41dc38dc2ead494f",
-      "title": "多地出台智能网联汽车产业新政，加速布局L3、L4级高阶自动驾驶",
-      "url": "https://www.36kr.com/newsflashes/4100124058665987",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "人工智能治理",
-      "published_at": "2026-12-06T10:21:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "30dcb36e482c6904992c",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-05T20:22:40+00:00",
-      "date_kind": "published",
-      "title_zh": "OpenAI与Anthropic称新发现的密码算法弱点尚未对公众构成紧迫威胁，支持加快向后量子密码技术过渡",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "5b5935909a68680576d4",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-05T10:51:00-08:00",
-      "date_kind": "published",
-      "title_zh": "YouTube宣布将完全由人工智能生成的音乐排除在订阅收入分配范围之外",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "d713d88d2fef15b8559f",
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-05T08:45:00-08:00",
-      "date_kind": "published",
-      "title_zh": "美国众议院公布黄仁勋闭门作证记录，议员敦促年底前通过出口管制立法",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 20,
-    "pending": 0,
+    "english": 21,
+    "translated": 14,
+    "pending": 7,
     "error": null
   }
 }
