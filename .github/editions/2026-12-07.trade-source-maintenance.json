@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-07",
+  "scope": "Trade Watch issue 090 source link repair",
+  "baseline_main": "bcefac15d68997cc9e5ae89a3295e1e586521ca6",
+  "diagnostic_run": 47822064948,
+  "diagnostic_job": 146638811565,
+  "original_errors": [
+    {
+      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
+      "error": "401 Client Error: HTTP Forbidden for url: https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
+      "replacement": "https://www.marketscreener.com/news/pressure-mounts-on-lutnick-ahead-of-us-hearing-on-nvidia-china-chips-ce7851d2df88f12d",
+      "source_validation": "Opened independently published Reuters article in full, compared exact date and claims; no access retry against denied original.",
+      "actions_recheck": null
+    },
+    {
+      "url": "https://www.reuters.com/legal/government/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06/",
+      "error": "401 Client Error: HTTP Forbidden for url: https://www.reuters.com/legal/government/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06/",
+      "replacement": "https://www.aol.com/articles/us-lawmakers-lutnicks-oversight-amid-222612000.html",
+      "source_validation": "Opened independently published Reuters article in full, compared exact date and claims; no access retry against denied original.",
+      "actions_recheck": null
+    }
+  ],
+  "validation": "Exactly two hrefs and their two source labels modified; reverse substitution reconstructs the entire original file; seven news cards retained. No test, workflow, account, schedule or other reader content changes.",
+  "publication": "pending"
+}
