@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T00:18:51.000Z",
-  "sources_ok": 11,
+  "checked_at": "2026-12-07T01:25:49.820Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 6,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "09557f5fcee04966ee83",
+      "title": "公安部网安局公布帮助信息网络犯罪活动罪5起典型案例",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743977.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "网络安全",
+      "published_at": "2026-12-07T08:03:12+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "5056dccf94229da058eb",
       "title": "当买算力和充话费一样简单，普通人该不该“囤Token”？",
@@ -223,16 +233,6 @@
       "source_id": "cns-law",
       "category": "平台与数字竞争",
       "published_at": "2026-12-05T16:18:48+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "5deaf53fb937965d0a9c",
-      "title": "武汉升级算力券政策 年度补贴总额提至1亿元",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743181.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-05T11:05:39+08:00",
       "date_kind": "published"
     },
     {
