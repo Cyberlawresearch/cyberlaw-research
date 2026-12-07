@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-07",
+  "column": "brief",
+  "state": "verified",
+  "page": "articles/2026-12-07-tech-law-brief.html",
+  "mode": "facts_only",
+  "updated_at": "2026-12-07T19:05:13+08:00",
+  "run_started_at": "2026-12-07T11:02:18Z",
+  "base_main_sha": "e22063b54d44c87d5517d0d63a24ff4117279f3b",
+  "phase": "ready_to_publish",
+  "news_count": 12,
+  "items": [
+    {
+      "key": "20261207-1",
+      "id": "research-item-1",
+      "event_date": "2026-12-07",
+      "date": "2026-12-07",
+      "jurisdiction": "中国",
+      "agency": "工业和信息化部",
+      "title": "工信部批准模型管理平台等213项行业标准",
+      "original_title": "中华人民共和国工业和信息化部公告2026年第33号",
+      "source_name": "工业和信息化部",
+      "url": "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_f3f361a601554e13be796be52955460a.html",
+      "fact": "12月7日，工信部公开2026年第33号公告，批准《人工智能 产品服务 模型管理平台技术要求》等213项行业标准，其中通信行业标准185项。公告成文于11月27日，同时公布151项行业计量技术规范。",
+      "legal_status": "行业标准批准公告",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已对照11月30日至12月6日核验记录标题及相关事件，未发现同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261207-2",
+      "id": "research-item-2",
+      "event_date": "2026-12-06",
+      "date": "2026-12-06",
+      "jurisdiction": "中国",
+      "agency": "公安部网安局",
+      "title": "公安部网安局公布5起帮助信息网络犯罪活动罪典型案例",
+      "original_title": "公安部网安局公布5起打击帮信罪典型案例",
+      "source_name": "法治日报（司法部智慧普法平台转载）",
+      "url": "https://legalinfo.moj.gov.cn/pub/sfbzhfx/zhfxfzzx/fzzxyw/202612/t20261207_542779.html",
+      "fact": "据法治日报12月7日报道，公安部网安局公布5起帮助信息网络犯罪活动罪典型案例，涉及为电信网络诈骗提供服务器、通信传输和支付账户实名认证等服务。湖南衡阳一案已于2026年6月判决，其余案例分别处于侦查或移送审查起诉阶段。",
+      "legal_status": "典型案例公布，部分尚在侦查或审查起诉",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已对照11月30日至12月6日核验记录标题及相关事件，未发现同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": false,
+        "direct_open_error": "直接打开失败，已在精确搜索返回的具体报道正文中核对",
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261207-3",
+      "id": "research-item-3",
+      "event_date": "2026-12-07",
+      "date": "2026-12-07",
+      "jurisdiction": "中国",
+      "agency": "国家医疗保障局",
+      "title": "国家医保局披露医保钱包2.0跨省结算实施情况",
+      "original_title": "医保个人账户跨省共济全面支持跨省就医购药使用",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com/sh/2026/12-07/10744120.shtml",
+      "fact": "12月7日，国家医保局披露医保钱包2.0跨省结算实施情况。该功能于11月28日在全国上线，支持职工医保个人账户共济资金跨省就医购药；截至12月2日，上线五天累计跨省消费44418人次，涉及1160.04万元。",
+      "legal_status": "数字政务服务实施情况披露",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已对照11月30日至12月6日核验记录标题及相关事件，未发现同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": false,
+        "direct_open_error": "直接打开失败，已在精确搜索返回的具体报道正文中核对",
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261207-4",
+      "id": "research-item-4",
+      "event_date": "2026-12-07",
+      "date": "2026-12-07",
+      "jurisdiction": "韩国",
+      "agency": "个人信息保护委员会",
+      "title": "韩国明确明年2月个人信息向本人传输请求权扩展至全部民间领域",
+      "original_title": "내 개인정보는 내 뜻대로, 내년 2월부터 본인전송요구권 민간 전 분야 본격 시행!",
+      "source_name": "韩国政府政策简报",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792519&pageIndex=1&repCode=",
+      "fact": "12月7日，韩国个人信息保护委员会公告，个人信息向本人传输请求权将于2027年2月20日扩展至全部民间领域。平均销售额等超过1800亿韩元且处理100万人以上个人信息，或在该销售额条件下处理5万人以上敏感信息或唯一识别信息的主体，须依法响应传输请求。委员会将于12月10日举办说明会。",
+      "legal_status": "既有施行令的实施安排，尚未全面施行",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已对照11月30日至12月6日核验记录标题及相关事件，未发现同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261207-5",
+      "id": "research-item-5",
+      "event_date": "2026-12-06",
+      "date": "2026-12-06",
+      "jurisdiction": "英国",
+      "agency": "商业与贸易部",
+      "title": "英国商业大臣反对现阶段另立人工智能监管法",
+      "original_title": "UK business secretary rejects calls for new law to regulate AI",
+      "source_name": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "fact": "12月6日，英国商业大臣乔纳森·雷诺兹在接受采访时表示，单独制定新的人工智能法律可能影响英国取得境外前沿模型的机会。他支持保持人工监督，同时通过国际合作推进监管。",
+      "legal_status": "政府官员政策表态，非立法决定",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已对照11月30日至12月6日核验记录标题及相关事件，未发现同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261207-6",
+      "id": "research-item-6",
+      "event_date": "2026-12-06",
+      "date": "2026-12-06",
+      "jurisdiction": "美国",
+      "agency": "国家安全局",
+      "title": "路透社：美国国家安全局考虑限制人工智能密码学研究",
+      "original_title": "US NSA weighing restrictions on AI-powered cryptography work",
+      "source_name": "Reuters（MarketScreener转载）",
+      "url": "https://ca.marketscreener.com/news/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work-ce7851d2d088f323",
+      "fact": "12月6日，路透社援引两名知情人士报道，美国国家安全局正在考虑对企业利用人工智能开展敏感密码学研究设置安全许可要求，并限制商业人工智能服务发现密码算法弱点的能力。报道还称，该机构考虑要求企业先向其报告重大研究发现；有关方案尚未确定是否成为正式要求。",
+      "legal_status": "媒体报道拟议监管措施，未正式公布",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "区别于12月3日三部门公开的迁移要求，本次为12月6日媒体披露潜在研究限制。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": false,
+        "direct_open_error": "通过Reuters转载正文检索结果阅读",
+        "cross_source_checked": true
+      }
+    },
+    {
+      "key": "20261207-7",
+      "id": "research-item-7",
+      "event_date": "2026-12-06",
+      "date": "2026-12-06",
+      "jurisdiction": "美国",
+      "agency": "司法部",
+      "title": "美国司法部长称目前未掌握英伟达触犯刑事法律的证据",
+      "original_title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "source_name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "fact": "12月6日，美国司法部长托德·布兰奇接受媒体采访时表示，目前没有证据表明英伟达违反美国刑事法律。他同时确认，司法部正在开展多项调查，查明相关服务器流入中国的方式。",
+      "legal_status": "司法部长公开表态，相关调查继续",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "区别于12月6日刊登的闭门作证记录，本次为司法部长12月6日新表态。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261207-8",
+      "id": "research-item-8",
+      "event_date": "2026-12-05",
+      "date": "2026-12-05",
+      "jurisdiction": "美国",
+      "agency": "联邦调查局",
+      "title": "美国联邦调查局建议采用自动化防御应对人工智能驱动的网络攻击",
+      "original_title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "fact": "12月5日，美国联邦调查局发布公共安全公告，更新有关人工智能辅助网络攻击的风险识别信息和防御建议。据12月6日报道，该局建议公共部门及企业提高事件响应自动化水平，以应对攻击活动的速度和规模变化。",
+      "legal_status": "网络安全风险通报及防御建议",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已对照11月30日至12月6日核验记录标题及相关事件，未发现同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261207-9",
+      "id": "research-item-9",
+      "event_date": "2026-12-06",
+      "date": "2026-12-06",
+      "jurisdiction": "澳大利亚",
+      "agency": "Monash IVF Group",
+      "title": "澳大利亚辅助生殖医疗机构披露患者敏感信息泄露",
+      "original_title": "Monash IVF data breach exposes fertility, patient data",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "fact": "据12月6日报道，澳大利亚辅助生殖医疗机构Monash IVF确认部分患者健康及生育治疗信息被未经授权访问和复制，部分人员的身份及财务资料也可能受影响。该机构已向澳大利亚信息专员办公室及网络安全中心报告，仍在调查受影响范围。",
+      "legal_status": "企业数据泄露披露及监管报告，调查中",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已对照11月30日至12月6日核验记录标题及相关事件，未发现同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261207-10",
+      "id": "research-item-10",
+      "event_date": "2026-12-06",
+      "date": "2026-12-06",
+      "jurisdiction": "美国",
+      "agency": "信安金融集团",
+      "title": "美国信安金融集团确认网络安全事件，关闭系统后逐步恢复服务",
+      "original_title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "fact": "12月6日，美国信安金融集团确认12月2日发现异常活动后主动关闭全部系统，客户门户、移动应用和呼叫中心等服务受到影响。集团称正在逐步恢复服务，调查截至披露时尚未发现客户数据或账户受到影响。",
+      "legal_status": "企业安全事件声明，调查及恢复中",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已对照11月30日至12月6日核验记录标题及相关事件，未发现同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261207-11",
+      "id": "research-item-11",
+      "event_date": "2026-12-06",
+      "date": "2026-12-06",
+      "jurisdiction": "美国",
+      "agency": "利宝互助保险公司",
+      "title": "美国利宝互助保险公司调查第三方服务商数据安全事件",
+      "original_title": "Liberty Mutual investigates data breach after hackers email customers",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "fact": "12月6日，美国利宝互助保险公司向媒体确认，正在调查涉及客户提交住房保险理赔照片的第三方服务商安全事件。攻击者声称已取得保单资料和住宅照片，具体受影响数据范围尚待调查确认。",
+      "legal_status": "企业确认调查第三方安全事件",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已对照11月30日至12月6日核验记录标题及相关事件，未发现同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    },
+    {
+      "key": "20261207-12",
+      "id": "research-item-12",
+      "event_date": "2026-12-06",
+      "date": "2026-12-06",
+      "jurisdiction": "美国",
+      "agency": "Anything",
+      "title": "人工智能应用开发平台Anything宣布停止服务并设置数据迁移期限",
+      "original_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "source_name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "fact": "据12月6日报道，人工智能应用开发平台Anything通知用户将于12月11日关闭应用编辑器，2027年1月4日停止托管服务。用户可在2027年3月4日前导出或迁移代码、数据库及其他项目资产，此后相关数据将被删除。",
+      "legal_status": "企业停止服务及数据迁移安排",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "已对照11月30日至12月6日核验记录标题及相关事件，未发现同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [],
+      "source_evidence": {
+        "direct_open_success": true,
+        "direct_open_error": null,
+        "cross_source_checked": false
+      }
+    }
+  ],
+  "distribution": {
+    "domestic": 3,
+    "foreign": 9
+  },
+  "coverage": {
+    "live_news_snapshot": "2026-12-07T07:51:13.552249+00:00",
+    "domestic_sources": [
+      {
+        "source": "工业和信息化部",
+        "entry_url": "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_f3f361a601554e13be796be52955460a.html",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "法治日报（司法部智慧普法平台转载）",
+        "entry_url": "https://legalinfo.moj.gov.cn/pub/sfbzhfx/zhfxfzzx/fzzxyw/202612/t20261207_542779.html",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com/sh/2026/12-07/10744120.shtml",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "工信部政策文件首页",
+        "entry_url": "https://wap.miit.gov.cn/index.html",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "中央网信办网信发布",
+        "entry_url": "https://www.cac.gov.cn/wxzw/wxfb/A093702index_1.htm",
+        "status": "checked_no_new_eligible_item"
+      },
+      {
+        "source": "国家数据局政策发布",
+        "entry_url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/list/index_mobile_1.html",
+        "status": "checked_no_new_eligible_item"
+      },
+      {
+        "source": "国家数据局征求意见公告",
+        "entry_url": "https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a1d5596e-01a2-17aa8b5d-096b",
+        "status": "excluded_old_publication"
+      },
+      {
+        "source": "中国交通新闻网",
+        "entry_url": "https://www.zgjtb.com/zhitong/2026-12/07/content_547679.html",
+        "status": "excluded_event_2026-12-02"
+      },
+      {
+        "source": "数据合规e站通",
+        "entry_url": "https://www.edatacompliance.com/Regulations/Detail/3929",
+        "status": "excluded_date_only_dec4_before_cutoff_not_confirmed"
+      }
+    ],
+    "international_sources": [
+      {
+        "source": "韩国政府政策简报",
+        "entry_url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792519&pageIndex=1&repCode=",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "The Guardian",
+        "entry_url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "Reuters（MarketScreener转载）",
+        "entry_url": "https://ca.marketscreener.com/news/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work-ce7851d2d088f323",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "TechCrunch",
+        "entry_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "TechCrunch",
+        "entry_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "status": "checked_with_candidates"
+      }
+    ],
+    "domestic_low_count_review": {
+      "completed": true,
+      "queries": [
+        "2026年12月7日 数据要素 人工智能 监管 12月7日 发布 北京 上海 广东 浙江 江苏 四川 重庆 贵州 广西 海南",
+        "2026年12月7日 人工智能 数据 个人信息 监管 公告 通报 法治日报 人民法院报 证券时报",
+        "2026年12月7日 人工智能 算力 数据 标准 信通院 网安标委 国家数据局",
+        "2026年12月7日 人工智能 网络安全 site:mofcom.gov.cn OR site:samr.gov.cn OR site:court.gov.cn"
+      ],
+      "note": "多数结果为12月2日以前或已刊事项；仅3条符合本次核验要求。"
+    },
+    "limitations": [
+      "中央机关、地方、标准及国内媒体扩展来源未逐项覆盖；已对核心主题分组反查并加做国内低数量专项检索。",
+      "韩国本地语及日本本地语搜索已尝试，日本没有查得合格候选；越南本地语未完成。欧盟反查返回旧闻，未入选。",
+      "直接打开部分中国新闻报道失败，具体全文检索返回和可靠转载用于核验；其他已刊快讯（Mixpanel、GL.iNet、YouTube等）排除。",
+      "终扫完整覆盖未完成，未把未查来源标为完成；按及时发布优先规则采用12条。"
+    ]
+  },
+  "checks": {
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "local_language_scan_korea_japan_vietnam": false,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true,
+    "prior_background_checked": false,
+    "background_outlook": false,
+    "domestic_major_omission_review": false,
+    "domestic_under_six_special_search": true,
+    "final_recent_rescan": false,
+    "all_sources_successfully_accessed": false
+  },
+  "content_verified": true,
+  "publication_ready": true,
+  "publication": {
+    "commit_sha": null,
+    "pages_run_id": null,
+    "online_verified": null
+  },
+  "next_actions": [
+    "跟踪正式提交的Pages部署及线上验收；扩展覆盖缺口如实保留，继续补查重要遗漏。"
+  ],
+  "last_error": null,
+  "checked_at": "2026-12-07T19:05:13+08:00",
+  "last_news_scan_at": "2026-12-07T19:05:13+08:00",
+  "analysis_pending": true,
+  "final_html_sha256": "6e291892dc46a08bf98531d2b30246f679e92a0bf3c1f79bcde811d040fda887",
+  "freshness_72h_verified_ids": [
+    "research-item-1",
+    "research-item-2",
+    "research-item-3",
+    "research-item-4",
+    "research-item-5",
+    "research-item-6",
+    "research-item-7",
+    "research-item-8",
+    "research-item-9",
+    "research-item-10",
+    "research-item-11",
+    "research-item-12"
+  ],
+  "deduplication": {
+    "history_dates": [
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "note": "逐期回读七期核验记录标题及相关事件。已刊Mixpanel、GL.iNet、YouTube等快讯排除；保留英伟达司法部长新表态和密码学拟议限制等实质新进展。"
+  }
+}
