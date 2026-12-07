@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T07:21:05Z",
-  "sources_ok": 5,
-  "sources_total": 5,
-  "sources_failed": 0,
+  "checked_at": "2026-12-07T07:51:13.552249+00:00",
+  "sources_ok": 15,
+  "sources_total": 17,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "66509b546116b47f49d3",
+      "title": "人工智能赋能千行百业（开局之年看规划落实进度条）",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744150.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-07T15:28:26+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "99739b14b7909fee62d4",
       "title": "医保钱包2.0上线新功能 全面支持跨省使用",
@@ -235,16 +245,6 @@
       "source_id": "36kr",
       "category": "个人信息与数据",
       "published_at": "2026-12-05T16:32:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "0ff5cee727c689845567",
-      "title": "英国多项社保线上服务逐步恢复 网络攻击事件仍在排查",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743229.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "网络安全",
-      "published_at": "2026-12-05T13:25:49+08:00",
       "date_kind": "published"
     },
     {
