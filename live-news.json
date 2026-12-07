@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T18:25:57+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-07T20:22:11+00:00",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 3,
   "items": [
     {
       "id": "1b18eba09f40c9d52f32",
@@ -94,6 +94,16 @@
       "date_kind": "published",
       "title_zh": "美国CISA要求联邦行政机构处置微软Azure已遭利用的安全漏洞",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2a50032fd1664a4da777",
+      "title": "东盟加快数字经济一体化建设",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744348.shtml",
+      "source_id": "cns-scroll",
+      "source": "中国新闻网",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-07T17:05:32+08:00",
+      "date_kind": "published"
     },
     {
       "id": "691a697e6b95084e47d5",
@@ -188,6 +198,30 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "25b12c711f53d1ec3838",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "source_id": "bc",
+      "source": "BleepingComputer",
+      "category": "网络安全",
+      "published_at": "2026-12-07",
+      "date_kind": "published",
+      "title_zh": "安全研究人员称HashiCorp的GitHub账户遭入侵，软件发布签名凭据疑遭泄露",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "948a6179fce41629d0ca",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "source_id": "bc",
+      "source": "BleepingComputer",
+      "category": "网络安全",
+      "published_at": "2026-12-07",
+      "date_kind": "published",
+      "title_zh": "微软警告Exchange Server零日漏洞已遭利用，发布临时缓解措施",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "2a85c7e34ed3dd7f116b",
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
@@ -233,30 +267,6 @@
       "published_at": "2026-12-06T13:36:49-05:00",
       "date_kind": "published",
       "title_zh": "美国信安金融集团遭遇网络攻击后主动关闭全部系统，暂未发现客户数据或账户受到影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "94f3bf2a7f05b04edc73",
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "人工智能治理",
-      "published_at": "2026-12-06T12:23:14-05:00",
-      "date_kind": "published",
-      "title_zh": "美国联邦调查局建议政府和企业采用自动化防御措施，应对人工智能驱动的网络攻击",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e0730224fe35111a2f5a",
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-06T10:13:25-05:00",
-      "date_kind": "published",
-      "title_zh": "澳大利亚辅助生殖医疗机构Monash IVF披露患者健康及生育治疗信息泄露，已向监管机构报告",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -334,16 +344,6 @@
       "date_kind": "published",
       "title_zh": "美国众议院公布黄仁勋闭门作证记录，议员敦促年底前通过出口管制立法",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "6fc5ed1bc4d4a1e3b7d3",
-      "title": "首个信息通信行业反诈自律公约发布",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743386.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "网络安全",
-      "published_at": "2026-12-05T18:11:00+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
