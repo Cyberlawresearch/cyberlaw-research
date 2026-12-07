@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-07",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-07-new-works.html",
+  "page_blob_sha": "df6e8b513b14b05be4096deaa5e8be6234661b4c",
+  "newworks_count": 3,
+  "checked_at": "2026-12-07",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": true,
+    "exhaustive_historical_body_scan": false,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "archive.html",
+      "repository-wide search by DOI, title and author"
+    ],
+    "historical_body_paths": 110,
+    "scope_note": "已读取两份完整历史目录并枚举历史路径；通过仓库检索逐项比对DOI、原题、作者。排除2026-11-09已刊载的The two clocks problem（10.1093/ijlit/eaag019）；未逐页扫描全部历史正文，也未独立核查递归目录树。检索索引存在滞后可能。",
+    "version_distinction": "三篇均为正式期刊论文，第三篇暂未编入卷期，未将工作论文替代正式版本。"
+  },
+  "items": [
+    {
+      "cn_title": "澳大利亚公务人员在政策工作中使用生成式人工智能的治理难题",
+      "author": "Helen Dickinson、Kathryn Henne、Esther McVicar",
+      "original_title": "“It’s like trying to stop the sea with a colander”: How Australian public servants navigate tensions in the responsible use of generative AI in policy work",
+      "journal": "Cambridge Forum on AI: Law and Governance",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-12-03",
+      "volume": "2",
+      "issue": null,
+      "pages": null,
+      "article_number": "e26",
+      "doi": "10.1017/cfl.2026.10070",
+      "publisher_page": "https://www.cambridge.org/core/journals/cambridge-forum-on-ai-law-and-governance/themed-issues/responsible-ai-in-public-administration",
+      "version": "Published journal article",
+      "source_access": "Cambridge University Press正式期刊专题目录已打开，核对原题、作者、发表日期、卷号、文章号及公开摘要；DOI另由两处公开书目报道交叉核对，直接DOI访问未成功，未读取全文。"
+    },
+    {
+      "cn_title": "数字订阅合同中的诱导性设计与神经多样性消费者保护",
+      "author": "Eliza Varney",
+      "original_title": "Traps and Trickery: Subscription Contracts, “Deceptive Patterns”, and the Extent to which the Digital Markets, Competition and Consumers Act 2024 Protects Neurodivergent Consumers",
+      "journal": "Journal of Consumer Policy",
+      "publisher": "Springer Nature",
+      "year": 2026,
+      "publication_date": "2026-12-05",
+      "volume": "49",
+      "issue": null,
+      "pages": null,
+      "article_number": "39",
+      "doi": "10.1007/s10603-026-09643-3",
+      "publisher_page": "https://link.springer.com/article/10.1007/s10603-026-09643-3",
+      "version": "Published journal article",
+      "source_access": "Springer Nature正式出版页已打开，核对书目、摘要及结论，未逐句核读全文。"
+    },
+    {
+      "cn_title": "从尼龙到智能纺织品：专利制度如何影响技术创新与商业化",
+      "author": "Frantzeska Papadopoulou Skarp",
+      "original_title": "Patents in the Fabric of Fashion: From Nylon to Smart Textiles",
+      "journal": "IIC - International Review of Intellectual Property and Competition Law",
+      "publisher": "Springer Nature",
+      "year": 2026,
+      "publication_date": "2026-12-02",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "article_number": null,
+      "doi": "10.1007/s40319-026-01791-w",
+      "publisher_page": "https://link.springer.com/article/10.1007/s40319-026-01791-w",
+      "version": "Published journal article",
+      "source_access": "Springer Nature正式出版页已打开，核对书目、摘要及导论，未逐句核读全文。"
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "6653afa6a5e45630e498531bc46ff83a8ec2947a",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
