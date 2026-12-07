@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-07",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-07-maine-popular-government.html",
+  "target_path": "articles/2026-12-07-maine-popular-government.html",
+  "book": {
+    "author": "Henry Sumner Maine",
+    "original_title": "Popular Government: Four Essays",
+    "publisher": "John Murray",
+    "year": 1885,
+    "edition": "",
+    "text_used": "Liberty Classics, 1976 reprint of 1885 John Murray edition",
+    "title_zh": "大众政府"
+  },
+  "source_urls": [
+    "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/904/Maine_0170_Bk.pdf",
+    "https://commons.wikimedia.org/wiki/File%3APopular_government%3B_four_essays_%28IA_cu31924096776269%29.pdf",
+    "https://www.cp.com.cn/book/f8af37a7-f.html",
+    "https://www.gutenberg.org/cache/epub/12001/pg12001.html",
+    "https://www.droitphilosophie.com/articles/henry-maine-the-law-and-the-advent-of-democracy-1970/"
+  ],
+  "original_verification": "核对完整1976年重印本的题名页、版权页、目录、作者序言及四篇正文；对四篇的主要论证和相应原文段落系统分布式核读，而非逐句逐页校勘。区分George W. Carey后增导论与梅因正文；1885年书影仅核对版本信息。",
+  "chapter_sources": [
+    {
+      "chapter": "Preface",
+      "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/904/Maine_0170_Bk.pdf"
+    },
+    {
+      "chapter": "The Prospects of Popular Government",
+      "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/904/Maine_0170_Bk.pdf"
+    },
+    {
+      "chapter": "The Nature of Democracy",
+      "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/904/Maine_0170_Bk.pdf"
+    },
+    {
+      "chapter": "The Age of Progress",
+      "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/904/Maine_0170_Bk.pdf"
+    },
+    {
+      "chapter": "The Constitution of the United States",
+      "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/904/Maine_0170_Bk.pdf"
+    }
+  ],
+  "critics": [
+    {
+      "name": "John Morley",
+      "work": "Maine on Popular Government (1886), Studies in Literature",
+      "url": "https://www.gutenberg.org/cache/epub/12001/pg12001.html",
+      "checked": "原评论公开文本相关段落核对"
+    },
+    {
+      "name": "Edwin Lawrence Godkin",
+      "work": "An American View of Popular Government (1886), The Nineteenth Century",
+      "url": "https://www.droitphilosophie.com/articles/henry-maine-the-law-and-the-advent-of-democracy-1970/",
+      "checked": "通过Miles Taylor研究转述核对，未直接通读原评论"
+    },
+    {
+      "name": "Miles Taylor",
+      "work": "Henry Maine, the Law and the Advent of Democracy (2025), Droit & Philosophie no.16",
+      "url": "https://www.droitphilosophie.com/articles/henry-maine-the-law-and-the-advent-of-democracy-1970/",
+      "checked": "核对公开研究全文相关论述"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html",
+    "classics-history.html",
+    "data/books.json",
+    "main recursive tree (complete)"
+  ],
+  "duplicate_found": false,
+  "sections": 53,
+  "prose_length": 12506,
+  "han_characters": 11268,
+  "comparison_current_paper_han": 3597,
+  "checked_at": "2026-12-07",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "article_blob_sha": "e51fe4b1f5884f098e45a0579cbec2b86db053df",
+  "base_main_sha": "70efcbc26459134d3f490f93512893db7d1b2c49",
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
