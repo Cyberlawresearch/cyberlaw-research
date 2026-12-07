@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T21:45:20.326887+00:00",
+  "checked_at": "2026-12-07T23:24:27+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
   "items": [
+    {
+      "id": "01c3a848fddfd1fea191",
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-07T13:52:00-08:00",
+      "date_kind": "published",
+      "title_zh": "美国好事达保险公司首席执行官称大范围系统停运系主动采取的应急措施，尚未披露具体起因",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "25e08989eeb469a03d4b",
       "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
@@ -27,6 +39,18 @@
       "published_at": "2026-12-07T15:30:40-05:00",
       "date_kind": "published",
       "title_zh": "韩国LG新能源遭网络攻击后已有15家工厂中的10家恢复生产，公司正配合有关部门调查",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "99aa42efd920fcb460fd",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-07T12:00:00-08:00",
+      "date_kind": "published",
+      "title_zh": "AI音乐平台Suno计划推出新标识，区分完全由人工智能生成的音乐与有人类参与创作的音乐",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -76,6 +100,16 @@
       "date_kind": "published",
       "title_zh": "DoorDash数据泄露事件据称涉及2.74亿个电子邮箱地址，公司尚未确认受影响人数",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f63c4a8a2cca370c9a05",
+      "title": "2026年开放数据状况报告：个人选择及工作环境均影响数据共享",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744560.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-07T22:32:17+08:00",
+      "date_kind": "published"
     },
     {
       "id": "4e49900a328429828f28",
@@ -174,6 +208,16 @@
       "date_kind": "published"
     },
     {
+      "id": "218a06cf8f726ac73293",
+      "title": "上海700余架警用无人机响应“110” 今年参与处警2.6万余起",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744343.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-07T16:57:15+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "691a697e6b95084e47d5",
       "title": "外媒称英伟达正重新评估在中国台湾地区的部分产品出货 外交部回应",
       "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744276.shtml",
@@ -184,48 +228,40 @@
       "date_kind": "published"
     },
     {
-      "id": "8813b012d25698f7d63a",
-      "title": "公安部网安局公布帮助信息网络犯罪活动罪5起典型案例",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743978.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
+      "id": "0938b47e2837913506dd",
+      "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+      "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-07",
+      "date_kind": "published",
+      "title_zh": "Meta称为遵守澳大利亚社交媒体年龄限制规定，已删除150万个未满16周岁用户的账户",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "20d60771357a1ad27d88",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
       "category": "网络安全",
-      "published_at": "2026-12-07T08:12:35+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "2a85c7e34ed3dd7f116b",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-06T13:42:00-08:00",
+      "published_at": "2026-12-07",
       "date_kind": "published",
-      "title_zh": "AI应用开发平台Anything宣布停止应用构建及托管服务，用户须在2027年3月4日前迁移或导出项目数据",
+      "title_zh": "韩国NHN Cloud证实云基础设施因英伟达GPU驱动漏洞遭入侵，已恢复各区域API访问",
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "5a04c1dedaceb89b51d9",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-06T12:29:00-08:00",
+      "id": "4ce45e8eb6bdb33e1157",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-07",
       "date_kind": "published",
-      "title_zh": "美国司法部长称目前没有证据表明英伟达违反刑事法律，司法部仍在调查受管制服务器如何流入中国",
+      "title_zh": "研究发现攻击者在GitHub大量创建仿冒Windows应用的代码仓库，传播窃取信息的恶意软件",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "3ad522e9b0871d78d488",
-      "title": "脑机接口专利如何申请？国家知识产权局发布指引强调伦理等问题",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743856.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-06T19:58:20+08:00",
-      "date_kind": "published"
     },
     {
       "id": "4e888be319a9b4979cda",
@@ -276,15 +312,27 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "948a6179fce41629d0ca",
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-07",
+      "id": "2a85c7e34ed3dd7f116b",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-06T13:42:00-08:00",
       "date_kind": "published",
-      "title_zh": "微软警告Exchange Server零日漏洞已遭利用，发布临时缓解措施",
+      "title_zh": "AI应用开发平台Anything宣布停止应用构建及托管服务，用户须在2027年3月4日前迁移或导出项目数据",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "5a04c1dedaceb89b51d9",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-06T12:29:00-08:00",
+      "date_kind": "published",
+      "title_zh": "美国司法部长称目前没有证据表明英伟达违反刑事法律，司法部仍在调查受管制服务器如何流入中国",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -300,8 +348,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 17,
-    "translated": 16,
+    "english": 21,
+    "translated": 20,
     "pending": 1,
     "error": null
   }
