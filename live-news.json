@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T19:20:37.000Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-08T20:16:11.286614+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "7538cc8cd7e3f0a06a4e",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-08T19:45:07+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "06e9889f2f7d27b15f04",
+      "title": "New macOS malware hides remote access behind virtual display",
+      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08T13:55:03-05:00",
+      "date_kind": "published"
+    },
     {
       "id": "c4b8f21d7862f15d7718",
       "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
@@ -12,9 +32,21 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "category": "芯片与算力",
-      "published_at": "2026-12-08T09:00:00-08:00",
+      "published_at": "2026-12-08T17:00:38+00:00",
       "date_kind": "published",
       "title_zh": "美国公布芯片出口管制案追加起诉书，指控三人涉嫌为Megaspeed等客户向中国转运英伟达GPU服务器，涉案设备价值约25亿美元",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "5ab3877327ab12b9ee5e",
+      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08T11:41:24-05:00",
+      "date_kind": "published",
+      "title_zh": "雀巢调查疑似网络攻击事件，两个黑客组织声称窃取公司数据，雀巢尚未确认数据是否被盗",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -30,15 +62,51 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "cf35b05754a24172e206",
+      "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+      "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-08T15:45:00+00:00",
+      "date_kind": "published",
+      "title_zh": "美国农机制造商AGCO向证监会披露，旗下智能农业系统PTx遭网络攻击，部分生产设施停运、订单交付受阻",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "6153cc139bc545805018",
+      "title": "California lawmakers push aggressive new AI safety legislation",
+      "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "人工智能治理",
+      "published_at": "2026-12-08T15:08:00+00:00",
+      "date_kind": "published",
+      "title_zh": "美国加州提出《保持人类对人工智能的控制法案》，拟限制大型AI开发商用于模型自我改进的算力并要求独立核验安全报告",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "cf8d9999e31ee4bcc9ba",
       "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
       "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "category": "网络安全",
-      "published_at": "2026-12-08T06:56:00-08:00",
+      "published_at": "2026-12-08T14:56:14+00:00",
       "date_kind": "published",
       "title_zh": "远程访问软件TeamViewer敦促用户立即更新以修复可被用于未经授权访问设备的漏洞，称尚无漏洞遭利用的迹象",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "e02fa5234f6299e38d09",
+      "title": "South Africa port operator declares Force Majeure after cyberattack",
+      "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-08T14:47:00+00:00",
+      "date_kind": "published",
+      "title_zh": "南非国有港口运营商遭网络攻击后宣布启动不可抗力条款，五个码头受影响",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -57,9 +125,31 @@
       "url": "https://www.chinanews.com.cn/fz/2026/12-08/10745089.shtml",
       "source": "中国新闻网",
       "source_id": "cns-law",
-      "category": "平台与数字竞争",
+      "category": "网络安全",
       "published_at": "2026-12-08T20:01:21+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "555e524706f89224ec30",
+      "title": "聚焦“AI+生命健康” 民营经济大讲堂共探产融协同新路径",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745077.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-08T19:53:43+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "c37e32ce8003f8e2669e",
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08T06:35:20-05:00",
+      "date_kind": "published",
+      "title_zh": "美国CISA要求联邦文职行政机构在12月10日前采取措施缓解微软Exchange Server已遭利用的漏洞",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "ce5c4cf093f54ecd6c15",
@@ -70,6 +160,18 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-08T18:05:23+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "21a118af5a7fd0cba25f",
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-08T04:57:06-05:00",
+      "date_kind": "published",
+      "title_zh": "澳大利亚邮政披露数据泄露事件，涉及约500万名客户及33.5万名现任和前任员工，已通报隐私监管机构",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e6492f85a65bd720db52",
@@ -92,6 +194,40 @@
       "date_kind": "published"
     },
     {
+      "id": "391d96b9e0c6ad9520c7",
+      "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-08T08:16:28+00:00",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会依据《数字市场法》将亚马逊AWS和微软Azure云服务指定为首批云计算守门人服务，给予企业六个月合规期限",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "b53db712d0ded94361b2",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08T02:36:09-05:00",
+      "date_kind": "published",
+      "title_zh": "安全软件企业Fortra遭网络攻击后撤销Cobalt Strike全部许可证密钥，称尚无客户信息泄露证据",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "372747007977091aa4dd",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "人工智能治理",
+      "published_at": "2026-12-07T20:25:53-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "4d782d88fbf5177666fe",
       "title": "MCN批量打造“单身离异带娃”人设骗打赏 公安网安部门查处主播及机构",
       "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744613.shtml",
@@ -111,42 +247,6 @@
       "published_at": "2026-12-08",
       "date_kind": "published",
       "title_zh": "微软发布12月安全更新，修复1541项漏洞，包括4项零日漏洞，其中2项已遭利用",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "cf35b05754a24172e206",
-      "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
-      "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "美国农机制造商AGCO向证监会披露，旗下智能农业系统PTx遭网络攻击，部分生产设施停运、订单交付受阻",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "6153cc139bc545805018",
-      "title": "California lawmakers push aggressive new AI safety legislation",
-      "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "美国加州提出《保持人类对人工智能的控制法案》，拟限制大型AI开发商用于模型自我改进的算力并要求独立核验安全报告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e02fa5234f6299e38d09",
-      "title": "South Africa port operator declares Force Majeure after cyberattack",
-      "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "南非国有港口运营商遭网络攻击后宣布启动不可抗力条款，五个码头受影响",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -186,30 +286,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "c37e32ce8003f8e2669e",
-      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "美国CISA要求联邦文职行政机构在12月10日前采取措施缓解微软Exchange Server已遭利用的漏洞",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "21a118af5a7fd0cba25f",
-      "title": "Australia Post discloses data breach affecting 5 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "澳大利亚邮政披露数据泄露事件，涉及约500万名客户及33.5万名现任和前任员工，已通报隐私监管机构",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "aacd91816789abb69996",
       "title": "State Department confirms cyberattack on diplomat payment system",
       "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
@@ -222,18 +298,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "391d96b9e0c6ad9520c7",
-      "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会依据《数字市场法》将亚马逊AWS和微软Azure云服务指定为首批云计算守门人服务，给予企业六个月合规期限",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "3a455ef093d957ee023e",
       "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
       "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
@@ -243,30 +307,6 @@
       "published_at": "2026-12-08",
       "date_kind": "published",
       "title_zh": "美国商务部公布多晶硅及其衍生品生产回流协议申请程序，获批企业可按规定享受进口关税减免",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "b53db712d0ded94361b2",
-      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "安全软件企业Fortra遭网络攻击后撤销Cobalt Strike全部许可证密钥，称尚无客户信息泄露证据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "5ab3877327ab12b9ee5e",
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "雀巢调查疑似网络攻击事件，两个黑客组织声称窃取公司数据，雀巢尚未确认数据是否被盗",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -286,69 +326,25 @@
       "source": "36氪",
       "source_id": "36kr",
       "category": "平台与数字竞争",
-      "published_at": "2026-12-08T07:15+08:00",
+      "published_at": "2026-12-08T07:15:00+08:00",
       "date_kind": "published"
     },
     {
-      "id": "e1853aab366d496f578c",
-      "title": "微软提出五点 AI 安全监管方案",
-      "url": "https://www.36kr.com/newsflashes/4103536271034117",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08",
+      "id": "4ce45e8eb6bdb33e1157",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-07T17:32:02-05:00",
       "date_kind": "published"
-    },
-    {
-      "id": "edbe7b04b50f13cd1bd8",
-      "title": "英国将对16岁以下人群实施社媒禁令",
-      "url": "https://www.36kr.com/newsflashes/4103569237657096",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-08",
-      "date_kind": "published"
-    },
-    {
-      "id": "b3355af75fca75f9293a",
-      "title": "《纽约时报》起诉马斯克旗下公司，指控其盗用文章训练Grok",
-      "url": "https://www.36kr.com/newsflashes/4103159631644420",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08",
-      "date_kind": "published"
-    },
-    {
-      "id": "75bb98afc2d2c0c10f8c",
-      "title": "UN Refugee Agency says 660,000 impacted by data breach",
-      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-07",
-      "date_kind": "published",
-      "title_zh": "联合国难民署披露数据泄露事件，至少11个国家约66万人受影响，其中14万人涉及敏感医疗信息",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "59f20920114b291cb1e1",
-      "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
-      "url": "https://therecord.media/reddit-online-safety-uk-fine",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-07",
-      "date_kind": "published",
-      "title_zh": "Reddit撤回对英国数据保护监管机构处罚决定的上诉，接受约1440万英镑的儿童个人信息保护罚款",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
-    "pending": 0,
+    "english": 21,
+    "translated": 17,
+    "pending": 4,
     "error": null
   }
 }
