@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T02:19:36+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-08T03:20:51.819Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 5,
   "items": [
+    {
+      "id": "220eb9aac300338cb78b",
+      "title": "中老警方成功捣毁老挝14处电诈窝点 抓获226名犯罪嫌疑人",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744704.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "网络安全",
+      "published_at": "2026-12-08T11:10:45+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "4fd6464071e69cf25864",
+      "title": "一居民小区查实41家“幽灵药房” 网络药品销售怎样守住安全关？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744694.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-08T10:45:51+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "4b889ba530b4731a7b7b",
       "title": "AI代聊、虚假人设：网络交友小心踩雷",
@@ -176,16 +196,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "f63c4a8a2cca370c9a05",
-      "title": "2026年开放数据状况报告：个人选择及工作环境均影响数据共享",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744560.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-07T22:32:17+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "4e49900a328429828f28",
       "title": "Greece takes tax portal offline amid investigation into cyberattack",
       "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
@@ -196,16 +206,6 @@
       "date_kind": "published",
       "title_zh": "希腊政府调查国家信息系统遭网络攻击事件，在线税务服务曾短暂停运",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "0ad29bd2793eae653f66",
-      "title": "广东省首笔茶产业数据知识产权质押融资落地河源",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744544.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-07T21:58:23+08:00",
-      "date_kind": "published"
     },
     {
       "id": "5155d1b58eafaadd72ed",
@@ -235,7 +235,9 @@
       "source_id": "cisa-alerts",
       "category": "网络安全",
       "published_at": "2026-12-07T12:00:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国CISA将微软Exchange Server一项已遭利用的漏洞纳入已知遭利用漏洞目录",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "b8d919b7dd6471d619c6",
@@ -349,8 +351,8 @@
   "translation": {
     "model": "assistant-zh-v1",
     "english": 21,
-    "translated": 20,
-    "pending": 1,
+    "translated": 21,
+    "pending": 0,
     "error": null
   }
 }
