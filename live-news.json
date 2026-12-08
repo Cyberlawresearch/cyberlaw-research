@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T04:23:02.903Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-08T06:24:01+00:00",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 3,
   "items": [
+    {
+      "id": "0264427a24386e3b3c91",
+      "title": "英伟达股东就黄仁勋复职起诉董事会，英伟达市值4天蒸发超4万亿人民币，司法部长重申暂查无犯罪证据",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744752.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "芯片与算力",
+      "published_at": "2026-12-08T13:00:23+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "1ec23acc4bd946d31965",
       "title": "前三季度上海可数字化交付服务贸易进出口总额超900亿美元",
@@ -136,18 +146,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "de53615a0cb154a33edf",
-      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "智能汽车监管",
-      "published_at": "2026-12-07T10:39:00-08:00",
-      "date_kind": "published",
-      "title_zh": "Wing与DoorDash计划2027年将无人机配送扩至美国十大都市区，DoorDash自有无人机仍需取得超视距飞行许可",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "1b18eba09f40c9d52f32",
       "title": "Reddit tightens teens’ access to chat, mature content, and more",
       "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
@@ -170,6 +168,26 @@
       "date_kind": "published",
       "title_zh": "联合国难民署披露数据泄露事件，涉及66万人个人信息",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "b3355af75fca75f9293a",
+      "title": "《纽约时报》起诉马斯克旗下公司，指控其盗用文章训练Grok",
+      "url": "https://www.36kr.com/newsflashes/4103159631644420",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "人工智能治理",
+      "published_at": "2026-12-08",
+      "date_kind": "published"
+    },
+    {
+      "id": "37317940af5530d8813c",
+      "title": "渣打遭网路攻击后，手机银行及网银服务已大致恢复",
+      "url": "https://www.36kr.com/newsflashes/4103139793192452",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published"
     },
     {
       "id": "659e4dfa9d3fb8ce6c26",
@@ -206,16 +224,6 @@
       "date_kind": "published",
       "title_zh": "希腊政府调查国家信息系统遭网络攻击事件，在线税务服务曾短暂停运",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "5155d1b58eafaadd72ed",
-      "title": "全国电商质标委年会在杭州召开 加码布局AI电商标准化",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744525.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-07T21:27:12+08:00",
-      "date_kind": "published"
     },
     {
       "id": "12cb9e0185967d0b13c7",
@@ -334,24 +342,12 @@
       "date_kind": "published",
       "title_zh": "Reddit撤回对英国儿童个人信息保护罚款的申诉，接受1440万英镑处罚",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "25b12c711f53d1ec3838",
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-07",
-      "date_kind": "published",
-      "title_zh": "安全研究人员称HashiCorp的GitHub账户遭入侵，软件发布签名凭据疑遭泄露",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
