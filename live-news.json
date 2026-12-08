@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T20:16:11.286614+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-08T21:17:35+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
     {
       "id": "7538cc8cd7e3f0a06a4e",
@@ -134,16 +134,6 @@
       "date_kind": "published"
     },
     {
-      "id": "555e524706f89224ec30",
-      "title": "聚焦“AI+生命健康” 民营经济大讲堂共探产融协同新路径",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745077.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08T19:53:43+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "c37e32ce8003f8e2669e",
       "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
@@ -244,6 +234,30 @@
       "date_kind": "published"
     },
     {
+      "id": "f67ff0443902fab10dc7c",
+      "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+      "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国众议院拨款法案拟将《2015年网络安全信息共享法》有效期延长至2027年3月19日",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "7c15fd53a01f816202906",
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国得克萨斯州劳动力委员会失业救济等在线系统停运多日，部分用户报告账户被盗用，停运原因尚未公布",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "22a8a809bdd67cef6a6e",
       "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
@@ -334,24 +348,12 @@
       "category": "平台与数字竞争",
       "published_at": "2026-12-08T07:15:00+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "4ce45e8eb6bdb33e1157",
-      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-07T17:32:02-05:00",
-      "date_kind": "published",
-      "title_zh": "黑客在GitHub大量发布冒充Windows应用程序的代码仓库，以传播信息窃取类恶意软件",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
   }
