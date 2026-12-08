@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T00:17:31+00:00",
+  "checked_at": "2026-12-08T01:24:20+00:00",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
+    {
+      "id": "4b889ba530b4731a7b7b",
+      "title": "AI代聊、虚假人设：网络交友小心踩雷",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-08/10744626.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "人工智能治理",
+      "published_at": "2026-12-08T08:52:43+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "4d782d88fbf5177666fe",
+      "title": "MCN批量打造“单身离异带娃”人设骗打赏 公安网安部门查处主播及机构",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744613.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-08T08:14:41+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "2df7be261e2a0a4434fc",
       "title": "最低一条一百元 AI仿冒名人带货视频可批量定制",
@@ -24,6 +44,18 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-08T07:26:09+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "f4bbeef1469b43ded7e2",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-07T15:21:00-08:00",
+      "date_kind": "published",
+      "title_zh": "Instinct与DoorDash开展合作，用户可授权人工智能智能体代为下单购买餐饮及零售商品",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "01c3a848fddfd1fea191",
@@ -71,6 +103,18 @@
       "published_at": "2026-12-07T12:00:00-08:00",
       "date_kind": "published",
       "title_zh": "AI音乐平台Suno计划推出新标识，区分完全由人工智能生成的音乐与有人类参与创作的音乐",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "de53615a0cb154a33edf",
+      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "智能汽车监管",
+      "published_at": "2026-12-07T10:39:00-08:00",
+      "date_kind": "published",
+      "title_zh": "Wing与DoorDash计划2027年将无人机配送扩至美国十大都市区，DoorDash自有无人机仍需取得超视距飞行许可",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -176,6 +220,16 @@
       "date_kind": "published"
     },
     {
+      "id": "12cb9e0185967d0b13c7",
+      "title": "中国进一步完善车辆出厂“身份证”技术信息",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744514.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "智能汽车监管",
+      "published_at": "2026-12-07T21:18:39+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "0e3642a4ec95bde4f42a",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -183,16 +237,6 @@
       "source_id": "cisa-alerts",
       "category": "网络安全",
       "published_at": "2026-12-07T12:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "277ce3c1c9e2c8cc7216f",
-      "title": "韩国发布公共机构考试防AI作弊指南：金属探测扫考生，智能眼镜等都收",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744446.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "人工智能治理",
-      "published_at": "2026-12-07T19:52:41+08:00",
       "date_kind": "published"
     },
     {
@@ -208,16 +252,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "0ee636d7cb10c9df2096",
-      "title": "警惕不法分子假冒国家数据集团名义实施诈骗（2026·12·07）",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-07/10744378.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "网络安全",
-      "published_at": "2026-12-07T17:44:38+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "ec032da732ad5af81615",
       "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
@@ -228,16 +262,6 @@
       "date_kind": "published",
       "title_zh": "美国CISA要求联邦行政机构处置微软Azure已遭利用的安全漏洞",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "2a50032fd1664a4da777",
-      "title": "东盟加快数字经济一体化建设",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744348.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-07T17:05:32+08:00",
-      "date_kind": "published"
     },
     {
       "id": "0938b47e2837913506dd",
@@ -321,30 +345,6 @@
       "published_at": "2026-12-07",
       "date_kind": "published",
       "title_zh": "安全研究人员称HashiCorp的GitHub账户遭入侵，软件发布签名凭据疑遭泄露",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "2a85c7e34ed3dd7f116b",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-06T13:42:00-08:00",
-      "date_kind": "published",
-      "title_zh": "AI应用开发平台Anything宣布停止应用构建及托管服务，用户须在2027年3月4日前迁移或导出项目数据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "5a04c1dedaceb89b51d9",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-06T12:29:00-08:00",
-      "date_kind": "published",
-      "title_zh": "美国司法部长称目前没有证据表明英伟达违反刑事法律，司法部仍在调查受管制服务器如何流入中国",
       "translation_model": "assistant-zh-v1"
     }
   ],
