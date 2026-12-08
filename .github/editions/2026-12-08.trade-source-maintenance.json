@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-08",
+  "scope": "Trade Watch 091 source maintenance and current-edition pointer repair",
+  "baseline_main": "d48772c6df7c275b345fd807af9f5fe8be7b958a",
+  "previous_pages_failure": {
+    "run": 48060993966,
+    "job": 147459137254,
+    "step": "Prepare content structure",
+    "error": "current_columns_gate.py line 90 AssertionError: homepage card paths != manifest paths",
+    "repair_commit": "d48772c6df7c275b345fd807af9f5fe8be7b958a"
+  },
+  "source_diagnostic": {
+    "run": 48057583655,
+    "job": 147446986911
+  },
+  "original_errors": [
+    {
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/fight-against-illicit-drugs-council-and-parliament-agree-on-new-rules-for-chemicals-used-to-make-illegal-drugs/",
+      "error": "403 Client Error: Forbidden",
+      "replacement": "https://irish-presidency.consilium.europa.eu/en/news/irish-presidency-agreement-will-strengthen-rules-for-monitoring-and-controlling-drug-precursors-contributing-to-the-fight-against-illicit-drugs/",
+      "validation": "Read separate Irish Presidency official announcement; confirmed provisional agreement, digital import procedure, EU representative, formal adoption pending. Its stated application date (31 Dec 2030) added to the relevant date field."
+    },
+    {
+      "url": "https://www.reuters.com/technology/vance-us-told-nvidias-jensen-huang-he-is-not-under-investigation-2026-12-07/",
+      "error": "401 Client Error: HTTP Forbidden",
+      "replacement": "https://www.investing.com/news/world-news/vance-says-us-told-nvidias-jensen-huang-he-is-not-under-investigation-5071732",
+      "validation": "Read Reuters syndicated full text on Investing.com dated Dec 7; verified House Intelligence Committee closed hearing and White House remarks."
+    }
+  ],
+  "validation": "Only two hrefs, two source labels and one verified applicability date changed; reverse substitution reconstructs original; all six cards remain. No test or account changes.",
+  "publication": "pending"
+}
