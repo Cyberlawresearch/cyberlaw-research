@@ -1,18 +1,28 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T07:35:21.840533+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-08T09:23:32.326Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 3,
   "items": [
     {
-      "id": "0264427a24386e3b3c91",
-      "title": "英伟达股东就黄仁勋复职起诉董事会，英伟达市值4天蒸发超4万亿人民币，司法部长重申暂查无犯罪证据",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744752.shtml",
+      "id": "1482fe91bbe028e8cd81",
+      "title": "商务部等8部门联合印发《关于推进企业出海服务“高效办成一件事”的通知》",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744923.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "芯片与算力",
-      "published_at": "2026-12-08T13:00:23+08:00",
+      "source_id": "cns-finance",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-08T16:20:32+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "74bf001642c42b030237",
+      "title": "“小香”“驴家”……直播间暗语买包 “原厂货”竟出自小作坊",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-08/10744763.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-08T13:55:40+08:00",
       "date_kind": "published"
     },
     {
@@ -48,6 +58,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "4b889ba530b4731a7b7b",
+      "title": "AI代聊、虚假人设：网络交友小心踩雷",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-08/10744626.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "人工智能治理",
+      "published_at": "2026-12-08T08:52:43+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "b6cb4302354f8eeeb0c9",
       "title": "摩根大通据悉与AI公司洽谈将个人智能体接入银行卡支付",
       "url": "https://www.36kr.com/newsflashes/4102806385346313",
@@ -66,6 +86,42 @@
       "category": "平台与数字竞争",
       "published_at": "2026-12-08T08:14:41+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "391d96b9e0c6ad9520c7",
+      "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会依据《数字市场法》将亚马逊AWS和微软Azure云服务指定为首批云计算守门人服务，给予企业六个月合规期限",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "e8500bfc9d110e587e7d",
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "澳大利亚零售商Woolworths再次遭遇网络安全事件，暂停网站及在线购物服务",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "3a455ef093d957ee023e",
+      "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
+      "source": "美国《联邦公报》",
+      "source_id": "federal-register-bis",
+      "category": "芯片与算力",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国商务部公布多晶硅及其衍生品生产回流协议申请程序，获批企业可按规定享受进口关税减免",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "2df7be261e2a0a4434fc",
@@ -250,16 +306,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "12cb9e0185967d0b13c7",
-      "title": "中国进一步完善车辆出厂“身份证”技术信息",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744514.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "智能汽车监管",
-      "published_at": "2026-12-07T21:18:39+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "0e3642a4ec95bde4f42a",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -293,52 +339,6 @@
       "published_at": "2026-12-07T04:34:17-05:00",
       "date_kind": "published",
       "title_zh": "美国CISA要求联邦行政机构处置微软Azure已遭利用的安全漏洞",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "8813b012d25698f7d63a",
-      "title": "公安部网安局公布帮助信息网络犯罪活动罪5起典型案例",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743978.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "网络安全",
-      "published_at": "2026-12-07T08:12:35+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "25b12c711f53d1ec3838",
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-07",
-      "date_kind": "published",
-      "title_zh": "安全研究机构披露HashiCorp的GitHub账户遭入侵，软件发布及签名凭据据称被窃取",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "0938b47e2837913506dd",
-      "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
-      "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-07",
-      "date_kind": "published",
-      "title_zh": "Meta称为遵守澳大利亚社交媒体年龄限制规定，已删除150万个未满16周岁用户的账户",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "59f20920114b291cb1e1",
-      "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
-      "url": "https://therecord.media/reddit-online-safety-uk-fine",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-07",
-      "date_kind": "published",
-      "title_zh": "Reddit撤回对英国儿童个人信息保护罚款的申诉，接受1440万英镑处罚",
       "translation_model": "assistant-zh-v1"
     }
   ],
