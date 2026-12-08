@@ -2,7 +2,7 @@
   "date": "2026-12-08",
   "base_main_sha": "0dd8befb20b2e230f668a84a64961a642d96ee92",
   "issue": "091",
-  "phase": "ready",
+  "phase": "repository_published_pages_unverified",
   "publication_ready": true,
   "items": [
     {
@@ -131,10 +131,16 @@
     "Australia": "贸易救济及主管部门检索，12月3日钢网已收录",
     "other": "东盟、荷兰、台湾地区、墨西哥等检索"
   },
-  "last_error": null,
+  "last_error": {
+    "stage": "pages_public_verification",
+    "action": "open public issue, index, archive",
+    "message": "URL is not accessible via this tool",
+    "retry_count": 2,
+    "date": "2026-12-08"
+  },
   "next_actions": [
-    "正式写入正文、首页及归档",
-    "Pages及公开页面验收"
+    "检查最终提交对应Pages工作流完成结果",
+    "核对公开三页及部署后来源链接"
   ],
   "dedup": {
     "range": "2026-12-01至2026-12-07",
@@ -157,5 +163,55 @@
     "completed": true,
     "notes": "再次核查12月7日及8日最新贸易、芯片、制裁消息，排除股票走势、重复报道、旧法案；未发现其他可核验且达到重要度标准的进展。"
   },
-  "summary": "欧盟据报拟推出供应多元化贸易工具，就易制毒化学品进口监管达成临时协议；美国更新制裁名单，众议院情报委员会拟问询英伟达；韩国与东盟推进自贸协定升级。"
+  "summary": "欧盟据报拟推出供应多元化贸易工具，就易制毒化学品进口监管达成临时协议；美国更新制裁名单，众议院情报委员会拟问询英伟达；韩国与东盟推进自贸协定升级。",
+  "publication": {
+    "date": "2026-12-08",
+    "final_commit": "caeae71d91bef0eeb96361c408f1d95d94a08250",
+    "repository_verified": true,
+    "issue_count": 6,
+    "archive_count": 91,
+    "source_count": 6,
+    "issue_sha": "d98b7dec69213af7444ae176b84d5e6fc03da56c",
+    "index_sha": "3410df446389e2009cc5aa3fbbe08790a599da4f",
+    "archive_sha": "3859b7b0c42d4a9438d76e9cc760fac0acb3ce80",
+    "pages_status": "in_progress",
+    "workflow_runs": [
+      {
+        "id": 47959761898,
+        "name": "Trade Watch source diagnostics",
+        "status": "completed",
+        "conclusion": "skipped",
+        "sha": "caeae71d91bef0eeb96361c408f1d95d94a08250"
+      },
+      {
+        "id": 47959761654,
+        "name": "Trade Watch publication guard",
+        "status": "completed",
+        "conclusion": "success",
+        "sha": "caeae71d91bef0eeb96361c408f1d95d94a08250"
+      },
+      {
+        "id": 47959750576,
+        "name": "Trade Watch source diagnostics",
+        "status": "completed",
+        "conclusion": "skipped",
+        "sha": "caeae71d91bef0eeb96361c408f1d95d94a08250"
+      },
+      {
+        "id": 47959750653,
+        "name": "Trade Watch publication guard",
+        "status": "completed",
+        "conclusion": "success",
+        "sha": "caeae71d91bef0eeb96361c408f1d95d94a08250"
+      },
+      {
+        "id": 47959741564,
+        "name": "Deploy static site to Pages",
+        "status": "in_progress",
+        "conclusion": null,
+        "sha": "caeae71d91bef0eeb96361c408f1d95d94a08250"
+      }
+    ],
+    "public_check": "三轮分别打开当期、首页及归档，均返回 URL is not accessible via this tool；未能比对公开页面DOM及部署后来源链接。"
+  }
 }
