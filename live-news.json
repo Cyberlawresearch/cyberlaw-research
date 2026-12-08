@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T12:27:03.621Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-08T14:19:56Z",
+  "sources_ok": 11,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 6,
   "items": [
+    {
+      "id": "c8347db6cd08eb4379c9",
+      "title": "AI时代，各界共探激活数据要素“源头活水”",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745143.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-08T21:35:27+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "4aa5d79ec8ceda6e8484",
       "title": "网约日租房暗藏监管漏洞 如何守好未成年人住宿“安全门”？",
@@ -13,16 +23,6 @@
       "source_id": "cns-law",
       "category": "平台与数字竞争",
       "published_at": "2026-12-08T20:01:21+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "ce5c4cf093f54ecd6c15",
-      "title": "青海省成品油市场智慧监管平台全面建成投运",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745012.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-08T18:05:23+08:00",
       "date_kind": "published"
     },
     {
@@ -74,6 +74,132 @@
       "category": "平台与数字竞争",
       "published_at": "2026-12-08T08:14:41+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "2df7be261e2a0a4434fc",
+      "title": "最低一条一百元 AI仿冒名人带货视频可批量定制",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744606.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-08T07:34:13+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "0d518a8c53b768dd3fd4",
+      "title": "3.8万余份孕妇血样被非法走私出境 国家安全部最新提示",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744603.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-08T07:26:09+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "f4bbeef1469b43ded7e2",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-07T15:21-08:00",
+      "date_kind": "published",
+      "title_zh": "Instinct与DoorDash合作，用户关联外卖平台账户后可委托人工智能智能体代为下单",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "1dc8d279d95f5e98db56",
+      "title": "英国推出扩大数字资产应用计划，数字证券沙盒将延长至2032年并自明年起允许稳定币结算",
+      "url": "https://www.36kr.com/newsflashes/4102281223440136",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-08T07:15+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "4ce45e8eb6bdb33e1157",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-07T17:32:02-05:00",
+      "date_kind": "published",
+      "title_zh": "安全研究人员发现，攻击者在GitHub大量创建仿冒Windows应用的代码仓库，传播信息窃取类恶意软件",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "20d60771357a1ad27d88",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-07T17:15:18-05:00",
+      "date_kind": "published",
+      "title_zh": "韩国NHN Cloud证实云基础设施因英伟达GPU驱动漏洞遭入侵，已恢复各区域API访问",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "25e08989eeb469a03d4b",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-07T21:23:35+00:00",
+      "date_kind": "published",
+      "title_zh": "媒体披露英伟达收购Mellanox时与中国监管机构达成的未公开协议，引发对其出口管制合规性的进一步关注",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "99aa42efd920fcb460fd",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-07T12:00:00-08:00",
+      "date_kind": "published",
+      "title_zh": "AI音乐生成平台Suno拟推出新标识，区分完全由人工智能生成的音乐与有人类参与创作的音乐",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "75bb98afc2d2c0c10f8c",
+      "title": "UN Refugee Agency says 660,000 impacted by data breach",
+      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-07T16:22:00+00:00",
+      "date_kind": "published",
+      "title_zh": "联合国难民署披露数据泄露事件，涉及66万人个人信息",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "659e4dfa9d3fb8ce6c26",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-07T15:47:33+00:00",
+      "date_kind": "published",
+      "title_zh": "新公开的诉讼文件显示，OpenAI请求法院驳回校园枪击案相关诉讼，否认负有向警方预警的法律义务",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "5664a50dc610879701ec",
+      "title": "DoorDash data breach leaks over 273M users’ addresses",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-07T14:33:53+00:00",
+      "date_kind": "published",
+      "title_zh": "外卖平台DoorDash遭网络攻击，安全研究机构称逾2.73亿名用户的姓名、联系方式及配送地址等信息泄露",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "bd8df52fd787875d7d02",
@@ -172,86 +298,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "2df7be261e2a0a4434fc",
-      "title": "最低一条一百元 AI仿冒名人带货视频可批量定制",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744606.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08T07:34:13+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "0d518a8c53b768dd3fd4",
-      "title": "3.8万余份孕妇血样被非法走私出境 国家安全部最新提示",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744603.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-08T07:26:09+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "4ce45e8eb6bdb33e1157",
-      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-07T17:32:02-05:00",
-      "date_kind": "published",
-      "title_zh": "安全研究人员发现，攻击者在GitHub大量创建仿冒Windows应用的代码仓库，传播信息窃取类恶意软件",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "20d60771357a1ad27d88",
-      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-07T17:15:18-05:00",
-      "date_kind": "published",
-      "title_zh": "韩国NHN Cloud证实云基础设施因英伟达GPU驱动漏洞遭入侵，已恢复各区域API访问",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "25e08989eeb469a03d4b",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-07T21:23:35+00:00",
-      "date_kind": "published",
-      "title_zh": "媒体披露英伟达收购Mellanox时与中国监管机构达成的未公开协议，引发对其出口管制合规性的进一步关注",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "99aa42efd920fcb460fd",
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-07T12:00:00-08:00",
-      "date_kind": "published",
-      "title_zh": "AI音乐生成平台Suno拟推出新标识，区分完全由人工智能生成的音乐与有人类参与创作的音乐",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "75bb98afc2d2c0c10f8c",
-      "title": "UN Refugee Agency says 660,000 impacted by data breach",
-      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-07T16:22:00+00:00",
-      "date_kind": "published",
-      "title_zh": "联合国难民署披露数据泄露事件，涉及66万人个人信息",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "b3355af75fca75f9293a",
       "title": "《纽约时报》起诉马斯克旗下公司，指控其盗用文章训练Grok",
       "url": "https://www.36kr.com/newsflashes/4103159631644420",
@@ -260,64 +306,6 @@
       "category": "人工智能治理",
       "published_at": "2026-12-08",
       "date_kind": "published"
-    },
-    {
-      "id": "37317940af5530d8813c",
-      "title": "渣打遭网路攻击后，手机银行及网银服务已大致恢复",
-      "url": "https://www.36kr.com/newsflashes/4103139793192452",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published"
-    },
-    {
-      "id": "659e4dfa9d3fb8ce6c26",
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-07T15:47:33+00:00",
-      "date_kind": "published",
-      "title_zh": "新公开的诉讼文件显示，OpenAI请求法院驳回校园枪击案相关诉讼，否认负有向警方预警的法律义务",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "5664a50dc610879701ec",
-      "title": "DoorDash data breach leaks over 273M users’ addresses",
-      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-07T14:33:53+00:00",
-      "date_kind": "published",
-      "title_zh": "外卖平台DoorDash遭网络攻击，安全研究机构称逾2.73亿名用户的姓名、联系方式及配送地址等信息泄露",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "2ccbebb931499ed7c3dc",
-      "title": "LG’s battery business resumes partial production after cyberattack",
-      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-07T14:18:44+00:00",
-      "date_kind": "published",
-      "title_zh": "韩国LG新能源遭网络攻击后一度全球停产，公司确认15家生产设施中已有13家恢复生产",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ec032da732ad5af81615",
-      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-07T04:34:17-05:00",
-      "date_kind": "published",
-      "title_zh": "美国CISA要求联邦行政机构处置微软Azure已遭利用的安全漏洞",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "59f20920114b291cb1e1",
@@ -341,6 +329,18 @@
       "published_at": "2026-12-07",
       "date_kind": "published",
       "title_zh": "澳大利亚未成年人社交媒体禁令实施近一年，Meta称已移除当地逾150万个未满16岁用户的账户",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "4e49900a328429828f28",
+      "title": "Greece takes tax portal offline amid investigation into cyberattack",
+      "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-07",
+      "date_kind": "published",
+      "title_zh": "希腊调查政府信息基础设施遭网络攻击事件，税务服务门户一度暂停运行",
       "translation_model": "assistant-zh-v1"
     }
   ],
