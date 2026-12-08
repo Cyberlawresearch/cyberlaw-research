@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T01:24:20+00:00",
-  "sources_ok": 12,
+  "checked_at": "2026-12-08T02:19:36+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 4,
   "items": [
     {
       "id": "4b889ba530b4731a7b7b",
@@ -13,6 +13,16 @@
       "source_id": "cns-law",
       "category": "人工智能治理",
       "published_at": "2026-12-08T08:52:43+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "b6cb4302354f8eeeb0c9",
+      "title": "摩根大通据悉与AI公司洽谈将个人智能体接入银行卡支付",
+      "url": "https://www.36kr.com/newsflashes/4102806385346313",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "人工智能治理",
+      "published_at": "2026-12-08T08:49:00+08:00",
       "date_kind": "published"
     },
     {
@@ -188,18 +198,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "1649b7dd8847e279a403",
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-07T06:09:00-08:00",
-      "date_kind": "published",
-      "title_zh": "特斯拉披露因估值分歧终止与SpaceX的合并谈判，并解散相关特别委员会",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "0ad29bd2793eae653f66",
       "title": "广东省首笔茶产业数据知识产权质押融资落地河源",
       "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744544.shtml",
@@ -264,6 +262,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "372747007977091aa4dd",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-07",
+      "date_kind": "published",
+      "title_zh": "美国退休人员协会因人工智能相关安全顾虑主动停用部分在线系统，尚未披露是否遭受网络攻击",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "0938b47e2837913506dd",
       "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
       "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
@@ -324,18 +334,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "7902961a7a9a25565cec",
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-07",
-      "date_kind": "published",
-      "title_zh": "远程访问软件TeamViewer发布最高危漏洞修复更新，敦促用户及时升级",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "25b12c711f53d1ec3838",
       "title": "HashiCorp GitHub breach exposes keys used to publish software",
       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
@@ -350,8 +348,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 21,
+    "english": 21,
+    "translated": 20,
     "pending": 1,
     "error": null
   }
