@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T22:26:11+00:00",
-  "sources_ok": 12,
+  "checked_at": "2026-12-08T23:24:58+00:00",
+  "sources_ok": 11,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 6,
   "items": [
     {
       "id": "7538cc8cd7e3f0a06a4e",
@@ -129,7 +129,7 @@
       "url": "https://www.chinanews.com.cn/fz/2026/12-08/10745089.shtml",
       "source": "中国新闻网",
       "source_id": "cns-law",
-      "category": "网络安全",
+      "category": "平台与数字竞争",
       "published_at": "2026-12-08T20:01:21+08:00",
       "date_kind": "published"
     },
@@ -146,16 +146,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "ce5c4cf093f54ecd6c15",
-      "title": "青海省成品油市场智慧监管平台全面建成投运",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745012.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-08T18:05:23+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "21a118af5a7fd0cba25f",
       "title": "Australia Post discloses data breach affecting 5 million customers",
       "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
@@ -166,16 +156,6 @@
       "date_kind": "published",
       "title_zh": "澳大利亚邮政披露数据泄露事件，涉及约500万名客户及33.5万名现任和前任员工，已通报隐私监管机构",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e6492f85a65bd720db52",
-      "title": "宁夏银川探路算力词元化交易",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744999.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-08T17:38:40+08:00",
-      "date_kind": "published"
     },
     {
       "id": "1482fe91bbe028e8cd81",
@@ -200,18 +180,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "b53db712d0ded94361b2",
-      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08T02:36:09-05:00",
-      "date_kind": "published",
-      "title_zh": "安全软件企业Fortra遭网络攻击后撤销Cobalt Strike全部许可证密钥，称尚无客户信息泄露证据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "e5577643d89682a25899",
       "title": "美企CEO称美国不能单方面暂停AI开发 中方回应",
       "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744880.shtml",
@@ -230,6 +198,18 @@
       "category": "平台与数字竞争",
       "published_at": "2026-12-08T08:14:41+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "f74b2f751269db8a3c59",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "CrowdStrike披露攻击者借助人工智能入侵三家机构的Apereo CAS单点登录系统，窃取身份认证凭据",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "86e59be236ca7ba4346d",
@@ -350,6 +330,26 @@
       "date_kind": "published",
       "title_zh": "美国商务部公布多晶硅及其衍生品生产回流协议申请程序，获批企业可按规定享受进口关税减免",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "e1853aab366d496f578c",
+      "title": "微软提出五点 AI 安全监管方案",
+      "url": "https://www.36kr.com/newsflashes/4103536271034117",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "人工智能治理",
+      "published_at": "2026-12-08",
+      "date_kind": "published"
+    },
+    {
+      "id": "3ad522e9b0871d78d488",
+      "title": "脑机接口专利如何申请？国家知识产权局发布指引强调伦理等问题",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743856.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-06T19:58:20+08:00",
+      "date_kind": "published"
     }
   ],
   "translation": {
