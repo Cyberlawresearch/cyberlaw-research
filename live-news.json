@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T11:22:08.343Z",
-  "sources_ok": 12,
+  "checked_at": "2026-12-08T12:27:03.621Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "4aa5d79ec8ceda6e8484",
+      "title": "网约日租房暗藏监管漏洞 如何守好未成年人住宿“安全门”？",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-08/10745089.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-08T20:01:21+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "ce5c4cf093f54ecd6c15",
       "title": "青海省成品油市场智慧监管平台全面建成投运",
@@ -46,28 +56,6 @@
       "date_kind": "published"
     },
     {
-      "id": "372747007977091aa4dd",
-      "title": "AARP takes systems offline over AI-related security concerns",
-      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "人工智能治理",
-      "published_at": "2026-12-07T20:25:53-05:00",
-      "date_kind": "published",
-      "title_zh": "美国退休人员协会因人工智能相关安全顾虑主动停用部分在线系统，尚未披露是否遭受网络攻击",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "4b889ba530b4731a7b7b",
-      "title": "AI代聊、虚假人设：网络交友小心踩雷",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-08/10744626.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08T08:52:43+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "b6cb4302354f8eeeb0c9",
       "title": "摩根大通据悉与AI公司洽谈将个人智能体接入银行卡支付",
       "url": "https://www.36kr.com/newsflashes/4102806385346313",
@@ -86,6 +74,30 @@
       "category": "平台与数字竞争",
       "published_at": "2026-12-08T08:14:41+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "bd8df52fd787875d7d02",
+      "title": "StubHub UK: consumer protection enforcement case",
+      "url": "https://www.gov.uk/cma-cases/stubhub-consumer-protection-enforcement-case",
+      "source": "英国竞争与市场管理局",
+      "source_id": "cma",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-08",
+      "date_kind": "updated",
+      "title_zh": "英国竞争与市场管理局公布在线票务平台StubHub隐瞒强制收费案的最终违法认定通知书非保密版本",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "c37e32ce8003f8e2669e",
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国CISA要求联邦文职行政机构在12月10日前采取措施缓解微软Exchange Server已遭利用的漏洞",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "21a118af5a7fd0cba25f",
@@ -216,6 +228,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "99aa42efd920fcb460fd",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-07T12:00:00-08:00",
+      "date_kind": "published",
+      "title_zh": "AI音乐生成平台Suno拟推出新标识，区分完全由人工智能生成的音乐与有人类参与创作的音乐",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "75bb98afc2d2c0c10f8c",
       "title": "UN Refugee Agency says 660,000 impacted by data breach",
       "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
@@ -272,18 +296,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "4e49900a328429828f28",
-      "title": "Greece takes tax portal offline amid investigation into cyberattack",
-      "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-07T14:32:00+00:00",
-      "date_kind": "published",
-      "title_zh": "希腊政府调查国家信息系统遭网络攻击事件，在线税务服务曾短暂停运",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "2ccbebb931499ed7c3dc",
       "title": "LG’s battery business resumes partial production after cyberattack",
       "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
@@ -293,18 +305,6 @@
       "published_at": "2026-12-07T14:18:44+00:00",
       "date_kind": "published",
       "title_zh": "韩国LG新能源遭网络攻击后一度全球停产，公司确认15家生产设施中已有13家恢复生产",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "0e3642a4ec95bde4f42a",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-07T12:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国CISA将微软Exchange Server一项已遭利用的漏洞纳入已知遭利用漏洞目录",
       "translation_model": "assistant-zh-v1"
     },
     {
