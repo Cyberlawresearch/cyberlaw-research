@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T06:24:01+00:00",
-  "sources_ok": 14,
+  "checked_at": "2026-12-08T07:24:53+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 4,
   "items": [
     {
       "id": "0264427a24386e3b3c91",
@@ -33,16 +33,6 @@
       "source_id": "cns-world",
       "category": "人工智能治理",
       "published_at": "2026-12-08T11:48:51+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "220eb9aac300338cb78b",
-      "title": "中老警方成功捣毁老挝14处电诈窝点 抓获226名犯罪嫌疑人",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744704.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "网络安全",
-      "published_at": "2026-12-08T11:10:45+08:00",
       "date_kind": "published"
     },
     {
@@ -95,18 +85,6 @@
       "published_at": "2026-12-07T15:21:00-08:00",
       "date_kind": "published",
       "title_zh": "Instinct与DoorDash开展合作，用户可授权人工智能智能体代为下单购买餐饮及零售商品",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "01c3a848fddfd1fea191",
-      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-07T13:52:00-08:00",
-      "date_kind": "published",
-      "title_zh": "美国好事达保险公司首席执行官称大范围系统停运系主动采取的应急措施，尚未披露具体起因",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -168,6 +146,16 @@
       "date_kind": "published",
       "title_zh": "联合国难民署披露数据泄露事件，涉及66万人个人信息",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "dd165921d20203bdf9a3",
+      "title": "澳大利亚网络服务商Megaport遭遇网络安全事件",
+      "url": "https://www.36kr.com/newsflashes/4103199377360645",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published"
     },
     {
       "id": "b3355af75fca75f9293a",
@@ -272,6 +260,28 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "8813b012d25698f7d63a",
+      "title": "公安部网安局公布帮助信息网络犯罪活动罪5起典型案例",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743978.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "网络安全",
+      "published_at": "2026-12-07T08:12:35+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "25b12c711f53d1ec3838",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-07",
+      "date_kind": "published",
+      "title_zh": "安全研究机构披露HashiCorp的GitHub账户遭入侵，软件发布及签名凭据据称被窃取",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "372747007977091aa4dd",
       "title": "AARP takes systems offline over AI-related security concerns",
       "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
@@ -308,18 +318,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "4ce45e8eb6bdb33e1157",
-      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-07",
-      "date_kind": "published",
-      "title_zh": "研究发现攻击者在GitHub大量创建仿冒Windows应用的代码仓库，传播窃取信息的恶意软件",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "4e888be319a9b4979cda",
       "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
       "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
@@ -346,8 +344,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 18,
+    "translated": 18,
     "pending": 0,
     "error": null
   }
