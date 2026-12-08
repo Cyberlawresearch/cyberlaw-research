@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-08",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-08-new-works.html",
+  "page_blob_sha": "e00d664c33f83fac71a1b5fd4bd6cef42be1d3e2",
+  "newworks_count": 3,
+  "checked_at": "2026-12-08",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": true,
+    "exhaustive_historical_body_scan": false,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "archive.html",
+      "repository code search by DOI, original title and author"
+    ],
+    "historical_body_paths": 111,
+    "scope_note": "已枚举两份目录中111个历史正文路径，并逐项检索DOI、原题及作者；Tian Lu的历史命中另行读取5个正文。全历史逐页扫描因工具调用上限未完成，检索可能存在索引滞后。排除已收录的董事会AI治理、法治限制AI、AI与网络韧性法规、数字平台关键基础设施及公共部门AI开发公众参与等候选。",
+    "version_distinction": "三项均为正式期刊发表，两项为advance article，未编入卷期。"
+  },
+  "items": [
+    {
+      "cn_title": "人工智能辅助微短剧的著作权保护与词元消耗成本",
+      "author": "Tian Lu",
+      "original_title": "Protection and token costs in genAI-assisted micro-dramas",
+      "journal": "Journal of Intellectual Property Law & Practice",
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "publication_date": "2026-11-30",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "article_number": "jpag102",
+      "doi": "10.1093/jiplp/jpag102",
+      "publisher_page": "https://academic.oup.com/jiplp/advance-article/doi/10.1093/jiplp/jpag102/9137449",
+      "version": "Published journal article (advance article)",
+      "source_access": "正式出版社文章页已打开，核对书目、摘要及正文相关论证。"
+    },
+    {
+      "cn_title": "人工智能能否取代法官：法律判断的法哲学基础",
+      "author": "Sabine Mueller-Mall",
+      "original_title": "Justice ex Machina?",
+      "journal": "Public Humanities",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "volume": "2",
+      "issue": null,
+      "pages": null,
+      "article_number": "e217",
+      "doi": "10.1017/pub.2026.10337",
+      "publisher_page": "https://www.cambridge.org/core/journals/public-humanities/article/justice-ex-machina/296C02C7941ED6D71D4849B568BF9DAF",
+      "version": "Published journal article",
+      "source_access": "正式出版社文章页已打开，核对书目、摘要及正文相关论证。"
+    },
+    {
+      "cn_title": "军事人工智能的能力预设与国际人道法审查",
+      "author": "Henning Lahmann",
+      "original_title": "Bad algorithms and the epistemic and discursive powers of military AI",
+      "journal": "London Review of International Law",
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "publication_date": "2026-11-30",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "article_number": "lrag018",
+      "doi": "10.1093/lril/lrag018",
+      "publisher_page": "https://academic.oup.com/lril/advance-article/doi/10.1093/lril/lrag018/9136764",
+      "version": "Published journal article (advance article)",
+      "source_access": "正式出版社文章页已打开，核对书目、摘要及正文相关论证。"
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "a5db3ccdaf4a4520b2aab443040229f7242c38dd",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
