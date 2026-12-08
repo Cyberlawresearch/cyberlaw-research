@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T21:17:35+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-08T22:26:11+00:00",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 5,
   "items": [
     {
       "id": "7538cc8cd7e3f0a06a4e",
@@ -212,16 +212,14 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "372747007977091aa4dd",
-      "title": "AARP takes systems offline over AI-related security concerns",
-      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
+      "id": "e5577643d89682a25899",
+      "title": "美企CEO称美国不能单方面暂停AI开发 中方回应",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744880.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
       "category": "人工智能治理",
-      "published_at": "2026-12-07T20:25:53-05:00",
-      "date_kind": "published",
-      "title_zh": "美国退休人员协会（AARP）因人工智能相关安全顾虑主动暂停部分在线服务，以加强安全防护",
-      "translation_model": "assistant-zh-v1"
+      "published_at": "2026-12-08T15:35:31+08:00",
+      "date_kind": "published"
     },
     {
       "id": "4d782d88fbf5177666fe",
@@ -232,6 +230,30 @@
       "category": "平台与数字竞争",
       "published_at": "2026-12-08T08:14:41+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "86e59be236ca7ba4346d",
+      "title": "UK unveils rules to ban children under 16 from social media starting in May",
+      "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "英国政府向议会提交社交媒体年龄限制规定，拟自2027年5月26日起禁止未满16周岁人员使用受监管平台",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "67eacec2ed8a17575902",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "ExtendThemes软件供应链遭攻击，8款WordPress插件受影响，研究人员确认其中1款已遭利用以创建未经授权的管理员账户",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "f67ff0443902fab10dc7c",
@@ -328,32 +350,12 @@
       "date_kind": "published",
       "title_zh": "美国商务部公布多晶硅及其衍生品生产回流协议申请程序，获批企业可按规定享受进口关税减免",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "0d518a8c53b768dd3fd4",
-      "title": "3.8万余份孕妇血样被非法走私出境 国家安全部最新提示",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744603.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-08T07:26:09+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "1dc8d279d95f5e98db56",
-      "title": "英国推出扩大数字资产应用计划，数字证券沙盒将延长至2032年并自明年起允许稳定币结算",
-      "url": "https://www.36kr.com/newsflashes/4102281223440136",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-08T07:15:00+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 23,
+    "translated": 23,
     "pending": 0,
     "error": null
   }
