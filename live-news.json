@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T09:23:32.326Z",
-  "sources_ok": 14,
+  "checked_at": "2026-12-08T10:22:39.530Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 5,
   "items": [
+    {
+      "id": "e6492f85a65bd720db52",
+      "title": "宁夏银川探路算力词元化交易",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744999.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-08T17:38:40+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "1482fe91bbe028e8cd81",
       "title": "商务部等8部门联合印发《关于推进企业出海服务“高效办成一件事”的通知》",
@@ -13,16 +23,6 @@
       "source_id": "cns-finance",
       "category": "个人信息与数据",
       "published_at": "2026-12-08T16:20:32+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "74bf001642c42b030237",
-      "title": "“小香”“驴家”……直播间暗语买包 “原厂货”竟出自小作坊",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-08/10744763.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-08T13:55:40+08:00",
       "date_kind": "published"
     },
     {
@@ -124,6 +124,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "b53db712d0ded94361b2",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "安全软件企业Fortra遭网络攻击后撤销Cobalt Strike全部许可证密钥，称尚无客户信息泄露证据",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "2df7be261e2a0a4434fc",
       "title": "最低一条一百元 AI仿冒名人带货视频可批量定制",
       "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744606.shtml",
@@ -189,30 +201,6 @@
       "published_at": "2026-12-07T21:23:35+00:00",
       "date_kind": "published",
       "title_zh": "媒体披露英伟达收购Mellanox时与中国监管机构达成的未公开协议，引发对其出口管制合规性的进一步关注",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "99aa42efd920fcb460fd",
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-07T12:00:00-08:00",
-      "date_kind": "published",
-      "title_zh": "AI音乐平台Suno计划推出新标识，区分完全由人工智能生成的音乐与有人类参与创作的音乐",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1b18eba09f40c9d52f32",
-      "title": "Reddit tightens teens’ access to chat, mature content, and more",
-      "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-07T09:00:00-08:00",
-      "date_kind": "published",
-      "title_zh": "Reddit宣布加强全球未成年人保护，限制聊天功能及成人内容访问",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -318,18 +306,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "b8d919b7dd6471d619c6",
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-07T06:18:27-05:00",
-      "date_kind": "published",
-      "title_zh": "美国能源企业NRG披露客户个人信息泄露事件，已向监管和执法机构报告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "ec032da732ad5af81615",
       "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
@@ -339,6 +315,30 @@
       "published_at": "2026-12-07T04:34:17-05:00",
       "date_kind": "published",
       "title_zh": "美国CISA要求联邦行政机构处置微软Azure已遭利用的安全漏洞",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "59f20920114b291cb1e1",
+      "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+      "url": "https://therecord.media/reddit-online-safety-uk-fine",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-07",
+      "date_kind": "published",
+      "title_zh": "Reddit撤回对英国信息专员办公室处罚的上诉，将全额缴纳因违法处理儿童个人信息被处的1447万英镑罚款",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "0938b47e2837913506dd",
+      "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+      "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-07",
+      "date_kind": "published",
+      "title_zh": "澳大利亚未成年人社交媒体禁令实施近一年，Meta称已移除当地逾150万个未满16岁用户的账户",
       "translation_model": "assistant-zh-v1"
     }
   ],
