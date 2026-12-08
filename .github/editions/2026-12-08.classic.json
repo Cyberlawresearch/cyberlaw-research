@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-08",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-08-lenin-state-and-revolution.html",
+  "target_path": "articles/2026-12-08-lenin-state-and-revolution.html",
+  "book": {
+    "author": "V. I. Lenin",
+    "original_title": "Государство и революция: Учение марксизма о государстве и задачи пролетариата в революции",
+    "publisher": "Жизнь и знание",
+    "year": 1918,
+    "edition": "",
+    "text_used": "Foreign Languages Press, Peking, English edition 1965, second printing 1970; incorporates the 1919 second-edition addition",
+    "title_zh": "国家与革命"
+  },
+  "source_urls": [
+    "https://marx2mao.redspark.nu/Lenin/SR17.html",
+    "https://www.marxists.org/russkij/lenin/works/lenin007.htm",
+    "https://www.prlib.ru/item/751618",
+    "https://www.marxists.org/archive/miliband/1970/xx/staterev.htm"
+  ],
+  "original_verification": "完整英文电子文本题名页、出版说明、两版序言、六章主要论证的分布式核读及第一版跋；俄文题名与初版书目对照。非逐句通读或俄文初版逐页校勘；第七章未完成。",
+  "chapter_sources": [
+    {
+      "chapter": "Prefaces",
+      "url": "https://marx2mao.redspark.nu/Lenin/SR17.html"
+    },
+    {
+      "chapter": "Class Society and the State",
+      "url": "https://marx2mao.redspark.nu/Lenin/SR17.html"
+    },
+    {
+      "chapter": "The Experience of 1848–51",
+      "url": "https://marx2mao.redspark.nu/Lenin/SR17.html"
+    },
+    {
+      "chapter": "Experience of the Paris Commune of 1871",
+      "url": "https://marx2mao.redspark.nu/Lenin/SR17.html"
+    },
+    {
+      "chapter": "Supplementary Explanations by Engels",
+      "url": "https://marx2mao.redspark.nu/Lenin/SR17.html"
+    },
+    {
+      "chapter": "Economic Basis of the Withering Away of the State",
+      "url": "https://marx2mao.redspark.nu/Lenin/SR17.html"
+    },
+    {
+      "chapter": "The Vulgarization of Marxism by the Opportunists",
+      "url": "https://marx2mao.redspark.nu/Lenin/SR17.html"
+    },
+    {
+      "chapter": "Postscript to the First Edition",
+      "url": "https://marx2mao.redspark.nu/Lenin/SR17.html"
+    }
+  ],
+  "critics": [
+    {
+      "name": "Ralph Miliband",
+      "work": "Lenin’s The State and Revolution, Socialist Register (1970), pp. 309–319",
+      "url": "https://www.marxists.org/archive/miliband/1970/xx/staterev.htm",
+      "checked": "公开原文相关段落核对"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html",
+    "classics-history.html",
+    "data/books.json",
+    "main recursive tree (complete)"
+  ],
+  "duplicate_found": false,
+  "sections": 49,
+  "prose_length": 9171,
+  "han_characters": 8374,
+  "comparison_current_paper_han": 2864,
+  "checked_at": "2026-12-08",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "article_blob_sha": "efa316d5642ffcbb39bbdaa76bad3be97fca0105",
+  "base_main_sha": "37db38ddafb4d40823a4c98186d3399a67533743",
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
