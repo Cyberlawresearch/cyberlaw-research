@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T10:22:39.530Z",
+  "checked_at": "2026-12-08T11:22:08.343Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
+    {
+      "id": "ce5c4cf093f54ecd6c15",
+      "title": "青海省成品油市场智慧监管平台全面建成投运",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745012.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-08T18:05:23+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "e6492f85a65bd720db52",
       "title": "宁夏银川探路算力词元化交易",
@@ -23,16 +33,6 @@
       "source_id": "cns-finance",
       "category": "个人信息与数据",
       "published_at": "2026-12-08T16:20:32+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "1ec23acc4bd946d31965",
-      "title": "前三季度上海可数字化交付服务贸易进出口总额超900亿美元",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744747.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-08T12:19:00+08:00",
       "date_kind": "published"
     },
     {
@@ -86,6 +86,30 @@
       "category": "平台与数字竞争",
       "published_at": "2026-12-08T08:14:41+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "21a118af5a7fd0cba25f",
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "澳大利亚邮政披露数据泄露事件，涉及约500万名客户及33.5万名现任和前任员工，已通报隐私监管机构",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "aacd91816789abb69996",
+      "title": "State Department confirms cyberattack on diplomat payment system",
+      "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国国务院确认外交人员款项支付系统遭网络攻击，已修复相关漏洞并通过替代方案继续处理付款",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "391d96b9e0c6ad9520c7",
@@ -156,18 +180,6 @@
       "date_kind": "published"
     },
     {
-      "id": "f4bbeef1469b43ded7e2",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-07T15:21:00-08:00",
-      "date_kind": "published",
-      "title_zh": "Instinct与DoorDash开展合作，用户可授权人工智能智能体代为下单购买餐饮及零售商品",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "4ce45e8eb6bdb33e1157",
       "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
@@ -214,16 +226,6 @@
       "date_kind": "published",
       "title_zh": "联合国难民署披露数据泄露事件，涉及66万人个人信息",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "dd165921d20203bdf9a3",
-      "title": "澳大利亚网络服务商Megaport遭遇网络安全事件",
-      "url": "https://www.36kr.com/newsflashes/4103199377360645",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published"
     },
     {
       "id": "b3355af75fca75f9293a",
@@ -344,8 +346,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 18,
-    "translated": 18,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
