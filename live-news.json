@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T18:21:37.296Z",
+  "checked_at": "2026-12-08T19:20:37.000Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -15,6 +15,18 @@
       "published_at": "2026-12-08T09:00:00-08:00",
       "date_kind": "published",
       "title_zh": "美国公布芯片出口管制案追加起诉书，指控三人涉嫌为Megaspeed等客户向中国转运英伟达GPU服务器，涉案设备价值约25亿美元",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "67b290abbf9bd3da9a46",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-08T07:47:00-08:00",
+      "date_kind": "published",
+      "title_zh": "美国国会公布听证会记录，议员质询英伟达为何依赖媒体报道获悉芯片违规转运线索",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -90,6 +102,18 @@
       "date_kind": "published"
     },
     {
+      "id": "22a8a809bdd67cef6a6e",
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "微软发布12月安全更新，修复1541项漏洞，包括4项零日漏洞，其中2项已遭利用",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "cf35b05754a24172e206",
       "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
       "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
@@ -147,18 +171,6 @@
       "published_at": "2026-12-08",
       "date_kind": "published",
       "title_zh": "慕尼黑再保险集团旗下多家企业遭网络攻击，全球面向互联网的系统一度下线",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "659ec257f94de34e6ace",
-      "title": "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
-      "url": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "巴黎一家私立医院疑遭勒索软件攻击，取消近150台手术",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -258,18 +270,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "e8500bfc9d110e587e7d",
-      "title": "Woolworths shuts down website, online shopping after new breach",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "澳大利亚零售商Woolworths再次遭遇网络安全事件，暂停网站及在线购物服务",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "0d518a8c53b768dd3fd4",
       "title": "3.8万余份孕妇血样被非法走私出境 国家安全部最新提示",
       "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744603.shtml",
@@ -288,30 +288,6 @@
       "category": "平台与数字竞争",
       "published_at": "2026-12-08T07:15+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "20d60771357a1ad27d88",
-      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-07T17:15:18-05:00",
-      "date_kind": "published",
-      "title_zh": "韩国NHN Cloud证实云基础设施因英伟达GPU驱动漏洞遭入侵，已恢复各区域API访问",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "25e08989eeb469a03d4b",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-07T21:23:35+00:00",
-      "date_kind": "published",
-      "title_zh": "媒体披露英伟达收购Mellanox时与中国监管机构达成的未公开协议，引发对其出口管制合规性的进一步关注",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e1853aab366d496f578c",
@@ -342,6 +318,30 @@
       "category": "人工智能治理",
       "published_at": "2026-12-08",
       "date_kind": "published"
+    },
+    {
+      "id": "75bb98afc2d2c0c10f8c",
+      "title": "UN Refugee Agency says 660,000 impacted by data breach",
+      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-07",
+      "date_kind": "published",
+      "title_zh": "联合国难民署披露数据泄露事件，至少11个国家约66万人受影响，其中14万人涉及敏感医疗信息",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "59f20920114b291cb1e1",
+      "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+      "url": "https://therecord.media/reddit-online-safety-uk-fine",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-07",
+      "date_kind": "published",
+      "title_zh": "Reddit撤回对英国数据保护监管机构处罚决定的上诉，接受约1440万英镑的儿童个人信息保护罚款",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
