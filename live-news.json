@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T15:22:27Z",
-  "sources_ok": 12,
+  "checked_at": "2026-12-08T16:25:26.099Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "cf8d9999e31ee4bcc9ba",
+      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+      "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-08T06:56:00-08:00",
+      "date_kind": "published",
+      "title_zh": "远程访问软件TeamViewer敦促用户立即更新以修复可被用于未经授权访问设备的漏洞，称尚无漏洞遭利用的迹象",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "c8347db6cd08eb4379c9",
       "title": "AI时代，各界共探激活数据要素“源头活水”",
@@ -46,26 +58,6 @@
       "date_kind": "published"
     },
     {
-      "id": "2a052ab1f57e92aacd0a",
-      "title": "涉人工智能，英伟达、OpenAI和微软正组建联盟",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744723.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08T11:48:51+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "b6cb4302354f8eeeb0c9",
-      "title": "摩根大通据悉与AI公司洽谈将个人智能体接入银行卡支付",
-      "url": "https://www.36kr.com/newsflashes/4102806385346313",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08T08:49:00+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "4d782d88fbf5177666fe",
       "title": "MCN批量打造“单身离异带娃”人设骗打赏 公安网安部门查处主播及机构",
       "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744613.shtml",
@@ -74,6 +66,30 @@
       "category": "平台与数字竞争",
       "published_at": "2026-12-08T08:14:41+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "cf35b05754a24172e206",
+      "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+      "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国农机制造商AGCO向证监会披露，旗下智能农业系统PTx遭网络攻击，部分生产设施停运、订单交付受阻",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "6153cc139bc545805018",
+      "title": "California lawmakers push aggressive new AI safety legislation",
+      "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "人工智能治理",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国加州提出《保持人类对人工智能的控制法案》，拟限制大型AI开发商用于模型自我改进的算力并要求独立核验安全报告",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e02fa5234f6299e38d09",
@@ -184,18 +200,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "e8500bfc9d110e587e7d",
-      "title": "Woolworths shuts down website, online shopping after new breach",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "澳大利亚零售商Woolworths再次遭遇网络安全事件，暂停网站及在线购物服务",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "3a455ef093d957ee023e",
       "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
       "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
@@ -240,18 +244,6 @@
       "date_kind": "published"
     },
     {
-      "id": "4ce45e8eb6bdb33e1157",
-      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-07T17:32:02-05:00",
-      "date_kind": "published",
-      "title_zh": "安全研究人员发现，攻击者在GitHub大量创建仿冒Windows应用的代码仓库，传播信息窃取类恶意软件",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "20d60771357a1ad27d88",
       "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
@@ -276,16 +268,14 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "75bb98afc2d2c0c10f8c",
-      "title": "UN Refugee Agency says 660,000 impacted by data breach",
-      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-07T16:22:00+00:00",
-      "date_kind": "published",
-      "title_zh": "联合国难民署披露数据泄露事件，涉及66万人个人信息",
-      "translation_model": "assistant-zh-v1"
+      "id": "e1853aab366d496f578c",
+      "title": "微软提出五点 AI 安全监管方案",
+      "url": "https://www.36kr.com/newsflashes/4103536271034117",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "人工智能治理",
+      "published_at": "2026-12-08",
+      "date_kind": "published"
     },
     {
       "id": "edbe7b04b50f13cd1bd8",
@@ -342,6 +332,16 @@
       "date_kind": "published",
       "title_zh": "Reddit撤回对英国信息专员办公室处罚的上诉，将全额缴纳因违法处理儿童个人信息被处的1447万英镑罚款",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "3ad522e9b0871d78d488",
+      "title": "脑机接口专利如何申请？国家知识产权局发布指引强调伦理等问题",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743856.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-06T19:58:20+08:00",
+      "date_kind": "published"
     }
   ],
   "translation": {
