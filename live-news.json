@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T23:24:27+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-08T00:17:31+00:00",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 5,
   "items": [
+    {
+      "id": "2df7be261e2a0a4434fc",
+      "title": "最低一条一百元 AI仿冒名人带货视频可批量定制",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744606.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-08T07:34:13+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "0d518a8c53b768dd3fd4",
+      "title": "3.8万余份孕妇血样被非法走私出境 国家安全部最新提示",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744603.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-08T07:26:09+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "01c3a848fddfd1fea191",
       "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
@@ -124,6 +144,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "1649b7dd8847e279a403",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-07T06:09:00-08:00",
+      "date_kind": "published",
+      "title_zh": "特斯拉披露因估值分歧终止与SpaceX的合并谈判，并解散相关特别委员会",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "0ad29bd2793eae653f66",
       "title": "广东省首笔茶产业数据知识产权质押融资落地河源",
       "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744544.shtml",
@@ -205,26 +237,6 @@
       "source_id": "cns-scroll",
       "category": "个人信息与数据",
       "published_at": "2026-12-07T17:05:32+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "218a06cf8f726ac73293",
-      "title": "上海700余架警用无人机响应“110” 今年参与处警2.6万余起",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744343.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-07T16:57:15+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "691a697e6b95084e47d5",
-      "title": "外媒称英伟达正重新评估在中国台湾地区的部分产品出货 外交部回应",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744276.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "芯片与算力",
-      "published_at": "2026-12-07T15:40:53+08:00",
       "date_kind": "published"
     },
     {
@@ -334,22 +346,12 @@
       "date_kind": "published",
       "title_zh": "美国司法部长称目前没有证据表明英伟达违反刑事法律，司法部仍在调查受管制服务器如何流入中国",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "3f7b01634a03e0b2c34a",
-      "title": "摩尔线程：面向大模型训练的20000卡全功能GPU产品交付",
-      "url": "https://www.36kr.com/newsflashes/4100539372061957",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "芯片与算力",
-      "published_at": "2026-12-06T17:24:00+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 20,
+    "english": 22,
+    "translated": 21,
     "pending": 1,
     "error": null
   }
