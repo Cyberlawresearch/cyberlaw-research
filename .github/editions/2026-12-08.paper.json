@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-08",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-08-rosati-ai-output-copyright.html",
+  "selection": "Infringing AI: Liability for AI-Generated Outputs under International, EU, and UK Copyright Law",
+  "bibliography": {
+    "type": "article",
+    "author": "Eleonora Rosati",
+    "originalTitle": "Infringing AI: Liability for AI-Generated Outputs under International, EU, and UK Copyright Law",
+    "journal": "European Journal of Risk Regulation",
+    "year": "2025",
+    "volume": "16",
+    "issue": "2",
+    "pages": "603–627",
+    "doi": "10.1017/err.2024.72",
+    "url": "https://doi.org/10.1017/err.2024.72",
+    "cnTitle": "人工智能生成内容侵犯著作权，谁应承担责任"
+  },
+  "versions": {
+    "full_text": "Publisher formal HTML main text sections I–VII read across article line windows; selected notes read, figures 1–3 and Table 1 images not independently inspected; cited works not all independently checked.",
+    "publication": "Online 31 October 2024; June 2025 issue."
+  },
+  "sources": [
+    "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/article/infringing-ai-liability-for-aigenerated-outputs-under-international-eu-and-uk-copyright-law/C568C6B717E9CFC45FB52E58E54B6BEC",
+    "https://doi.org/10.1017/err.2024.72",
+    "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=celex%3A32019L0790",
+    "https://eur-lex.europa.eu/eli/dir/2001/29/oj?locale=en",
+    "https://eur-lex.europa.eu/eli/reg/2024/1689"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "All rows of papers.html and papers-history-1.html and recursive main tree; no Rosati or Infringing AI match.",
+  "related_reading": [],
+  "timeline": null,
+  "body_length": 2600,
+  "checked_at": "2026-12-08",
+  "publication": {
+    "content_main_sha": null,
+    "validated_main_sha": null,
+    "pages_run_id": null,
+    "pages_conclusion": null,
+    "current_columns": null,
+    "live_page": null,
+    "live_entry_points": null
+  },
+  "last_error": null
+}
