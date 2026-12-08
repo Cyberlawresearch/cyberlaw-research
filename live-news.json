@@ -6,16 +6,6 @@
   "sources_failed": 2,
   "items": [
     {
-      "id": "d6978ff10a614d08db2c",
-      "title": "聚焦人工智能赋能高质量发展 第三届“京沪论坛”在京举办",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744832.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08T15:04:15+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "0264427a24386e3b3c91",
       "title": "英伟达股东就黄仁勋复职起诉董事会，英伟达市值4天蒸发超4万亿人民币，司法部长重申暂查无犯罪证据",
       "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744752.shtml",
@@ -117,7 +107,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-07T17:32:02-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "安全研究人员发现，攻击者在GitHub大量创建仿冒Windows应用的代码仓库，传播信息窃取类恶意软件",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "20d60771357a1ad27d88",
@@ -141,18 +133,6 @@
       "published_at": "2026-12-07T21:23:35+00:00",
       "date_kind": "published",
       "title_zh": "媒体披露英伟达收购Mellanox时与中国监管机构达成的未公开协议，引发对其出口管制合规性的进一步关注",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "cb0155aefa4ac046e99d",
-      "title": "LG Energy Solution cyberattack disrupts global production",
-      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-07T15:30:40-05:00",
-      "date_kind": "published",
-      "title_zh": "韩国LG新能源遭网络攻击后已有15家工厂中的10家恢复生产，公司正配合有关部门调查",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -234,18 +214,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "ba472f60314b6bc5cecf",
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-07T09:51:00-05:00",
-      "date_kind": "published",
-      "title_zh": "DoorDash数据泄露事件据称涉及2.74亿个电子邮箱地址，公司尚未确认受影响人数",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "5664a50dc610879701ec",
       "title": "DoorDash data breach leaks over 273M users’ addresses",
       "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
@@ -253,7 +221,9 @@
       "source_id": "techcrunch",
       "category": "个人信息与数据",
       "published_at": "2026-12-07T14:33:53+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "外卖平台DoorDash遭网络攻击，安全研究机构称逾2.73亿名用户的姓名、联系方式及配送地址等信息泄露",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "4e49900a328429828f28",
@@ -275,7 +245,9 @@
       "source_id": "techcrunch",
       "category": "网络安全",
       "published_at": "2026-12-07T14:18:44+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "韩国LG新能源遭网络攻击后一度全球停产，公司确认15家生产设施中已有13家恢复生产",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "12cb9e0185967d0b13c7",
@@ -285,16 +257,6 @@
       "source_id": "cns-finance",
       "category": "智能汽车监管",
       "published_at": "2026-12-07T21:18:39+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "8467936eb776ceaafb93",
-      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-      "url": "https://therecord.media/lg-energy-cyberattack-factories",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-07T13:00:00+00:00",
       "date_kind": "published"
     },
     {
@@ -332,13 +294,59 @@
       "date_kind": "published",
       "title_zh": "美国CISA要求联邦行政机构处置微软Azure已遭利用的安全漏洞",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "8813b012d25698f7d63a",
+      "title": "公安部网安局公布帮助信息网络犯罪活动罪5起典型案例",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743978.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "网络安全",
+      "published_at": "2026-12-07T08:12:35+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "25b12c711f53d1ec3838",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-07",
+      "date_kind": "published",
+      "title_zh": "安全研究机构披露HashiCorp的GitHub账户遭入侵，软件发布及签名凭据据称被窃取",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "0938b47e2837913506dd",
+      "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+      "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-07",
+      "date_kind": "published",
+      "title_zh": "Meta称为遵守澳大利亚社交媒体年龄限制规定，已删除150万个未满16周岁用户的账户",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "59f20920114b291cb1e1",
+      "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+      "url": "https://therecord.media/reddit-online-safety-uk-fine",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-07",
+      "date_kind": "published",
+      "title_zh": "Reddit撤回对英国儿童个人信息保护罚款的申诉，接受1440万英镑处罚",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 18,
-    "translated": 14,
-    "pending": 4,
+    "translated": 18,
+    "pending": 0,
     "error": null
   }
 }
