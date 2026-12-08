@@ -13,7 +13,9 @@
       "source_id": "techcrunch",
       "category": "网络安全",
       "published_at": "2026-12-08T19:45:07+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "Anthropic禁止用户利用Claude研究破解广泛使用的密码算法及安全通信协议的新方法，限制适用于经验证的安全研究人员",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "06e9889f2f7d27b15f04",
@@ -23,7 +25,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-08T13:55:03-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "研究人员发现新型macOS恶意软件，可利用虚拟显示屏隐蔽地远程控制受感染设备并窃取数据",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "c4b8f21d7862f15d7718",
@@ -225,7 +229,9 @@
       "source_id": "bc",
       "category": "人工智能治理",
       "published_at": "2026-12-07T20:25:53-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国退休人员协会（AARP）因人工智能相关安全顾虑主动暂停部分在线服务，以加强安全防护",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "4d782d88fbf5177666fe",
@@ -337,14 +343,16 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-07T17:32:02-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "黑客在GitHub大量发布冒充Windows应用程序的代码仓库，以传播信息窃取类恶意软件",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 21,
-    "translated": 17,
-    "pending": 4,
+    "translated": 21,
+    "pending": 0,
     "error": null
   }
 }
