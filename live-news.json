@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T03:18:19+00:00",
-  "sources_ok": 14,
+  "checked_at": "2026-12-09T04:20:02+00:00",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 5,
   "items": [
     {
       "id": "615692d50f98e57b7b57",
@@ -47,18 +47,6 @@
       "published_at": "2026-12-08T19:45:07+00:00",
       "date_kind": "published",
       "title_zh": "Anthropic禁止用户利用Claude研究破解广泛使用的密码算法及安全通信协议的新方法，限制适用于经验证的安全研究人员",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "06e9889f2f7d27b15f04",
-      "title": "New macOS malware hides remote access behind virtual display",
-      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08T13:55:03-05:00",
-      "date_kind": "published",
-      "title_zh": "研究人员发现新型macOS恶意软件，可利用虚拟显示屏隐蔽地远程控制受感染设备并窃取数据",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -347,6 +335,18 @@
       "published_at": "2026-12-08",
       "date_kind": "published",
       "title_zh": "微软发布12月安全更新，修复1541项漏洞，包括4项零日漏洞，其中2项已遭利用",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f74b2f751269db8a3c59",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "CrowdStrike披露攻击者借助人工智能入侵三家机构的Apereo CAS单点登录系统，窃取身份认证凭据",
       "translation_model": "assistant-zh-v1"
     }
   ],
