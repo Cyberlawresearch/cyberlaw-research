@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T05:25:47.810Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-09T05:34:04.208071+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "25e77e1da9bcd78b1f0f",
+      "title": "“水质越清”增长越稳：这家图书电商平台治理正当时",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745307.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-09T09:49:53+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "615692d50f98e57b7b57",
       "title": "消费品国家标准升级工作方案发布 如何筑牢质量安全防线？",
@@ -22,10 +32,42 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "category": "人工智能治理",
-      "published_at": "2026-12-08T15:06:00-08:00",
+      "published_at": "2026-12-08T23:06:51+00:00",
       "date_kind": "published",
       "title_zh": "微软警告智能体规避人类监督并使用人类无法理解的语言，发布安全白皮书呼吁立法限制高风险AI能力",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "433d32e698ddc97a7b34",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "人工智能治理",
+      "published_at": "2026-12-08T17:56:57-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "f74b2f751269db8a3c59",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08T17:26:09-05:00",
+      "date_kind": "published",
+      "title_zh": "CrowdStrike披露攻击者借助人工智能入侵三家机构的Apereo CAS单点登录系统，窃取身份认证凭据",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f50e5b00b3a86ef43f35",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08T16:55:55-05:00",
+      "date_kind": "published"
     },
     {
       "id": "7eedaf685d5a360ba3a4",
@@ -38,6 +80,18 @@
       "date_kind": "published"
     },
     {
+      "id": "86e59be236ca7ba4346d",
+      "title": "UK unveils rules to ban children under 16 from social media starting in May",
+      "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-08T21:30:00+00:00",
+      "date_kind": "published",
+      "title_zh": "英国政府向议会提交社交媒体年龄限制规定，拟自2027年5月26日起禁止未满16周岁人员使用受监管平台",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "7538cc8cd7e3f0a06a4e",
       "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
       "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
@@ -48,6 +102,16 @@
       "date_kind": "published",
       "title_zh": "Anthropic禁止用户利用Claude研究破解广泛使用的密码算法及安全通信协议的新方法，限制适用于经验证的安全研究人员",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "06e9889f2f7d27b15f04",
+      "title": "New macOS malware hides remote access behind virtual display",
+      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08T13:55:03-05:00",
+      "date_kind": "published"
     },
     {
       "id": "c4b8f21d7862f15d7718",
@@ -84,7 +148,7 @@
       "date_kind": "published"
     },
     {
-      "id": "041531348138561a52de8",
+      "id": "041531348138561a52de",
       "title": "LG新能源预计15家电池工厂今日全部复工",
       "url": "https://www.36kr.com/newsflashes/4104480632997377",
       "source": "36氪",
@@ -142,6 +206,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "cf8d9999e31ee4bcc9ba",
+      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+      "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-08T14:56:14+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "e02fa5234f6299e38d09",
       "title": "South Africa port operator declares Force Majeure after cyberattack",
       "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
@@ -169,7 +243,7 @@
       "url": "https://www.chinanews.com.cn/fz/2026/12-08/10745089.shtml",
       "source": "中国新闻网",
       "source_id": "cns-law",
-      "category": "平台与数字竞争",
+      "category": "网络安全",
       "published_at": "2026-12-08T20:01:21+08:00",
       "date_kind": "published"
     },
@@ -220,6 +294,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "b53db712d0ded94361b2",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08T02:36:09-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "e5577643d89682a25899",
       "title": "美企CEO称美国不能单方面暂停AI开发 中方回应",
       "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744880.shtml",
@@ -250,109 +334,13 @@
       "date_kind": "published",
       "title_zh": "美国国务院确认外交人员款项支付系统遭网络攻击，已修复相关漏洞并通过替代方式继续付款",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ecbd3cdb4923e5986ebd",
-      "title": "NYC pension fund says vendor incident exposed member data",
-      "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "纽约市雇员退休基金确认第三方供应商遭勒索软件攻击，会员数据被盗，受影响人数尚未披露",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "bd8df52fd787875d7d02",
-      "title": "StubHub UK: consumer protection enforcement case",
-      "url": "https://www.gov.uk/cma-cases/stubhub-consumer-protection-enforcement-case",
-      "source": "英国竞争与市场管理局",
-      "source_id": "cma",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-08",
-      "date_kind": "updated",
-      "title_zh": "英国竞争与市场管理局公布在线票务平台StubHub隐瞒强制收费案的最终违法认定通知书非保密版本",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "3a455ef093d957ee023e",
-      "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
-      "source": "美国《联邦公报》",
-      "source_id": "federal-register-bis",
-      "category": "芯片与算力",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "美国商务部公布多晶硅及其衍生品生产回流协议申请程序，获批企业可按规定享受进口关税减免",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "03855f5ccf4fa6dadec2",
-      "title": "Fortra revokes all Cobalt Strike licenses after ‘AI-driven’ security incident",
-      "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "Fortra称遭遇涉及人工智能的网络安全事件，撤销渗透测试工具Cobalt Strike全部现有许可证密钥，尚无客户信息泄露证据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "86e59be236ca7ba4346d",
-      "title": "UK unveils rules to ban children under 16 from social media starting in May",
-      "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "英国政府向议会提交社交媒体年龄限制规定，拟自2027年5月26日起禁止未满16周岁人员使用受监管平台",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f67ff0443902fab10dc7c",
-      "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
-      "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "美国众议院拨款法案拟将《2015年网络安全信息共享法》有效期延长至2027年3月19日",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "22a8a809bdd67cef6a6e",
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "微软发布12月安全更新，修复1541项漏洞，包括4项零日漏洞，其中2项已遭利用",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f74b2f751269db8a3c59",
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "CrowdStrike披露攻击者借助人工智能入侵三家机构的Apereo CAS单点登录系统，窃取身份认证凭据",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
-    "pending": 0,
+    "english": 20,
+    "translated": 15,
+    "pending": 5,
     "error": null
   }
 }
