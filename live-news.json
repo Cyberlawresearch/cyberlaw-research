@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T04:20:02+00:00",
-  "sources_ok": 12,
+  "checked_at": "2026-12-09T05:25:47.810Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 4,
   "items": [
     {
       "id": "615692d50f98e57b7b57",
@@ -84,6 +84,16 @@
       "date_kind": "published"
     },
     {
+      "id": "041531348138561a52de8",
+      "title": "LG新能源预计15家电池工厂今日全部复工",
+      "url": "https://www.36kr.com/newsflashes/4104480632997377",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "网络安全",
+      "published_at": "2026-12-09",
+      "date_kind": "published"
+    },
+    {
       "id": "67b290abbf9bd3da9a46",
       "title": "Nvidia keeps finding out about chip diversion from journalists",
       "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
@@ -129,18 +139,6 @@
       "published_at": "2026-12-08T07:01:00-08:00",
       "date_kind": "published",
       "title_zh": "《纽约时报》起诉SpaceXAI，指控其未经授权使用该报享有著作权的作品训练Grok模型",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "cf8d9999e31ee4bcc9ba",
-      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
-      "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-08T14:56:14+00:00",
-      "date_kind": "published",
-      "title_zh": "远程访问软件TeamViewer敦促用户立即更新以修复可被用于未经授权访问设备的漏洞，称尚无漏洞遭利用的迹象",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -352,8 +350,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
