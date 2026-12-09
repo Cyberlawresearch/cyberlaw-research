@@ -3,9 +3,9 @@
   "column": "brief",
   "state": "draft",
   "page": "articles/2026-12-09-tech-law-brief.html",
-  "updated_at": "2026-12-09T18:58:12+08:00",
+  "updated_at": null,
   "base_main_sha": "9ccbdc62d9239ce3916413c224d98d41c917977b",
-  "phase": "writing",
+  "phase": "final_review",
   "items": [
     {
       "id": "research-item-1",
@@ -150,9 +150,297 @@
       "source_evidence": {
         "direct_open_success": true
       }
+    },
+    {
+      "id": "research-item-7",
+      "key": "20261209-7",
+      "date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "jurisdiction": "英国",
+      "agency": "英国数字、文化、媒体和体育部",
+      "title": "英国就将独立人工智能聊天机器人纳入《在线安全法》监管征求意见",
+      "original_title": "AI Chatbots: Closing gaps and updating the Online Safety Act’s Illegal Content Duties",
+      "source_name": "英国政府",
+      "url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+      "fact": "12月8日，英国政府启动为期七周的公开咨询，拟依据《2026年犯罪与警务法》授予的权力，将现有《在线安全法》未覆盖的生成式人工智能服务纳入违法内容治理义务。拟新增受监管人工智能服务类别，由Ofcom监督，并讨论智能体能力及教育、专业用途等豁免的具体范围；咨询至2027年1月26日结束。",
+      "legal_status": "公开征求意见",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日历史核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-8",
+      "key": "20261209-8",
+      "date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "jurisdiction": "美国",
+      "agency": "司法部、纽约南区联邦检察官办公室",
+      "title": "美国公布英伟达服务器出口管制案追加起诉书，新增一名被告",
+      "original_title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+      "source_name": "美国司法部",
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "fact": "12月8日，美国司法部公布追加起诉书，在此前两名被告涉嫌非法转运约25亿美元英伟达GPU服务器的案件中增加第三名被告。检方指控三人涉嫌为新加坡Megaspeed及其客户向中国转运受出口管制的服务器，提出共谋违反出口管制法、共谋走私和共谋欺诈美国政府三项指控，案件尚待审理。",
+      "legal_status": "追加起诉书解封；尚未定罪",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "此前12月6日为国会听证披露、12月2日为调查传票，本次为新追加起诉书及新增被告。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-9",
+      "key": "20261209-9",
+      "date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "jurisdiction": "美国",
+      "agency": "加利福尼亚州参议院、州总检察长",
+      "title": "加州提出保持人类对人工智能控制法案，拟授权限制高风险研发算力",
+      "original_title": "Senator Becker Introduces First-of-Its-Kind Legislation to Ensure AI Safety Keeps Pace with Innovation",
+      "source_name": "加州参议员Josh Becker办公室",
+      "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure",
+      "fact": "12月7日，加州参议员Josh Becker与州总检察长等宣布提出《保持人类对人工智能的控制法案》。当模型能力进步超过开发者管理灾难性风险的能力时，法案拟授权州应急服务办公室限制前沿人工智能研发算力、延缓用于自动化研发的新模型内部部署，并要求将一定比例研发算力用于风险缓解。相关干预须满足特定认定条件并接受持续审查。",
+      "legal_status": "立法提案",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日历史核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-10",
+      "key": "20261209-10",
+      "date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "jurisdiction": "英国",
+      "agency": "英国政府、通信管理局Ofcom",
+      "title": "英国向议会提交未成年人社交媒体年龄限制规定，拟于明年5月实施",
+      "original_title": "Childhood first: Government raises social media age to 16 from May 2027",
+      "source_name": "英国政府",
+      "url": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
+      "fact": "12月8日，英国政府向议会提交有关规定，拟自2027年5月26日起要求适用的社交媒体平台采用有效年龄核验措施，禁止未满16周岁的用户使用相关服务。规则针对无限滚动、诱导持续参与及用户互动等功能，教育、音乐及即时通信类服务原则上不受该禁令约束；Ofcom将于明年5月公布适用服务名单。",
+      "legal_status": "规则提交议会；尚未实施",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日历史核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-11",
+      "key": "20261209-11",
+      "date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "jurisdiction": "美国",
+      "agency": "Anthropic",
+      "title": "Anthropic更新使用政策，限制Claude用于研究破解广泛使用的密码技术",
+      "original_title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "source_name": "Anthropic",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "fact": "12月8日，Anthropic宣布更新Claude使用政策，禁止用户利用模型研发破解广泛使用的密码技术的新方法或改进既有破解方法。相关安全限制已在三个高级模型系列上线，并适用于通过安全研究人员验证计划的用户；公司表示，正常加密功能开发及密码代码缺陷修复不属于该项限制的目标。",
+      "legal_status": "企业使用政策及技术防护更新",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日历史核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-12",
+      "key": "20261209-12",
+      "date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "jurisdiction": "美国",
+      "agency": "微软",
+      "title": "微软公布人工智能安全五项建议，主张限制最危险能力并要求政府评估前沿模型",
+      "original_title": "AI safety can’t wait—We need bold action now to protect the public",
+      "source_name": "微软官方博客",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "fact": "12月8日，微软总裁Brad Smith公布五项人工智能安全政策建议，包括对最危险的人工智能能力设置法律限制、由政府开展前沿模型安全评估、要求云服务商识别访问人工智能模型的客户、加强事故应对能力及国际合作。微软称，模型自主改进能力和智能体规避监督等问题需要更有效的风险控制。",
+      "legal_status": "企业公开政策建议",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日历史核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-13",
+      "key": "20261209-13",
+      "date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "jurisdiction": "日本",
+      "agency": "个人信息保护委员会",
+      "title": "日本个人信息保护委员会确定个人信息保护法修订配套政令规则第二批具体内容",
+      "original_title": "令和８年 改正個人情報保護法について",
+      "source_name": "日本个人信息保护委员会",
+      "url": "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/",
+      "fact": "12月9日，日本个人信息保护委员会在第379次会议上确定修订个人信息保护法配套政令和规则的第二批具体内容，主题为促进适当的数据利用及与风险相适应的规制。委员会此前已于11月25日确定第一批内容；该项工作属于7月17日公布的修法之后的实施准备。",
+      "legal_status": "委员会决定配套规则具体内容",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日历史核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-14",
+      "key": "20261209-14",
+      "date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "jurisdiction": "澳大利亚",
+      "agency": "新南威尔士州政府",
+      "title": "澳大利亚新南威尔士州决定明年起禁止在公立学校使用智能眼镜",
+      "original_title": "Smart glasses to be banned in NSW public schools from 2027",
+      "source_name": "新南威尔士州政府",
+      "url": "https://www.nsw.gov.au/ministerial-releases/smart-glasses-to-be-banned-nsw-public-schools-from-2027",
+      "fact": "12月9日，新南威尔士州政府宣布从2027年第一学期起禁止在公立学校及学校活动中使用智能眼镜，以减少课堂干扰并防范未经同意拍摄学生和教职工的风险。教育部门将同步完善其他可穿戴设备的使用管理政策，因医疗或残障需要使用相关设备的学生可个案申请豁免。",
+      "legal_status": "政府宣布管理决定；明年实施",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日历史核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-15",
+      "key": "20261209-15",
+      "date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "jurisdiction": "澳大利亚",
+      "agency": "澳大利亚邮政、信息专员办公室",
+      "title": "澳大利亚邮政披露数据泄露，涉及约500万客户和33.5万员工",
+      "original_title": "Australia Post discloses data breach affecting 5 million customers",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "fact": "12月8日，澳大利亚邮政披露网络攻击造成约500万名客户及33.5万名现任和前任员工个人信息泄露。客户数据主要包括姓名、地址及电子邮箱，员工数据还涉及出生日期、电话号码及薪酬等就业信息。该公司已通知澳大利亚信息专员办公室，并正在调查事件范围及通知受影响人员。",
+      "legal_status": "企业数据泄露披露、监管通报",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日历史核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-16",
+      "key": "20261209-16",
+      "date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "jurisdiction": "美国",
+      "agency": "美国众议院",
+      "title": "美国众议院临时拨款法案拟延续网络安全信息共享法律效力",
+      "original_title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+      "source_name": "The Record",
+      "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+      "fact": "12月8日，美国众议院提出跨党派临时拨款法案，拟维持联邦政府运行至2027年3月19日，并延续《2015年网络安全信息共享法》的有效期。该法为企业向其他机构及联邦政府共享网络威胁信息提供法律保障，此前曾多次依靠短期立法续期，现有授权如无新立法将于12月11日到期。",
+      "legal_status": "众议院提出拨款法案",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日历史核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-17",
+      "key": "20261209-17",
+      "date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "jurisdiction": "联合国",
+      "agency": "联合国人权事务高级专员",
+      "title": "联合国人权事务高级专员呼吁以人权标准监管人工智能全生命周期",
+      "original_title": "UN human rights chief urges AI regulation amid growing risk concerns",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/legal/litigation/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns-2026-12-09/",
+      "fact": "12月9日，联合国人权事务高级专员Volker Türk在日内瓦举行的记者会上呼吁建立覆盖人工智能设计、开发和使用环节的有效监管与保障机制，要求国家保护人权、企业履行相应义务。他提出增强人工智能系统设计、运行和监督的透明度，并以人权标准评估产品发布前及运行期间的影响。",
+      "legal_status": "国际组织官员公开政策主张",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日历史核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-18",
+      "key": "20261209-18",
+      "date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "jurisdiction": "美国",
+      "agency": "AGCO、美国证券交易委员会",
+      "title": "美国农机制造商AGCO披露智能农业系统网络攻击对生产及财务的影响",
+      "original_title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+      "source_name": "The Record",
+      "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+      "fact": "12月7日，美国农业设备制造商AGCO向美国证券交易委员会提交信息披露文件，说明旗下PTx智能农业系统遭网络攻击后的经营影响。公司称部分PTx设施暂不能运行，部分订单无法按计划交付，预计事件将对2026年第四季度和全年财务状况产生重大影响。公司表示已将威胁控制在PTx范围内，并已联系执法机构。",
+      "legal_status": "上市公司重大事件信息披露",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日历史核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
     }
   ],
-  "news_count": 6,
+  "news_count": 18,
   "coverage": {
     "domestic_sources": [
       {
@@ -186,11 +474,84 @@
         "status": "checked_with_candidates"
       }
     ],
-    "notes": "已完成6条国内来源正文核验与近7日事件对照；国际核验继续。中国新闻网3个实时线索直连失败，直播纠纷采用央视报道的可靠转载；其余未核实线索不纳入。"
+    "notes": "已完成6条国内来源正文核验与近7日事件对照；国际核验继续。中国新闻网3个实时线索直连失败，直播纠纷采用央视报道的可靠转载；其余未核实线索不纳入。 已检索日、韩、越当地语言，日方确认配套规则新决定，韩方会议日程尚无决定结果，越南未确认新条目。欧盟核心关键词反查未确认可收录的新事件；各法域扩展机构与国内地方、媒体逐源覆盖尚未全部完成。已剔除重复旧闻、无法查阅原文候选。",
+    "international_sources": [
+      {
+        "source": "英国政府",
+        "entry_url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "美国司法部",
+        "entry_url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "加州参议员Josh Becker办公室",
+        "entry_url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "英国政府",
+        "entry_url": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "Anthropic",
+        "entry_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "微软官方博客",
+        "entry_url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "日本个人信息保护委员会",
+        "entry_url": "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "新南威尔士州政府",
+        "entry_url": "https://www.nsw.gov.au/ministerial-releases/smart-glasses-to-be-banned-nsw-public-schools-from-2027",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "路透社",
+        "entry_url": "https://www.reuters.com/legal/litigation/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns-2026-12-09/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+        "status": "checked_with_candidates"
+      }
+    ],
+    "history_dates": [
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08"
+    ],
+    "domestic_low_count_review": {
+      "required": false
+    }
   },
   "next_actions": [
-    "保存国际已核验条目",
-    "补查核心来源并正式提交"
+    "准备正文及全部入口、更新核验记录、提交main并验收Pages"
   ],
   "last_error": null,
   "publication": {
@@ -199,6 +560,25 @@
   "publication_ready": false,
   "distribution": {
     "domestic": 6,
-    "foreign": 0
-  }
+    "foreign": 12
+  },
+  "mode": "fact_only",
+  "checks": {
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "local_language_scan_korea_japan_vietnam": true,
+    "domestic_major_omission_review": false,
+    "domestic_under_six_special_search": false,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": false,
+    "final_recent_rescan": false,
+    "prior_background_checked": false,
+    "background_outlook": false,
+    "all_sources_successfully_accessed": false
+  },
+  "content_verified": true
 }
