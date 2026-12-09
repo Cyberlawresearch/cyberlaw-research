@@ -38,16 +38,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "433d32e698ddc97a7b34",
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08T17:56:57-05:00",
-      "date_kind": "published"
-    },
-    {
       "id": "f74b2f751269db8a3c59",
       "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
       "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
@@ -58,16 +48,6 @@
       "date_kind": "published",
       "title_zh": "CrowdStrike披露攻击者借助人工智能入侵三家机构的Apereo CAS单点登录系统，窃取身份认证凭据",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f50e5b00b3a86ef43f35",
-      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08T16:55:55-05:00",
-      "date_kind": "published"
     },
     {
       "id": "7eedaf685d5a360ba3a4",
@@ -111,7 +91,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-08T13:55:03-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "研究人员发现新型macOS恶意软件，可利用虚拟显示屏隐蔽地远程控制受感染设备并窃取数据",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "c4b8f21d7862f15d7718",
@@ -213,7 +195,9 @@
       "source_id": "techcrunch",
       "category": "网络安全",
       "published_at": "2026-12-08T14:56:14+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "远程访问软件TeamViewer发现可导致设备遭远程控制的严重漏洞，敦促用户立即更新，尚未发现漏洞被实际利用",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e02fa5234f6299e38d09",
@@ -301,7 +285,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-08T02:36:09-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "Fortra称遭遇涉及人工智能的网络安全事件，撤销渗透测试工具Cobalt Strike全部现有许可证密钥",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e5577643d89682a25899",
@@ -338,9 +324,9 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 15,
-    "pending": 5,
+    "english": 18,
+    "translated": 18,
+    "pending": 0,
     "error": null
   }
 }
