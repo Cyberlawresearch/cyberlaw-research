@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T11:25:17.560Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-09T13:17:32Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 3,
   "items": [
     {
       "id": "0c229c77540c49010b17",
@@ -43,16 +43,6 @@
       "source_id": "cns-finance",
       "category": "个人信息与数据",
       "published_at": "2026-12-09T17:08:37+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "615692d50f98e57b7b57",
-      "title": "消费品国家标准升级工作方案发布 如何筑牢质量安全防线？",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745262.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-09T08:52:52+08:00",
       "date_kind": "published"
     },
     {
@@ -150,16 +140,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "2faa6d410eab2e99d2c5",
-      "title": "澳大利亚：对社交媒体公司施压的举措已初见成效",
-      "url": "https://www.36kr.com/newsflashes/4104243075401225",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-09",
-      "date_kind": "published"
-    },
-    {
       "id": "f350a883ea31c0599135",
       "title": "澳大利亚人口最多的州宣布在公立学校禁用智能眼镜",
       "url": "https://www.36kr.com/newsflashes/4104515131098889",
@@ -176,6 +156,16 @@
       "source": "36氪",
       "source_id": "36kr",
       "category": "个人信息与数据",
+      "published_at": "2026-12-09",
+      "date_kind": "published"
+    },
+    {
+      "id": "81132a315e47788f5731",
+      "title": "小鹏副总裁于涛回应BIS新规：两代图灵芯片均获CCATS认证，供应链正常",
+      "url": "https://www.36kr.com/newsflashes/4104977242916608",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "芯片与算力",
       "published_at": "2026-12-09",
       "date_kind": "published"
     },
@@ -284,18 +274,6 @@
       "date_kind": "published"
     },
     {
-      "id": "aacd91816789abb69996",
-      "title": "State Department confirms cyberattack on diplomat payment system",
-      "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "美国国务院确认外交人员款项支付系统遭网络攻击，已修复相关漏洞并通过替代方式继续付款",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "bd8df52fd787875d7d02",
       "title": "StubHub UK: consumer protection enforcement case",
       "url": "https://www.gov.uk/cma-cases/stubhub-consumer-protection-enforcement-case",
@@ -320,16 +298,38 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "ecbd3cdb4923e5986ebd",
-      "title": "NYC pension fund says vendor incident exposed member data",
-      "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+      "id": "03855f5ccf4fa6dadec2",
+      "title": "Fortra revokes all Cobalt Strike licenses after ‘AI-driven’ security incident",
+      "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
       "source": "The Record",
       "source_id": "record",
-      "category": "个人信息与数据",
+      "category": "网络安全",
       "published_at": "2026-12-08",
       "date_kind": "published",
-      "title_zh": "纽约市雇员退休基金确认第三方供应商遭勒索软件攻击，会员数据被盗，受影响人数尚未披露",
+      "title_zh": "Fortra称遭遇人工智能驱动的网络安全事件，撤销渗透测试工具Cobalt Strike全部现有许可证",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "e02fa5234f6299e38d09",
+      "title": "South Africa port operator declares Force Majeure after cyberattack",
+      "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "南非国有港口运营商遭网络攻击，五个码头受影响，企业宣布援引合同不可抗力条款",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "8813b012d25698f7d63a",
+      "title": "公安部网安局公布帮助信息网络犯罪活动罪5起典型案例",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743978.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "网络安全",
+      "published_at": "2026-12-07T08:12:35+08:00",
+      "date_kind": "published"
     },
     {
       "id": "59f20920114b291cb1e1",
