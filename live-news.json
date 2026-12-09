@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T16:22:15.895Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-09T17:20:42.554Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 5,
   "items": [
     {
       "id": "68c4a898fb843e538150",
@@ -124,6 +124,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "c9e11de9164cd187d3cac",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-09",
+      "date_kind": "published",
+      "title_zh": "微软Windows IIS2Bleed漏洞可能导致ASP.NET密钥泄露及远程代码执行，微软已发布安全补丁",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "eefcbb09ee96e493053f",
       "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
       "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
@@ -192,16 +204,6 @@
       "date_kind": "published",
       "title_zh": "美国公布芯片出口管制案追加起诉书，指控三人涉嫌为Megaspeed等客户向中国转运英伟达GPU服务器，涉案设备价值约25亿美元",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f9bff277927a7088479d",
-      "title": "瑞典两城镇与谷歌就数据中心达成协议",
-      "url": "https://www.36kr.com/newsflashes/4104890056934918",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "芯片与算力",
-      "published_at": "2026-12-09",
-      "date_kind": "published"
     },
     {
       "id": "f350a883ea31c0599135",
@@ -344,8 +346,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 18,
-    "translated": 18,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
