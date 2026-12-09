@@ -3,21 +3,202 @@
   "column": "brief",
   "state": "draft",
   "page": "articles/2026-12-09-tech-law-brief.html",
-  "updated_at": "2026-12-09T18:56:12+08:00",
+  "updated_at": "2026-12-09T18:58:12+08:00",
   "base_main_sha": "9ccbdc62d9239ce3916413c224d98d41c917977b",
-  "phase": "research",
-  "items": [],
-  "news_count": 0,
+  "phase": "writing",
+  "items": [
+    {
+      "id": "research-item-1",
+      "key": "20261209-1",
+      "date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "jurisdiction": "中国",
+      "agency": "国家数据局综合司",
+      "title": "国家数据局公布人工智能数据规则征求意见结果，共收到564条意见",
+      "original_title": "国家数据局综合司关于《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》公开征求意见情况的通告",
+      "source_name": "国家数据局",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_mobile.html",
+      "fact": "12月8日，国家数据局综合司公布人工智能数据规则征求意见结果。11月26日至12月6日期间，该局通过微信公众号就《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》收到564条意见，将在后续修改中研究吸收。",
+      "legal_status": "征求意见结果通告",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": "2026-12-09T18:58:12+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-2",
+      "key": "20261209-2",
+      "date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "jurisdiction": "中国",
+      "agency": "中国网络安全审查认证和市场监管大数据中心",
+      "title": "我国启动智能体及搭载人工智能能力的信息技术产品安全认证",
+      "original_title": "关于开展智能体及搭载AI能力的信息技术产品认证的通知",
+      "source_name": "中国网络安全审查认证和市场监管大数据中心",
+      "url": "https://isccc.gov.cn/xxgk1/zxgg/202612/t20261207_12095.htm",
+      "fact": "12月7日，网数中心公布智能体产品认证通知，依据GB/T 18336—2024及CCRC-TR-157-2026认证技术规范开展认证。测试评价覆盖感知识别、记忆存储、规划决策、调度执行及自身安全等功能，适用于智能体应用、服务、开发平台及集成智能体功能的信息技术产品。",
+      "legal_status": "正式公布认证业务通知",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": "2026-12-09T18:58:12+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "与12月8日端云协同推理环境数据安全认证为同批但不同技术规范、适用对象及认证业务。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-3",
+      "key": "20261209-3",
+      "date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "jurisdiction": "中国",
+      "agency": "商务部等八单位",
+      "title": "八单位推进企业出海服务电子证照互认，要求保护跨部门共享的敏感数据",
+      "original_title": "商务部办公厅等8单位关于推进企业出海服务“高效办成一件事”的通知",
+      "source_name": "商务部",
+      "url": "https://www.mofcom.gov.cn/zcfb/blgg/art/2026/art_649fe87302b546d3a88ddd891dc4ba39.html",
+      "fact": "12月8日，商务部公开八单位联合印发的企业出海服务通知，部署跨部门政务系统对接和对外投资等电子证照互认。能够通过部门间共享或核验获取的材料和数据无需企业重复提交；通知同时要求加强商业秘密、个人信息等敏感数据的脱敏和加密保护。",
+      "legal_status": "正式公开通知，成文于11月19日",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": "2026-12-09T18:58:12+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-4",
+      "key": "20261209-4",
+      "date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "jurisdiction": "中国",
+      "agency": "工业和信息化部",
+      "title": "工信部部署新一代通信网建设，推进超高速骨干网络与6G标准制定",
+      "original_title": "工信部部署建设超高速骨干网络 推进卫星互联网与地面网络等深度融合",
+      "source_name": "新华网（经济参考报）",
+      "url": "https://www.news.cn/tech/20261209/e92f23c7b7f14496828276caccee8ab3/c.html",
+      "fact": "12月8日，工信部召开新一代通信网建设推进会，部署落实新一代通信网建设实施方案。会议提出建设超高速骨干网络，深化卫星互联网和地面网络融合，系统推进6G技术研发、标准制定和应用培育。实施方案设定了到2030年建成覆盖完善、性能领先的新一代通信网的目标。",
+      "legal_status": "部署实施会议，报道发表于12月9日",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": "2026-12-09T18:58:12+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-5",
+      "key": "20261209-5",
+      "date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "jurisdiction": "中国",
+      "agency": "北京互联网法院",
+      "title": "北京互联网法院支持平台永久关闭屡次虚假宣传主播的带货功能",
+      "original_title": "网络主播把普通商品吹成神药遭封号反起诉平台，法院驳回全部诉讼请求",
+      "source_name": "IT之家（据央视新闻）",
+      "url": "https://www.ithome.com/1/039/324.htm",
+      "fact": "12月9日，媒体报道北京互联网法院审理的一起网络主播与平台服务合同纠纷。主播多次在直播中宣称普通食品具有疾病治疗功效，此前已有多次违规及用户投诉记录；法院认定其构成虚假宣传，平台永久关闭涉案账号商品分享功能并无不当，驳回其全部诉讼请求。",
+      "legal_status": "裁判报道，判决具体日期未披露",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": "2026-12-09T18:58:12+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-6",
+      "key": "20261209-6",
+      "date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "jurisdiction": "中国",
+      "agency": "水利部办公厅、国家数据局综合司",
+      "title": "水利部和国家数据局发布数字孪生水利应用场景清单",
+      "original_title": "水利部办公厅、国家数据局综合司关于发布数字孪生水利体系建设应用场景清单的通知",
+      "source_name": "国家数据局",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208121430467497601_pc.html",
+      "fact": "12月8日，水利部办公厅、国家数据局综合司公布数字孪生水利体系建设应用场景清单。两部门已完成应用场景征集，要求入选单位按照申报计划推进建设、协调保障资源，并形成可在其他地区或单位复制的示范场景，两部门将共同指导场景培育。",
+      "legal_status": "正式发布应用场景清单",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": "2026-12-09T18:58:12+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月2日至8日核验记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    }
+  ],
+  "news_count": 6,
   "coverage": {
-    "notes": "已读取最新main、发布规范、近7期核验记录及实时快讯线索，正在逐条核验"
+    "domestic_sources": [
+      {
+        "source": "国家数据局",
+        "entry_url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_mobile.html",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "中国网络安全审查认证和市场监管大数据中心",
+        "entry_url": "https://isccc.gov.cn/xxgk1/zxgg/202612/t20261207_12095.htm",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "商务部",
+        "entry_url": "https://www.mofcom.gov.cn/zcfb/blgg/art/2026/art_649fe87302b546d3a88ddd891dc4ba39.html",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "新华网（经济参考报）",
+        "entry_url": "https://www.news.cn/tech/20261209/e92f23c7b7f14496828276caccee8ab3/c.html",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "IT之家（据央视新闻）",
+        "entry_url": "https://www.ithome.com/1/039/324.htm",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "国家数据局",
+        "entry_url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208121430467497601_pc.html",
+        "status": "checked_with_candidates"
+      }
+    ],
+    "notes": "已完成6条国内来源正文核验与近7日事件对照；国际核验继续。中国新闻网3个实时线索直连失败，直播纠纷采用央视报道的可靠转载；其余未核实线索不纳入。"
   },
   "next_actions": [
-    "逐条打开来源并核对去重",
-    "达到最低标准后正式提交"
+    "保存国际已核验条目",
+    "补查核心来源并正式提交"
   ],
   "last_error": null,
   "publication": {
     "pages_status": null
   },
-  "publication_ready": false
+  "publication_ready": false,
+  "distribution": {
+    "domestic": 6,
+    "foreign": 0
+  }
 }
