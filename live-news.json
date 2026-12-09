@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T13:17:32Z",
+  "checked_at": "2026-12-09T14:24:15Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "68c4a898fb843e538150",
+      "title": "事关每家电费！电能表计量智慧管理工作指南发布",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745723.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-09T21:53:50+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "41853bda1e87a39fbb4f",
+      "title": "中国将建立全国统一数字人身份标识体系",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745795.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-09T21:26:13+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "0c229c77540c49010b17",
       "title": "京津冀三地自贸试验区联手探索人工智能、数字贸易等合作",
@@ -44,6 +64,30 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-09T17:08:37+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "6ca7b4c1f116a83e0032",
+      "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+      "url": "https://therecord.media/japan-cyberattack-political-party",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-09",
+      "date_kind": "published",
+      "title_zh": "日本国民民主党披露近900名党员及支持者的个人信息遭窃，已向数据保护监管机构报告",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "0a78c5030344a0344f45",
+      "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+      "url": "https://therecord.media/china-anthropic-mythos-kimi",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "人工智能治理",
+      "published_at": "2026-12-09",
+      "date_kind": "published",
+      "title_zh": "英国人工智能安全研究所测试显示，中国开放权重模型Kimi K3.1 Pro在模拟网络攻击任务中的表现与Claude Mythos 5相当",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "ad9199cb8584362c0af0",
@@ -182,18 +226,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "cf35b05754a24172e206",
-      "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
-      "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08T15:45:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国农机制造商AGCO向证监会披露，旗下智能农业系统PTx遭网络攻击，部分生产设施停运、订单交付受阻",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "6153cc139bc545805018",
       "title": "California lawmakers push aggressive new AI safety legislation",
       "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
@@ -264,16 +296,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "4d782d88fbf5177666fe",
-      "title": "MCN批量打造“单身离异带娃”人设骗打赏 公安网安部门查处主播及机构",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744613.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-08T08:14:41+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "bd8df52fd787875d7d02",
       "title": "StubHub UK: consumer protection enforcement case",
       "url": "https://www.gov.uk/cma-cases/stubhub-consumer-protection-enforcement-case",
@@ -308,28 +330,6 @@
       "date_kind": "published",
       "title_zh": "Fortra称遭遇人工智能驱动的网络安全事件，撤销渗透测试工具Cobalt Strike全部现有许可证",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e02fa5234f6299e38d09",
-      "title": "South Africa port operator declares Force Majeure after cyberattack",
-      "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "南非国有港口运营商遭网络攻击，五个码头受影响，企业宣布援引合同不可抗力条款",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "8813b012d25698f7d63a",
-      "title": "公安部网安局公布帮助信息网络犯罪活动罪5起典型案例",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743978.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "网络安全",
-      "published_at": "2026-12-07T08:12:35+08:00",
-      "date_kind": "published"
     },
     {
       "id": "59f20920114b291cb1e1",
