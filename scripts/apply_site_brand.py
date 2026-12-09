@@ -117,7 +117,7 @@ def transform(source: str, relative: Path, *, names_only: bool = False) -> str:
         prefix = "../" * len(relative.parent.parts)
         resources = ("\n<!-- shared-site-brand:start -->\n"
                      f'<link rel="stylesheet" href="{prefix}assets/site-brand.css?v={VERSION}">\n'
-                     f'<script defer src="{prefix}assets/presence-client.js?v=20261130p"></script>\n'
+                     f'<script defer src="{prefix}assets/presence-client.js?v=20261209"></script>\n'
                      f'<link rel="stylesheet" href="{prefix}assets/presence.css?v=20261130p">\n'
                      "<!-- shared-site-brand:end -->\n")
         edits.append((parser.head_end, parser.head_end, resources))

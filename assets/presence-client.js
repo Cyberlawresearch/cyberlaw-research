@@ -4,7 +4,7 @@
   const endpoint='https://btgmuyuhmjzgxmpkglah.supabase.co/functions/v1/site-presence';
   const publishable='sb_publishable_7t_PVlGt7Kbv4HH7S__TZQ_otacb3-H';
   const storageKey='technologyLawPresenceSessionV1',pingKey='technologyLawPresenceLastAttemptV1';
-  const validAccount=a=>/^researcher(0[1-9]|1[0-9]|20)$/.test(a||'');
+  const validAccount=a=>/^researcher(0[1-9]|[1-3][0-9]|40)$/.test(a||'');
   const validKey=k=>/^[0-9a-f]{64}$/.test(k||'');
   const $=id=>document.getElementById(id);
   const current=()=>{try{const s=JSON.parse(sessionStorage.getItem(storageKey)||'null');return s&&validAccount(s.account)&&validKey(s.key)?s:null}catch{return null}};
@@ -114,7 +114,7 @@
         if(epoch===historyEpoch){historyBusy=false;historyRefresh.disabled=false;historyDays.disabled=false;historyAccount.disabled=false}
       }
     }
-    for(let i=1;i<=20;i++){const option=document.createElement('option');option.value=option.textContent='researcher'+String(i).padStart(2,'0');historyAccount.append(option)}
+    for(let i=1;i<=40;i++){const option=document.createElement('option');option.value=option.textContent='researcher'+String(i).padStart(2,'0');historyAccount.append(option)}
     historyRefresh.addEventListener('click',()=>refreshHistory(1));
     historyDays.addEventListener('change',()=>refreshHistory(1));
     historyAccount.addEventListener('change',()=>refreshHistory(1));
@@ -133,7 +133,7 @@
         else{clearList();status.textContent='在线名单暂时无法获取，请重试。';if(!verified)reset('在线服务暂时不可用，请重新验证。')}
       }finally{refreshing=false;refreshButton.disabled=false}
     }
-    for(let i=1;i<=20;i++){if(i===2)continue;const option=document.createElement('option');option.value=option.textContent='researcher'+String(i).padStart(2,'0');select.append(option)}
+    for(let i=1;i<=40;i++){if(i===2)continue;const option=document.createElement('option');option.value=option.textContent='researcher'+String(i).padStart(2,'0');select.append(option)}
     form.addEventListener('submit',async e=>{
       e.preventDefault();const key=$('presence-verify-key').value.trim(),button=form.querySelector('button');button.disabled=true;status.textContent='正在验证后台身份…';
       try{await verify('researcher02',key);$('presence-verify-key').value='';await refresh()}

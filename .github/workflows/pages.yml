@@ -95,7 +95,7 @@ jobs:
                   continue
               depth = len(path.parent.parts)
               prefix = '../' * depth
-              auth = f'<script src="{prefix}assets/auth.js?v=4"></script><script src="{prefix}assets/analytics-config.js?v=1"></script><script defer src="{prefix}assets/analytics.js?v=1"></script>'
+              auth = f'<script src="{prefix}assets/auth.js?v=5"></script><script src="{prefix}assets/analytics-config.js?v=1"></script><script defer src="{prefix}assets/analytics.js?v=1"></script>'
               layout = f'<link rel="stylesheet" href="{prefix}assets/news-layout-fix.css?v=1"/>' if 'tech-law-brief' in path.name else ''
               extra = ''
               if path.parent.name in reading_dirs:

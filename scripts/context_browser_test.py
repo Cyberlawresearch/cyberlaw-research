@@ -247,6 +247,18 @@ def main():
                 assert any(c.get('action')=='report' and c.get('account')=='researcher20' for c in calls)
                 page.goto(urljoin(base,'account.html'), wait_until='domcontentloaded')
                 assert page.locator('#presence-admin').is_hidden()
+                # New ordinary account must log in and report through the isolated mock.
+                calls.clear()
+                context.clear_cookies()
+                page.goto(urljoin(base,'login.html'),wait_until='domcontentloaded')
+                page.locator('#login-user').fill('researcher40')
+                page.locator('#login-password').fill('law2026'+'40')
+                with page.expect_response(lambda r: r.url==presence_api and r.request.method=='POST' and r.request.post_data_json.get('action')=='report') as reported:
+                    page.locator('#login-form button').click()
+                assert reported.value.ok
+                assert any(c.get('action')=='report' and c.get('account')=='researcher40' for c in calls)
+                page.goto(urljoin(base,'account.html'),wait_until='domcontentloaded')
+                assert page.locator('#presence-admin').is_hidden()
                 context.add_cookies([{'name':'cyberlaw_user','value':'researcher02','url':base,'sameSite':'Lax'}])
                 page.reload(wait_until='domcontentloaded')
                 page.locator('#presence-verify-form').wait_for()

@@ -2,7 +2,7 @@
   const version='3';
   const fnv=s=>{let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0}return h>>>0};
   const form=document.getElementById('login-form'),err=document.getElementById('login-error');
-  const validUser=u=>/^researcher(?:0[1-9]|1\d|20)$/.test(u);
+  const validUser=u=>/^researcher(?:0[1-9]|[1-3]\d|40)$/.test(u);
   const initialPassword=u=>'law2026'+u.slice(-2);
   let busy=false;
   form?.addEventListener('submit',async e=>{
