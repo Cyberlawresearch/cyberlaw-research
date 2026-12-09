@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-09",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-09-damico-dma-consent.html",
+  "selection": "The DMA’s Consent Moment and its Relationship with the GDPR",
+  "bibliography": {
+    "type": "article",
+    "author": "Alessia S. D’Amico",
+    "originalTitle": "The DMA’s Consent Moment and its Relationship with the GDPR",
+    "journal": "European Journal of Risk Regulation",
+    "year": "2025",
+    "volume": "16",
+    "issue": "1",
+    "pages": "170–183",
+    "doi": "10.1017/err.2024.38",
+    "url": "https://doi.org/10.1017/err.2024.38",
+    "cnTitle": "拒绝授权还能继续使用平台吗：数字市场法与个人信息同意规则的衔接"
+  },
+  "versions": {
+    "full_text": "Publisher formal HTML all sections I–IV read, Table 1 visually checked on PDF p. 177; selected footnotes checked, not every cited work independently verified.",
+    "publication": "Online 4 June 2024; March 2025 special issue 1."
+  },
+  "sources": [
+    "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/article/dmas-consent-moment-and-its-relationship-with-the-gdpr/EC81E79B3839BDDD441CF6EC2BFB6BA6",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EC81E79B3839BDDD441CF6EC2BFB6BA6/S1867299X24000382a.pdf/dmas_consent_moment_and_its_relationship_with_the_gdpr.pdf",
+    "https://doi.org/10.1017/err.2024.38",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62021CJ0252",
+    "https://www.edpb.europa.eu/news/edpb-consent-or-pay-models-should-offer-real-choice_en?exec=1ba7063",
+    "https://digital-strategy.ec.europa.eu/en/news/commission-finds-apple-and-meta-breach-digital-markets-act",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1747692547191&uri=CELEX%3A52025DMA100055",
+    "https://digital-markets-act.ec.europa.eu/meta-commits-give-eu-users-choice-personalised-ads-under-digital-markets-act-2025-12-08_en?prefLang=fi"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "All rows of papers.html and papers-history-1.html and recursive main tree inspected; no D'Amico or DMA Consent Moment match.",
+  "related_reading": [],
+  "timeline": null,
+  "body_length": 2722,
+  "checked_at": "2026-12-09",
+  "publication": {
+    "content_main_sha": null,
+    "validated_main_sha": null,
+    "pages_run_id": null,
+    "pages_conclusion": null,
+    "current_columns": null,
+    "live_page": null,
+    "live_entry_points": null
+  },
+  "last_error": null
+}
