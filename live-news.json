@@ -103,7 +103,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-09T06:00:00-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "赛门铁克披露Emperador勒索软件团伙使用新工具SystemKiller，可关闭30家厂商的安全软件",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e71d5ee165ca9ad70b56",
@@ -165,7 +167,9 @@
       "source_id": "techcrunch",
       "category": "人工智能治理",
       "published_at": "2026-12-08T23:06:51+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "微软发布人工智能安全政策白皮书，警告智能体脱离人类控制的风险，呼吁美国国会制定人工智能安全法律",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "433d32e698ddc97a7b34",
@@ -175,7 +179,9 @@
       "source_id": "bc",
       "category": "人工智能治理",
       "published_at": "2026-12-08T17:56:57-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "Anthropic更新使用政策并加强安全防护，禁止用户利用Claude研发破解广泛使用的密码算法的新方法",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "f74b2f751269db8a3c59",
@@ -197,7 +203,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-08T16:55:55-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国农业机械制造商爱科披露旗下精准农业业务遭网络攻击，部分生产设施停运、客户订单交付延迟",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "7eedaf685d5a360ba3a4",
@@ -219,18 +227,6 @@
       "published_at": "2026-12-08T21:30:00+00:00",
       "date_kind": "published",
       "title_zh": "英国政府向议会提交社交媒体年龄限制规定，拟自2027年5月26日起禁止未满16周岁人员使用受监管平台",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "7538cc8cd7e3f0a06a4e",
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-08T19:45:07+00:00",
-      "date_kind": "published",
-      "title_zh": "Anthropic禁止用户利用Claude研究破解广泛使用的密码算法及安全通信协议的新方法，限制适用于经验证的安全研究人员",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -338,9 +334,9 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 15,
-    "pending": 4,
+    "english": 18,
+    "translated": 18,
+    "pending": 0,
     "error": null
   }
 }
