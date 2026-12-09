@@ -4,12 +4,82 @@
   "issue": "092",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "us-megaspeed-indictment",
+      "region": "美国",
+      "agency": "司法部、纽约南区联邦检察官办公室",
+      "date": "2026-12-08",
+      "stage": "补充刑事起诉书公开，尚未定罪",
+      "rank": 5,
+      "title": "美国公开涉Megaspeed先进AI服务器转移案补充起诉书",
+      "body": "12月8日，美国司法部公布补充起诉书，将Shuwei Shao列为新增被告，并指控其与此前已被起诉的Yih-Shyan Liaw、Ruei-Tsang Chang等人共谋，将受美国出口管制、搭载英伟达GPU的高性能服务器转移至中国。此次新增刑事指控将此前披露的Megaspeed相关交易纳入案件。三名被告均面临共谋违反《出口管制改革法》等指控，尚无有罪裁决。",
+      "scope": "先进AI服务器、GPU供应商、境外分销商及数据中心采购商。",
+      "impact": "服务器供应商和采购企业应核验最终用户、实际部署地点及出口和再出口许可，保存订单、交付验收和设备资产记录；对涉及被告及相关交易的合同进行专项合规复核。",
+      "deadline": "12月8日公开补充起诉书；后续庭审日期以法院安排为准。",
+      "sources": [
+        {
+          "label": "美国司法部：纽约南区联邦检察官办公室公告",
+          "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+        }
+      ]
+    },
+    {
+      "id": "us-iran-oil-network",
+      "region": "美国",
+      "agency": "财政部外国资产控制办公室（OFAC）",
+      "date": "2026-12-08",
+      "stage": "正式制裁名单更新",
+      "rank": 5,
+      "title": "美国制裁涉伊朗石油运输网络，涉及香港、新加坡及英国企业",
+      "body": "12月8日，OFAC宣布针对与Viktor Baranskyi有关的石油贸易和航运网络实施制裁。新增名单涉及在香港注册的Amstrad Maritime Co., Limited、在新加坡注册的Equus Mare Shipping and Trading Co. Pte. Ltd.以及英国等地的航运服务企业。部分指定条目明确标注次级制裁风险。",
+      "scope": "原油及石油产品贸易、船舶管理、租船、航运金融和保险服务。",
+      "impact": "中国贸易商、船东和金融机构应更新交易对手及船舶筛查记录，核实相关企业的所有权、控制关系及在途货物付款安排；对涉及新增指定对象的美元结算、保险和租船合同评估冻结、拒付及次级制裁风险。",
+      "deadline": "12月8日名单更新；涉及美国管辖的相关交易应按适用制裁规定立即处理。",
+      "sources": [
+        {
+          "label": "OFAC：12月8日名单更新",
+          "url": "https://ofac.treasury.gov/recent-actions/20261208"
+        },
+        {
+          "label": "美国财政部：石油运输网络制裁公告",
+          "url": "https://home.treasury.gov/news/press-releases/sb0706/"
+        }
+      ]
+    },
+    {
+      "id": "us-mae-cvd",
+      "region": "美国",
+      "agency": "商务部国际贸易管理局",
+      "date": "2026-12-08",
+      "stage": "反补贴行政复审终裁",
+      "rank": 5,
+      "title": "美国对华移动式高空作业设备反补贴复审终裁，涉案企业税率31.70%",
+      "body": "美国商务部12月8日刊登C-570-140案2023年度反补贴行政复审终裁，浙江鼎力机械及其共同所有权关联企业的补贴率为31.70%，本次复审未被单独审查的企业同样适用31.70%。未参与本次复审的企业仍适用各自原有税率。",
+      "scope": "中国移动式高空作业设备及相关组件的生产商、出口商与美国进口商。",
+      "impact": "列名企业及进口商须调整新入境货物的反补贴保证金预算，并核对2023年复审期内尚待清算的进口记录；其他企业应按各自适用税率申报，不能直接套用本次复审税率。",
+      "deadline": "12月8日生效；商务部拟于公告后5日内披露计算结果，最早于公告后35日下达清算指令。",
+      "sources": [
+        {
+          "label": "美国联邦公报第2026-24847号公告全文（Justia转载）",
+          "url": "https://regulations.justia.com/regulations/fedreg/2026/12/08/2026-24847.html"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "US": "司法部、OFAC、Federal Register、BIS与芯片媒体专项检索",
+    "EU": "欧盟贸易总司、欧盟理事会、EEAS与媒体；DiversifyEU拟公布，12月8日已收录相关草案",
+    "UK": "政府钢铁措施和制裁公告",
+    "Japan": "经产省及两用技术报道；11月30日公布的技术报告清单非新规则",
+    "Korea": "产业通商部及贸易报道；东盟升级谈判已收录",
+    "India": "DGTR案件公告检索",
+    "Canada": "CBSA、CITT具体案件",
+    "Australia": "反倾销委员会及媒体检索"
+  },
   "last_error": null,
   "next_actions": [
-    "法域巡视及半导体专项检索",
-    "近7期事件去重",
-    "逐条核验来源并发布"
+    "保存加拿大产业损害调查及其他候选",
+    "完成最终去重、链接复查及终扫"
   ]
 }
