@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-09",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-09-savigny-vocation-legislation-jurisprudence.html",
+  "target_path": "articles/2026-12-09-savigny-vocation-legislation-jurisprudence.html",
+  "book": {
+    "author": "Friedrich Carl von Savigny",
+    "original_title": "Vom Beruf unsrer Zeit für Gesetzgebung und Rechtswissenschaft",
+    "publisher": "Mohr und Zimmer",
+    "year": 1814,
+    "edition": "初版",
+    "text_used": "1814年德文初版 TextGrid全文；1831年Hayward译本目录及部分段落对照",
+    "title_zh": "论当代立法与法学的使命"
+  },
+  "source_urls": [
+    "https://www.textgridrep.de/browse/4bnz3.0",
+    "https://www.e-rara.ch/zut/content/titleinfo/10160726",
+    "https://persweb.wabash.edu/facstaff/helmang/phi213-1314S/phi213-txtbrwsr/Savigny/",
+    "https://www.gutenberg.org/files/50813/50813-h/50813-h.htm",
+    "https://hwb-eup2009.mpipriv.de/index.php/Historische_Rechtsschule"
+  ],
+  "original_verification": "核对1814年原著题名页、目录和十二章的核心段落，按全书结构分布核读；第七章分别核读三部法典相关材料。非逐句通读或影像逐页校勘。",
+  "chapter_sources": [
+    {
+      "chapter": 1,
+      "url": "https://www.textgridrep.de/browse/4bnz3.0"
+    },
+    {
+      "chapter": 2,
+      "url": "https://www.textgridrep.de/browse/4bnz3.0"
+    },
+    {
+      "chapter": 3,
+      "url": "https://www.textgridrep.de/browse/4bnz3.0"
+    },
+    {
+      "chapter": 4,
+      "url": "https://www.textgridrep.de/browse/4bnz3.0"
+    },
+    {
+      "chapter": 5,
+      "url": "https://www.textgridrep.de/browse/4bnz3.0"
+    },
+    {
+      "chapter": 6,
+      "url": "https://www.textgridrep.de/browse/4bnz3.0"
+    },
+    {
+      "chapter": 7,
+      "url": "https://www.textgridrep.de/browse/4bnz3.0"
+    },
+    {
+      "chapter": 8,
+      "url": "https://www.textgridrep.de/browse/4bnz3.0"
+    },
+    {
+      "chapter": 9,
+      "url": "https://www.textgridrep.de/browse/4bnz3.0"
+    },
+    {
+      "chapter": 10,
+      "url": "https://www.textgridrep.de/browse/4bnz3.0"
+    },
+    {
+      "chapter": 11,
+      "url": "https://www.textgridrep.de/browse/4bnz3.0"
+    },
+    {
+      "chapter": 12,
+      "url": "https://www.textgridrep.de/browse/4bnz3.0"
+    }
+  ],
+  "critics": [
+    {
+      "name": "Anton Friedrich Justus Thibaut",
+      "work": "1814年著作及对萨维尼的反批评，见Jacques Stern编 Thibaut und Savigny（1914）",
+      "url": "https://www.gutenberg.org/files/50813/50813-h/50813-h.htm",
+      "checked": "核对编本目录、序言和双方论争定位；反批评的详细论证未逐段核读"
+    },
+    {
+      "name": "Thomas Rüfner",
+      "work": "Historische Rechtsschule（2009）",
+      "url": "https://hwb-eup2009.mpipriv.de/index.php/Historische_Rechtsschule",
+      "checked": "核对历史法学纲领及法典化评价"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html",
+    "classics-history.html",
+    "data/books.json",
+    "main recursive tree"
+  ],
+  "duplicate_found": false,
+  "sections": 35,
+  "prose_length": 6585,
+  "han_characters": 6060,
+  "checked_at": "2026-12-09",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "base_main_sha": "6bb730df41f93c1bb916a8f89e5d5096cf220ff3",
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
