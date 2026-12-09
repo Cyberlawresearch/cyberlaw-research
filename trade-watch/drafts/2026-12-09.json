@@ -2,7 +2,7 @@
   "date": "2026-12-09",
   "base_main_sha": "8228bd584f7f8da492dab0c3cfde1e0130612540",
   "issue": "092",
-  "phase": "ready",
+  "phase": "repository_published_pages_unverified",
   "publication_ready": true,
   "items": [
     {
@@ -115,10 +115,21 @@
     "Canada": "CBSA、CITT具体案件",
     "Australia": "反倾销委员会及媒体检索"
   },
-  "last_error": null,
+  "last_error": {
+    "stage": "public_verification",
+    "action": "web open",
+    "paths": [
+      "trade-watch/issues/2026-12-09.html",
+      "trade-watch/index.html",
+      "trade-watch/archive.html"
+    ],
+    "message": "URL is not accessible via this tool",
+    "retry_count": 2,
+    "pages_run_status": "in_progress"
+  },
   "next_actions": [
-    "正式写入正文、首页、归档",
-    "回读及公开验收"
+    "验收最终提交对应Pages运行和公开页面",
+    "检查部署后来源诊断"
   ],
   "summary": "美国公开涉Megaspeed先进AI服务器转移案补充起诉书，制裁涉伊朗石油运输网络，对华移动式高空作业设备反补贴复审终裁；加拿大启动对华低压电缆初步损害调查，英国拟新增指定用途钢材关税减免。",
   "dedup": {
@@ -132,5 +143,19 @@
   "final_sweep": {
     "completed": true,
     "notes": "终扫12月8日至9日芯片、贸易与制裁动态；未正式公布的欧盟方案不再次收录，镓许可实际批准时间据报为上月，暂不收录；美国焊管延续税令链接打开失败暂不收录。"
+  },
+  "publication": {
+    "date": "2026-12-09",
+    "final_commit": "480a438b40c5bc6c98cfed552fa6145ed241daa9",
+    "repository_verified": true,
+    "issue_count": 5,
+    "archive_count": 92,
+    "source_count": 6,
+    "issue_sha": "24bfc575af2cbadf3dd6a85a92b7c5549a3d8ce4",
+    "index_sha": "7cb19f460c6d0628f339c67345b529649b3fe866",
+    "archive_sha": "0246c93c3da2c1ae389a4ac0586d39750a60359b",
+    "pages_run_id": 48201918264,
+    "pages_status": "in_progress",
+    "public_check": "正文、首页、归档三轮打开均返回 URL is not accessible via this tool；部署后专项来源诊断尚未完成。仓库正文的6个来源链接回读后一一复核均成功。"
   }
 }
