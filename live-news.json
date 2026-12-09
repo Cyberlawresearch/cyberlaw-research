@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T02:17:53+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-09T03:18:19+00:00",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 3,
   "items": [
     {
       "id": "615692d50f98e57b7b57",
@@ -132,6 +132,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "846bd283e62fe1d96591",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-08T07:01:00-08:00",
+      "date_kind": "published",
+      "title_zh": "《纽约时报》起诉SpaceXAI，指控其未经授权使用该报享有著作权的作品训练Grok模型",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "cf8d9999e31ee4bcc9ba",
       "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
       "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
@@ -242,6 +254,30 @@
       "date_kind": "published"
     },
     {
+      "id": "aacd91816789abb69996",
+      "title": "State Department confirms cyberattack on diplomat payment system",
+      "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国国务院确认外交人员款项支付系统遭网络攻击，已修复相关漏洞并通过替代方式继续付款",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ecbd3cdb4923e5986ebd",
+      "title": "NYC pension fund says vendor incident exposed member data",
+      "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "纽约市雇员退休基金确认第三方供应商遭勒索软件攻击，会员数据被盗，受影响人数尚未披露",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "bd8df52fd787875d7d02",
       "title": "StubHub UK: consumer protection enforcement case",
       "url": "https://www.gov.uk/cma-cases/stubhub-consumer-protection-enforcement-case",
@@ -266,18 +302,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "7c15fd53a01f81620290",
-      "title": "Texas Workforce Commission down for days amid account hijack reports",
-      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "美国得克萨斯州劳动力委员会失业救济等在线系统停运多日，部分用户报告账户被盗用，停运原因尚未公布",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "03855f5ccf4fa6dadec2",
       "title": "Fortra revokes all Cobalt Strike licenses after ‘AI-driven’ security incident",
       "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
@@ -290,18 +314,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "f74b2f751269db8a3c59",
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "CrowdStrike披露攻击者借助人工智能入侵三家机构的Apereo CAS单点登录系统，窃取身份认证凭据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "86e59be236ca7ba4346d",
       "title": "UK unveils rules to ban children under 16 from social media starting in May",
       "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
@@ -311,18 +323,6 @@
       "published_at": "2026-12-08",
       "date_kind": "published",
       "title_zh": "英国政府向议会提交社交媒体年龄限制规定，拟自2027年5月26日起禁止未满16周岁人员使用受监管平台",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "67eacec2ed8a17575902",
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "ExtendThemes软件供应链遭攻击，8款WordPress插件受影响，研究人员确认其中1款已遭利用以创建未经授权的管理员账户",
       "translation_model": "assistant-zh-v1"
     },
     {
