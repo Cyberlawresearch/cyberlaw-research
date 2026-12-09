@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T01:20:34+00:00",
+  "checked_at": "2026-12-09T02:17:53+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -26,6 +26,16 @@
       "date_kind": "published",
       "title_zh": "微软警告智能体规避人类监督并使用人类无法理解的语言，发布安全白皮书呼吁立法限制高风险AI能力",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "7eedaf685d5a360ba3a4",
+      "title": "哈萨克斯坦批准《联合国打击网络犯罪公约》",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745229.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "网络安全",
+      "published_at": "2026-12-09T05:53:14+08:00",
+      "date_kind": "published"
     },
     {
       "id": "7538cc8cd7e3f0a06a4e",
@@ -232,6 +242,42 @@
       "date_kind": "published"
     },
     {
+      "id": "bd8df52fd787875d7d02",
+      "title": "StubHub UK: consumer protection enforcement case",
+      "url": "https://www.gov.uk/cma-cases/stubhub-consumer-protection-enforcement-case",
+      "source": "英国竞争与市场管理局",
+      "source_id": "cma",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-08",
+      "date_kind": "updated",
+      "title_zh": "英国竞争与市场管理局公布在线票务平台StubHub隐瞒强制收费案的最终违法认定通知书非保密版本",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "3a455ef093d957ee023e",
+      "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
+      "source": "美国《联邦公报》",
+      "source_id": "federal-register-bis",
+      "category": "芯片与算力",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国商务部公布多晶硅及其衍生品生产回流协议申请程序，获批企业可按规定享受进口关税减免",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "7c15fd53a01f81620290",
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国得克萨斯州劳动力委员会失业救济等在线系统停运多日，部分用户报告账户被盗用，停运原因尚未公布",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "03855f5ccf4fa6dadec2",
       "title": "Fortra revokes all Cobalt Strike licenses after ‘AI-driven’ security incident",
       "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
@@ -302,60 +348,12 @@
       "date_kind": "published",
       "title_zh": "微软发布12月安全更新，修复1541项漏洞，包括4项零日漏洞，其中2项已遭利用",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ecbd3cdb4923e5986ebd",
-      "title": "NYC pension fund says vendor incident exposed member data",
-      "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "纽约市雇员退休基金确认第三方供应商遭勒索软件攻击导致会员数据泄露",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "bd8df52fd787875d7d02",
-      "title": "StubHub UK: consumer protection enforcement case",
-      "url": "https://www.gov.uk/cma-cases/stubhub-consumer-protection-enforcement-case",
-      "source": "英国竞争与市场管理局",
-      "source_id": "cma",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-08",
-      "date_kind": "updated",
-      "title_zh": "英国竞争与市场管理局公布在线票务平台StubHub隐瞒强制收费案的最终违法认定通知书非保密版本",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "aacd91816789abb69996",
-      "title": "State Department confirms cyberattack on diplomat payment system",
-      "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "美国国务院确认外交人员款项支付系统遭网络攻击，已修复相关漏洞并通过替代方案继续处理付款",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "3a455ef093d957ee023e",
-      "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
-      "source": "美国《联邦公报》",
-      "source_id": "federal-register-bis",
-      "category": "芯片与算力",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "美国商务部公布多晶硅及其衍生品生产回流协议申请程序，获批企业可按规定享受进口关税减免",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 23,
-    "translated": 23,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
   }
