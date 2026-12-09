@@ -1,10 +1,46 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T19:24:57.250Z",
-  "sources_ok": 14,
+  "checked_at": "2026-12-09T20:38:15.198553+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "de2d04697837d65c78be",
+      "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+      "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-09T17:30:00+00:00",
+      "date_kind": "published",
+      "title_zh": "美国国际商业银行披露客户账户及身份信息遭窃并被索要赎金，已向美国证券交易委员会报告",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "c9e11de9164cd187d3ca",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-09T10:52:58-05:00",
+      "date_kind": "published",
+      "title_zh": "微软Windows IIS2Bleed漏洞可能导致ASP.NET密钥泄露及远程代码执行，微软已发布安全补丁",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "129504534b4255dfffaf",
+      "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+      "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+      "source": "英国竞争与市场管理局",
+      "source_id": "cma",
+      "category": "人工智能治理",
+      "published_at": "2026-12-09T15:13:07+00:00",
+      "date_kind": "updated",
+      "title_zh": "英国竞争与市场管理局就Meta涉嫌限制第三方智能体接入WhatsApp启动反垄断调查，拟采取临时措施保障竞争对手接入",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "68c4a898fb843e538150",
       "title": "事关每家电费！电能表计量智慧管理工作指南发布",
@@ -14,6 +50,18 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-09T21:53:50+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "6ca7b4c1f116a83e0032",
+      "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+      "url": "https://therecord.media/japan-cyberattack-political-party",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-09T13:45:00+00:00",
+      "date_kind": "published",
+      "title_zh": "日本国民民主党披露近900名党员及支持者的个人信息遭窃，已向数据保护监管机构报告",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "41853bda1e87a39fbb4f",
@@ -26,6 +74,18 @@
       "date_kind": "published"
     },
     {
+      "id": "0a78c5030344a0344f45",
+      "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+      "url": "https://therecord.media/china-anthropic-mythos-kimi",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-09T13:00:00+00:00",
+      "date_kind": "published",
+      "title_zh": "英国人工智能安全研究所测试显示，中国开放权重模型Kimi K3.1 Pro在模拟网络攻击任务中的表现与Claude Mythos 5相当",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "0c229c77540c49010b17",
       "title": "京津冀三地自贸试验区联手探索人工智能、数字贸易等合作",
       "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745711.shtml",
@@ -33,6 +93,16 @@
       "source_id": "cns-scroll",
       "category": "人工智能治理",
       "published_at": "2026-12-09T19:13:33+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "e8f6b91cd57740793c5e",
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-09T06:00:00-05:00",
       "date_kind": "published"
     },
     {
@@ -76,54 +146,6 @@
       "date_kind": "published"
     },
     {
-      "id": "de2d04697837d65c78be",
-      "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
-      "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-09",
-      "date_kind": "published",
-      "title_zh": "美国国际商业银行披露客户账户及身份信息遭窃并被索要赎金，已向美国证券交易委员会报告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "129504534b4255dfffaf",
-      "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
-      "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
-      "source": "英国竞争与市场管理局",
-      "source_id": "cma",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-09",
-      "date_kind": "published",
-      "title_zh": "英国竞争与市场管理局就Meta涉嫌限制第三方智能体接入WhatsApp启动反垄断调查，拟采取临时措施保障竞争对手接入",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "6ca7b4c1f116a83e0032",
-      "title": "Japanese opposition party discloses data breach affecting hundreds of members",
-      "url": "https://therecord.media/japan-cyberattack-political-party",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-09",
-      "date_kind": "published",
-      "title_zh": "日本国民民主党披露近900名党员及支持者的个人信息遭窃，已向数据保护监管机构报告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "0a78c5030344a0344f45",
-      "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
-      "url": "https://therecord.media/china-anthropic-mythos-kimi",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "人工智能治理",
-      "published_at": "2026-12-09",
-      "date_kind": "published",
-      "title_zh": "英国人工智能安全研究所测试显示，中国开放权重模型Kimi K3.1 Pro在模拟网络攻击任务中的表现与Claude Mythos 5相当",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "c2a5da038177df1c0740",
       "title": "UK launches long-delayed National Cyber Action Plan",
       "url": "https://therecord.media/uk-national-cyber-action-plan",
@@ -136,28 +158,24 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "c9e11de9164cd187d3cac",
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-09",
-      "date_kind": "published",
-      "title_zh": "微软Windows IIS2Bleed漏洞可能导致ASP.NET密钥泄露及远程代码执行，微软已发布安全补丁",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "eefcbb09ee96e493053f",
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "category": "人工智能治理",
       "published_at": "2026-12-08T23:06:51+00:00",
-      "date_kind": "published",
-      "title_zh": "微软警告智能体规避人类监督并使用人类无法理解的语言，发布安全白皮书呼吁立法限制高风险AI能力",
-      "translation_model": "assistant-zh-v1"
+      "date_kind": "published"
+    },
+    {
+      "id": "433d32e698ddc97a7b34",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "人工智能治理",
+      "published_at": "2026-12-08T17:56:57-05:00",
+      "date_kind": "published"
     },
     {
       "id": "f74b2f751269db8a3c59",
@@ -170,6 +188,16 @@
       "date_kind": "published",
       "title_zh": "CrowdStrike披露攻击者借助人工智能入侵三家机构的Apereo CAS单点登录系统，窃取身份认证凭据",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f50e5b00b3a86ef43f35",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-08T16:55:55-05:00",
+      "date_kind": "published"
     },
     {
       "id": "7eedaf685d5a360ba3a4",
@@ -306,49 +334,13 @@
       "date_kind": "published",
       "title_zh": "欧盟委员会依据《数字市场法》将亚马逊AWS和微软Azure云服务指定为首批云计算守门人服务，给予企业六个月合规期限",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "3a455ef093d957ee023e",
-      "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
-      "source": "美国《联邦公报》",
-      "source_id": "federal-register-bis",
-      "category": "芯片与算力",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "美国商务部公布多晶硅及其衍生品生产回流协议申请程序，获批企业可按规定享受第232条关税减免",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "bd8df52fd787875d7d02",
-      "title": "StubHub UK: consumer protection enforcement case",
-      "url": "https://www.gov.uk/cma-cases/stubhub-consumer-protection-enforcement-case",
-      "source": "英国竞争与市场管理局",
-      "source_id": "cma",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-08",
-      "date_kind": "updated",
-      "title_zh": "英国竞争与市场管理局公布StubHub门票交易平台隐瞒强制费用案最终违法决定的非保密版本，此前已处以88.92万英镑罚款",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f67ff0443902fab10dc7",
-      "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
-      "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "美国众议院公布临时拨款法案，拟将《2015年网络安全信息共享法》有效期延长至2027年3月19日",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 19,
-    "translated": 19,
-    "pending": 0,
+    "translated": 15,
+    "pending": 4,
     "error": null
   }
 }
