@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-09",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-09-new-works.html",
+  "page_blob_sha": "2faaf4f9a4853657c9719b85355db8d92b1f6b09",
+  "newworks_count": 3,
+  "checked_at": "2026-12-09",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": true,
+    "exhaustive_historical_body_scan": false,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "archive.html",
+      "repository code search by DOI, original title and author",
+      "最近12个历史正文"
+    ],
+    "historical_body_paths": 112,
+    "scope_note": "已枚举112个历史正文路径，逐项检索DOI、原题和作者，另直接比对最近12个历史正文，未发现入选条目重复。未逐页扫描其余100个正文，仓库检索可能有索引滞后。排除已收录的生成式人工智能与律师实务、智能体风险、跨境个人数据共享、推断隐私与数据忠实义务、英国AI生成内容著作权等候选。",
+    "version_distinction": "两项正式期刊发表，一项正式电子版图书；未采用工作论文版本。"
+  },
+  "items": [
+    {
+      "cn_title": "大语言模型在实证宪法学研究中的应用限度",
+      "author": "Niels Petersen",
+      "original_title": "Empirical constitutional studies—On the potential of artificial intelligence: Afterword to the Foreword by Mila Versteeg",
+      "journal": "International Journal of Constitutional Law",
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "article_number": "moag131",
+      "doi": "10.1093/icon/moag131",
+      "publisher_page": "https://academic.oup.com/icon/advance-article-abstract/doi/10.1093/icon/moag131/9164512",
+      "version": "正式期刊在线发表（advance article）",
+      "source_access": "已打开出版社文章页，核验书目与公开摘要，未取得付费全文。"
+    },
+    {
+      "cn_title": "《算法量刑：刑事裁判中人工智能的伦理问题》",
+      "author": "Jesper Ryberg",
+      "original_title": "Punished by Algorithm: The Ethics of Artificial Intelligence at Sentencing",
+      "journal": null,
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "publication_date": "2026-12-04",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "article_number": null,
+      "doi": "10.1093/9780198977247.001.0001",
+      "publisher_page": "https://academic.oup.com/book/63794",
+      "version": "正式电子版图书；纸质版计划2027-01-07出版",
+      "source_access": "已打开出版社书目、摘要和九章目录，未取得付费全文。",
+      "online_isbn": "9780198977247",
+      "print_isbn": "9780198977254"
+    },
+    {
+      "cn_title": "欧盟量子技术立法如何纳入伦理、法律与社会影响评估",
+      "author": "Adrian Schmidt、Zeki C. Seskir、Pieter Vermaas",
+      "original_title": "ELSA as an Asset to the EU Quantum Act: A Position Paper",
+      "journal": "Digital Society",
+      "publisher": "Springer Nature",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "volume": "5",
+      "issue": null,
+      "pages": null,
+      "article_number": "61",
+      "doi": "10.1007/s44206-026-00301-2",
+      "publisher_page": "https://link.springer.com/article/10.1007/s44206-026-00301-2",
+      "version": "正式期刊论文（Brief Communication）",
+      "source_access": "已打开出版社全文，核验书目、摘要及八项建议。"
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "86e38825b84213856baad49df1c20d3d98916bb2",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
