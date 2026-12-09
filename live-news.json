@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T20:38:15.198553+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-09T22:17:53+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "a4c5559d526e7bc4642f",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-09T12:53:00-08:00",
+      "date_kind": "published",
+      "title_zh": "美国参议员霍利提出人工智能数据中心建设暂停法案，拟对新建及扩建项目实施为期一年的限制，符合规定条件的项目除外",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "de2d04697837d65c78be",
       "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
@@ -74,6 +86,16 @@
       "date_kind": "published"
     },
     {
+      "id": "9ba02849eaf0fc6e6594",
+      "title": "用药记录一键可查！医保上线新功能 详细使用攻略来了",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-09/10745793.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-09T21:19:16+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "0a78c5030344a0344f45",
       "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
       "url": "https://therecord.media/china-anthropic-mythos-kimi",
@@ -93,28 +115,6 @@
       "source_id": "cns-scroll",
       "category": "人工智能治理",
       "published_at": "2026-12-09T19:13:33+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "e8f6b91cd57740793c5e",
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-09T06:00:00-05:00",
-      "date_kind": "published",
-      "title_zh": "赛门铁克披露Emperador勒索软件团伙使用新工具SystemKiller，可关闭30家厂商的安全软件",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e71d5ee165ca9ad70b56",
-      "title": "马来西亚2022年以来下架逾41万条网络诈骗内容",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745624.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-09T18:31:17+08:00",
       "date_kind": "published"
     },
     {
@@ -138,14 +138,40 @@
       "date_kind": "published"
     },
     {
-      "id": "52006697f577926bcf60",
-      "title": "多领域代表“中国网谷”共探AI时代网络安全",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745563.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-09T16:06:31+08:00",
-      "date_kind": "published"
+      "id": "c888781ea49631283434",
+      "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
+      "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-09",
+      "date_kind": "published",
+      "title_zh": "美国最高法院裁定《视频隐私保护法》保护的消费者不限于视频商品或服务的订阅者，撤销下级法院判决并发回重审",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "e796232c43d6b38290bb",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-09",
+      "date_kind": "published",
+      "title_zh": "云基础设施服务商Latitude.sh披露网络安全事件，部分客户服务器遭入侵，已通知受影响客户及澳大利亚网络安全中心",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "671702f3fca85e443399",
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-09",
+      "date_kind": "published",
+      "title_zh": "微软披露ClickFix攻击活动滥用开源编程智能体OpenCode窃取用户数据",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "c2a5da038177df1c0740",
@@ -181,30 +207,6 @@
       "published_at": "2026-12-08T17:56:57-05:00",
       "date_kind": "published",
       "title_zh": "Anthropic更新使用政策并加强安全防护，禁止用户利用Claude研发破解广泛使用的密码算法的新方法",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f74b2f751269db8a3c59",
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08T17:26:09-05:00",
-      "date_kind": "published",
-      "title_zh": "CrowdStrike披露攻击者借助人工智能入侵三家机构的Apereo CAS单点登录系统，窃取身份认证凭据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f50e5b00b3a86ef43f35",
-      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08T16:55:55-05:00",
-      "date_kind": "published",
-      "title_zh": "美国农业机械制造商爱科披露旗下精准农业业务遭网络攻击，部分生产设施停运、客户订单交付延迟",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -330,12 +332,24 @@
       "date_kind": "published",
       "title_zh": "欧盟委员会依据《数字市场法》将亚马逊AWS和微软Azure云服务指定为首批云计算守门人服务，给予企业六个月合规期限",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f67ff0443902fab10dc7",
+      "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+      "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国众议院临时拨款法案拟延长《2015年网络安全信息共享法》有效期",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 18,
-    "translated": 18,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
