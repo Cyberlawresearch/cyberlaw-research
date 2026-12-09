@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T17:20:42.554Z",
-  "sources_ok": 12,
+  "checked_at": "2026-12-09T18:22:34.083Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 4,
   "items": [
     {
       "id": "68c4a898fb843e538150",
@@ -74,6 +74,18 @@
       "category": "人工智能治理",
       "published_at": "2026-12-09T16:06:31+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "de2d04697837d65c78be",
+      "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+      "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-09",
+      "date_kind": "published",
+      "title_zh": "美国国际商业银行披露客户账户及身份信息遭窃并被索要赎金，已向美国证券交易委员会报告",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "129504534b4255dfffaf",
@@ -329,18 +341,6 @@
       "published_at": "2026-12-08",
       "date_kind": "updated",
       "title_zh": "英国竞争与市场管理局公布StubHub门票交易平台隐瞒强制费用案最终违法决定的非保密版本，此前已处以88.92万英镑罚款",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f67ff0443902fab10dc7",
-      "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
-      "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "美国众议院拨款法案拟将《2015年网络安全信息共享法》有效期延长至2027年3月19日",
       "translation_model": "assistant-zh-v1"
     }
   ],
