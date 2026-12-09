@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T09:24:22Z",
-  "sources_ok": 14,
+  "checked_at": "2026-12-09T11:25:17.560Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "0c229c77540c49010b17",
+      "title": "京津冀三地自贸试验区联手探索人工智能、数字贸易等合作",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745711.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-09T19:13:33+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "e71d5ee165ca9ad70b56",
+      "title": "马来西亚2022年以来下架逾41万条网络诈骗内容",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745624.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-09T18:31:17+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "8cedd002d37ac2dd30d0",
       "title": "网络主播把普通商品吹成神药遭封号反起诉平台 法院判了",
@@ -45,6 +65,18 @@
       "published_at": "2026-12-09",
       "date_kind": "published",
       "title_zh": "人工智能辅助发现微软IIS和ASP.NET严重漏洞，可导致无需用户交互的网络攻击，微软已发布修复补丁",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "c2a5da038177df1c0740",
+      "title": "UK launches long-delayed National Cyber Action Plan",
+      "url": "https://therecord.media/uk-national-cyber-action-plan",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-09",
+      "date_kind": "published",
+      "title_zh": "英国发布《国家网络行动计划》，拟禁止公共部门及部分关键基础设施运营者向勒索软件攻击者支付赎金，并加强企业网络风险管理",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -118,18 +150,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "5ab3877327ab12b9ee5e",
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08T11:41:24-05:00",
-      "date_kind": "published",
-      "title_zh": "雀巢调查疑似网络攻击事件，两个黑客组织声称窃取公司数据，雀巢尚未确认数据是否被盗",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "2faa6d410eab2e99d2c5",
       "title": "澳大利亚：对社交媒体公司施压的举措已初见成效",
       "url": "https://www.36kr.com/newsflashes/4104243075401225",
@@ -140,19 +160,19 @@
       "date_kind": "published"
     },
     {
-      "id": "041531348138561a52de",
-      "title": "LG新能源预计15家电池工厂今日全部复工",
-      "url": "https://www.36kr.com/newsflashes/4104480632997377",
+      "id": "f350a883ea31c0599135",
+      "title": "澳大利亚人口最多的州宣布在公立学校禁用智能眼镜",
+      "url": "https://www.36kr.com/newsflashes/4104515131098889",
       "source": "36氪",
       "source_id": "36kr",
-      "category": "网络安全",
+      "category": "个人信息与数据",
       "published_at": "2026-12-09",
       "date_kind": "published"
     },
     {
-      "id": "f350a883ea31c0599135",
-      "title": "澳大利亚人口最多的州宣布在公立学校禁用智能眼镜",
-      "url": "https://www.36kr.com/newsflashes/4104515131098889",
+      "id": "b3780d4532dd996e7123",
+      "title": "Meta在反对欧盟针对定向广告的禁令的诉讼中败诉",
+      "url": "https://www.36kr.com/newsflashes/4104879978268423",
       "source": "36氪",
       "source_id": "36kr",
       "category": "个人信息与数据",
@@ -208,18 +228,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "e02fa5234f6299e38d09",
-      "title": "South Africa port operator declares Force Majeure after cyberattack",
-      "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08T14:47:00+00:00",
-      "date_kind": "published",
-      "title_zh": "南非国有港口运营商遭网络攻击后宣布启动不可抗力条款，五个码头受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "c37e32ce8003f8e2669e",
       "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
@@ -264,16 +272,6 @@
       "date_kind": "published",
       "title_zh": "欧盟委员会依据《数字市场法》将亚马逊AWS和微软Azure云服务指定为首批云计算守门人服务，给予企业六个月合规期限",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e5577643d89682a25899",
-      "title": "美企CEO称美国不能单方面暂停AI开发 中方回应",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744880.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08T15:35:31+08:00",
-      "date_kind": "published"
     },
     {
       "id": "4d782d88fbf5177666fe",
@@ -348,8 +346,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 20,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
