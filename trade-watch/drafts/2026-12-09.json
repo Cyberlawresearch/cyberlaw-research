@@ -2,8 +2,8 @@
   "date": "2026-12-09",
   "base_main_sha": "8228bd584f7f8da492dab0c3cfde1e0130612540",
   "issue": "092",
-  "phase": "researching",
-  "publication_ready": false,
+  "phase": "ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "us-megaspeed-indictment",
@@ -65,6 +65,44 @@
           "url": "https://regulations.justia.com/regulations/fedreg/2026/12/08/2026-24847.html"
         }
       ]
+    },
+    {
+      "id": "ca-low-voltage-injury",
+      "region": "加拿大",
+      "agency": "国际贸易法庭（CITT）",
+      "date": "2026-12-07",
+      "stage": "双反初步产业损害调查立案",
+      "rank": 5,
+      "title": "加拿大启动对华低压电力电缆初步产业损害调查",
+      "body": "继加拿大边境服务局启动倾销和补贴调查后，加拿大国际贸易法庭12月7日就中国低压电力电缆启动PI-2026-006号初步损害调查，审查申诉方所称损害及其因果关系。本次新增程序为法庭的产业损害审查，并非已经确定倾销、补贴或税率。",
+      "scope": "中国低压电力电缆生产、出口企业，加拿大进口商及电气工程供应链。",
+      "impact": "涉案企业应与加拿大客户准备销量、价格、市场竞争情况及产品可替代性等资料，及时提交参与通知并评估潜在保证金对交付合同的影响。",
+      "deadline": "2027年2月2日预计公布初步损害裁定；若为肯定裁定，边境服务局预计于3月4日前作出双反初裁。",
+      "sources": [
+        {
+          "label": "加拿大国际贸易法庭：初步损害调查公告",
+          "url": "https://www.canada.ca/en/international-trade-tribunal/news/2026/12/tribunal-initiates-inquirylow-voltage-power-cables-from-china.html"
+        }
+      ]
+    },
+    {
+      "id": "uk-steel-frigate-relief",
+      "region": "英国",
+      "agency": "商业与贸易主管部门",
+      "date": "2026-12-08",
+      "stage": "拟实施指定用途关税减免",
+      "rank": 4,
+      "title": "英国拟新增特定舰船制造用途钢材进口关税减免",
+      "body": "英国政府12月8日更新钢铁贸易措施实施通知，计划自2027年1月1日起为用于英国国防部指定26型和31型舰船制造的部分第12B类非合金钢条及轻型型钢设置授权用途免税安排。该安排尚待实施，不是对该类钢材的普遍免税。",
+      "scope": "指定用途钢材及英国造船供应链，涉及7216210000等五项商品编码。",
+      "impact": "相关供应商与进口商应核对产品编码、最终用途和授权资格，在新安排实施前仍按现行钢铁配额和关税规则报价及申报；其他用途不当然享受减免。",
+      "deadline": "计划于2027年1月1日起实施，具体按届时适用的授权手续办理。",
+      "sources": [
+        {
+          "label": "英国政府：钢铁贸易措施实施通知（第10节）",
+          "url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026/implementation-notifications-on-the-transitional-exemption-quota-administration-and-the-ukraine-exclusion"
+        }
+      ]
     }
   ],
   "coverage": {
@@ -79,7 +117,20 @@
   },
   "last_error": null,
   "next_actions": [
-    "保存加拿大产业损害调查及其他候选",
-    "完成最终去重、链接复查及终扫"
-  ]
+    "正式写入正文、首页、归档",
+    "回读及公开验收"
+  ],
+  "summary": "美国公开涉Megaspeed先进AI服务器转移案补充起诉书，制裁涉伊朗石油运输网络，对华移动式高空作业设备反补贴复审终裁；加拿大启动对华低压电缆初步损害调查，英国拟新增指定用途钢材关税减免。",
+  "dedup": {
+    "range": "2026-12-02至2026-12-08",
+    "notes": "Megaspeed补充起诉书为12月2日报道后的新增司法动作；低压电缆为12月5日CBSA立案后的CITT新增程序；OFAC 12月8日指定不同于12月7日名单移除。排除欧盟DiversifyEU重复预告、中国台湾地区12月6日跨境调查重复报道、已报道多晶硅申请程序；日本技术报告清单原公布时间为11月30日。"
+  },
+  "source_checks": {
+    "count": 6,
+    "verified": "逐一打开6个引用URL；美国移动式高空作业设备终裁官方网页访问失败，使用已打开的联邦公报全文转载；加拿大具体案件决定链接不可访问，采用已打开的同案官方新闻稿。"
+  },
+  "final_sweep": {
+    "completed": true,
+    "notes": "终扫12月8日至9日芯片、贸易与制裁动态；未正式公布的欧盟方案不再次收录，镓许可实际批准时间据报为上月，暂不收录；美国焊管延续税令链接打开失败暂不收录。"
+  }
 }
