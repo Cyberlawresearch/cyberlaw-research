@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T07:25:21.368Z",
+  "checked_at": "2026-12-09T09:24:22Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "8cedd002d37ac2dd30d0",
+      "title": "网络主播把普通商品吹成神药遭封号反起诉平台 法院判了",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-09/10745628.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-09T17:10:31+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "44646d34a7c1dbf8dcd1",
+      "title": "上海临港升级AI出海服务体系",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745623.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-09T17:08:37+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "615692d50f98e57b7b57",
       "title": "消费品国家标准升级工作方案发布 如何筑牢质量安全防线？",
@@ -14,6 +34,18 @@
       "category": "人工智能治理",
       "published_at": "2026-12-09T08:52:52+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "ad9199cb8584362c0af0",
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-09",
+      "date_kind": "published",
+      "title_zh": "人工智能辅助发现微软IIS和ASP.NET严重漏洞，可导致无需用户交互的网络攻击，微软已发布修复补丁",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "eefcbb09ee96e493053f",
@@ -188,26 +220,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "c8347db6cd08eb4379c9",
-      "title": "AI时代，各界共探激活数据要素“源头活水”",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745143.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-08T21:35:27+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "4aa5d79ec8ceda6e8484",
-      "title": "网约日租房暗藏监管漏洞 如何守好未成年人住宿“安全门”？",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-08/10745089.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "网络安全",
-      "published_at": "2026-12-08T20:01:21+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "c37e32ce8003f8e2669e",
       "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
@@ -251,18 +263,6 @@
       "published_at": "2026-12-08T08:16:28+00:00",
       "date_kind": "published",
       "title_zh": "欧盟委员会依据《数字市场法》将亚马逊AWS和微软Azure云服务指定为首批云计算守门人服务，给予企业六个月合规期限",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "b53db712d0ded94361b2",
-      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08T02:36:09-05:00",
-      "date_kind": "published",
-      "title_zh": "Fortra称遭遇涉及人工智能的网络安全事件，撤销渗透测试工具Cobalt Strike全部现有许可证密钥",
       "translation_model": "assistant-zh-v1"
     },
     {
