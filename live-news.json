@@ -1,20 +1,10 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T05:34:04.208071+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-09T07:25:21.368Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 3,
   "items": [
-    {
-      "id": "25e77e1da9bcd78b1f0f",
-      "title": "“水质越清”增长越稳：这家图书电商平台治理正当时",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745307.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-09T09:49:53+08:00",
-      "date_kind": "published"
-    },
     {
       "id": "615692d50f98e57b7b57",
       "title": "消费品国家标准升级工作方案发布 如何筑牢质量安全防线？",
@@ -84,18 +74,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "06e9889f2f7d27b15f04",
-      "title": "New macOS malware hides remote access behind virtual display",
-      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08T13:55:03-05:00",
-      "date_kind": "published",
-      "title_zh": "研究人员发现新型macOS恶意软件，可利用虚拟显示屏隐蔽地远程控制受感染设备并窃取数据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "c4b8f21d7862f15d7718",
       "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
       "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
@@ -136,6 +114,16 @@
       "source": "36氪",
       "source_id": "36kr",
       "category": "网络安全",
+      "published_at": "2026-12-09",
+      "date_kind": "published"
+    },
+    {
+      "id": "f350a883ea31c0599135",
+      "title": "澳大利亚人口最多的州宣布在公立学校禁用智能眼镜",
+      "url": "https://www.36kr.com/newsflashes/4104515131098889",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "个人信息与数据",
       "published_at": "2026-12-09",
       "date_kind": "published"
     },
@@ -185,18 +173,6 @@
       "published_at": "2026-12-08T07:01:00-08:00",
       "date_kind": "published",
       "title_zh": "《纽约时报》起诉SpaceXAI，指控其未经授权使用该报享有著作权的作品训练Grok模型",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "cf8d9999e31ee4bcc9ba",
-      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
-      "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-08T14:56:14+00:00",
-      "date_kind": "published",
-      "title_zh": "远程访问软件TeamViewer发现可导致设备遭远程控制的严重漏洞，敦促用户立即更新，尚未发现漏洞被实际利用",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -320,12 +296,60 @@
       "date_kind": "published",
       "title_zh": "美国国务院确认外交人员款项支付系统遭网络攻击，已修复相关漏洞并通过替代方式继续付款",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "bd8df52fd787875d7d02",
+      "title": "StubHub UK: consumer protection enforcement case",
+      "url": "https://www.gov.uk/cma-cases/stubhub-consumer-protection-enforcement-case",
+      "source": "英国竞争与市场管理局",
+      "source_id": "cma",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-08",
+      "date_kind": "updated",
+      "title_zh": "英国竞争与市场管理局公布StubHub门票交易平台隐瞒强制费用案最终违法决定的非保密版本，此前已处以88.92万英镑罚款",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f67ff0443902fab10dc7",
+      "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+      "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国众议院拨款法案拟将《2015年网络安全信息共享法》有效期延长至2027年3月19日",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ecbd3cdb4923e5986ebd",
+      "title": "NYC pension fund says vendor incident exposed member data",
+      "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "纽约市雇员退休基金确认第三方供应商遭勒索软件攻击，会员数据被盗，受影响人数尚未披露",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "59f20920114b291cb1e1",
+      "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+      "url": "https://therecord.media/reddit-online-safety-uk-fine",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-07",
+      "date_kind": "published",
+      "title_zh": "Reddit撤回对英国信息专员办公室儿童个人信息保护处罚的上诉，接受约1440万英镑罚款",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 18,
-    "translated": 18,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
