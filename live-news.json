@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T14:24:15Z",
+  "checked_at": "2026-12-09T15:22:08.133Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -90,18 +90,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "ad9199cb8584362c0af0",
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-09",
-      "date_kind": "published",
-      "title_zh": "人工智能辅助发现微软IIS和ASP.NET严重漏洞，可导致无需用户交互的网络攻击，微软已发布修复补丁",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "c2a5da038177df1c0740",
       "title": "UK launches long-delayed National Cyber Action Plan",
       "url": "https://therecord.media/uk-national-cyber-action-plan",
@@ -184,6 +172,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "f9bff277927a7088479d",
+      "title": "瑞典两城镇与谷歌就数据中心达成协议",
+      "url": "https://www.36kr.com/newsflashes/4104890056934918",
+      "source": "36氪",
+      "source_id": "36kr",
+      "category": "芯片与算力",
+      "published_at": "2026-12-09",
+      "date_kind": "published"
+    },
+    {
       "id": "f350a883ea31c0599135",
       "title": "澳大利亚人口最多的州宣布在公立学校禁用智能眼镜",
       "url": "https://www.36kr.com/newsflashes/4104515131098889",
@@ -212,18 +210,6 @@
       "category": "芯片与算力",
       "published_at": "2026-12-09",
       "date_kind": "published"
-    },
-    {
-      "id": "67b290abbf9bd3da9a46",
-      "title": "Nvidia keeps finding out about chip diversion from journalists",
-      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-08T07:47:00-08:00",
-      "date_kind": "published",
-      "title_zh": "美国国会公布听证会记录，议员质询英伟达为何依赖媒体报道获悉芯片违规转运线索",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "6153cc139bc545805018",
@@ -296,6 +282,30 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "74be2487b40ebbed1e22",
+      "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
+      "url": "https://therecord.media/munich-re-cyber-insurance-offline",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "慕尼黑再保险集团多家子公司遭网络攻击，关闭全球面向互联网的系统后分阶段恢复服务",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "3a455ef093d957ee023e",
+      "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
+      "source": "美国《联邦公报》",
+      "source_id": "federal-register-bis",
+      "category": "芯片与算力",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国商务部公布多晶硅及其衍生品生产回流协议申请程序，获批企业可按规定享受第232条关税减免",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "bd8df52fd787875d7d02",
       "title": "StubHub UK: consumer protection enforcement case",
       "url": "https://www.gov.uk/cma-cases/stubhub-consumer-protection-enforcement-case",
@@ -320,18 +330,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "03855f5ccf4fa6dadec2",
-      "title": "Fortra revokes all Cobalt Strike licenses after ‘AI-driven’ security incident",
-      "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "Fortra称遭遇人工智能驱动的网络安全事件，撤销渗透测试工具Cobalt Strike全部现有许可证",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "59f20920114b291cb1e1",
       "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
       "url": "https://therecord.media/reddit-online-safety-uk-fine",
@@ -346,8 +344,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 18,
+    "translated": 18,
     "pending": 0,
     "error": null
   }
