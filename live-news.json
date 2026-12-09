@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T18:22:34.083Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-09T19:24:57.250Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 3,
   "items": [
     {
       "id": "68c4a898fb843e538150",
@@ -308,18 +308,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "74be2487b40ebbed1e22",
-      "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
-      "url": "https://therecord.media/munich-re-cyber-insurance-offline",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "慕尼黑再保险集团多家子公司遭网络攻击，关闭全球面向互联网的系统后分阶段恢复服务",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "3a455ef093d957ee023e",
       "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
       "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
@@ -341,6 +329,18 @@
       "published_at": "2026-12-08",
       "date_kind": "updated",
       "title_zh": "英国竞争与市场管理局公布StubHub门票交易平台隐瞒强制费用案最终违法决定的非保密版本，此前已处以88.92万英镑罚款",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f67ff0443902fab10dc7",
+      "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+      "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国众议院公布临时拨款法案，拟将《2015年网络安全信息共享法》有效期延长至2027年3月19日",
       "translation_model": "assistant-zh-v1"
     }
   ],
