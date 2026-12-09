@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T22:17:53+00:00",
+  "checked_at": "2026-12-09T23:20:57+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -83,16 +83,6 @@
       "source_id": "cns-finance",
       "category": "人工智能治理",
       "published_at": "2026-12-09T21:26:13+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "9ba02849eaf0fc6e6594",
-      "title": "用药记录一键可查！医保上线新功能 详细使用攻略来了",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-09/10745793.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-09T21:19:16+08:00",
       "date_kind": "published"
     },
     {
@@ -183,6 +173,30 @@
       "published_at": "2026-12-09",
       "date_kind": "published",
       "title_zh": "英国发布《国家网络行动计划》，拟禁止公共部门及部分关键基础设施运营者向勒索软件攻击者支付赎金，并加强企业网络风险管理",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "b790650d688e45a2e37b",
+      "title": "A report evaluates manipulation risks by AI models",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "人工智能治理",
+      "published_at": "2026-12-09",
+      "date_kind": "published",
+      "title_zh": "欧盟公布人工智能模型有害操纵风险评估报告，提出10类风险场景并评估三款主流模型",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "bc590a9d4d3129cabde3",
+      "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+      "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-09",
+      "date_kind": "published",
+      "title_zh": "多家安全机构警告微软NemesIIS漏洞已遭广泛利用，微软12月安全更新修复1329个漏洞",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -332,24 +346,12 @@
       "date_kind": "published",
       "title_zh": "欧盟委员会依据《数字市场法》将亚马逊AWS和微软Azure云服务指定为首批云计算守门人服务，给予企业六个月合规期限",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f67ff0443902fab10dc7",
-      "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
-      "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "美国众议院临时拨款法案拟延长《2015年网络安全信息共享法》有效期",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 20,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
