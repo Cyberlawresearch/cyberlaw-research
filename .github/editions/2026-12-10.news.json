@@ -3,7 +3,7 @@
   "column": "brief",
   "state": "draft",
   "page": "articles/2026-12-10-tech-law-brief.html",
-  "updated_at": "2026-12-10T19:06:57.229+08:00",
+  "updated_at": "2026-12-10T11:11:03.313Z",
   "base_main_sha": "5fb42ed05fcc4a36c8b96d19abb3ad1e3fe437fd",
   "phase": "final_review",
   "items": [
@@ -532,12 +532,13 @@
     "all_sources_successfully_accessed": false
   },
   "next_actions": [
-    "原子正式提交正文及入口并检查Pages"
+    "核对15条正式提交的Pages部署及线上验收",
+    "按当期补刊规则将新增3条已核验新闻纳入正文，并同步首页、历史入口、核验记录及current-edition"
   ],
   "last_error": null,
   "publication": {
-    "commit_sha": null,
-    "pages_run_id": null,
+    "commit_sha": "8301879e48ee82387235b8c8b0f2387332652b2d",
+    "pages_run_id": 48532240022,
     "online_verified": null
   },
   "distribution": {
@@ -560,5 +561,78 @@
     "carryover_exceptions": []
   },
   "mode": "fact_only",
-  "analysis_pending": true
+  "analysis_pending": true,
+  "post_commit_supplement": {
+    "state": "verified_draft",
+    "items": [
+      {
+        "domestic": false,
+        "source_checked": true,
+        "source_checked_at": "2026-12-10T11:11:03.313Z",
+        "seven_day_dedup_checked": true,
+        "deduplication_note": "对照12月3日至9日核验记录及本期15条正文，未见同一新增事项。",
+        "background": "",
+        "outlook": "",
+        "source_evidence": {
+          "direct_open_success": true
+        },
+        "date": "2026-12-10",
+        "event_date": "2026-12-10",
+        "jurisdiction": "法国",
+        "agency": "法国国家信息与自由委员会（CNIL）",
+        "title": "法国CNIL公开对税务主管部门的数据安全整改要求",
+        "original_title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+        "source_name": "CNIL",
+        "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+        "fact": "12月10日，CNIL公布对法国公共行动与公共账目部的正式整改通知。2026年夏季发生的两起税务和地籍系统数据泄露涉及超过100万个人和专业人士；调查发现多因素认证、权限控制、日志和异常检测等方面存在缺陷。整改通知作于11月26日、公开决定作于12月3日，整改期为六个月。",
+        "legal_status": "既有正式整改通知首次公开，未作出罚款处罚"
+      },
+      {
+        "domestic": false,
+        "source_checked": true,
+        "source_checked_at": "2026-12-10T11:11:03.313Z",
+        "seven_day_dedup_checked": true,
+        "deduplication_note": "对照12月3日至9日核验记录及本期15条正文，未见同一新增事项。",
+        "background": "",
+        "outlook": "",
+        "source_evidence": {
+          "direct_open_success": true
+        },
+        "date": "2026-12-09",
+        "event_date": "2026-12-09",
+        "jurisdiction": "英国",
+        "agency": "信息专员办公室（ICO）",
+        "title": "英国发布自动化决策个人信息保护正式指南",
+        "original_title": "Organisations urged to check whether they are making automated decisions",
+        "source_name": "ICO",
+        "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/organisations-urged-to-check-whether-they-are-making-automated-decisions/",
+        "fact": "12月9日，ICO发布自动化决策正式指南，解释《2025年数据（使用与访问）法》修订后的英国GDPR第22A至22D条。指南要求组织识别完全自动化、对个人产生法律或类似重大影响的决策，并采取透明度和异议申诉等保障措施。相关内容将用于拟于2027年征求意见的人工智能与自动化决策法定行为准则。",
+        "legal_status": "正式监管指南发布"
+      },
+      {
+        "domestic": false,
+        "source_checked": true,
+        "source_checked_at": "2026-12-10T11:11:03.313Z",
+        "seven_day_dedup_checked": true,
+        "deduplication_note": "对照12月3日至9日核验记录及本期15条正文，未见同一新增事项。",
+        "background": "",
+        "outlook": "",
+        "source_evidence": {
+          "direct_open_success": true
+        },
+        "date": "2026-12-08",
+        "event_date": "2026-12-08",
+        "jurisdiction": "英国",
+        "agency": "信息专员办公室（ICO）",
+        "title": "英国公布14家年龄核验服务商隐私风险审查结果",
+        "original_title": "ICO review finds age checks can be privacy friendly",
+        "source_name": "ICO",
+        "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/ico-review-finds-age-checks-can-be-privacy-friendly",
+        "fact": "12月8日，ICO公布对14家年龄核验服务商自愿参与的风险审查结果，13家采取了数据最小化措施，167项整改建议已全部获得全部或部分接受，其中超过84%已经实施。ICO要求进一步明确各方数据保护责任、改进隐私告知，并测试和缓解人工智能年龄核验的偏差与歧视风险。",
+        "legal_status": "监管风险审查结果公布，非行政处罚"
+      }
+    ],
+    "reason": "15条正式提交后继续扩展巡视发现，当前Pages部署尚未完成；保留可直接补刊正文，不改变已提交正文数量。",
+    "checked_at": "2026-12-10T11:11:03.313Z"
+  }
 }
