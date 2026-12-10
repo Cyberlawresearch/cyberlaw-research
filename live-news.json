@@ -1,18 +1,28 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T01:25:57.062Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-10T02:24:59Z",
+  "sources_ok": 11,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 6,
   "items": [
     {
-      "id": "395acfb26868058759b2",
-      "title": "日本机场系统“大罢工” 源头竟在一家西班牙科技公司",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745906.shtml",
+      "id": "028d2731b1cb1096da2a",
+      "title": "近300名主播编剧本骗打赏！谁在批量生产“苦命人”？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745929.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "网络安全",
-      "published_at": "2026-12-10T08:38:25+08:00",
+      "source_id": "cns-scroll",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-10T09:34:48+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "d5fe8abc8ea201660e33",
+      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745920.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-10T09:22:20+08:00",
       "date_kind": "published"
     },
     {
@@ -298,16 +308,6 @@
       "source": "36氪",
       "source_id": "36kr",
       "category": "个人信息与数据",
-      "published_at": "2026-12-09",
-      "date_kind": "published"
-    },
-    {
-      "id": "81132a315e47788f5731",
-      "title": "小鹏副总裁于涛回应BIS新规：两代图灵芯片均获CCATS认证，供应链正常",
-      "url": "https://www.36kr.com/newsflashes/4104977242916608",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "芯片与算力",
       "published_at": "2026-12-09",
       "date_kind": "published"
     },
