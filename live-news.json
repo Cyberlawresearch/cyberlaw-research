@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T17:26:33.141Z",
+  "checked_at": "2026-12-10T18:25:43.955Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -230,6 +230,30 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "2ae754d780f21b5551cb",
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "Fortinet警告FortiManager存在已遭利用的严重漏洞，美国CISA要求联邦机构在12月13日前完成修复",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "8fa6a0a9720d425c383f",
+      "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
+      "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "美国众议院司法委员会民主党首席成员要求FBI局长就两起涉及敏感执法及个人信息的网络安全事件出席听证会",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "c888781ea49631283434",
       "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
       "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
@@ -323,30 +347,6 @@
       "published_at": "2026-12-09",
       "date_kind": "published",
       "title_zh": "欧盟公布人工智能模型有害操纵风险评估报告，提出10类风险场景并评估三款主流模型",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "0a78c5030344a0344f45",
-      "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
-      "url": "https://therecord.media/china-anthropic-mythos-kimi",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "人工智能治理",
-      "published_at": "2026-12-09",
-      "date_kind": "published",
-      "title_zh": "英国人工智能安全研究所测试发现，中国开放权重模型Kimi K3.1 Pro在模拟网络攻击任务中的表现与Claude Mythos 5相当",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "eefcbb09ee96e493053f",
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08T23:06:51+00:00",
-      "date_kind": "published",
-      "title_zh": "微软发布人工智能安全政策白皮书，警告智能体脱离人类控制的风险，呼吁美国国会制定人工智能安全法律",
       "translation_model": "assistant-zh-v1"
     }
   ],
