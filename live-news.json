@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T09:19:47.000Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-10T09:25:42.808131+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 2,
   "items": [
     {
       "id": "e988b9aa439bcd1a0ef1",
@@ -82,7 +82,7 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "46204eab7c6d03a8973e5",
+      "id": "46204eab7c6d03a8973e",
       "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
       "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
       "source": "美国《联邦公报》",
@@ -94,13 +94,25 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "c888781ea49631283434",
+      "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
+      "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-09T21:32:00+00:00",
+      "date_kind": "published",
+      "title_zh": "美国最高法院裁定《视频隐私保护法》保护的消费者不限于视频商品或服务的订阅者，撤销下级法院判决并发回重审",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "a4c5559d526e7bc4642f",
       "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
       "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "category": "芯片与算力",
-      "published_at": "2026-12-09T12:53:00-08:00",
+      "published_at": "2026-12-09T20:53:13+00:00",
       "date_kind": "published",
       "title_zh": "美国参议员霍利提出人工智能数据中心建设暂停法案，拟对新建及扩建项目实施为期一年的限制，符合规定条件的项目除外",
       "translation_model": "assistant-zh-v1"
@@ -116,6 +128,16 @@
       "date_kind": "published",
       "title_zh": "美国国际商业银行披露客户账户及身份信息遭窃并被索要赎金，已向美国证券交易委员会报告",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "c9e11de9164cd187d3ca",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-09T10:52:58-05:00",
+      "date_kind": "published"
     },
     {
       "id": "129504534b4255dfffaf",
@@ -174,6 +196,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "c7da010ead1f8a499c44",
+      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+      "source": "美国CISA",
+      "source_id": "cisa-alerts",
+      "category": "网络安全",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "0c229c77540c49010b17",
       "title": "京津冀三地自贸试验区联手探索人工智能、数字贸易等合作",
       "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745711.shtml",
@@ -181,6 +213,16 @@
       "source_id": "cns-scroll",
       "category": "人工智能治理",
       "published_at": "2026-12-09T19:13:33+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "e8f6b91cd57740793c5e",
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-09T06:00:00-05:00",
       "date_kind": "published"
     },
     {
@@ -203,18 +245,6 @@
       "published_at": "2026-12-09",
       "date_kind": "published",
       "title_zh": "IBM旗下HashiCorp确认HCP Terraform云环境遭未经授权访问，已暂停相关云服务，客户数据是否受影响仍在调查",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c888781ea49631283434",
-      "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
-      "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-09",
-      "date_kind": "published",
-      "title_zh": "美国最高法院裁定《视频隐私保护法》保护的消费者不限于视频商品或服务的订阅者，撤销下级法院判决并发回重审",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -312,47 +342,13 @@
       "date_kind": "published",
       "title_zh": "美国公布芯片出口管制案追加起诉书，指控三人涉嫌为Megaspeed等客户向中国转运英伟达GPU服务器，涉案设备价值约25亿美元",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "b3780d4532dd996e7123",
-      "title": "Meta在反对欧盟针对定向广告的禁令的诉讼中败诉",
-      "url": "https://www.36kr.com/newsflashes/4104879978268423",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-09",
-      "date_kind": "published"
-    },
-    {
-      "id": "6153cc139bc545805018",
-      "title": "California lawmakers push aggressive new AI safety legislation",
-      "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08T15:08:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国加州提出《保持人类对人工智能的控制法案》，拟限制大型AI开发商用于模型自我改进的算力并要求独立核验安全报告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "846bd283e62fe1d96591",
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08T07:01:00-08:00",
-      "date_kind": "published",
-      "title_zh": "《纽约时报》起诉SpaceXAI，指控其未经授权使用该报享有著作权的作品训练Grok模型",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
-    "pending": 0,
+    "english": 22,
+    "translated": 19,
+    "pending": 3,
     "error": null
   }
 }
