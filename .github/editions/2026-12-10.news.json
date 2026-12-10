@@ -6,8 +6,81 @@
   "updated_at": "2026-12-10T19:02:20+08:00",
   "base_main_sha": "5fb42ed05fcc4a36c8b96d19abb3ad1e3fe437fd",
   "phase": "research",
-  "items": [],
-  "news_count": 0,
+  "items": [
+    {
+      "id": "research-item-1",
+      "key": "20261210-1",
+      "date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "jurisdiction": "中国",
+      "agency": "商务部等八部门",
+      "title": "八部门公布数字贸易重点领域指导目录",
+      "original_title": "商务部等8部门关于印发《数字贸易重点领域指导目录》的通知",
+      "source_name": "商务部",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_1a2a252556fb4ff9be75feed4d038acf.html",
+      "fact": "12月9日，商务部公开八部门联合印发的《数字贸易重点领域指导目录》。文件于11月25日签署，明确数字贸易发展导向，供各地商务、网信、数据、外汇等主管部门结合实际支持数字贸易发展时参考。",
+      "legal_status": "指导目录公开发布",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月3日至9日历史新闻记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-2",
+      "key": "20261210-2",
+      "date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "jurisdiction": "中国",
+      "agency": "外交部",
+      "title": "外交部回应美国拟要求登记下载中国人工智能工具的人员",
+      "original_title": "2026年12月10日外交部发言人毛宁主持例行记者会",
+      "source_name": "外交部",
+      "url": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261210_12076983.shtml",
+      "fact": "12月10日，外交部就美国国会议员提出的追踪法案作出回应。该提案拟要求美国境内线上平台登记下载中国人工智能工具的用户；外交部表示，各国应加强人工智能治理合作，反对泛化国家安全概念限制其他国家。",
+      "legal_status": "外交部回应域外立法提案",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月3日至9日历史新闻记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    },
+    {
+      "id": "research-item-3",
+      "key": "20261210-3",
+      "date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "jurisdiction": "英国",
+      "agency": "竞争与市场管理局（CMA）",
+      "title": "英国对Meta限制第三方人工智能助手接入WhatsApp启动反垄断调查",
+      "original_title": "Suspected abuse of a dominant position by Meta in relation to its treatment of third-party AI assistants and agents on its WhatsApp platform in the UK",
+      "source_name": "CMA",
+      "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+      "fact": "12月9日，英国竞争与市场管理局依据《1998年竞争法》启动调查，核查Meta是否利用市场支配地位阻止第三方人工智能助手和智能体通过WhatsApp服务用户，同时突出展示自有人工智能产品。监管机构拟在调查期间采取临时措施，保障第三方接入。",
+      "legal_status": "反垄断调查启动；拟采取临时措施",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月3日至9日历史新闻记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      }
+    }
+  ],
+  "news_count": 3,
   "coverage": {
     "history_dates": [
       "2026-12-03",
@@ -18,8 +91,25 @@
       "2026-12-08",
       "2026-12-09"
     ],
-    "domestic_sources": [],
-    "international_sources": []
+    "domestic_sources": [
+      {
+        "source": "商务部",
+        "entry_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_1a2a252556fb4ff9be75feed4d038acf.html",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "外交部",
+        "entry_url": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261210_12076983.shtml",
+        "status": "checked_with_candidates"
+      }
+    ],
+    "international_sources": [
+      {
+        "source": "CMA",
+        "entry_url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+        "status": "checked_with_candidates"
+      }
+    ]
   },
   "checks": {
     "sources": false,
@@ -32,7 +122,7 @@
     "final_recent_rescan": false
   },
   "next_actions": [
-    "核实实时快讯线索和新增国内外重要事项"
+    "核验美国、韩国、日本及国内新增候选"
   ],
   "last_error": null,
   "publication": {
