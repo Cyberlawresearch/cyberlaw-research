@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-10",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-10-new-works.html",
+  "page_blob_sha": "3e19046093b809527c41b651cebc13d90eb59026",
+  "newworks_count": 3,
+  "checked_at": "2026-12-10",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": true,
+    "exhaustive_historical_body_scan": false,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "archive.html",
+      "main recursive tree",
+      "全仓库 DOI、原题和作者检索",
+      "最近12期历史正文"
+    ],
+    "historical_body_paths": 113,
+    "scope_note": "枚举113个历史正文路径，逐项检索DOI、原题及作者，并直接比对最近12期正文，未发现重复。其余101个正文未逐页扫描，仓库代码检索可能存在索引滞后。排除已经收录的Frontex共同控制者、越南个人信息保护法、德国AI法市场监管、高风险AI网络安全、数据共享规则矩阵、算法公平与数字司法等候选。",
+    "version_distinction": "两篇正式期刊在线论文、一部正式电子版图书，不使用工作论文DOI。"
+  },
+  "items": [
+    {
+      "cn_title": "人工智能辅助移民案件审理与正当程序保障",
+      "author": "Glauber Laranjo",
+      "original_title": "Coded Justice: Digital Legal Transplants and the Algorithmic Rescue of U.S. Immigration Courts",
+      "journal": "German Law Journal",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "volume": null,
+      "issue": null,
+      "pages": "1–19",
+      "article_number": null,
+      "doi": "10.1017/glj.2026.10257",
+      "publisher_page": "https://www.cambridge.org/core/journals/german-law-journal/article/coded-justice-digital-legal-transplants-and-the-algorithmic-rescue-of-us-immigration-courts/00157777A1FE641BD1A685F9FA1266F9",
+      "version": "正式期刊在线发表（First View）",
+      "source_access": "已打开出版社全文，核验书目、摘要与主要论证。"
+    },
+    {
+      "cn_title": "人工智能玩具监管中的儿童发展权保护",
+      "author": "Malwina Anna Wójcik-Suffia、Gabriele Suffia",
+      "original_title": "Playing with Rights: Governing AI-Based Toys through the Lens of the Children’s Right to Development",
+      "journal": "European Journal of Risk Regulation",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-11-27",
+      "volume": null,
+      "issue": null,
+      "pages": "1–27",
+      "article_number": null,
+      "doi": "10.1017/err.2026.10186",
+      "publisher_page": "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/article/playing-with-rights-governing-aibased-toys-through-the-lens-of-the-childrens-right-to-development/561E696191FE223987486C3BB2E8C157",
+      "version": "正式期刊在线发表（First View）",
+      "source_access": "已打开出版社全文，核验书目、摘要与主要论证。"
+    },
+    {
+      "cn_title": "《与人工智能共处：迈向新的法理学》",
+      "author": "Jan Mihal、C. F. Black",
+      "original_title": "Flowing with AI: Towards a New Jurisprudence",
+      "journal": null,
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-09-15",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "article_number": null,
+      "doi": "10.1017/9781009862530",
+      "publisher_page": "https://www.cambridge.org/core/elements/abs/flowing-with-ai/B051F20F9F2F2E92342A7E9FB195396C",
+      "version": "正式电子版图书（纸质版日期2026-12-10）",
+      "source_access": "已打开出版社书目及公开内容摘要，未取得付费全文。",
+      "online_isbn": "9781009862530"
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "f3a8531c43ab3c6e461d954b4839f7bff8dc0ea9",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
