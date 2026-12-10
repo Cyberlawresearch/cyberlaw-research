@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-10",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-10-parry-law-and-the-poor.html",
+  "target_path": "articles/2026-12-10-parry-law-and-the-poor.html",
+  "book": {
+    "author": "Edward Abbott Parry",
+    "original_title": "The Law and the Poor",
+    "publisher": "Smith, Elder & Co.",
+    "year": 1914,
+    "edition": "初版",
+    "text_used": "Project Gutenberg所载1914年伦敦版完整电子文本",
+    "title_zh": "法律与穷人"
+  },
+  "source_urls": [
+    "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html",
+    "https://www.lawbookexchange.com/pages/books/36587/edward-abbott-parry/the-law-and-the-poor",
+    "https://doi.org/10.2307/1944636",
+    "https://doi.org/10.2307/2141935",
+    "https://books.google.co.in/books?id=V_OzAAAAMAAJ&lr=",
+    "https://www.cambridge.org/core/journals/israel-law-review/article/abs/an-introductory-note/F3A8E1F8E015C82D7747C903C78F2E6D"
+  ],
+  "original_verification": "核对题名页、导言、目录、原书参考文献及十六章分布式代表段落，逐章核对主要论证；非逐句通读或原版影像逐页校勘。",
+  "chapter_sources": [
+    {
+      "chapter": 1,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    },
+    {
+      "chapter": 2,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    },
+    {
+      "chapter": 3,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    },
+    {
+      "chapter": 4,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    },
+    {
+      "chapter": 5,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    },
+    {
+      "chapter": 6,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    },
+    {
+      "chapter": 7,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    },
+    {
+      "chapter": 8,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    },
+    {
+      "chapter": 9,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    },
+    {
+      "chapter": 10,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    },
+    {
+      "chapter": 11,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    },
+    {
+      "chapter": 12,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    },
+    {
+      "chapter": 13,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    },
+    {
+      "chapter": 14,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    },
+    {
+      "chapter": 15,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    },
+    {
+      "chapter": 16,
+      "url": "https://www.gutenberg.org/cache/epub/36045/pg36045-images.html"
+    }
+  ],
+  "critics": [
+    {
+      "name": "Morris Raphael Cohen",
+      "work": "Judge Parry on the Law and the Poor，收入 Law and the Social Order（1933）",
+      "url": "https://www.cambridge.org/core/journals/israel-law-review/article/abs/an-introductory-note/F3A8E1F8E015C82D7747C903C78F2E6D",
+      "checked": "核对1933年文集目录及Israel Law Review学术说明注16对批评的明确转述，未核读科恩书评全文"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html",
+    "classics-history.html",
+    "data/books.json",
+    "main recursive tree"
+  ],
+  "duplicate_found": false,
+  "sections": 47,
+  "prose_length": 8759,
+  "han_characters": 8022,
+  "checked_at": "2026-12-10",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "base_main_sha": "ca229415a869c44b75571a887cb67b9c9421689c",
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
