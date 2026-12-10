@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T08:18:54.587Z",
-  "sources_ok": 12,
+  "checked_at": "2026-12-10T09:19:47.000Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 4,
   "items": [
     {
       "id": "e988b9aa439bcd1a0ef1",
@@ -79,6 +79,18 @@
       "published_at": "2026-12-10",
       "date_kind": "published",
       "title_zh": "微软NemesIIS严重漏洞已遭广泛利用，美国CISA要求联邦文职行政部门在12月12日前修补受影响服务器",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "46204eab7c6d03a8973e5",
+      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+      "source": "美国《联邦公报》",
+      "source_id": "federal-register-bis",
+      "category": "芯片与算力",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "美国商务部放宽对叙利亚出口管制，先进计算物项仍须符合许可要求，但适用更宽松的审查政策及部分许可例外",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -333,18 +345,6 @@
       "published_at": "2026-12-08T07:01:00-08:00",
       "date_kind": "published",
       "title_zh": "《纽约时报》起诉SpaceXAI，指控其未经授权使用该报享有著作权的作品训练Grok模型",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "391d96b9e0c6ad9520c7",
-      "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会首次依据《数字市场法》将亚马逊AWS和微软Azure云服务纳入守门人监管，要求六个月内合规",
       "translation_model": "assistant-zh-v1"
     }
   ],
