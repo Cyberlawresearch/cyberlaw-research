@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T23:20:57+00:00",
+  "checked_at": "2026-12-10T00:24:50+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "1c1cde9742bad21f0c9f",
+      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+      "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "知识产权",
+      "published_at": "2026-12-09T13:43:00-08:00",
+      "date_kind": "published",
+      "title_zh": "美国专利商标局驳回Oura智能戒指专利中受到挑战的10项权利要求，对印度竞争对手Ultrahuman的进口禁令尚未解除",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "a4c5559d526e7bc4642f",
       "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
@@ -126,6 +138,18 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-09T17:08:37+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "3fc67faed671041e1f41",
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-09",
+      "date_kind": "published",
+      "title_zh": "IBM旗下HashiCorp确认HCP Terraform云环境遭未经授权访问，已暂停相关云服务，客户数据是否受影响仍在调查",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "c888781ea49631283434",
@@ -321,30 +345,6 @@
       "published_at": "2026-12-08T06:35:20-05:00",
       "date_kind": "published",
       "title_zh": "美国CISA要求联邦文职行政机构在12月10日前采取措施缓解微软Exchange Server已遭利用的漏洞",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "21a118af5a7fd0cba25f",
-      "title": "Australia Post discloses data breach affecting 5 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-08T04:57:06-05:00",
-      "date_kind": "published",
-      "title_zh": "澳大利亚邮政披露数据泄露事件，涉及约500万名客户及33.5万名现任和前任员工，已通报隐私监管机构",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "391d96b9e0c6ad9520c7",
-      "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-08T08:16:28+00:00",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会依据《数字市场法》将亚马逊AWS和微软Azure云服务指定为首批云计算守门人服务，给予企业六个月合规期限",
       "translation_model": "assistant-zh-v1"
     }
   ],
