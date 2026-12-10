@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T06:21:57.852Z",
+  "checked_at": "2026-12-10T08:18:54.587Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
+    {
+      "id": "e988b9aa439bcd1a0ef1",
+      "title": "美国会提出法案拟要求平台登记下载中国AI工具的人员 中方回应",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746183.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-10T15:51:13+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "a36cfe745e9b7c14adca",
       "title": "北京增设全国首个脑机接口职称评审专业",
@@ -46,6 +56,30 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-10T08:00:53+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "f956fb7669a3f649e6e4",
+      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "美国得克萨斯州、马里兰州确认失业救济系统因网络安全事件中断，美国劳工部已就波及多州的网络攻击启动刑事调查",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "8e409a758871572f702a",
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "微软NemesIIS严重漏洞已遭广泛利用，美国CISA要求联邦文职行政部门在12月12日前修补受影响服务器",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "a4c5559d526e7bc4642f",
@@ -145,16 +179,6 @@
       "source_id": "cns-law",
       "category": "平台与数字竞争",
       "published_at": "2026-12-09T17:10:31+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "44646d34a7c1dbf8dcd1",
-      "title": "上海临港升级AI出海服务体系",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745623.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-09T17:08:37+08:00",
       "date_kind": "published"
     },
     {
@@ -321,30 +345,6 @@
       "published_at": "2026-12-08",
       "date_kind": "published",
       "title_zh": "欧盟委员会首次依据《数字市场法》将亚马逊AWS和微软Azure云服务纳入守门人监管，要求六个月内合规",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "3a455ef093d957ee023e",
-      "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
-      "source": "美国《联邦公报》",
-      "source_id": "federal-register-bis",
-      "category": "芯片与算力",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "美国商务部工业与安全局公布多晶硅及其衍生产品生产回流协议申请程序，获批企业可按规定享受进口关税减免",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "fdf264849b7fca93ba7b",
-      "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
-      "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "澳大利亚邮政披露网络攻击导致500万名客户及33.5万名现任和离职员工个人信息泄露，部分员工薪资和退休基金信息受到影响",
       "translation_model": "assistant-zh-v1"
     }
   ],
