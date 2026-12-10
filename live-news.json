@@ -1,10 +1,42 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T12:25:37.439Z",
+  "checked_at": "2026-12-10T14:18:48.519Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "e9c54c8e95e77509a82e",
+      "title": "筑牢算力底座 中国电力行业首套全国产化超算集群投运",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746462.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-10T21:12:24+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "c1b65caf1aeacb097080",
+      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+      "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-10T05:00:00-08:00",
+      "date_kind": "published",
+      "title_zh": "安全研究人员披露多国移民管理系统漏洞致数百万人的护照及旅行信息暴露，相关漏洞现已修复",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "3beb5dfdcbdd292b77e4",
+      "title": "商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746449.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-10T20:44:03+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "22f42e38d07a8d76af5c",
       "title": "（粤港澳大湾区）粤港澳三地共同公布“湾区标准”299项",
@@ -43,16 +75,6 @@
       "source_id": "cns-china",
       "category": "人工智能治理",
       "published_at": "2026-12-10T15:51:13+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "028d2731b1cb1096da2a",
-      "title": "近300名主播编剧本骗打赏！谁在批量生产“苦命人”？",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745929.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-10T09:34:48+08:00",
       "date_kind": "published"
     },
     {
@@ -150,6 +172,30 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "38239fe1baf98aeb03d2",
+      "title": "UK’s governing Labour Party hit by cyber incident",
+      "url": "https://therecord.media/uk-labour-party-cyberattack",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "英国工党发生网络安全事件，暂停竞选及党员管理系统，正调查个人信息是否受到影响",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "e389e2990e2ffa63af58",
+      "title": "German police dismantle Chaos ransomware network, four arrested in Ukraine",
+      "url": "https://therecord.media/germany-ransomware-blacksuit-chaos",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "德国警方联合多国执法机构摧毁Chaos勒索软件团伙网络基础设施，乌克兰警方逮捕4名嫌疑人",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "c888781ea49631283434",
       "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
       "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
@@ -210,16 +256,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "178332f8dfbdc44c27f2",
-      "title": "谷建芬女儿称母亲作品被侵权，已起诉维权",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745813.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "知识产权",
-      "published_at": "2026-12-09T21:37:03+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "41853bda1e87a39fbb4f",
       "title": "中国将建立全国统一数字人身份标识体系",
       "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745795.shtml",
@@ -228,30 +264,6 @@
       "category": "人工智能治理",
       "published_at": "2026-12-09T21:26:13+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "0a78c5030344a0344f45",
-      "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
-      "url": "https://therecord.media/china-anthropic-mythos-kimi",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-09T13:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "英国人工智能安全研究所测试显示，中国开放权重模型Kimi K3.1 Pro在模拟网络攻击任务中的表现与Claude Mythos 5相当",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c7da010ead1f8a499c44",
-      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-09T12:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国CISA将6个已知遭利用漏洞纳入目录，要求联邦文职行政机构按风险优先修复",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "3fc67faed671041e1f41",
@@ -335,18 +347,6 @@
       "published_at": "2026-12-08",
       "date_kind": "published",
       "title_zh": "欧盟委员会依据《数字市场法》首次将亚马逊AWS和微软Azure云服务纳入守门人监管，要求六个月内履行相关义务",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f67ff0443902fab10dc7",
-      "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
-      "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "美国众议院提出临时拨款法案，拟延长即将到期的《2015年网络安全信息共享法》效力",
       "translation_model": "assistant-zh-v1"
     }
   ],
