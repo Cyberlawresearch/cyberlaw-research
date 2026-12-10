@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T09:25:42.808131+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-10T10:26:51.627Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 5,
   "items": [
+    {
+      "id": "0ec252f066b3d230a677",
+      "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746346.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-10T18:10:06+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "b0f1c81de50d452b2b3a",
+      "title": "重点布局机器人等前沿赛道 第四批创新联合体公布",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746292.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-10T17:05:43+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "e988b9aa439bcd1a0ef1",
       "title": "美国会提出法案拟要求平台登记下载中国AI工具的人员 中方回应",
@@ -94,6 +114,30 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "94a96fdcf5d62cdea121",
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "思科警告安全邮件网关零日漏洞已遭利用，敦促客户及时修复",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "d6e0f165296331d77dcc",
+      "title": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
+      "url": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "安全研究机构披露疑似俄语网络间谍团伙针对哈萨克斯坦和乌兹别克斯坦的国防及能源机构开展攻击",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "c888781ea49631283434",
       "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
       "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
@@ -137,7 +181,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-09T10:52:58-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "微软Windows的IIS2Bleed漏洞已获修复，特定配置下攻击者可能窃取ASP.NET密钥并远程执行代码",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "129504534b4255dfffaf",
@@ -203,17 +249,9 @@
       "source_id": "cisa-alerts",
       "category": "网络安全",
       "published_at": "2026-12-09T12:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "0c229c77540c49010b17",
-      "title": "京津冀三地自贸试验区联手探索人工智能、数字贸易等合作",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745711.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-09T19:13:33+08:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国CISA将6个已知遭利用漏洞纳入目录，要求联邦文职行政机构按风险优先修复",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e8f6b91cd57740793c5e",
@@ -223,17 +261,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-09T06:00:00-05:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "8cedd002d37ac2dd30d0",
-      "title": "网络主播把普通商品吹成神药遭封号反起诉平台 法院判了",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-09/10745628.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-09T17:10:31+08:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "研究人员发现Emperador勒索软件团伙使用新工具关闭安全防护，涉及金融服务及制造企业",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "3fc67faed671041e1f41",
@@ -308,18 +338,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "433d32e698ddc97a7b34",
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08T17:56:57-05:00",
-      "date_kind": "published",
-      "title_zh": "Anthropic更新使用政策并加强安全防护，禁止用户利用Claude研发破解广泛使用的密码算法的新方法",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "86e59be236ca7ba4346d",
       "title": "UK unveils rules to ban children under 16 from social media starting in May",
       "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
@@ -330,25 +348,13 @@
       "date_kind": "published",
       "title_zh": "英国政府向议会提交社交媒体年龄限制规定，拟自2027年5月26日起禁止未满16周岁人员使用受监管平台",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c4b8f21d7862f15d7718",
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-08T17:00:38+00:00",
-      "date_kind": "published",
-      "title_zh": "美国公布芯片出口管制案追加起诉书，指控三人涉嫌为Megaspeed等客户向中国转运英伟达GPU服务器，涉案设备价值约25亿美元",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 19,
-    "pending": 3,
+    "translated": 22,
+    "pending": 0,
     "error": null
   }
 }
