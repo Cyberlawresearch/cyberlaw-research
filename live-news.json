@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T18:25:43.955Z",
+  "checked_at": "2026-12-10T20:23:57.000Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -26,6 +26,16 @@
       "date_kind": "published"
     },
     {
+      "id": "d954b976b87be5ae49a6",
+      "title": "山东济南持续“扩容”机器人应用场景 以场景开放促产业集聚",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746571.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-10T23:36:44+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "01eb3d304f435d29f918",
       "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
       "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
@@ -36,16 +46,6 @@
       "date_kind": "published",
       "title_zh": "英国算力企业Nscale因融资困难暂停美国西弗吉尼亚州数据中心建设，原计划向Anthropic提供算力",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e9c54c8e95e77509a82e",
-      "title": "筑牢算力底座 中国电力行业首套全国产化超算集群投运",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746462.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-10T21:12:24+08:00",
-      "date_kind": "published"
     },
     {
       "id": "c1b65caf1aeacb097080",
@@ -119,6 +119,30 @@
       "published_at": "2026-12-09T16:38:00-08:00",
       "date_kind": "published",
       "title_zh": "英伟达提交季度报告，披露芯片出口合规风险，称潜在罚款可能金额重大",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "a7fcf3635d256d6101c4",
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "美国FBI向国会报告，9月网络攻击导致至少10万人个人信息泄露，众议员要求FBI局长就此等事件出席听证会",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "01a2e0ff684fa2db2ccc",
+      "title": "FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
+      "source": "美国联邦贸易委员会",
+      "source_id": "ftc",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "美国FTC联合五州起诉理财应用Rocket Money，指控其虚假宣传省钱效果、设置退订障碍，拟以2750万美元达成和解",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -242,18 +266,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "8fa6a0a9720d425c383f",
-      "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
-      "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "美国众议院司法委员会民主党首席成员要求FBI局长就两起涉及敏感执法及个人信息的网络安全事件出席听证会",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "c888781ea49631283434",
       "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
       "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
@@ -311,18 +323,6 @@
       "published_at": "2026-12-09T13:45:00+00:00",
       "date_kind": "published",
       "title_zh": "日本国民民主党披露近900名党员及支持者的个人信息遭窃，已向数据保护监管机构报告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "3fc67faed671041e1f41",
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-09",
-      "date_kind": "published",
-      "title_zh": "IBM旗下HashiCorp确认HCP Terraform云环境遭未经授权访问，已暂停相关云服务，客户数据是否受影响仍在调查",
       "translation_model": "assistant-zh-v1"
     },
     {
