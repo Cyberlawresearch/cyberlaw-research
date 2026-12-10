@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T10:26:51.627Z",
-  "sources_ok": 12,
+  "checked_at": "2026-12-10T12:25:37.439Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "22f42e38d07a8d76af5c",
+      "title": "（粤港澳大湾区）粤港澳三地共同公布“湾区标准”299项",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-10/10746387.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "科技创新治理",
+      "published_at": "2026-12-10T19:46:28+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "0ec252f066b3d230a677",
       "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
@@ -33,16 +43,6 @@
       "source_id": "cns-china",
       "category": "人工智能治理",
       "published_at": "2026-12-10T15:51:13+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "a36cfe745e9b7c14adca",
-      "title": "北京增设全国首个脑机接口职称评审专业",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746003.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "科技创新治理",
-      "published_at": "2026-12-10T10:35:48+08:00",
       "date_kind": "published"
     },
     {
@@ -138,6 +138,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "6194098cd7d0ae2c9975",
+      "title": "G7 Cybersecurity Working Group concludes its 2026 session in Paris",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/g7-cybersecurity-working-group-concludes-its-2026-session-paris",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "欧盟公布七国集团网络安全工作组会议成果，聚焦人工智能网络攻防、后量子密码迁移及通信网络安全",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "c888781ea49631283434",
       "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
       "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
@@ -171,18 +183,6 @@
       "published_at": "2026-12-09T17:30:00+00:00",
       "date_kind": "published",
       "title_zh": "美国国际商业银行披露客户账户及身份信息遭窃并被索要赎金，已向美国证券交易委员会报告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c9e11de9164cd187d3ca",
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-09T10:52:58-05:00",
-      "date_kind": "published",
-      "title_zh": "微软Windows的IIS2Bleed漏洞已获修复，特定配置下攻击者可能窃取ASP.NET密钥并远程执行代码",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -254,18 +254,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "e8f6b91cd57740793c5e",
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-09T06:00:00-05:00",
-      "date_kind": "published",
-      "title_zh": "研究人员发现Emperador勒索软件团伙使用新工具关闭安全防护，涉及金融服务及制造企业",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "3fc67faed671041e1f41",
       "title": "HashiCorp confirms Terraform cloud breach, suspends services",
       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
@@ -314,18 +302,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "e796232c43d6b38290bb",
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-09",
-      "date_kind": "published",
-      "title_zh": "云计算服务商Latitude.sh披露网络安全事件，确认20台客户物理服务器遭未经授权访问，其中5台已被攻陷",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "eefcbb09ee96e493053f",
       "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
@@ -347,6 +323,30 @@
       "published_at": "2026-12-08T21:30:00+00:00",
       "date_kind": "published",
       "title_zh": "英国政府向议会提交社交媒体年龄限制规定，拟自2027年5月26日起禁止未满16周岁人员使用受监管平台",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "391d96b9e0c6ad9520c7",
+      "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会依据《数字市场法》首次将亚马逊AWS和微软Azure云服务纳入守门人监管，要求六个月内履行相关义务",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f67ff0443902fab10dc7",
+      "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+      "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国众议院提出临时拨款法案，拟延长即将到期的《2015年网络安全信息共享法》效力",
       "translation_model": "assistant-zh-v1"
     }
   ],
