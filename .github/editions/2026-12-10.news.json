@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-10",
+  "column": "brief",
+  "state": "draft",
+  "page": "articles/2026-12-10-tech-law-brief.html",
+  "updated_at": "2026-12-10T19:02:20+08:00",
+  "base_main_sha": "5fb42ed05fcc4a36c8b96d19abb3ad1e3fe437fd",
+  "phase": "research",
+  "items": [],
+  "news_count": 0,
+  "coverage": {
+    "history_dates": [
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
+    ],
+    "domestic_sources": [],
+    "international_sources": []
+  },
+  "checks": {
+    "sources": false,
+    "legal_status": false,
+    "original_titles": false,
+    "timeliness": false,
+    "seven_day_history_deduplication": false,
+    "previous_day_event_deduplication": false,
+    "domestic_major_omission_review": false,
+    "final_recent_rescan": false
+  },
+  "next_actions": [
+    "核实实时快讯线索和新增国内外重要事项"
+  ],
+  "last_error": null,
+  "publication": {
+    "commit_sha": null,
+    "pages_run_id": null,
+    "online_verified": null
+  }
+}
