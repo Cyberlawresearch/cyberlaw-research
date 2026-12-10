@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "base_main_sha": "b16fd80d4665fc1876b2ce8eb2da0ac80140dcce",
-  "phase": "researching",
+  "phase": "source_verified",
   "publication_ready": false,
   "items": [
     {
@@ -12,14 +12,18 @@
       "stage": "正式公布立法方案，尚待通过",
       "rank": 5,
       "title": "欧盟正式公布DiversifyEU方案，拟扩大供应链多元化及贸易防御工具",
-      "body": "继12月8日简报报道草案后，欧盟委员会12月9日正式公布DiversifyEU一揽子方案，拟建立针对货物及服务的供应多元化工具，加快反倾销与反补贴等贸易救济，并建立ReadyEU快速应对及成员国风险分担机制。拟按供应链风险采用关税、配额、出口限制和支持措施，具体产品措施尚待确定。",
-      "scope": "关键原材料、工业中间品、战略技术及其服务供应商。",
+      "body": "继12月8日简报报道草案后，欧盟委员会12月9日正式公布DiversifyEU一揽子方案，拟建立针对货物及服务的供应多元化工具，加快反倾销与反补贴等贸易救济，并建立ReadyEU快速应对及成员国风险分担机制。拟按供应链风险采用关税、配额、出口限制和支持措施，具体产品措施尚待确定。欧盟贸易委员9日表示，永久磁体和逆变器是拟优先采取措施的产品，具体限制仍须待立法及后续决定。",
+      "scope": "永久磁体、逆变器、关键原材料、工业中间品及战略技术供应商。",
       "impact": "中国出口商应与欧盟客户核查采购集中度和替代来源，在长期采购及供应协议中约定潜在新增税负、配额和订单调整责任。",
       "deadline": "12月9日公布方案；具体立法及产品措施生效时间尚未确定。",
       "sources": [
         {
           "label": "欧盟委员会：正式方案公告",
           "url": "https://cyprus.representation.ec.europa.eu/news/commission-proposes-comprehensive-package-make-eu-supply-chains-more-resilient-and-strengthen-its-2026-12-09_en"
+        },
+        {
+          "label": "路透社：欧盟贸易委员说明首批重点产品",
+          "url": "https://www.reuters.com/world/china/eu-propose-diversification-trade-strike-back-tools-protect-critical-supplies-2026-12-09/"
         }
       ]
     },
@@ -70,6 +74,10 @@
         {
           "label": "美国联邦公报：最终规则预公开全文（2026-25027）",
           "url": "https://public-inspection.federalregister.gov/2026-25027.pdf"
+        },
+        {
+          "label": "The Defense Post：12月9日规则报道",
+          "url": "https://thedefensepost.com/2026/12/09/us-removes-syria-from-arms-embargo-export-control-list/"
         }
       ]
     },
@@ -213,7 +221,32 @@
   },
   "last_error": null,
   "next_actions": [
-    "七期事件级去重复核及终扫",
-    "核对源链接并发布"
-  ]
+    "写入正文、首页、归档，回读并检查Pages及外部来源"
+  ],
+  "issue": "093",
+  "summary": "欧盟正式公布DiversifyEU方案；美国国会公布先进芯片限制立法文本，英伟达披露受控产品交付调查，美国调整对叙利亚出口管制；澳大利亚启动对华铝型材双反复审。",
+  "dedup": {
+    "range": "2026-12-03至2026-12-09",
+    "checked": 7,
+    "distinct": [
+      "12月8日欧盟草案披露→12月9日正式公布一揽子方案及首批重点产品",
+      "12月5日美国三项芯片法案协商→12月8日两院新文本公开，12月9日ASML回应",
+      "12月9日Megaspeed起诉→英伟达12月9日季度报告涉及另一项未具名客户交付复核及潜在罚款披露",
+      "澳大利亚12月5日钢筋、镀铝锌钢加速复审与本期铝型材全出口商复审不同"
+    ],
+    "excluded": [
+      "旧的BIS境外算力指引与Megaspeed列名二次报道",
+      "印度铝箔更正PDF无法打开",
+      "美国木围栏与缓蚀剂公告原始或转载正文打开受限",
+      "日本投资争议FT全文访问受限"
+    ]
+  },
+  "source_checks": {
+    "count": 17,
+    "verified": "所有入选链接已逐一打开，核对对应具体公告、原始文件或报道；BIS及澳大利亚公告、英伟达10-Q已核对PDF页面；韩国油井管为联邦公报全文转载，印度为媒体引述海关指令；所有URL均为无临时签名的链接，未纳入无法打开的候选。"
+  },
+  "final_sweep": {
+    "completed": true,
+    "notes": "终扫12月9日夜间至12月10日上午公开信息；未见已通过最新NDAA文本的可靠证据；ASML回应合并入立法事项；无其他符合条件且可核验的重要新增进展。"
+  }
 }
