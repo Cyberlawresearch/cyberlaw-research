@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T05:21:54.655Z",
+  "checked_at": "2026-12-10T06:21:57.852Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
@@ -46,18 +46,6 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-10T08:00:53+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "1c1cde9742bad21f0c9f",
-      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
-      "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "知识产权",
-      "published_at": "2026-12-09T13:43:00-08:00",
-      "date_kind": "published",
-      "title_zh": "美国专利商标局驳回Oura智能戒指专利中受到挑战的10项权利要求，对印度竞争对手Ultrahuman的进口禁令尚未解除",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "a4c5559d526e7bc4642f",
@@ -230,15 +218,15 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "bc590a9d4d3129cabde3",
-      "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
-      "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
-      "source": "The Record",
-      "source_id": "record",
+      "id": "e796232c43d6b38290bb",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-09",
       "date_kind": "published",
-      "title_zh": "多家安全机构警告微软NemesIIS漏洞已遭广泛利用，微软12月安全更新修复1329个漏洞",
+      "title_zh": "云计算服务商Latitude.sh披露网络安全事件，确认20台客户物理服务器遭未经授权访问，其中5台已被攻陷",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -345,6 +333,18 @@
       "published_at": "2026-12-08",
       "date_kind": "published",
       "title_zh": "美国商务部工业与安全局公布多晶硅及其衍生产品生产回流协议申请程序，获批企业可按规定享受进口关税减免",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "fdf264849b7fca93ba7b",
+      "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+      "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "澳大利亚邮政披露网络攻击导致500万名客户及33.5万名现任和离职员工个人信息泄露，部分员工薪资和退休基金信息受到影响",
       "translation_model": "assistant-zh-v1"
     }
   ],
