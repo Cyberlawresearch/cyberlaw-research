@@ -1,10 +1,42 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T00:24:50+00:00",
+  "checked_at": "2026-12-10T01:25:57.062Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "395acfb26868058759b2",
+      "title": "日本机场系统“大罢工” 源头竟在一家西班牙科技公司",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745906.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "网络安全",
+      "published_at": "2026-12-10T08:38:25+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "157522e8de9b10b3b123",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-09T16:38:00-08:00",
+      "date_kind": "published",
+      "title_zh": "英伟达提交季度报告，披露芯片出口合规风险，称潜在罚款可能金额重大",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ec555b62aebbbe58f5ed",
+      "title": "实习结束后，留给单位的个人信息如何处理",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745895.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-10T08:00:53+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "1c1cde9742bad21f0c9f",
       "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
@@ -64,16 +96,6 @@
       "date_kind": "updated",
       "title_zh": "英国竞争与市场管理局就Meta涉嫌限制第三方智能体接入WhatsApp启动反垄断调查，拟采取临时措施保障竞争对手接入",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "68c4a898fb843e538150",
-      "title": "事关每家电费！电能表计量智慧管理工作指南发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745723.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-09T21:53:50+08:00",
-      "date_kind": "published"
     },
     {
       "id": "6ca7b4c1f116a83e0032",
@@ -161,18 +183,6 @@
       "published_at": "2026-12-09",
       "date_kind": "published",
       "title_zh": "美国最高法院裁定《视频隐私保护法》保护的消费者不限于视频商品或服务的订阅者，撤销下级法院判决并发回重审",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e796232c43d6b38290bb",
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-09",
-      "date_kind": "published",
-      "title_zh": "云基础设施服务商Latitude.sh披露网络安全事件，部分客户服务器遭入侵，已通知受影响客户及澳大利亚网络安全中心",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -282,16 +292,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "f350a883ea31c0599135",
-      "title": "澳大利亚人口最多的州宣布在公立学校禁用智能眼镜",
-      "url": "https://www.36kr.com/newsflashes/4104515131098889",
-      "source": "36氪",
-      "source_id": "36kr",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-09",
-      "date_kind": "published"
-    },
-    {
       "id": "b3780d4532dd996e7123",
       "title": "Meta在反对欧盟针对定向广告的禁令的诉讼中败诉",
       "url": "https://www.36kr.com/newsflashes/4104879978268423",
@@ -336,15 +336,15 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "c37e32ce8003f8e2669e",
-      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-08T06:35:20-05:00",
+      "id": "391d96b9e0c6ad9520c7",
+      "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-08",
       "date_kind": "published",
-      "title_zh": "美国CISA要求联邦文职行政机构在12月10日前采取措施缓解微软Exchange Server已遭利用的漏洞",
+      "title_zh": "欧盟委员会首次依据《数字市场法》将亚马逊AWS和微软Azure云服务纳入守门人监管，要求六个月内合规",
       "translation_model": "assistant-zh-v1"
     }
   ],
