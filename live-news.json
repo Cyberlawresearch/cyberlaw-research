@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T03:23:15.205Z",
+  "checked_at": "2026-12-10T05:21:54.655Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
@@ -23,16 +23,6 @@
       "source_id": "cns-scroll",
       "category": "平台与数字竞争",
       "published_at": "2026-12-10T09:34:48+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "d5fe8abc8ea201660e33",
-      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745920.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-10T09:22:20+08:00",
       "date_kind": "published"
     },
     {
@@ -94,18 +84,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "c9e11de9164cd187d3ca",
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-09T10:52:58-05:00",
-      "date_kind": "published",
-      "title_zh": "微软Windows IIS2Bleed漏洞可能导致ASP.NET密钥泄露及远程代码执行，微软已发布安全补丁",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "129504534b4255dfffaf",
       "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
       "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
@@ -128,6 +106,16 @@
       "date_kind": "published",
       "title_zh": "日本国民民主党披露近900名党员及支持者的个人信息遭窃，已向数据保护监管机构报告",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "178332f8dfbdc44c27f2",
+      "title": "谷建芬女儿称母亲作品被侵权，已起诉维权",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745813.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "知识产权",
+      "published_at": "2026-12-09T21:37:03+08:00",
+      "date_kind": "published"
     },
     {
       "id": "41853bda1e87a39fbb4f",
@@ -345,6 +333,18 @@
       "published_at": "2026-12-08",
       "date_kind": "published",
       "title_zh": "欧盟委员会首次依据《数字市场法》将亚马逊AWS和微软Azure云服务纳入守门人监管，要求六个月内合规",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "3a455ef093d957ee023e",
+      "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
+      "source": "美国《联邦公报》",
+      "source_id": "federal-register-bis",
+      "category": "芯片与算力",
+      "published_at": "2026-12-08",
+      "date_kind": "published",
+      "title_zh": "美国商务部工业与安全局公布多晶硅及其衍生产品生产回流协议申请程序，获批企业可按规定享受进口关税减免",
       "translation_model": "assistant-zh-v1"
     }
   ],
