@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T20:23:57.000Z",
+  "checked_at": "2026-12-10T22:26:45.613Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "f556b4ec62ae5c113753",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-10T13:20:00-08:00",
+      "date_kind": "published",
+      "title_zh": "黄仁勋向美国国会介绍英伟达防止芯片违规转移的新方案：保留整机所有权、要求云服务商披露最终用户并依法取得许可",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "ade7c4911b90e4824210",
       "title": "中越友谊关—友谊货运专用通道智慧口岸启动跨境试运行",
@@ -90,16 +102,6 @@
       "date_kind": "published"
     },
     {
-      "id": "b0f1c81de50d452b2b3a",
-      "title": "重点布局机器人等前沿赛道 第四批创新联合体公布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746292.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-10T17:05:43+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "e988b9aa439bcd1a0ef1",
       "title": "美国会提出法案拟要求平台登记下载中国AI工具的人员 中方回应",
       "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746183.shtml",
@@ -110,15 +112,39 @@
       "date_kind": "published"
     },
     {
-      "id": "157522e8de9b10b3b123",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-09T16:38:00-08:00",
+      "id": "34d4aebbbdc025dc2e5c",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
       "date_kind": "published",
-      "title_zh": "英伟达提交季度报告，披露芯片出口合规风险，称潜在罚款可能金额重大",
+      "title_zh": "安全研究机构披露美国逾100家供水机构在7月遭网络攻击，攻击者使用新型工业控制系统恶意软件篡改设备参数",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "65410d09bff03b02b258",
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "微软发布紧急安全更新，修复已遭利用的IIS服务器新零日漏洞",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "702e6cfea02d2e3c45b4",
+      "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
+      "url": "https://therecord.media/national-cyber-director-trump",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "美国国家网络安全主任提名人戴维斯出席参议院确认听证会，承诺应对人工智能辅助网络攻击等威胁",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -290,18 +316,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "de2d04697837d65c78be",
-      "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
-      "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-09T17:30:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国国际商业银行披露客户账户及身份信息遭窃并被索要赎金，已向美国证券交易委员会报告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "129504534b4255dfffaf",
       "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
       "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
@@ -311,18 +325,6 @@
       "published_at": "2026-12-09T15:13:07+00:00",
       "date_kind": "updated",
       "title_zh": "英国竞争与市场管理局就Meta涉嫌限制第三方智能体接入WhatsApp启动反垄断调查，拟采取临时措施保障竞争对手接入",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "6ca7b4c1f116a83e0032",
-      "title": "Japanese opposition party discloses data breach affecting hundreds of members",
-      "url": "https://therecord.media/japan-cyberattack-political-party",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-09T13:45:00+00:00",
-      "date_kind": "published",
-      "title_zh": "日本国民民主党披露近900名党员及支持者的个人信息遭窃，已向数据保护监管机构报告",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -352,8 +354,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 23,
+    "translated": 23,
     "pending": 0,
     "error": null
   }
