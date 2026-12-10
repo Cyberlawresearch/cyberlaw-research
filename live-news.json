@@ -1,10 +1,42 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T15:24:20Z",
+  "checked_at": "2026-12-10T17:26:33.141Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "ade7c4911b90e4824210",
+      "title": "中越友谊关—友谊货运专用通道智慧口岸启动跨境试运行",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-10/10746588.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-10T23:53:03+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "16f4a8ae82068d218de7",
+      "title": "广州出台跨境电商领域地方性法规",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746577.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-10T23:42:16+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "01eb3d304f435d29f918",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-10T06:58:00-08:00",
+      "date_kind": "published",
+      "title_zh": "英国算力企业Nscale因融资困难暂停美国西弗吉尼亚州数据中心建设，原计划向Anthropic提供算力",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "e9c54c8e95e77509a82e",
       "title": "筑牢算力底座 中国电力行业首套全国产化超算集群投运",
@@ -88,16 +120,6 @@
       "date_kind": "published",
       "title_zh": "英伟达提交季度报告，披露芯片出口合规风险，称潜在罚款可能金额重大",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ec555b62aebbbe58f5ed",
-      "title": "实习结束后，留给单位的个人信息如何处理",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745895.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-10T08:00:53+08:00",
-      "date_kind": "published"
     },
     {
       "id": "f956fb7669a3f649e6e4",
@@ -268,16 +290,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "41853bda1e87a39fbb4f",
-      "title": "中国将建立全国统一数字人身份标识体系",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745795.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-09T21:26:13+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "3fc67faed671041e1f41",
       "title": "HashiCorp confirms Terraform cloud breach, suspends services",
       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
@@ -314,6 +326,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "0a78c5030344a0344f45",
+      "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+      "url": "https://therecord.media/china-anthropic-mythos-kimi",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "人工智能治理",
+      "published_at": "2026-12-09",
+      "date_kind": "published",
+      "title_zh": "英国人工智能安全研究所测试发现，中国开放权重模型Kimi K3.1 Pro在模拟网络攻击任务中的表现与Claude Mythos 5相当",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "eefcbb09ee96e493053f",
       "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
@@ -323,30 +347,6 @@
       "published_at": "2026-12-08T23:06:51+00:00",
       "date_kind": "published",
       "title_zh": "微软发布人工智能安全政策白皮书，警告智能体脱离人类控制的风险，呼吁美国国会制定人工智能安全法律",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "86e59be236ca7ba4346d",
-      "title": "UK unveils rules to ban children under 16 from social media starting in May",
-      "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-08T21:30:00+00:00",
-      "date_kind": "published",
-      "title_zh": "英国政府向议会提交社交媒体年龄限制规定，拟自2027年5月26日起禁止未满16周岁人员使用受监管平台",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "391d96b9e0c6ad9520c7",
-      "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-08",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会依据《数字市场法》首次将亚马逊AWS和微软Azure云服务纳入守门人监管，要求六个月内履行相关义务",
       "translation_model": "assistant-zh-v1"
     }
   ],
