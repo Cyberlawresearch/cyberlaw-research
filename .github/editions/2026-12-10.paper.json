@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-10",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-10-geiger-generative-ai-copyright.html",
+  "selection": "Elaborating a Human Rights-Friendly Copyright Framework for Generative AI",
+  "bibliography": {
+    "type": "article",
+    "author": "Christophe Geiger",
+    "originalTitle": "Elaborating a Human Rights-Friendly Copyright Framework for Generative AI",
+    "journal": "IIC - International Review of Intellectual Property and Competition Law",
+    "year": "2024",
+    "volume": "55",
+    "issue": "7",
+    "pages": "1129–1165",
+    "doi": "10.1007/s40319-024-01481-5",
+    "url": "https://doi.org/10.1007/s40319-024-01481-5",
+    "cnTitle": "生成式人工智能的著作权制度：训练作品应付费，机器产出不宜独占"
+  },
+  "versions": {
+    "full_text": "Read publisher version of record, sections 1–7 including introduction and conclusion; selected footnotes reviewed, not every cited work independently checked.",
+    "publication": "Version of record 3 June 2024; August 2024, volume 55 issue 7; SSRN 4634992 is earlier working-paper record, not used as formal text."
+  },
+  "sources": [
+    "https://link.springer.com/article/10.1007/s40319-024-01481-5",
+    "https://link.springer.com/journal/40319/volumes-and-issues/55-7",
+    "https://doi.org/10.1007/s40319-024-01481-5",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4634992",
+    "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32019L0790",
+    "https://eur-lex.europa.eu/eli/reg/2024/1689",
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "All rows in papers.html and papers-history-1.html; recursive main tree and six legacy papers pages checked; no matching title or Geiger article in historical paper index.",
+  "related_reading": [],
+  "timeline": null,
+  "body_length": 2947,
+  "checked_at": "2026-12-10",
+  "publication": {
+    "content_main_sha": null,
+    "validated_main_sha": null,
+    "pages_run_id": null,
+    "pages_conclusion": null,
+    "current_columns": null,
+    "live_page": null,
+    "live_entry_points": null
+  },
+  "last_error": null
+}
