@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "base_main_sha": "b16fd80d4665fc1876b2ce8eb2da0ac80140dcce",
-  "phase": "publication_ready",
+  "phase": "repository_published_pages_unverified",
   "publication_ready": true,
   "items": [
     {
@@ -219,9 +219,21 @@
     "AU": "ATRC第730号全出口商复审案件及公告",
     "other": "荷兰ASML、瑞士、叙利亚等"
   },
-  "last_error": null,
+  "last_error": {
+    "stage": "pages_public_verification",
+    "tool": "web.open",
+    "paths": [
+      "trade-watch/issues/2026-12-10.html",
+      "trade-watch/index.html",
+      "trade-watch/archive.html"
+    ],
+    "message": "URL is not accessible via this tool",
+    "retry_count": 2,
+    "date": "2026-12-10"
+  },
   "next_actions": [
-    "写入正文、首页、归档，回读并检查Pages及外部来源"
+    "核对最终提交对应的Pages部署及公开页面",
+    "核对部署后来源专项验收结果"
   ],
   "issue": "093",
   "summary": "欧盟正式公布DiversifyEU方案；美国国会公布先进芯片限制立法文本，英伟达披露受控产品交付调查，美国调整对叙利亚出口管制；澳大利亚启动对华铝型材双反复审。",
@@ -248,5 +260,32 @@
   "final_sweep": {
     "completed": true,
     "notes": "终扫12月9日夜间至12月10日上午公开信息；未见已通过最新NDAA文本的可靠证据；ASML回应合并入立法事项；无其他符合条件且可核验的重要新增进展。"
+  },
+  "publication": {
+    "date": "2026-12-10",
+    "final_commit": "5fb42ed05fcc4a36c8b96d19abb3ad1e3fe437fd",
+    "repository_verified": true,
+    "issue_count": 9,
+    "archive_count": 93,
+    "source_count": 17,
+    "issue_sha": "f4b59c4c13e10f47db4fb1d3c7fb08354b1181dc",
+    "index_sha": "7cb99ae8d68f56edbf5c3b6b87d6c7912b03445c",
+    "archive_sha": "ff9ddceb1f0742177d454c1e201c6e2c162b6323",
+    "pages_status": "in_progress",
+    "pages_conclusion": null,
+    "pages_run": 48445264044,
+    "source_runs": [
+      {
+        "id": 48445301234,
+        "status": "completed",
+        "conclusion": "skipped"
+      },
+      {
+        "id": 48445272736,
+        "status": "completed",
+        "conclusion": "skipped"
+      }
+    ],
+    "public_check": "三轮访问当期正文、首页、归档，全部返回 URL is not accessible via this tool；未取得实际HTTP响应或DOM，不能确认公开页面及部署后来源核验。"
   }
 }
