@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T02:24:59Z",
-  "sources_ok": 11,
+  "checked_at": "2026-12-10T03:23:15.205Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 6,
+  "sources_failed": 5,
   "items": [
+    {
+      "id": "a36cfe745e9b7c14adca",
+      "title": "北京增设全国首个脑机接口职称评审专业",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746003.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "科技创新治理",
+      "published_at": "2026-12-10T10:35:48+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "028d2731b1cb1096da2a",
       "title": "近300名主播编剧本骗打赏！谁在批量生产“苦命人”？",
@@ -266,16 +276,6 @@
       "date_kind": "published",
       "title_zh": "Anthropic更新使用政策并加强安全防护，禁止用户利用Claude研发破解广泛使用的密码算法的新方法",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "7eedaf685d5a360ba3a4",
-      "title": "哈萨克斯坦批准《联合国打击网络犯罪公约》",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745229.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "网络安全",
-      "published_at": "2026-12-09T05:53:14+08:00",
-      "date_kind": "published"
     },
     {
       "id": "86e59be236ca7ba4346d",
