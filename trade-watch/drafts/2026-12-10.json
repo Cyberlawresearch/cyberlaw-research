@@ -3,11 +3,123 @@
   "base_main_sha": "b16fd80d4665fc1876b2ce8eb2da0ac80140dcce",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "eu-diversify",
+      "region": "欧盟",
+      "agency": "欧盟委员会",
+      "date": "2026-12-09",
+      "stage": "正式公布立法方案，尚待通过",
+      "rank": 5,
+      "title": "欧盟正式公布DiversifyEU方案，拟扩大供应链多元化及贸易防御工具",
+      "body": "继12月8日简报报道草案后，欧盟委员会12月9日正式公布DiversifyEU一揽子方案，拟建立针对货物及服务的供应多元化工具，加快反倾销与反补贴等贸易救济，并建立ReadyEU快速应对及成员国风险分担机制。拟按供应链风险采用关税、配额、出口限制和支持措施，具体产品措施尚待确定。",
+      "scope": "关键原材料、工业中间品、战略技术及其服务供应商。",
+      "impact": "中国出口商应与欧盟客户核查采购集中度和替代来源，在长期采购及供应协议中约定潜在新增税负、配额和订单调整责任。",
+      "deadline": "12月9日公布方案；具体立法及产品措施生效时间尚未确定。",
+      "sources": [
+        {
+          "label": "欧盟委员会：正式方案公告",
+          "url": "https://cyprus.representation.ec.europa.eu/news/commission-proposes-comprehensive-package-make-eu-supply-chains-more-resilient-and-strengthen-its-2026-12-09_en"
+        }
+      ]
+    },
+    {
+      "id": "us-ndaa-chip",
+      "region": "美国",
+      "agency": "国会众议院及参议院军事委员会",
+      "date": "2026-12-08",
+      "stage": "两院文本公开，尚待审议通过",
+      "rank": 5,
+      "title": "美国国会公布2027财年国防授权法文本，纳入先进芯片和设备出口限制",
+      "body": "继12月5日简报报道立法协商后，12月8日两院军事委员会公布新版本文本。路透社9日报道，两版包含相同的芯片限制安排，涉及国会对先进芯片出口的监督、芯片追踪、扩大对华半导体设备限制及境外远程算力许可要求；众院版本另涉及中国汽车市场准入限制。",
+      "scope": "先进GPU、半导体制造设备、海外算力服务和相关供应链。",
+      "impact": "设备及芯片供应商应评估拟议限制对在手订单、维修及长期服务合同的影响；数据中心须区分已生效的BIS规则与拟议国会要求，按现行规则核验许可。",
+      "deadline": "12月8日公布文本；尚需两院完成立法及总统签署，不能视为已生效。",
+      "sources": [
+        {
+          "label": "众议院军事委员会：文本发布",
+          "url": "https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6792"
+        },
+        {
+          "label": "参议院军事委员会：文本发布",
+          "url": "https://www.armed-services.senate.gov/press-releases/senate-armed-services-committee-releases-ndaa-text"
+        },
+        {
+          "label": "路透社：芯片管制条款及立法阶段",
+          "url": "https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/"
+        }
+      ]
+    },
+    {
+      "id": "us-syria-ear",
+      "region": "美国",
+      "agency": "商务部工业与安全局（BIS）",
+      "date": "2026-12-08",
+      "stage": "出口管理条例最终规则，12月8日生效",
+      "rank": 5,
+      "title": "美国调整叙利亚出口管制国别分类，放宽普通商业物项许可要求",
+      "body": "BIS公布最终规则，将叙利亚移出EAR的E组及D:5组并纳入B组，取消基于相关国别分类的部分许可限制。普通EAR99物项原则上无需仅因目的地为叙利亚而申请出口或再出口许可，但受限制最终用户、最终用途及其他管制仍适用。",
+      "scope": "受EAR管辖的普通商业物项及部分受控物项的出口、再出口。",
+      "impact": "中资贸易企业应按物项分类、美国成分及最终用户等条件重新核查对叙业务，更新许可判定和制裁筛查流程，不能把国别分类调整等同于全面解除限制。",
+      "deadline": "规则明确12月8日生效，拟12月10日刊登联邦公报。",
+      "sources": [
+        {
+          "label": "美国联邦公报：最终规则预公开全文（2026-25027）",
+          "url": "https://public-inspection.federalregister.gov/2026-25027.pdf"
+        }
+      ]
+    },
+    {
+      "id": "us-nvidia-disclosure",
+      "region": "美国",
+      "agency": "英伟达（向证券交易委员会披露）",
+      "date": "2026-12-09",
+      "stage": "企业季度披露及内部调查，尚无处罚决定",
+      "rank": 5,
+      "title": "英伟达披露对台湾地区受控产品交付开展调查，提示潜在重大罚款风险",
+      "body": "美联社9日报道，英伟达在延期提交的季度报告中披露对台湾地区某客户受控产品交付的合规调查，提示相关罚款或处罚可能具有重大影响，未公开该客户名称，尚无监管机关最终违法认定。此次为季度报告新增风险披露，并非12月8日公布的Megaspeed补充起诉书。",
+      "scope": "先进AI芯片、台湾地区客户及服务器分销、数据中心业务。",
+      "impact": "芯片采购和分销企业应保存实际交付地点、最终用户、许可及设备流向的记录，及时向供应商核实合同履行风险和内部调查可能影响的交付安排。",
+      "deadline": "12月9日披露季度报告；调查结论和处罚时间尚未确定。",
+      "sources": [
+        {
+          "label": "美联社：季度报告披露的出口合规调查",
+          "url": "https://apnews.com/article/nvidia-sec-filing-deadline-10q-delay-4d11f1f603f376e65ce56a45adeed408"
+        }
+      ]
+    },
+    {
+      "id": "uk-swiss-fta",
+      "region": "英国、瑞士",
+      "agency": "英国商业与贸易主管部门",
+      "date": "2026-12-07",
+      "stage": "升级自贸协定正式签署，尚未生效",
+      "rank": 4,
+      "title": "英国与瑞士签署升级自贸协定，扩大服务及数字贸易合作",
+      "body": "12月7日英国与瑞士签署升级版自贸协定，涉及服务市场准入、数字贸易、专业服务及人员流动等安排。双方须完成国内批准程序，现行协定在新协定生效前继续适用。",
+      "scope": "在英国及瑞士经营的服务、金融、专业服务和数字业务企业。",
+      "impact": "在英国、瑞士设立公司的中国企业应依据具体服务承诺及经营实体资格评估新安排，跨境服务合同暂按现行规则履行，不提前假定享受新协定待遇。",
+      "deadline": "12月7日签署；生效日尚待双方完成国内程序。",
+      "sources": [
+        {
+          "label": "英国政府：签署公告",
+          "url": "https://www.gov.uk/government/news/uk-signs-best-ever-services-trade-deal-with-switzerland"
+        },
+        {
+          "label": "英国政府：升级协定结论摘要",
+          "url": "https://www.gov.uk/government/publications/uk-switzerland-enhanced-free-trade-agreement-conclusion-summary"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "US": "BIS正式规则、国会两院文本发布、企业季度披露及OFAC检索",
+    "EU": "欧委会正式DiversifyEU方案",
+    "UK": "英国瑞士升级协定签署"
+  },
   "last_error": null,
   "next_actions": [
-    "八个法域及半导体专项检索",
-    "核验、去重、编撰及发布"
+    "补查日本韩国、印度加拿大澳大利亚及最新贸易救济",
+    "最终去重和来源核对"
   ]
 }
