@@ -3,13 +3,37 @@
   "column": "brief",
   "state": "draft",
   "page": "articles/2026-12-10-tech-law-brief.html",
-  "updated_at": "2026-12-10T19:02:20+08:00",
+  "updated_at": "2026-12-10T19:06:57.229+08:00",
   "base_main_sha": "5fb42ed05fcc4a36c8b96d19abb3ad1e3fe437fd",
   "phase": "final_review",
   "items": [
     {
+      "date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "jurisdiction": "中国",
+      "agency": "中央经济工作会议",
+      "title": "中央经济工作会议部署完善人工智能治理和风险防范处置体系",
+      "original_title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+      "source_name": "新京报（新华社）",
+      "url": "https://www.bjnews.com.cn/detail/1796895335129194.html",
+      "fact": "12月9日至10日，中央经济工作会议在北京举行，部署2027年经济工作。会议提出深入实施人工智能相关发展行动，完善人工智能治理及风险应对体系、保障网络与数据安全，并加强对人工智能就业影响的监测评估和应对。",
+      "legal_status": "中央经济工作部署",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月3日至9日历史新闻记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      },
       "id": "research-item-1",
-      "key": "20261210-1",
+      "key": "20261210-1"
+    },
+    {
+      "id": "research-item-2",
+      "key": "20261210-2",
       "date": "2026-12-09",
       "event_date": "2026-12-09",
       "jurisdiction": "中国",
@@ -18,7 +42,7 @@
       "original_title": "商务部等8部门关于印发《数字贸易重点领域指导目录》的通知",
       "source_name": "商务部",
       "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_1a2a252556fb4ff9be75feed4d038acf.html",
-      "fact": "12月9日，商务部公开八部门联合印发的《数字贸易重点领域指导目录》。文件于11月25日签署，明确数字贸易发展导向，供各地商务、网信、数据、外汇等主管部门结合实际支持数字贸易发展时参考。",
+      "fact": "12月9日，商务部公开八部门联合印发的《数字贸易重点领域指导目录》。文件于11月25日签署，明确数字贸易发展导向，供各地商务、网信、数据、外汇等主管部门结合实际支持数字贸易发展时参考。商务部同期解读称，目录涵盖29项重点细分领域，包括人工智能、云计算、网络数据安全、跨境平台及数据交易等。",
       "legal_status": "指导目录公开发布",
       "domestic": true,
       "source_checked": true,
@@ -29,20 +53,26 @@
       "outlook": "",
       "source_evidence": {
         "direct_open_success": true
-      }
+      },
+      "additional_sources": [
+        {
+          "title": "商务部服贸司负责人解读《数字贸易重点领域指导目录》",
+          "url": "https://www.mofcom.gov.cn/zwgk/zcjd/art/2026/art_1ec2167b04074bc6b3bac9b457b7d17d.html"
+        }
+      ]
     },
     {
-      "id": "research-item-2",
-      "key": "20261210-2",
+      "id": "research-item-3",
+      "key": "20261210-3",
       "date": "2026-12-10",
       "event_date": "2026-12-10",
       "jurisdiction": "中国",
       "agency": "外交部",
-      "title": "外交部回应美国拟要求登记下载中国人工智能工具的人员",
+      "title": "美国两党议员提出开源人工智能工具上传下载登记法案，外交部回应",
       "original_title": "2026年12月10日外交部发言人毛宁主持例行记者会",
       "source_name": "外交部",
       "url": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261210_12076983.shtml",
-      "fact": "12月10日，外交部就美国国会议员提出的追踪法案作出回应。该提案拟要求美国境内线上平台登记下载中国人工智能工具的用户；外交部表示，各国应加强人工智能治理合作，反对泛化国家安全概念限制其他国家。",
+      "fact": "12月9日，美国众议员Josh Gottheimer和John Moolenaar提出TRACE法案，拟要求美国开源平台对上传或下载中国等被美方列为外国对手的国家所开发的高能力人工智能模型、智能体及黑客工具的用户进行身份登记。12月10日，外交部就此表示，应加强人工智能治理合作，反对泛化国家安全概念限制其他国家。",
       "legal_status": "外交部回应域外立法提案",
       "domestic": true,
       "source_checked": true,
@@ -53,7 +83,13 @@
       "outlook": "",
       "source_evidence": {
         "direct_open_success": true
-      }
+      },
+      "additional_sources": [
+        {
+          "title": "RELEASE: Gottheimer, Moolenaar Introduce Bipartisan Legislation to Stop Cybercriminals from Using Open Source AI Hacking Tools",
+          "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
+        }
+      ]
     },
     {
       "date": "2026-12-09",
@@ -76,8 +112,8 @@
       "source_evidence": {
         "direct_open_success": true
       },
-      "id": "research-item-3",
-      "key": "20261210-3"
+      "id": "research-item-4",
+      "key": "20261210-4"
     },
     {
       "date": "2026-12-09",
@@ -100,8 +136,8 @@
       "source_evidence": {
         "direct_open_success": true
       },
-      "id": "research-item-4",
-      "key": "20261210-4"
+      "id": "research-item-5",
+      "key": "20261210-5"
     },
     {
       "date": "2026-12-09",
@@ -124,8 +160,8 @@
       "source_evidence": {
         "direct_open_success": true
       },
-      "id": "research-item-5",
-      "key": "20261210-5"
+      "id": "research-item-6",
+      "key": "20261210-6"
     },
     {
       "date": "2026-12-10",
@@ -148,12 +184,36 @@
       "source_evidence": {
         "direct_open_success": true
       },
-      "id": "research-item-6",
-      "key": "20261210-6"
+      "id": "research-item-7",
+      "key": "20261210-7"
     },
     {
-      "id": "research-item-7",
-      "key": "20261210-7",
+      "date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "jurisdiction": "中国",
+      "agency": "中央网信办、武汉市人民政府",
+      "title": "武汉发布人工智能安全协同治理中心服务能力清单",
+      "original_title": "第三届网络安全创新论坛开幕",
+      "source_name": "中国网信网",
+      "url": "https://www.cac.gov.cn/2026-12/10/c_1798660091608346.htm",
+      "fact": "12月10日，中国网信网披露前一日在武汉举行的网络安全创新论坛情况。论坛发布武汉市人工智能安全协同治理中心服务能力清单，并展示人工智能安全治理、个人信息保护及关键信息基础设施保护等典型案例。中央网信办有关负责人提出完善分级分类安全监管机制。",
+      "legal_status": "治理服务清单发布及政策部署",
+      "domestic": true,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月3日至9日历史新闻记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      },
+      "id": "research-item-8",
+      "key": "20261210-8"
+    },
+    {
+      "id": "research-item-9",
+      "key": "20261210-9",
       "date": "2026-12-09",
       "event_date": "2026-12-09",
       "jurisdiction": "英国",
@@ -196,8 +256,8 @@
       "source_evidence": {
         "direct_open_success": true
       },
-      "id": "research-item-8",
-      "key": "20261210-8"
+      "id": "research-item-10",
+      "key": "20261210-10"
     },
     {
       "date": "2026-12-09",
@@ -220,8 +280,8 @@
       "source_evidence": {
         "direct_open_success": true
       },
-      "id": "research-item-9",
-      "key": "20261210-9"
+      "id": "research-item-11",
+      "key": "20261210-11"
     },
     {
       "date": "2026-12-09",
@@ -244,19 +304,19 @@
       "source_evidence": {
         "direct_open_success": true
       },
-      "id": "research-item-10",
-      "key": "20261210-10"
+      "id": "research-item-12",
+      "key": "20261210-12"
     },
     {
       "date": "2026-12-09",
       "event_date": "2026-12-09",
       "jurisdiction": "韩国",
       "agency": "广播媒体通信委员会",
-      "title": "韩国对速卖通处以13亿韩元罚款，责令纠正付费会员违规行为",
-      "original_title": "‘알리익스프레스’에 과징금 13억 원 부과",
-      "source_name": "韩国广播媒体通信委员会",
-      "url": "https://www.kmcc.go.kr/user.do?boardId=1113&boardSeq=69953&mode=view&page=A05030000",
-      "fact": "12月9日，韩国广播媒体通信委员会宣布对速卖通处以13亿韩元罚款并责令整改。监管机构认定其付费会员服务存在未确认用户真实订阅意愿、限制解约退款、夸大免费试用权益以及未披露重要合同条件等违反电信事业法的行为。",
+      "title": "韩国对速卖通处以13.14亿韩元罚款，责令纠正付费会员违规行为",
+      "original_title": "'알리익스프레스'에 과징금 13억 원 부과",
+      "source_name": "韩国政府政策简报（广播媒体通信委员会）",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792965&pageIndex=1&repCode=C00005",
+      "fact": "12月9日，韩国广播媒体通信委员会宣布对速卖通处以13.14亿韩元罚款并责令整改。监管机构认定其付费会员服务存在未确认用户真实订阅意愿、限制解约退款、夸大免费试用权益以及未披露重要合同条件等违反电信事业法的行为。",
       "legal_status": "行政处罚及整改命令",
       "domestic": false,
       "source_checked": true,
@@ -268,8 +328,8 @@
       "source_evidence": {
         "direct_open_success": true
       },
-      "id": "research-item-11",
-      "key": "20261210-11"
+      "id": "research-item-13",
+      "key": "20261210-13"
     },
     {
       "date": "2026-12-10",
@@ -278,8 +338,8 @@
       "agency": "广播媒体通信委员会",
       "title": "韩国研究强化人工智能服务用户选择权的法律制度",
       "original_title": "인공지능서비스 이용자 선택권 보장 제도 민관이 함께 마련한다",
-      "source_name": "韩国广播媒体通信委员会",
-      "url": "https://www.kmcc.go.kr/user.do?boardId=1113&boardSeq=69964&mode=view&page=A05030000",
+      "source_name": "韩国政府政策简报（广播媒体通信委员会）",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793190&pWise=mSub&pWiseSub=C4",
       "fact": "12月10日，韩国广播媒体通信委员会召开人工智能服务用户保护政企协商机制第三次会议，讨论如何保障用户选择权。与会者研究现行规则适用于人工智能服务的局限、法律完善及经营者自主改进方向，委员会将参考讨论结果研究制度改革。",
       "legal_status": "监管机构政策研讨",
       "domestic": false,
@@ -292,11 +352,35 @@
       "source_evidence": {
         "direct_open_success": true
       },
-      "id": "research-item-12",
-      "key": "20261210-12"
+      "id": "research-item-14",
+      "key": "20261210-14"
+    },
+    {
+      "date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "jurisdiction": "美国",
+      "agency": "美国国会",
+      "title": "美国国防授权法案协商文本纳入三项先进芯片出口管制提案",
+      "original_title": "US export curbs on Nvidia chips, ASML tools set to pass Congress",
+      "source_name": "The Edge Malaysia（彭博社）",
+      "url": "https://theedgemalaysia.com/node/829013",
+      "fact": "12月8日晚，美国众议院公布2027财年国防授权法案协商文本，彭博社9日报道其中纳入AI Overwatch Act、MATCH Act和Chip Security Act三项提案。拟议措施涉及至少18个月的先进芯片对华销售限制、境外远程算力使用、半导体制造设备销售及维修许可，并要求建立先进芯片位置追踪或库存监测机制。相关文本仍待国会表决。",
+      "legal_status": "国会协商文本公布；尚未生效",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月3日至9日历史新闻记录，未见同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true
+      },
+      "id": "research-item-15",
+      "key": "20261210-15"
     }
   ],
-  "news_count": 12,
+  "news_count": 15,
   "coverage": {
     "history_dates": [
       "2026-12-03",
@@ -308,6 +392,11 @@
       "2026-12-09"
     ],
     "domestic_sources": [
+      {
+        "source": "新京报（新华社）",
+        "entry_url": "https://www.bjnews.com.cn/detail/1796895335129194.html",
+        "status": "checked_with_candidates"
+      },
       {
         "source": "商务部",
         "entry_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_1a2a252556fb4ff9be75feed4d038acf.html",
@@ -339,6 +428,11 @@
         "status": "checked_with_candidates"
       },
       {
+        "source": "中国网信网",
+        "entry_url": "https://www.cac.gov.cn/2026-12/10/c_1798660091608346.htm",
+        "status": "checked_with_candidates"
+      },
+      {
         "source": "国家数据局通知公告",
         "entry_url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/list/index_pc_1.html",
         "status": "checked_no_qualifying_item",
@@ -349,6 +443,11 @@
         "entry_url": "https://www.xinhuanet.com/legal/20261208/4e0a54b4fea14b10a72b44231c368474/c.html",
         "status": "checked_no_qualifying_item",
         "notes": "MCN案件12月8日已刊，剔除"
+      },
+      {
+        "source": "商务部政策解读",
+        "entry_url": "https://www.mofcom.gov.cn/zwgk/zcjd/art/2026/art_1ec2167b04074bc6b3bac9b457b7d17d.html",
+        "status": "checked_with_candidates"
       }
     ],
     "international_sources": [
@@ -373,13 +472,18 @@
         "status": "checked_with_candidates"
       },
       {
-        "source": "韩国广播媒体通信委员会",
-        "entry_url": "https://www.kmcc.go.kr/user.do?boardId=1113&boardSeq=69953&mode=view&page=A05030000",
+        "source": "韩国政府政策简报（广播媒体通信委员会）",
+        "entry_url": "https://m.korea.kr/briefing/pressReleaseView.do?gubun=pressRelease&newsId=156792965&pageIndex=1&repCode=C00005",
         "status": "checked_with_candidates"
       },
       {
-        "source": "韩国广播媒体通信委员会",
-        "entry_url": "https://www.kmcc.go.kr/user.do?boardId=1113&boardSeq=69964&mode=view&page=A05030000",
+        "source": "韩国政府政策简报（广播媒体通信委员会）",
+        "entry_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793190&pWise=mSub&pWiseSub=C4",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "The Edge Malaysia（彭博社）",
+        "entry_url": "https://theedgemalaysia.com/node/829013",
         "status": "checked_with_candidates"
       },
       {
@@ -391,27 +495,70 @@
         "source": "BleepingComputer",
         "entry_url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
         "status": "access_failed"
+      },
+      {
+        "source": "美国众议员Gottheimer办公室",
+        "entry_url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+        "status": "checked_with_candidates"
       }
     ],
-    "notes": "国内中央机关、地方、标准、司法及媒体主题反查已开展；日韩越当地语言关键词检索已开展，越南未核实可用条目。欧洲扩展、其他国内部门逐项巡视未完成，未核验候选剔除。"
+    "notes": "国内中央机关、地方、标准、司法及媒体主题反查已开展；日韩越当地语言关键词检索已开展，越南未核实可用条目。欧洲扩展、其他国内部门逐项巡视未完成，未核验候选剔除。 复扫发现18:06发布的中央经济工作会议通稿，以及NDAA协商文本芯片出口管制条款、TRACE提案及中方回应；上述事项均已核对具体正文。",
+    "domestic_low_count_review": {
+      "required": false
+    },
+    "domestic_source_groups_pending": [
+      "人大、科技部、发改委、金融监管、最高法最高检等逐源完整巡视",
+      "其他重点地方和国内专业媒体逐源完整巡视"
+    ],
+    "international_source_groups_pending": [
+      "欧盟成员国监管机关、英国其他监管机关、日本韩国越南扩展、其他法域及国际组织完整巡视"
+    ]
   },
   "checks": {
-    "sources": false,
-    "legal_status": false,
-    "original_titles": false,
-    "timeliness": false,
-    "seven_day_history_deduplication": false,
-    "previous_day_event_deduplication": false,
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "local_language_scan_korea_japan_vietnam": false,
     "domestic_major_omission_review": false,
-    "final_recent_rescan": false
+    "domestic_under_six_special_search": false,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": false,
+    "final_recent_rescan": true,
+    "prior_background_checked": false,
+    "background_outlook": false,
+    "all_sources_successfully_accessed": false
   },
   "next_actions": [
-    "复扫中央经济工作会议及近期新进展，准备正式提交"
+    "原子正式提交正文及入口并检查Pages"
   ],
   "last_error": null,
   "publication": {
     "commit_sha": null,
     "pages_run_id": null,
     "online_verified": null
-  }
+  },
+  "distribution": {
+    "domestic": 8,
+    "foreign": 7
+  },
+  "checked_at": "2026-12-10T19:06:57.229+08:00",
+  "last_news_scan_at": "2026-12-10T19:06:57.229+08:00",
+  "deduplication": {
+    "reviewed_dates": [
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
+    ],
+    "method": "逐条对照近7期核验记录与12月9日正文，MCN同案重复报道剔除，国防授权法案新协商文本区别于此前听证及提案。",
+    "carryover_exceptions": []
+  },
+  "mode": "fact_only",
+  "analysis_pending": true
 }
