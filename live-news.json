@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T14:18:48.519Z",
+  "checked_at": "2026-12-10T15:24:20Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -148,18 +148,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "d6e0f165296331d77dcc",
-      "title": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
-      "url": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "安全研究机构披露疑似俄语网络间谍团伙针对哈萨克斯坦和乌兹别克斯坦的国防及能源机构开展攻击",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "6194098cd7d0ae2c9975",
       "title": "G7 Cybersecurity Working Group concludes its 2026 session in Paris",
       "url": "https://digital-strategy.ec.europa.eu/en/news/g7-cybersecurity-working-group-concludes-its-2026-session-paris",
@@ -193,6 +181,30 @@
       "published_at": "2026-12-10",
       "date_kind": "published",
       "title_zh": "德国警方联合多国执法机构摧毁Chaos勒索软件团伙网络基础设施，乌克兰警方逮捕4名嫌疑人",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "d0c85415aaa78f0acf4b",
+      "title": "Nestlé confirms cyberattack impacting customer, partner data",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "雀巢确认遭网络攻击，员工、消费者及商业伙伴的数据被窃，受影响人数尚未公布",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f334727954285be19ef1",
+      "title": "Major Australian grocery chain takes down online platforms following cyber incident",
+      "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "澳大利亚零售商伍尔沃斯遭网络攻击，关闭网站、应用程序及会员服务，已通报澳大利亚和新西兰政府",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -275,18 +287,6 @@
       "published_at": "2026-12-09",
       "date_kind": "published",
       "title_zh": "IBM旗下HashiCorp确认HCP Terraform云环境遭未经授权访问，已暂停相关云服务，客户数据是否受影响仍在调查",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "671702f3fca85e443399",
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-09",
-      "date_kind": "published",
-      "title_zh": "微软披露ClickFix攻击活动滥用开源编程智能体OpenCode窃取用户数据",
       "translation_model": "assistant-zh-v1"
     },
     {
