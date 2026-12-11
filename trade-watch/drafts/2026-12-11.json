@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
   "base_main_sha": "6b1abbbf3a07c681fba6ec6238bcde3220451efd",
-  "phase": "source_verified",
-  "publication_ready": false,
+  "phase": "publication_ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "us-truce",
@@ -192,10 +192,16 @@
     "retries": 1
   },
   "next_actions": [
-    "核对最终来源实际链接并生成三页"
+    "写入正文、首页及归档，回读与部署验收"
   ],
   "deduplication": {
     "dates": "2026-12-04至2026-12-10",
     "status": "七期完整正文读取及标题回查；汽车法案为独立众院通过，英伟达为新的合同所有权安排，钢货架为美国案而非加拿大案"
+  },
+  "final_scan": "2026-12-11 morning: December 10–11 latest Reuters and official Federal Register checks; no further verified independent items selected",
+  "source_verification": {
+    "count": 9,
+    "all_opened": true,
+    "query_ampersand": "韩国来源 URL 中 & 将编码为 &amp;，解析后恢复原 URL"
   }
 }
