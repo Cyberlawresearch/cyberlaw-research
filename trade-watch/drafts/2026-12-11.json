@@ -3,10 +3,38 @@
   "base_main_sha": "6b1abbbf3a07c681fba6ec6238bcde3220451efd",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "us-truce",
+      "title": "美国总统表示拟延长中美贸易休战",
+      "source": "https://www.reuters.com/world/china/trump-says-us-will-extend-trade-truce-with-china-2026-12-10/",
+      "status": "已打开，政策表态"
+    },
+    {
+      "id": "us-car",
+      "title": "美国众议院通过中国汽车限制法案",
+      "source": "https://www.reuters.com/world/fate-us-chinese-car-ban-remains-doubt-despite-house-vote-2026-12-10/",
+      "status": "已打开，众院通过"
+    },
+    {
+      "id": "us-nvidia",
+      "title": "英伟达提出保留区域云客户芯片所有权",
+      "source": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/",
+      "status": "已打开，企业承诺"
+    }
+  ],
+  "coverage": {
+    "US": "BIS、联邦公报、OFAC、路透已查，候选核验中",
+    "EU": "委员会、理事会、媒体检索，DiversifyEU已刊",
+    "UK": "政府公告检索",
+    "Japan": "经产省检索",
+    "Korea": "产业通商部检索，汽车贸易金融候选",
+    "India": "DGTR检索",
+    "Canada": "CBSA检索",
+    "Australia": "贸易救济委员会检索"
+  },
   "last_error": null,
   "next_actions": [
-    "法域巡视、近7期去重、逐条来源核验"
+    "核对反规避、双反公告全文、终扫和去重"
   ]
 }
