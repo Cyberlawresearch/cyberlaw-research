@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T17:25:22.397Z",
-  "sources_ok": 12,
+  "checked_at": "2026-12-11T19:48:49.314Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 4,
   "items": [
     {
       "id": "e35f5455754c472157fa",
@@ -16,6 +16,16 @@
       "date_kind": "published",
       "title_zh": "黄仁勋出席美国众议院情报委员会闭门听证会，议员对芯片出口管制执行仍存疑虑",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "60e7f5bc1650fa38928e",
+      "title": "内地与澳门“跨境支付通”12月14日上线 支持双向即时跨境转账",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747269.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-11T23:40:29+08:00",
+      "date_kind": "published"
     },
     {
       "id": "1a45c7163a43cb07932f",
@@ -100,14 +110,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "d11ee9d50db31d268784",
-      "title": "罚没金额1.99亿元 市场监管总局公布13件民生领域违法广告典型案例",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746867.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-11T15:18:17+08:00",
-      "date_kind": "published"
+      "id": "ce55a6ec022abdc65a5d",
+      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "美国劳工部协调各州应对失业保险系统遭网络攻击事件，十余州服务中断",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "0d050d0a2e1157bddd6e",
@@ -314,30 +326,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "46204eab7c6d03a8973e",
-      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
-      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
-      "source": "美国《联邦公报》",
-      "source_id": "federal-register-bis",
-      "category": "芯片与算力",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "美国商务部放宽对叙利亚出口管制，先进计算物项仍须符合许可要求，但适用更宽松的审查政策及部分许可例外",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1dbaedce1ca1b37a3fff",
-      "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
-      "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "加拿大公民实验室发现泰国反对党领导人手机感染新型Paragon间谍软件，可持续窃取通信信息",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "01a2e0ff684fa2db2ccc",
       "title": "FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions",
       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
@@ -347,6 +335,18 @@
       "published_at": "2026-12-10",
       "date_kind": "published",
       "title_zh": "美国FTC联合五州起诉理财应用Rocket Money，指控其虚假宣传省钱效果、设置退订障碍，拟以2750万美元达成和解",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "46204eab7c6d03a8973e",
+      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+      "source": "美国《联邦公报》",
+      "source_id": "federal-register-bis",
+      "category": "芯片与算力",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "美国商务部放宽对叙利亚出口管制，先进计算物项仍须符合许可要求，但适用更宽松的审查政策及部分许可例外",
       "translation_model": "assistant-zh-v1"
     }
   ],
