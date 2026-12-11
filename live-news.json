@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T16:26:21.765Z",
+  "checked_at": "2026-12-11T17:25:22.397Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
+    {
+      "id": "e35f5455754c472157fa",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-11T07:59:00-08:00",
+      "date_kind": "published",
+      "title_zh": "黄仁勋出席美国众议院情报委员会闭门听证会，议员对芯片出口管制执行仍存疑虑",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "1a45c7163a43cb07932f",
       "title": "中国官方就电信网络诈骗问题约谈哔哩哔哩平台",
@@ -66,6 +78,16 @@
       "date_kind": "published"
     },
     {
+      "id": "44aab8ce40facf97eaff",
+      "title": "湖北建立网络餐饮“互联网+AI监管”系统",
+      "url": "https://www.chinanews.com/cj/2026/12-11/10746943.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-11T16:34:34+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "614cdcfa2c6d4773419e",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
@@ -88,14 +110,16 @@
       "date_kind": "published"
     },
     {
-      "id": "e52a351d7b2174a48bd3",
-      "title": "“开盒”、裸聊威胁……起底网络恶势力“蝎门”黑恶敛财链",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746818.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-11T13:54:53+08:00",
-      "date_kind": "published"
+      "id": "0d050d0a2e1157bddd6e",
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "德国警方披露已查封Chaos勒索软件团伙网站，确认该团伙与BlackSuit系同一组织，4名嫌疑人在乌克兰被捕",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "b53b9adbc16472c2d210",
@@ -290,6 +314,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "46204eab7c6d03a8973e",
+      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+      "source": "美国《联邦公报》",
+      "source_id": "federal-register-bis",
+      "category": "芯片与算力",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "美国商务部放宽对叙利亚出口管制，先进计算物项仍须符合许可要求，但适用更宽松的审查政策及部分许可例外",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "1dbaedce1ca1b37a3fff",
       "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
       "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
@@ -311,42 +347,6 @@
       "published_at": "2026-12-10",
       "date_kind": "published",
       "title_zh": "美国FTC联合五州起诉理财应用Rocket Money，指控其虚假宣传省钱效果、设置退订障碍，拟以2750万美元达成和解",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f956fb7669a3f649e6e4",
-      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "美国得克萨斯州、马里兰州确认失业救济系统因网络安全事件中断，美国劳工部已就波及多州的网络攻击启动刑事调查",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "46204eab7c6d03a8973e",
-      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
-      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
-      "source": "美国《联邦公报》",
-      "source_id": "federal-register-bis",
-      "category": "芯片与算力",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "美国商务部放宽对叙利亚出口管制，先进计算物项仍须符合许可要求，但适用更宽松的审查政策及部分许可例外",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "38239fe1baf98aeb03d2",
-      "title": "UK’s governing Labour Party hit by cyber incident",
-      "url": "https://therecord.media/uk-labour-party-cyberattack",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "英国执政党工党因网络安全事件暂停数字竞选及会员管理工具，正核查个人信息是否受到影响",
       "translation_model": "assistant-zh-v1"
     }
   ],
