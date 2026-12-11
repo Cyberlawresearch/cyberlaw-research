@@ -1,10 +1,62 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T19:48:49.314Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-11T20:43:09.677938+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "1b26112c146fc375fa5d",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-11T15:16:48-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "7d1b3c3c2e08f88f8bdb",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-11T13:20:25-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "0d050d0a2e1157bddd6e",
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-11T12:09:20-05:00",
+      "date_kind": "published",
+      "title_zh": "德国警方披露已查封Chaos勒索软件团伙网站，确认该团伙与BlackSuit系同一组织，4名嫌疑人在乌克兰被捕",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "50f4aacab0e1e96f4368",
+      "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+      "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-11T16:28:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "3ba506ed22e3b9baecbc",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-11T16:05:06+00:00",
+      "date_kind": "published"
+    },
     {
       "id": "e35f5455754c472157fa",
       "title": "Jensen Huang had another bad day in Congress",
@@ -38,9 +90,9 @@
       "date_kind": "published"
     },
     {
-      "id": "76f26a22792e0ac25551",
+      "id": "71dd0fcafc2cbc669ad3",
       "title": "（粤港澳大湾区）横琴与澳门签署个人信息跨境流动标准合同",
-      "url": "https://www.chinanews.com/dwq/2026/12-11/10747254.shtml",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-11/10747254.shtml",
       "source": "中国新闻网",
       "source_id": "cns-scroll",
       "category": "个人信息与数据",
@@ -55,6 +107,16 @@
       "source_id": "cns-finance",
       "category": "人工智能治理",
       "published_at": "2026-12-11T22:58:48+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "ba967d58fec67289460f",
+      "title": "河南办超硬材料产业对接合作大会探产业与人工智能新融合",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747180.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-11T22:12:00+08:00",
       "date_kind": "published"
     },
     {
@@ -78,6 +140,18 @@
       "date_kind": "published"
     },
     {
+      "id": "3eb49802400ec65bef1c",
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-11T05:58:58-05:00",
+      "date_kind": "published",
+      "title_zh": "GitHub公布5月网络安全事件调查进展：约4300个内部代码仓库遭入侵，未发现客户数据受到影响",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "61c148fff5673e3d6710",
       "title": "公安部派工作组赴柬埔寨与柬警方实地踏勘电诈园区",
       "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747061.shtml",
@@ -88,14 +162,16 @@
       "date_kind": "published"
     },
     {
-      "id": "44aab8ce40facf97eaff",
-      "title": "湖北建立网络餐饮“互联网+AI监管”系统",
-      "url": "https://www.chinanews.com/cj/2026/12-11/10746943.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
+      "id": "b54d0e4b953a6716ad0a",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
       "category": "人工智能治理",
-      "published_at": "2026-12-11T16:34:34+08:00",
-      "date_kind": "published"
+      "published_at": "2026-12-11T04:34:17-05:00",
+      "date_kind": "published",
+      "title_zh": "F5警告其网络访问管理及人工智能安全产品的两处零日漏洞已遭利用，敦促客户安装修复补丁",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "614cdcfa2c6d4773419e",
@@ -110,6 +186,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "70e95a10eac110f1aa83",
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-11T02:04:46-05:00",
+      "date_kind": "published",
+      "title_zh": "媒体称美国网络司令部内部网络遭入侵，五角大楼另遭软件供应链攻击",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "ce55a6ec022abdc65a5d",
       "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
       "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
@@ -119,18 +207,6 @@
       "published_at": "2026-12-11",
       "date_kind": "published",
       "title_zh": "美国劳工部协调各州应对失业保险系统遭网络攻击事件，十余州服务中断",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "0d050d0a2e1157bddd6e",
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "德国警方披露已查封Chaos勒索软件团伙网站，确认该团伙与BlackSuit系同一组织，4名嫌疑人在乌克兰被捕",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -155,42 +231,6 @@
       "published_at": "2026-12-11",
       "date_kind": "published",
       "title_zh": "欧盟与英国举行第四次网络安全对话，讨论关键服务保护、人工智能安全及网络犯罪应对合作",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "b54d0e4b953a6716ad0a",
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "F5警告其网络访问管理及人工智能安全产品的两处零日漏洞已遭利用，敦促客户安装修复补丁",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "70e95a10eac110f1aa83",
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "媒体称美国网络司令部内部网络遭入侵，五角大楼另遭软件供应链攻击",
-      "translation_model": "assistant-zh-v1",
-      "source": "BleepingComputer"
-    },
-    {
-      "id": "3eb49802400ec65bef1c",
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "GitHub公布5月网络安全事件调查进展：约4300个内部代码仓库遭入侵，未发现客户数据受到影响",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -278,6 +318,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "dbf968afd9cc379e8481",
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-10T21:09:57+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "854f72304e0671a025ee",
       "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
       "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
@@ -288,73 +338,13 @@
       "date_kind": "published",
       "title_zh": "美国众议员称，FBI遭网络攻击致至少10万人个人信息泄露，要求局长就两起数据泄露事件出席听证会",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f2d3f2389a4558309ed1",
-      "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
-      "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-10T14:21:00+00:00",
-      "date_kind": "published",
-      "title_zh": "雀巢确认员工、消费者和商业伙伴数据遭未经授权访问，两支黑客组织声称对此负责",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c1b65caf1aeacb097080",
-      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
-      "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-10T05:00:00-08:00",
-      "date_kind": "published",
-      "title_zh": "安全研究人员披露多国移民管理系统漏洞致数百万人的护照及旅行信息暴露，相关漏洞现已修复",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "dc2b27ca8faded0f6608",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-10T12:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国CISA将4个漏洞列入已知遭利用漏洞目录",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "01a2e0ff684fa2db2ccc",
-      "title": "FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
-      "source": "美国联邦贸易委员会",
-      "source_id": "ftc",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "美国FTC联合五州起诉理财应用Rocket Money，指控其虚假宣传省钱效果、设置退订障碍，拟以2750万美元达成和解",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "46204eab7c6d03a8973e",
-      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
-      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
-      "source": "美国《联邦公报》",
-      "source_id": "federal-register-bis",
-      "category": "芯片与算力",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "美国商务部放宽对叙利亚出口管制，先进计算物项仍须符合许可要求，但适用更宽松的审查政策及部分许可例外",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 22,
-    "pending": 0,
+    "translated": 17,
+    "pending": 5,
     "error": null
   }
 }
