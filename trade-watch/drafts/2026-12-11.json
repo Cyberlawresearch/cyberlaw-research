@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "base_main_sha": "6b1abbbf3a07c681fba6ec6238bcde3220451efd",
-  "phase": "publication_ready",
+  "phase": "main_written_pending_pages",
   "publication_ready": true,
   "items": [
     {
@@ -192,7 +192,7 @@
     "retries": 1
   },
   "next_actions": [
-    "写入正文、首页及归档，回读与部署验收"
+    "核验最终提交 Pages 与公开页面及部署后来源"
   ],
   "deduplication": {
     "dates": "2026-12-04至2026-12-10",
@@ -203,5 +203,68 @@
     "count": 9,
     "all_opened": true,
     "query_ampersand": "韩国来源 URL 中 & 将编码为 &amp;，解析后恢复原 URL"
+  },
+  "publication_attempt": {
+    "date": "2026-12-11",
+    "commit": "98f0577a34b4061d9b1bb7a398d01429797bdec8",
+    "main_files": {
+      "issue": true,
+      "index": true,
+      "archive": true
+    },
+    "readback": {
+      "count": 9,
+      "archive_count": 94,
+      "source_links_match": true
+    },
+    "workflows": [
+      {
+        "name": "Trade Watch source diagnostics",
+        "status": "completed",
+        "conclusion": "skipped",
+        "id": 48687171714,
+        "sha": "98f0577a34b4061d9b1bb7a398d01429797bdec8"
+      },
+      {
+        "name": "Trade Watch publication guard",
+        "status": "in_progress",
+        "conclusion": null,
+        "id": 48687171687,
+        "sha": "98f0577a34b4061d9b1bb7a398d01429797bdec8"
+      },
+      {
+        "name": "Trade Watch source diagnostics",
+        "status": "completed",
+        "conclusion": "skipped",
+        "id": 48687164107,
+        "sha": "98f0577a34b4061d9b1bb7a398d01429797bdec8"
+      },
+      {
+        "name": "Deploy static site to Pages",
+        "status": "queued",
+        "conclusion": null,
+        "id": 48687163526,
+        "sha": "98f0577a34b4061d9b1bb7a398d01429797bdec8"
+      },
+      {
+        "name": "Trade Watch publication guard",
+        "status": "completed",
+        "conclusion": "success",
+        "id": 48687164169,
+        "sha": "98f0577a34b4061d9b1bb7a398d01429797bdec8"
+      }
+    ],
+    "public_verification": {
+      "status": "not_verified",
+      "action": "web.open",
+      "paths": [
+        "issues/2026-12-11.html",
+        "index.html",
+        "archive.html"
+      ],
+      "error": "URL is not accessible via this tool",
+      "attempts": 3
+    },
+    "source_check": "deployment-specific result not verified"
   }
 }
