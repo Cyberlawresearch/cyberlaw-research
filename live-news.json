@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T05:20:38.010Z",
+  "checked_at": "2026-12-11T06:26:59.403Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
+    {
+      "id": "e52a351d7b2174a48bd3",
+      "title": "“开盒”、裸聊威胁……起底网络恶势力“蝎门”黑恶敛财链",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746818.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-11T13:54:53+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "05dcca483051ee779679",
       "title": "江苏出台15条举措保障企业要素 加码算力绿电等新型供给",
@@ -148,25 +158,15 @@
       "date_kind": "published"
     },
     {
-      "id": "c9e4fc130824ed949b00",
-      "title": "上海临港升级AI出海服务体系",
-      "url": "https://www.sh.chinanews.com.cn/jinrong/2026-12-10/151857.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-10T11:11+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "157522e8de9b10b3b123",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-09T16:38-08:00",
+      "id": "f334727954285be19ef1",
+      "title": "Major Australian grocery chain takes down online platforms following cyber incident",
+      "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
       "date_kind": "published",
-      "title_zh": "英伟达在最新季度报告中披露出口管制合规风险，警告相关违规事项可能导致重大罚款",
+      "title_zh": "澳大利亚零售集团Woolworths遭网络攻击，暂停线上购物及会员服务，澳新两国政府已获通报",
       "translation_model": "assistant-zh-v1"
     },
     {
