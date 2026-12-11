@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-11",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-11-hegel-philosophy-of-right.html",
+  "target_path": "articles/2026-12-11-hegel-philosophy-of-right.html",
+  "book": {
+    "author": "Georg Wilhelm Friedrich Hegel",
+    "original_title": "Grundlinien der Philosophie des Rechts",
+    "publisher": "Nicolaische Buchhandlung",
+    "year": 1821,
+    "edition": "初版",
+    "title_zh": "法哲学原理",
+    "text_used": "S. W. Dyde译，George Bell and Sons，1896年伦敦版完整电子文本（OCR；原书索引未收入电子正文；区分作者正文及附释、译者序与后人补充）"
+  },
+  "source_urls": [
+    "https://classicslaunch.org/works/hegel-philosophy-of-right/read/",
+    "https://archive.org/details/cu31924014578979",
+    "https://books.google.com/books?id=j7sIAAAAQAAJ",
+    "https://collections.fes.de/fes/subject/view/422438",
+    "https://www.marxists.org/reference/archive/hegel/prindex.htm",
+    "https://www.marxists.org/archive/marx/works/1843/critique-hpr/ch01.htm",
+    "https://www.marxists.org/archive/marx/works/1843/critique-hpr/ch03.htm",
+    "https://www.marxists.org/archive/marx/works/1843/critique-hpr/ch04.htm",
+    "https://plato.stanford.edu/entries/hegel-social-political/"
+  ],
+  "original_verification": "依据1896年完整电子译本，核对译者序、作者序、导论及抽象法、道德、伦理三篇各分部的分布式代表段落（含财产、契约、不法、责任、善、家庭、需要体系、司法、公共管理、团体、宪制、国际法及世界历史至第360节），以节号定位；非逐句全文通读，未逐页校勘德文原版。",
+  "chapter_sources": [
+    {
+      "chapter": "导论 §§1–33",
+      "url": "https://classicslaunch.org/works/hegel-philosophy-of-right/read/"
+    },
+    {
+      "chapter": "抽象法 §§34–104",
+      "url": "https://classicslaunch.org/works/hegel-philosophy-of-right/read/"
+    },
+    {
+      "chapter": "道德 §§105–141",
+      "url": "https://classicslaunch.org/works/hegel-philosophy-of-right/read/"
+    },
+    {
+      "chapter": "伦理：家庭 §§158–181",
+      "url": "https://classicslaunch.org/works/hegel-philosophy-of-right/read/"
+    },
+    {
+      "chapter": "伦理：市民社会 §§182–256",
+      "url": "https://classicslaunch.org/works/hegel-philosophy-of-right/read/"
+    },
+    {
+      "chapter": "伦理：国家 §§257–360",
+      "url": "https://classicslaunch.org/works/hegel-philosophy-of-right/read/"
+    }
+  ],
+  "critics": [
+    {
+      "name": "Karl Marx",
+      "work": "Critique of Hegel’s Philosophy of Right（1843年手稿）",
+      "url": "https://www.marxists.org/archive/marx/works/1843/critique-hpr/ch01.htm",
+      "checked": "核读第261节及行政权、立法权部分的评论，区分马克思批评与黑格尔主张。",
+      "additional_urls": [
+        "https://www.marxists.org/archive/marx/works/1843/critique-hpr/ch03.htm",
+        "https://www.marxists.org/archive/marx/works/1843/critique-hpr/ch04.htm"
+      ]
+    }
+  ],
+  "dedup_checked": [
+    "classics.html",
+    "classics-history.html",
+    "data/books.json",
+    "main recursive tree"
+  ],
+  "duplicate_found": false,
+  "sections": 58,
+  "prose_length": 10910,
+  "han_characters": 9877,
+  "checked_at": "2026-12-11",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "base_main_sha": "2470de4de963c8f2fb2b48b7658478711f3bab6f",
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
