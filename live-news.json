@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T11:19:37.969Z",
+  "checked_at": "2026-12-11T12:20:34.287Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "0345f2305751b16c7192",
+      "title": "广西推动中国—东盟数字法治合作 优化面向东盟法治化营商环境",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-11/10747126.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-11T19:56:11+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "06d7e7d1b42ca8b9c7cb",
+      "title": "中国牵头制定的全球首个法定数字货币ISO国际标准发布",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747109.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-11T19:14:22+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "61c148fff5673e3d6710",
       "title": "公安部派工作组赴柬埔寨与柬警方实地踏勘电诈园区",
@@ -78,16 +98,6 @@
       "date_kind": "published"
     },
     {
-      "id": "f8e1fbd76e5b2669fa7c",
-      "title": "利用黑客技术窃取公民个人信息 公安网安部门打掉犯罪团伙",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746635.shtml",
-      "source_id": "cns-law",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-11T08:29:07+08:00",
-      "date_kind": "published",
-      "source": "中国新闻网"
-    },
-    {
       "id": "b54d0e4b953a6716ad0a",
       "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
@@ -121,6 +131,42 @@
       "published_at": "2026-12-11",
       "date_kind": "published",
       "title_zh": "GitHub公布5月网络安全事件调查进展：约4300个内部代码仓库遭入侵，未发现客户数据受到影响",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ffede76249c985df7a3b",
+      "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
+      "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "捷克内政部遭网络攻击，全国多项政务服务暂停，部分系统已恢复",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "41b77c44db9aeaff0a3b",
+      "title": "Commission launches challenge on AI-powered cybersecurity",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会启动人工智能辅助漏洞修复竞赛，安排1500万欧元预算支持技术研发及应用",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "dc2bd8dbb1077c1f6195",
+      "title": "Commission welcomes political agreement on European Business Wallets",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "欧洲议会与欧盟理事会就欧洲企业数字钱包立法达成政治协议，拟便利跨境身份认证和电子文件交换",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -170,16 +216,6 @@
       "date_kind": "published",
       "title_zh": "美国众议员称，FBI遭网络攻击致至少10万人个人信息泄露，要求局长就两起数据泄露事件出席听证会",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "16f4a8ae82068d218de7",
-      "title": "广州出台跨境电商领域地方性法规",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746577.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-10T23:42:16+08:00",
-      "date_kind": "published"
     },
     {
       "id": "f2d3f2389a4558309ed1",
@@ -311,42 +347,6 @@
       "published_at": "2026-12-10",
       "date_kind": "published",
       "title_zh": "德国警方公布跨国执法行动成果，Chaos勒索软件团伙网络基础设施被摧毁，乌克兰警方逮捕四名嫌疑人",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "6194098cd7d0ae2c9975",
-      "title": "G7 Cybersecurity Working Group concludes its 2026 session in Paris",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/g7-cybersecurity-working-group-concludes-its-2026-session-paris",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "欧盟公布七国集团网络安全工作组年度会议情况：欧盟网络安全局成为全球通用漏洞披露计划三大顶级管理机构之一",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "a4c5559d526e7bc4642f",
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-09T12:53:00-08:00",
-      "date_kind": "published",
-      "title_zh": "美国共和党参议员霍利提出法案，拟暂停不符合规定条件的人工智能数据中心新建和扩建项目一年",
-      "translation_model": "assistant-zh-v1",
-      "source": "TechCrunch"
-    },
-    {
-      "id": "a0d391b950256d89dbdf",
-      "title": "Suspected abuse of a dominant position by Meta in relation to its treatment of third-party AI assistants and agents on its WhatsApp platform in the UK",
-      "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
-      "source": "英国竞争与市场管理局",
-      "source_id": "cma",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-09",
-      "date_kind": "published",
-      "title_zh": "英国竞争与市场管理局对Meta涉嫌限制第三方人工智能助手和智能体接入WhatsApp启动反垄断调查，并考虑采取临时措施",
       "translation_model": "assistant-zh-v1"
     }
   ],
