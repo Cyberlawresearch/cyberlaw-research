@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-11",
+  "base_main_sha": "e8dc09dfe8cb10a5bc469cc16721d1b0181e4073",
+  "source_diagnostics_run": 48784389030,
+  "prior_source_diagnostics_run": 48549358840,
+  "scope": "第094期8条失效来源；第093期3条路透社链接。仅替换经核对的来源链接及转载标注，不改新闻事实或测试。",
+  "checks": {
+    "source_text_reviewed": true,
+    "local_source_only_diff": true,
+    "local_news_count_unchanged": true,
+    "final_pages_deployed": null,
+    "final_source_diagnostics": null
+  },
+  "replacements": [
+    {
+      "date": "2026-12-11",
+      "old": "https://www.reuters.com/world/china/trump-says-us-will-extend-trade-truce-with-china-2026-12-10/",
+      "new": "https://theprint.in/world/trump-says-us-will-extend-trade-truce-with-china/3123288/",
+      "status": "replacement_text_reviewed",
+      "online_recheck": null
+    },
+    {
+      "date": "2026-12-11",
+      "old": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/",
+      "new": "https://live.euronext.com/en/financial-news/us-lawmakers-blast-nvidia-despite-new-move-fight-chip-smuggling",
+      "status": "replacement_text_reviewed",
+      "online_recheck": null
+    },
+    {
+      "date": "2026-12-11",
+      "old": "https://www.reuters.com/world/fate-us-chinese-car-ban-remains-doubt-despite-house-vote-2026-12-10/",
+      "new": "https://www.streetinsider.com/Reuters/Fate%2Bof%2BUS%2BChinese%2Bcar%2Bban%2Bremains%2Bin%2Bdoubt%2Bdespite%2BHouse%2Bvote/27463798.html",
+      "status": "replacement_text_reviewed",
+      "online_recheck": null
+    },
+    {
+      "date": "2026-12-11",
+      "old": "https://regulations.justia.com/regulations/fedreg/2026/12/10/2026-25114.html",
+      "new": "https://thefederalregister.org/documents/2026-25114/certain-brake-drums-from-the-people-s-republic-of-china-final-affirmative-determination-of-circumvention-of-the-antidump",
+      "status": "replacement_text_reviewed",
+      "online_recheck": null
+    },
+    {
+      "date": "2026-12-11",
+      "old": "https://regulations.justia.com/regulations/fedreg/2026/12/10/2026-25127.html",
+      "new": "https://thefederalregister.org/documents/2026-25127/certain-low-speed-personal-transportation-vehicles-from-the-people-s-republic-of-china-notice-of-covered-merchandise-ref",
+      "status": "replacement_text_reviewed",
+      "online_recheck": null
+    },
+    {
+      "date": "2026-12-11",
+      "old": "https://regulations.justia.com/regulations/fedreg/2026/12/10/2026-25119.html",
+      "new": "https://thefederalregister.org/documents/2026-25119/certain-steel-racks-and-parts-thereof-from-the-people-s-republic-of-china-preliminary-results-and-intent-to-rescind-in-p",
+      "status": "replacement_text_reviewed",
+      "online_recheck": null
+    },
+    {
+      "date": "2026-12-11",
+      "old": "https://regulations.justia.com/regulations/fedreg/2026/12/10/2026-25115.html",
+      "new": "https://thefederalregister.org/documents/2026-25115/common-alloy-aluminum-sheet-from-india-final-results-of-countervailing-duty-administrative-review-2024",
+      "status": "replacement_text_reviewed",
+      "online_recheck": null
+    },
+    {
+      "date": "2026-12-11",
+      "old": "https://regulations.justia.com/regulations/fedreg/2026/12/10/2026-25015.html",
+      "new": "https://thefederalregister.org/documents/2026-25015/carbon-and-alloy-steel-cut-to-length-plate-from-the-republic-of-korea-final-results-of-antidumping-duty-administrative-r",
+      "status": "replacement_text_reviewed",
+      "online_recheck": null
+    },
+    {
+      "date": "2026-12-10",
+      "old": "https://www.reuters.com/world/china/eu-propose-diversification-trade-strike-back-tools-protect-critical-supplies-2026-12-09/",
+      "new": "https://live.euronext.com/en/financial-news/eu-target-magnets-inverters-first-step-cut-reliance-china",
+      "status": "replacement_text_reviewed",
+      "online_recheck": null
+    },
+    {
+      "date": "2026-12-10",
+      "old": "https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/",
+      "new": "https://live.euronext.com/en/financial-news/us-house-consider-bill-new-china-tech-curbs-amid-nvidia-scandal",
+      "status": "replacement_text_reviewed",
+      "online_recheck": null
+    },
+    {
+      "date": "2026-12-10",
+      "old": "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/",
+      "new": "https://live.euronext.com/en/financial-news/asml-warns-us-bill-could-curb-its-china-sales",
+      "status": "replacement_text_reviewed",
+      "online_recheck": null
+    }
+  ],
+  "remaining": [
+    "第093期美联社及澳大利亚两项来源尚待复验",
+    "第090—092期历史问题尚待复验",
+    "发布后检查最终main的Pages及来源专项结果"
+  ],
+  "notes": "第094期汽车法案使用路透社更新版转载，原期表述保留当时状态；后续程序进展另刊。"
+}
