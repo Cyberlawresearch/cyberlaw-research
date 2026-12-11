@@ -1,10 +1,32 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T22:22:34.273Z",
+  "checked_at": "2026-12-11T23:22:22.255Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
+    {
+      "id": "6767dca311edb966c81b",
+      "title": "德国大众汽车将自主研发芯片",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747272.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "芯片与算力",
+      "published_at": "2026-12-12T06:33:10+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "a2eb26cd40fb67a78120",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-11T12:57:00-08:00",
+      "date_kind": "published",
+      "title_zh": "SpaceX拟在为数据中心供电的电厂周边建隔音墙，附近居民已就噪声污染提起诉讼",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "1b26112c146fc375fa5d",
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
@@ -76,16 +98,6 @@
       "date_kind": "published",
       "title_zh": "黄仁勋出席美国众议院情报委员会闭门听证会，议员对芯片出口管制执行仍存疑虑",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "60e7f5bc1650fa38928e",
-      "title": "内地与澳门“跨境支付通”12月14日上线 支持双向即时跨境转账",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747269.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-11T23:40:29+08:00",
-      "date_kind": "published"
     },
     {
       "id": "1a45c7163a43cb07932f",
@@ -278,30 +290,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "093a3ce70b0e05a2f2bc",
-      "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
-      "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "美国参议院国土安全委员会通过CISA局长及国家网络总监人选提名，尚待参议院全体表决",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "34d4aebbbdc025dc2e5c",
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-10T16:38:10-05:00",
-      "date_kind": "published",
-      "title_zh": "安全研究机构披露美国逾100家供水机构在7月遭网络攻击，攻击者使用新型工业控制系统恶意软件篡改设备参数",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "f556b4ec62ae5c113753",
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
@@ -323,6 +311,18 @@
       "published_at": "2026-12-10T21:09:39+00:00",
       "date_kind": "published",
       "title_zh": "美国众议员称，FBI遭网络攻击致至少10万人个人信息泄露，要求局长就两起数据泄露事件出席听证会",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "157522e8de9b10b3b123",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-09T16:38:00-08:00",
+      "date_kind": "published",
+      "title_zh": "英伟达提交季度报告，披露芯片出口合规可能面临重大罚款，并审查涉政府安全许可的履约情况",
       "translation_model": "assistant-zh-v1"
     },
     {
