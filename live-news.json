@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T20:43:09.677938+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-11T22:22:34.273Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 5,
   "items": [
     {
       "id": "1b26112c146fc375fa5d",
@@ -118,16 +118,6 @@
       "date_kind": "published"
     },
     {
-      "id": "ba967d58fec67289460f",
-      "title": "河南办超硬材料产业对接合作大会探产业与人工智能新融合",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747180.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-11T22:12:00+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "0345f2305751b16c7192",
       "title": "广西推动中国—东盟数字法治合作 优化面向东盟法治化营商环境",
       "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-11/10747126.shtml",
@@ -160,16 +150,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "61c148fff5673e3d6710",
-      "title": "公安部派工作组赴柬埔寨与柬警方实地踏勘电诈园区",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747061.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "网络安全",
-      "published_at": "2026-12-11T18:31:42+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "b54d0e4b953a6716ad0a",
       "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
@@ -182,16 +162,24 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "614cdcfa2c6d4773419e",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
+      "id": "95a9c309b0eae242fdea",
+      "title": "湖北建立网络餐饮“互联网+AI监管”系统",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746943.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-11T16:34:34+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "d11ee9d50db31d268784",
+      "title": "罚没金额1.99亿元 市场监管总局公布13件民生领域违法广告典型案例",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746867.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
       "category": "平台与数字竞争",
-      "published_at": "2026-12-10T23:41:00-08:00",
-      "date_kind": "published",
-      "title_zh": "因Meta拟于12月14日限制第三方智能体接入WhatsApp，Instinct推出独立应用，欧洲、巴西和土耳其暂不受影响",
-      "translation_model": "assistant-zh-v1"
+      "published_at": "2026-12-11T15:18:17+08:00",
+      "date_kind": "published"
     },
     {
       "id": "70e95a10eac110f1aa83",
@@ -203,6 +191,30 @@
       "published_at": "2026-12-11T02:04:46-05:00",
       "date_kind": "published",
       "title_zh": "媒体称美国网络司令部内部网络遭入侵，五角大楼另遭软件供应链攻击",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "d4d2af9b348dd39a35b8",
+      "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+      "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "美国国土安全部监察长报告指出，CISA未按规定测试即向近百家联邦机构部署网络安全工具",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "c5bbfe2ac31776aab85e",
+      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+      "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "美国金融服务商Principal遭网络攻击，数百万客户无法访问退休金账户，部分服务已恢复",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -278,18 +290,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "3452fe20104f71c124a0",
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-10T18:15:51-05:00",
-      "date_kind": "published",
-      "title_zh": "安全研究机构发现27个国家238台FortiGate防火墙遭勒索软件攻击者入侵的证据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "34d4aebbbdc025dc2e5c",
       "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
       "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
@@ -324,12 +324,36 @@
       "date_kind": "published",
       "title_zh": "美国众议员称，FBI遭网络攻击致至少10万人个人信息泄露，要求局长就两起数据泄露事件出席听证会",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "01a2e0ff684fa2db2ccc",
+      "title": "FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
+      "source": "美国联邦贸易委员会",
+      "source_id": "ftc",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "美国FTC联合五州起诉理财应用Rocket Money，指控其虚假宣传省钱效果并设置退订障碍，拟议和解金额为2750万美元",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "129504534b4255dfffaf",
+      "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+      "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+      "source": "英国竞争与市场管理局",
+      "source_id": "cma",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-09",
+      "date_kind": "published",
+      "title_zh": "英国竞争与市场管理局对Meta涉嫌限制竞争对手智能体接入WhatsApp启动调查，并考虑采取临时措施",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 20,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
   }
