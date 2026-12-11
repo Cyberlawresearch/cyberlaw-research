@@ -3,9 +3,9 @@
   "column": "brief",
   "state": "draft",
   "page": "articles/2026-12-11-tech-law-brief.html",
-  "updated_at": "2026-12-11T11:04:18.969Z",
+  "updated_at": "2026-12-11T11:06:46.470Z",
   "base_main_sha": "98f0577a34b4061d9b1bb7a398d01429797bdec8",
-  "phase": "final_review",
+  "phase": "deployment_check",
   "items": [
     {
       "id": "research-item-1",
@@ -534,7 +534,9 @@
   "last_error": null,
   "publication": {
     "article_written": false,
-    "pages_status": null
+    "pages_status": "in_progress",
+    "main_commit": "2470de4de963c8f2fb2b48b7658478711f3bab6f",
+    "pages_run_id": 48769766753
   },
   "distribution": {
     "domestic": 4,
@@ -564,6 +566,79 @@
         "title": "英国发布自动化决策个人信息保护正式指南",
         "original_edition": "2026-12-10",
         "reason": "昨日正式提交后核验、未正式刊载；本期补刊"
+      }
+    ]
+  },
+  "post_commit_supplement": {
+    "state": "verified_draft",
+    "checked_at": "2026-12-11T11:06:46.470Z",
+    "reason": "首次正式提交后补查发现，保留补刊稿；不改变正在部署的正文。",
+    "items": [
+      {
+        "date": "2026-12-11",
+        "event_date": "2026-12-11",
+        "jurisdiction": "中国",
+        "agency": "全国网络安全标准化技术委员会秘书处",
+        "title": "全国网安标委发布个人信息识别指南",
+        "original_title": "关于发布《网络安全标准实践指南——个人信息保护 个人信息识别指南》的通知",
+        "source_name": "全国网安标委",
+        "url": "https://www.tc260.org.cn/tc260/tzgg/202612/1f38ae6dffab47f5b7b3e432f3ceaaaf.shtml",
+        "fact": "12月11日，全国网安标委公开《网络安全标准实践指南——个人信息保护 个人信息识别指南》，通知成文于12月10日。指南提出个人信息识别方法，对识别要素作出阐释并提供示例，为个人信息处理者落实个人信息保护要求提供参考。",
+        "legal_status": "标准实践指南发布",
+        "domestic": true,
+        "source_checked": true,
+        "source_checked_at": null,
+        "seven_day_dedup_checked": true,
+        "deduplication_note": "近7日和本期14条正文未见同一新增事项。",
+        "background": "",
+        "outlook": "",
+        "source_evidence": {
+          "direct_open_success": true
+        }
+      },
+      {
+        "date": "2026-12-09",
+        "event_date": "2026-12-09",
+        "jurisdiction": "中国",
+        "agency": "中国网络空间安全协会、国家互联网应急中心",
+        "title": "人工智能安全风险事件库正式发布",
+        "original_title": "人工智能安全风险事件库正式发布",
+        "source_name": "中国青年网（中国青年报）",
+        "url": "https://news.youth.cn/jsxw/202612/t20261210_17008367.htm",
+        "fact": "12月9日，第三届网络安全创新论坛人工智能安全分论坛发布人工智能安全风险事件库。事件库由中国网络空间安全协会和国家互联网应急中心共同建设，汇集人工智能安全风险事件，支持监测预警、风险研判、通报共享和处置反馈。",
+        "legal_status": "人工智能安全治理基础设施发布",
+        "domestic": true,
+        "source_checked": true,
+        "source_checked_at": null,
+        "seven_day_dedup_checked": true,
+        "deduplication_note": "12月10日简报仅报道武汉协同治理中心服务能力清单，事件库为同一论坛另一项独立成果；近7日及当期正文未见同一发布事项。",
+        "background": "",
+        "outlook": "",
+        "source_evidence": {
+          "direct_open_success": true
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "event_date": "2026-12-11",
+        "jurisdiction": "韩国",
+        "agency": "个人信息保护委员会",
+        "title": "韩国启动个人信息泄露预防紧急技术支持机制",
+        "original_title": "개인정보위, 현장 전문가와 함께 긴급 기술지원체계 본격 가동",
+        "source_name": "韩国政府政策简报",
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793173&pWiseMinistry=ministryNews&repCode=C00019&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+        "fact": "12月10日，韩国个人信息保护委员会公布紧急技术支持安排，自12月11日起接受申请。相关协会和安全企业专家将通过现场咨询、远程或书面指导等方式，帮助存在技术困难的中小企业及公共机构落实优先安全措施。",
+        "legal_status": "监管技术支持机制启动",
+        "domestic": false,
+        "source_checked": true,
+        "source_checked_at": null,
+        "seven_day_dedup_checked": true,
+        "deduplication_note": "近7日和本期14条正文未见同一新增事项。",
+        "background": "",
+        "outlook": "",
+        "source_evidence": {
+          "direct_open_success": true
+        }
       }
     ]
   }
