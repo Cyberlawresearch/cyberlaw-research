@@ -1,10 +1,64 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T01:25:27.401Z",
-  "sources_ok": 12,
+  "checked_at": "2026-12-11T03:18:03.844654+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "ed7243619b3635d408c7",
+      "title": "人工智能投资忧虑与加息预期双重施压 美股全线大跌",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746639.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-11T10:43:53+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "05dcca483051ee779679",
+      "title": "江苏出台15条举措保障企业要素 加码算力绿电等新型供给",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746724.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "芯片与算力",
+      "published_at": "2026-12-11T10:41:10+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "f8e1fbd76e5b2669fa7c",
+      "title": "利用黑客技术窃取公民个人信息 公安网安部门打掉犯罪团伙",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746635.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-11T08:29:07+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "3452fe20104f71c124a0",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-10T18:15:51-05:00",
+      "date_kind": "published",
+      "title_zh": "安全研究机构发现勒索软件攻击者控制的服务器暴露27个国家238台FortiGate防火墙遭入侵的证据",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "34d4aebbbdc025dc2e5c",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-10T16:38:10-05:00",
+      "date_kind": "published",
+      "title_zh": "安全研究机构披露美国逾100家供水机构在7月遭网络攻击，攻击者使用新型工业控制系统恶意软件篡改设备参数",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "f556b4ec62ae5c113753",
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
@@ -16,6 +70,26 @@
       "date_kind": "published",
       "title_zh": "黄仁勋向美国国会介绍英伟达防止芯片违规转移的新方案：保留整机所有权、要求云服务商披露最终用户并依法取得许可",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "dbf968afd9cc379e8481",
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-10T21:09:57+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "854f72304e0671a025ee",
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-10T21:09:39+00:00",
+      "date_kind": "published"
     },
     {
       "id": "ade7c4911b90e4824210",
@@ -50,6 +124,28 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "f2d3f2389a4558309ed1",
+      "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+      "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-10T14:21:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "d0c85415aaa78f0acf4b",
+      "title": "Nestlé confirms cyberattack impacting customer, partner data",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-10T09:04:41-05:00",
+      "date_kind": "published",
+      "title_zh": "雀巢确认遭网络攻击，员工、消费者及商业伙伴的数据被窃，受影响人数尚未公布",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "c1b65caf1aeacb097080",
       "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
       "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
@@ -69,6 +165,26 @@
       "source_id": "cns-finance",
       "category": "芯片与算力",
       "published_at": "2026-12-10T20:44:03+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "0578992c795c5f0e1365",
+      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "source": "美国CISA",
+      "source_id": "cisa-alerts",
+      "category": "网络安全",
+      "published_at": "2026-12-10T12:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "dc2b27ca8faded0f6608",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source": "美国CISA",
+      "source_id": "cisa-alerts",
+      "category": "网络安全",
+      "published_at": "2026-12-10T12:00:00+00:00",
       "date_kind": "published"
     },
     {
@@ -116,18 +232,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "3452fe20104f71c124a0",
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "安全研究机构发现勒索软件攻击者控制的服务器暴露27个国家238台FortiGate防火墙遭入侵的证据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "d9c92f87278d230679fc",
       "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
@@ -137,18 +241,6 @@
       "published_at": "2026-12-10",
       "date_kind": "published",
       "title_zh": "Palo Alto Networks警告攻击者正尝试利用PAN-OS防火墙软件高危漏洞，已发布部分修复补丁",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "34d4aebbbdc025dc2e5c",
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "安全研究机构披露美国逾100家供水机构在7月遭网络攻击，攻击者使用新型工业控制系统恶意软件篡改设备参数",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -246,117 +338,13 @@
       "date_kind": "published",
       "title_zh": "欧盟公布七国集团网络安全工作组会议成果，聚焦人工智能网络攻防、后量子密码迁移及通信网络安全",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "38239fe1baf98aeb03d2",
-      "title": "UK’s governing Labour Party hit by cyber incident",
-      "url": "https://therecord.media/uk-labour-party-cyberattack",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "英国工党发生网络安全事件，暂停竞选及党员管理系统，正调查个人信息是否受到影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e389e2990e2ffa63af58",
-      "title": "German police dismantle Chaos ransomware network, four arrested in Ukraine",
-      "url": "https://therecord.media/germany-ransomware-blacksuit-chaos",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "德国警方联合多国执法机构摧毁Chaos勒索软件团伙网络基础设施，乌克兰警方逮捕4名嫌疑人",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "d0c85415aaa78f0acf4b",
-      "title": "Nestlé confirms cyberattack impacting customer, partner data",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "雀巢确认遭网络攻击，员工、消费者及商业伙伴的数据被窃，受影响人数尚未公布",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f334727954285be19ef1",
-      "title": "Major Australian grocery chain takes down online platforms following cyber incident",
-      "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "澳大利亚零售商伍尔沃斯遭网络攻击，关闭网站、应用程序及会员服务，已通报澳大利亚和新西兰政府",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c888781ea49631283434",
-      "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
-      "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-09T21:32:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国最高法院裁定《视频隐私保护法》保护的消费者不限于视频商品或服务的订阅者，撤销下级法院判决并发回重审",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "a4c5559d526e7bc4642f",
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-09T20:53:13+00:00",
-      "date_kind": "published",
-      "title_zh": "美国参议员霍利提出人工智能数据中心建设暂停法案，拟对新建及扩建项目实施为期一年的限制，符合规定条件的项目除外",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "129504534b4255dfffaf",
-      "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
-      "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
-      "source": "英国竞争与市场管理局",
-      "source_id": "cma",
-      "category": "人工智能治理",
-      "published_at": "2026-12-09T15:13:07+00:00",
-      "date_kind": "updated",
-      "title_zh": "英国竞争与市场管理局就Meta涉嫌限制第三方智能体接入WhatsApp启动反垄断调查，拟采取临时措施保障竞争对手接入",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "178332f8dfbdc44c27f2",
-      "title": "谷建芬女儿称母亲作品被侵权，已起诉维权",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745813.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-09T21:37:03+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "44646d34a7c1dbf8dcd1",
-      "title": "上海临港升级AI出海服务体系",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745623.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-09T17:08:37+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 23,
-    "translated": 23,
-    "pending": 0,
+    "english": 22,
+    "translated": 17,
+    "pending": 5,
     "error": null
   }
 }
