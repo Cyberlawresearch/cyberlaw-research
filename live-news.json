@@ -1,20 +1,10 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T07:25:49.158Z",
+  "checked_at": "2026-12-11T08:21:38.217Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
-    {
-      "id": "1045fdae88832d115c63",
-      "title": "独居老人遭遇电诈 女婿自学法律起诉银行获赔",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746832.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "网络安全",
-      "published_at": "2026-12-11T14:15:58+08:00",
-      "date_kind": "published"
-    },
     {
       "id": "e52a351d7b2174a48bd3",
       "title": "“开盒”、裸聊威胁……起底网络恶势力“蝎门”黑恶敛财链",
@@ -44,6 +34,28 @@
       "category": "人工智能治理",
       "published_at": "2026-12-11T10:39:44+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "f8e1fbd76e5b2669fa7c",
+      "title": "利用黑客技术窃取公民个人信息 公安网安部门打掉犯罪团伙",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746635.shtml",
+      "source_id": "cns-law",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-11T08:29:07+08:00",
+      "date_kind": "published",
+      "source": "中国新闻网"
+    },
+    {
+      "id": "70e95a10eac110f1aa83",
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "媒体称美国网络司令部内部网络遭入侵，五角大楼另遭软件供应链攻击",
+      "translation_model": "assistant-zh-v1",
+      "source": "BleepingComputer"
     },
     {
       "id": "3452fe20104f71c124a0",
@@ -145,7 +157,9 @@
       "source_id": "cisa-alerts",
       "category": "网络安全",
       "published_at": "2026-12-10T12:00:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国CISA将4个漏洞列入已知遭利用漏洞目录",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e988b9aa439bcd1a0ef1",
@@ -167,18 +181,6 @@
       "published_at": "2026-12-10",
       "date_kind": "published",
       "title_zh": "澳大利亚零售集团Woolworths遭网络攻击，暂停线上购物及会员服务，澳新两国政府已获通报",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "d6e0f165296331d77dcc",
-      "title": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
-      "url": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "安全研究人员发现疑似俄语背景的网络间谍组织针对哈萨克斯坦和乌兹别克斯坦国防及能源机构开展攻击，尚未确认其与特定政府的关联",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -290,6 +292,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "a4c5559d526e7bc4642f",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-09T12:53:00-08:00",
+      "date_kind": "published",
+      "title_zh": "美国共和党参议员霍利提出法案，拟暂停不符合规定条件的人工智能数据中心新建和扩建项目一年",
+      "translation_model": "assistant-zh-v1",
+      "source": "TechCrunch"
+    },
+    {
       "id": "41853bda1e87a39fbb4f",
       "title": "中国将建立全国统一数字人身份标识体系",
       "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745795.shtml",
@@ -334,25 +348,13 @@
       "date_kind": "published",
       "title_zh": "英国发布《国家网络行动计划》，拟立法限制公共部门及部分关键基础设施运营者支付勒索软件赎金，并改革《计算机滥用法》",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "eefcbb09ee96e493053f",
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-08T15:06:00-08:00",
-      "date_kind": "published",
-      "title_zh": "微软发布前沿人工智能治理建议，呼吁依法限制高风险人工智能能力、开展政府安全评估并加强云服务客户核查",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 21,
-    "pending": 1,
+    "translated": 22,
+    "pending": 0,
     "error": null
   }
 }
