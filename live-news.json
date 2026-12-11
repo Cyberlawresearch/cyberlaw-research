@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T13:26:42.911Z",
-  "sources_ok": 12,
+  "checked_at": "2026-12-11T15:26:45.058Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "e70cd8ff4d27c2ecaebe",
+      "title": "“数据富矿”打造“产业高地” 北京怀柔科学城发布人工智能元数空间",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747210.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-11T22:58:48+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "0345f2305751b16c7192",
       "title": "广西推动中国—东盟数字法治合作 优化面向东盟法治化营商环境",
@@ -33,16 +43,6 @@
       "source_id": "cns-china",
       "category": "网络安全",
       "published_at": "2026-12-11T18:31:42+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "2e82b942f11ad7f22fff",
-      "title": "17岁少女为何瞒着家人打赏50万元？钱款能否追回？",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746911.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-11T16:15:03+08:00",
       "date_kind": "published"
     },
     {
@@ -96,6 +96,30 @@
       "category": "人工智能治理",
       "published_at": "2026-12-11T10:39:44+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "b53b9adbc16472c2d210",
+      "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
+      "url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "英国数字礼品卡服务商Runa遭遇网络安全事件，消费者反映余额被盗用，英国信息专员办公室已收到数据泄露报告并开展评估",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "1e28733d97456df3e71e",
+      "title": "EU and UK deepen cooperation on cyber security at 4th Cyber Dialogue in London",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-and-uk-deepen-cooperation-cyber-security-4th-cyber-dialogue-london",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "欧盟与英国举行第四次网络安全对话，讨论关键服务保护、人工智能安全及网络犯罪应对合作",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "b54d0e4b953a6716ad0a",
@@ -287,30 +311,6 @@
       "published_at": "2026-12-10",
       "date_kind": "published",
       "title_zh": "加拿大公民实验室发现泰国反对党领导人手机感染新型Paragon间谍软件，可持续窃取通信信息",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "d9c92f87278d230679fc",
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "Palo Alto Networks警告攻击者正尝试利用PAN-OS防火墙软件高危漏洞，已发布部分修复补丁",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "65410d09bff03b02b258",
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "微软发布紧急安全更新，修复已遭利用的IIS服务器新零日漏洞",
       "translation_model": "assistant-zh-v1"
     },
     {
