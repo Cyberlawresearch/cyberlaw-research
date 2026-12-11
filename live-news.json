@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T12:20:34.287Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-11T13:26:42.911Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 5,
   "items": [
     {
       "id": "0345f2305751b16c7192",
@@ -36,16 +36,6 @@
       "date_kind": "published"
     },
     {
-      "id": "0229636ead778ff4633b",
-      "title": "快手安全中心：警惕这5类高发诈骗，近半年永封涉诈账号52万个",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747004.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-11T17:25:16+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "2e82b942f11ad7f22fff",
       "title": "17岁少女为何瞒着家人打赏50万元？钱款能否追回？",
       "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746911.shtml",
@@ -66,6 +56,16 @@
       "date_kind": "published",
       "title_zh": "因Meta拟于12月14日限制第三方智能体接入WhatsApp，Instinct推出独立应用，欧洲、巴西和土耳其暂不受影响",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "d11ee9d50db31d268784",
+      "title": "罚没金额1.99亿元 市场监管总局公布13件民生领域违法广告典型案例",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746867.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-11T15:18:17+08:00",
+      "date_kind": "published"
     },
     {
       "id": "e52a351d7b2174a48bd3",
@@ -254,6 +254,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "d6e0f165296331d77dcc",
+      "title": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
+      "url": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "安全研究机构披露疑与俄罗斯有关的网络间谍活动，哈萨克斯坦和乌兹别克斯坦国防及能源机构遭针对性攻击",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "f334727954285be19ef1",
       "title": "Major Australian grocery chain takes down online platforms following cyber incident",
       "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
@@ -335,18 +347,6 @@
       "published_at": "2026-12-10",
       "date_kind": "published",
       "title_zh": "美国商务部放宽对叙利亚出口管制，先进计算物项仍须符合许可要求，但适用更宽松的审查政策及部分许可例外",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e389e2990e2ffa63af58",
-      "title": "German police dismantle Chaos ransomware network, four arrested in Ukraine",
-      "url": "https://therecord.media/germany-ransomware-blacksuit-chaos",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "德国警方公布跨国执法行动成果，Chaos勒索软件团伙网络基础设施被摧毁，乌克兰警方逮捕四名嫌疑人",
       "translation_model": "assistant-zh-v1"
     }
   ],
