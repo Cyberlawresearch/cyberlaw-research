@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T04:23:40+00:00",
-  "sources_ok": 10,
+  "checked_at": "2026-12-11T05:20:38.010Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 7,
+  "sources_failed": 5,
   "items": [
     {
       "id": "05dcca483051ee779679",
@@ -13,6 +13,16 @@
       "source_id": "cns-china",
       "category": "芯片与算力",
       "published_at": "2026-12-11T10:41:10+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "673d3039199472b4c3d9",
+      "title": "司法部印发《行政执法案卷评查办法》",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746725.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-11T10:39:44+08:00",
       "date_kind": "published"
     },
     {
@@ -84,18 +94,6 @@
       "date_kind": "published"
     },
     {
-      "id": "01eb3d304f435d29f918",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-10T06:58:00-08:00",
-      "date_kind": "published",
-      "title_zh": "英国算力企业Nscale因融资困难暂停美国西弗吉尼亚州数据中心建设，原计划向Anthropic提供算力",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "f2d3f2389a4558309ed1",
       "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
       "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
@@ -130,16 +128,6 @@
       "date_kind": "published"
     },
     {
-      "id": "0578992c795c5f0e1365",
-      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-10T12:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
       "id": "dc2b27ca8faded0f6608",
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -147,16 +135,6 @@
       "source_id": "cisa-alerts",
       "category": "网络安全",
       "published_at": "2026-12-10T12:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "0ec252f066b3d230a677",
-      "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746346.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-10T18:10:06+08:00",
       "date_kind": "published"
     },
     {
@@ -240,18 +218,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "702e6cfea02d2e3c45b4",
-      "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
-      "url": "https://therecord.media/national-cyber-director-trump",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "美国国家网络安全主任提名人戴维斯出席参议院确认听证会，承诺应对人工智能辅助网络攻击等威胁",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "01a2e0ff684fa2db2ccc",
       "title": "FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions",
       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
@@ -312,6 +278,30 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "e389e2990e2ffa63af58",
+      "title": "German police dismantle Chaos ransomware network, four arrested in Ukraine",
+      "url": "https://therecord.media/germany-ransomware-blacksuit-chaos",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "德国警方公布跨国执法行动成果，Chaos勒索软件团伙网络基础设施被摧毁，乌克兰警方逮捕四名嫌疑人",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "38239fe1baf98aeb03d2",
+      "title": "UK’s governing Labour Party hit by cyber incident",
+      "url": "https://therecord.media/uk-labour-party-cyberattack",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "英国工党遭遇网络安全事件，暂停数字竞选及党员管理系统，正核查个人信息是否受到影响并通知数据保护监管机构",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "41853bda1e87a39fbb4f",
       "title": "中国将建立全国统一数字人身份标识体系",
       "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745795.shtml",
@@ -344,13 +334,25 @@
       "date_kind": "published",
       "title_zh": "美国最高法院裁定1988年《视频隐私保护法》可适用于网络视频消费者，免费订阅电子通讯的用户亦可能受到保护",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "c2a5da038177df1c0740",
+      "title": "UK launches long-delayed National Cyber Action Plan",
+      "url": "https://therecord.media/uk-national-cyber-action-plan",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-09",
+      "date_kind": "published",
+      "title_zh": "英国发布《国家网络行动计划》，拟立法限制公共部门及部分关键基础设施运营者支付勒索软件赎金，并改革《计算机滥用法》",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 20,
-    "pending": 2,
+    "translated": 21,
+    "pending": 1,
     "error": null
   }
 }
