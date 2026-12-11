@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-11",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-11-laux-ruschemeier-automation-bias.html",
+  "selection": "Automation Bias in the AI Act: On the Legal Implications of Attempting to De-Bias Human Oversight of AI",
+  "bibliography": {
+    "type": "article",
+    "author": "Johann Laux、Hannah Ruschemeier",
+    "originalTitle": "Automation Bias in the AI Act: On the Legal Implications of Attempting to De-Bias Human Oversight of AI",
+    "journal": "European Journal of Risk Regulation",
+    "year": "2025",
+    "volume": "16",
+    "issue": "4",
+    "pages": "1519–1534",
+    "doi": "10.1017/err.2025.10033",
+    "url": "https://doi.org/10.1017/err.2025.10033",
+    "cnTitle": "为什么人工复核仍会失灵：自动化偏差与人工智能监管责任"
+  },
+  "versions": {
+    "full_text": "Publisher version of record, sections I–VI read in HTML; selected footnotes consulted, not all cited works independently reviewed.",
+    "publication": "Online 28 July 2025; December 2025 volume 16 issue 4. arXiv 2502.10036 is an earlier preprint, not the formal citation."
+  },
+  "sources": [
+    "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/article/automation-bias-in-the-ai-act-on-the-legal-implications-of-attempting-to-debias-human-oversight-of-ai/C97C85015056C09326944DE55CBC4D2C",
+    "https://ora.ox.ac.uk/objects/uuid%3A7fe4cf46-9cba-4d57-85cc-0588b45a1e45",
+    "https://doi.org/10.1017/err.2025.10033",
+    "https://arxiv.org/abs/2502.10036",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1689",
+    "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62021CJ0634",
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "All titles in papers.html and papers-history-1.html, six legacy paper pages and recursive main tree checked; no matching title or DOI.",
+  "related_reading": [
+    {
+      "page": "articles/2026-11-26-green-human-oversight-government-algorithms.html",
+      "reason": "Cited in note 22; direct shared legal issue of effective human oversight."
+    }
+  ],
+  "timeline": null,
+  "body_length": 2345,
+  "checked_at": "2026-12-11",
+  "base_main_sha": "4aa5f9871e17d3ee66fa6b1ac99c7bb81613a74d",
+  "publication": {
+    "content_main_sha": null,
+    "validated_main_sha": null,
+    "pages_run_id": null,
+    "pages_conclusion": null,
+    "current_columns": null,
+    "live_page": null,
+    "live_entry_points": null
+  },
+  "last_error": null
+}
