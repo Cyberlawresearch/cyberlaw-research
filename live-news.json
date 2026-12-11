@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T10:17:14Z",
+  "checked_at": "2026-12-11T11:19:37.969Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "61c148fff5673e3d6710",
+      "title": "公安部派工作组赴柬埔寨与柬警方实地踏勘电诈园区",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747061.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "网络安全",
+      "published_at": "2026-12-11T18:31:42+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "0229636ead778ff4633b",
       "title": "快手安全中心：警惕这5类高发诈骗，近半年永封涉诈账号52万个",
@@ -24,6 +34,18 @@
       "category": "平台与数字竞争",
       "published_at": "2026-12-11T16:15:03+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "614cdcfa2c6d4773419e",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-10T23:41:00-08:00",
+      "date_kind": "published",
+      "title_zh": "因Meta拟于12月14日限制第三方智能体接入WhatsApp，Instinct推出独立应用，欧洲、巴西和土耳其暂不受影响",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e52a351d7b2174a48bd3",
@@ -88,6 +110,18 @@
       "title_zh": "媒体称美国网络司令部内部网络遭入侵，五角大楼另遭软件供应链攻击",
       "translation_model": "assistant-zh-v1",
       "source": "BleepingComputer"
+    },
+    {
+      "id": "3eb49802400ec65bef1c",
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "GitHub公布5月网络安全事件调查进展：约4300个内部代码仓库遭入侵，未发现客户数据受到影响",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "3452fe20104f71c124a0",
@@ -170,16 +204,6 @@
       "date_kind": "published",
       "title_zh": "安全研究人员披露多国移民管理系统漏洞致数百万人的护照及旅行信息暴露，相关漏洞现已修复",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "3beb5dfdcbdd292b77e4",
-      "title": "商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746449.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-10T20:44:03+08:00",
-      "date_kind": "published"
     },
     {
       "id": "dc2b27ca8faded0f6608",
@@ -266,18 +290,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "8e409a758871572f702a",
-      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "微软NemesIIS严重漏洞已遭广泛利用，美国CISA要求联邦文职行政部门在12月12日前修补受影响服务器",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "46204eab7c6d03a8973e",
       "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
       "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
@@ -302,6 +314,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "6194098cd7d0ae2c9975",
+      "title": "G7 Cybersecurity Working Group concludes its 2026 session in Paris",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/g7-cybersecurity-working-group-concludes-its-2026-session-paris",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "欧盟公布七国集团网络安全工作组年度会议情况：欧盟网络安全局成为全球通用漏洞披露计划三大顶级管理机构之一",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "a4c5559d526e7bc4642f",
       "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
       "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
@@ -323,30 +347,6 @@
       "published_at": "2026-12-09",
       "date_kind": "published",
       "title_zh": "英国竞争与市场管理局对Meta涉嫌限制第三方人工智能助手和智能体接入WhatsApp启动反垄断调查，并考虑采取临时措施",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c888781ea49631283434",
-      "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
-      "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-09",
-      "date_kind": "published",
-      "title_zh": "美国最高法院裁定1988年《视频隐私保护法》可适用于网络视频消费者，免费订阅电子通讯的用户亦可能受到保护",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c2a5da038177df1c0740",
-      "title": "UK launches long-delayed National Cyber Action Plan",
-      "url": "https://therecord.media/uk-national-cyber-action-plan",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-09",
-      "date_kind": "published",
-      "title_zh": "英国发布《国家网络行动计划》，拟立法限制公共部门及部分关键基础设施运营者支付勒索软件赎金，并改革《计算机滥用法》",
       "translation_model": "assistant-zh-v1"
     }
   ],
