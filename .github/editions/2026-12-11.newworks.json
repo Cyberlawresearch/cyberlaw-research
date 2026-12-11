@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-11",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-11-new-works.html",
+  "page_blob_sha": "e5b725cf2b01e26c228758fbae6197813b44c35f",
+  "newworks_count": 3,
+  "checked_at": "2026-12-11",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": true,
+    "exhaustive_historical_body_scan": false,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "archive.html",
+      "main recursive tree",
+      "全仓库DOI、原题、作者检索",
+      "最近15期历史正文"
+    ],
+    "historical_body_paths": 114,
+    "scope_note": "114个正文路径，正式选题逐项以DOI、原题及作者检索全仓库；最近15期正文逐页比对未见重复。全量正文逐页扫描触及单次工具调用上限，其余99篇未确认逐页比对，检索结果可能存在索引滞后。排除Javadi（11月10日）、Moruzzi（11月15日）重复候选。",
+    "version_distinction": "三项均为正式期刊在线发表，非SSRN工作论文。"
+  },
+  "items": [
+    {
+      "cn_title": "医疗人工智能影响患者就医时的解释权",
+      "author": "Ceyhun Elgin",
+      "original_title": "Explaining Denial of Care: Medical AI, Healthcare Allocation and Article 86 of the AI Act",
+      "journal": "European Journal of Risk Regulation",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-12-09",
+      "volume": null,
+      "issue": null,
+      "pages": "1–13",
+      "article_number": null,
+      "doi": "10.1017/err.2026.10198",
+      "publisher_page": "https://doi.org/10.1017/err.2026.10198",
+      "version": "正式期刊在线发表（First View）",
+      "source_access": "Cambridge Core正式期刊全文经大学图书馆代理页面打开核验；出版社直连URL未能打开，使用已核验的正式DOI作为读者入口。",
+      "verified_source": "https://multimediafluids.uam.elogim.com/core/journals/european-journal-of-risk-regulation/article/explaining-denial-of-care-medical-ai-healthcare-allocation-and-article-86-of-the-ai-act/A2D3430558166B16DEE1B822D0253CA8"
+    },
+    {
+      "cn_title": "欧盟《数字服务法》平台系统性风险审计的制度困境",
+      "author": "Linda Weigl、John Albert、Sofija Pantic",
+      "original_title": "Unreasonable Assurance: The Auditing Industry Meets the DSA’s Systemic Risk Regime",
+      "journal": "European Journal of Risk Regulation",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-11-19",
+      "volume": null,
+      "issue": null,
+      "pages": "1–16",
+      "article_number": null,
+      "doi": "10.1017/err.2026.10175",
+      "publisher_page": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8D1F858AF3D62101EDD190B34D4C4E1F/S1867299X26101755a.pdf/unreasonable_assurance_the_auditing_industry_meets_the_dsas_systemic_risk_regime.pdf",
+      "version": "正式期刊在线发表（First View）",
+      "source_access": "已打开Cambridge University Press正式出版PDF全文并查看首页图像；在线发表日期核对期刊First View目录；DOI跳转未能打开。"
+    },
+    {
+      "cn_title": "金融机构利用人工智能开展制裁筛查的伦理与合规问题",
+      "author": "Ezekiel Vergara",
+      "original_title": "Economic sanctions and artificial intelligence: new solutions and new problems",
+      "journal": "Philosophical Studies",
+      "publisher": "Springer Nature",
+      "year": 2026,
+      "publication_date": "2026-12-03",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "article_number": null,
+      "doi": "10.1007/s11098-026-02656-1",
+      "publisher_page": "https://link.springer.com/article/10.1007/s11098-026-02656-1",
+      "version": "正式期刊在线发表（Version of record）",
+      "source_access": "已打开Springer Nature正式期刊全文并查阅摘要及主要论证。"
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "21d6030c1dee906da00d3436237a464f47c26245",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
