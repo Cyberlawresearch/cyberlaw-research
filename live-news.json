@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T15:26:45.058Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-11T16:26:21.765Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 5,
   "items": [
+    {
+      "id": "1a45c7163a43cb07932f",
+      "title": "中国官方就电信网络诈骗问题约谈哔哩哔哩平台",
+      "url": "https://www.chinanews.com/cj/2026/12-11/10747255.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-11T23:32:10+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "76f26a22792e0ac25551",
+      "title": "（粤港澳大湾区）横琴与澳门签署个人信息跨境流动标准合同",
+      "url": "https://www.chinanews.com/dwq/2026/12-11/10747254.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-11T23:32:04+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "e70cd8ff4d27c2ecaebe",
       "title": "“数据富矿”打造“产业高地” 北京怀柔科学城发布人工智能元数空间",
@@ -75,26 +95,6 @@
       "source_id": "cns-law",
       "category": "个人信息与数据",
       "published_at": "2026-12-11T13:54:53+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "05dcca483051ee779679",
-      "title": "江苏出台15条举措保障企业要素 加码算力绿电等新型供给",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746724.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "芯片与算力",
-      "published_at": "2026-12-11T10:41:10+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "673d3039199472b4c3d9",
-      "title": "司法部印发《行政执法案卷评查办法》",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746725.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-11T10:39:44+08:00",
       "date_kind": "published"
     },
     {
@@ -194,6 +194,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "093a3ce70b0e05a2f2bc",
+      "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
+      "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "美国参议院国土安全委员会通过CISA局长及国家网络总监人选提名，尚待参议院全体表决",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "3452fe20104f71c124a0",
       "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
       "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
@@ -278,30 +290,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "d6e0f165296331d77dcc",
-      "title": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
-      "url": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "安全研究机构披露疑与俄罗斯有关的网络间谍活动，哈萨克斯坦和乌兹别克斯坦国防及能源机构遭针对性攻击",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f334727954285be19ef1",
-      "title": "Major Australian grocery chain takes down online platforms following cyber incident",
-      "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "澳大利亚零售集团Woolworths遭网络攻击，暂停线上购物及会员服务，澳新两国政府已获通报",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "1dbaedce1ca1b37a3fff",
       "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
       "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
@@ -347,6 +335,18 @@
       "published_at": "2026-12-10",
       "date_kind": "published",
       "title_zh": "美国商务部放宽对叙利亚出口管制，先进计算物项仍须符合许可要求，但适用更宽松的审查政策及部分许可例外",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "38239fe1baf98aeb03d2",
+      "title": "UK’s governing Labour Party hit by cyber incident",
+      "url": "https://therecord.media/uk-labour-party-cyberattack",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "英国执政党工党因网络安全事件暂停数字竞选及会员管理工具，正核查个人信息是否受到影响",
       "translation_model": "assistant-zh-v1"
     }
   ],
