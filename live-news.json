@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T04:23:17Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-12T05:24:36.062Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 5,
   "items": [
+    {
+      "id": "2d9504ee77f87326c6db",
+      "title": "海口让数据“活”起来 数字产业“链”起来",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747363.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-12T12:56:42+08:00",
+      "date_kind": "published"
+    },
     {
       "title": "18部门联合印发《家庭教育发展“十五五”规划》",
       "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747321.shtml",
@@ -34,6 +44,18 @@
       "category": "网络安全",
       "published_at": "2026-12-12T08:46:45+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "a2eb26cd40fb67a78120",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-11T12:57-08:00",
+      "date_kind": "published",
+      "title_zh": "SpaceX拟在为数据中心供电的电厂周边建隔音墙，附近居民此前已就噪声污染提起诉讼",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "1b26112c146fc375fa5d",
@@ -160,16 +182,6 @@
       "date_kind": "published",
       "title_zh": "F5警告其网络访问管理及人工智能安全产品的两处零日漏洞已遭利用，敦促客户安装修复补丁",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "95a9c309b0eae242fdea",
-      "title": "湖北建立网络餐饮“互联网+AI监管”系统",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746943.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-11T16:34:34+08:00",
-      "date_kind": "published"
     },
     {
       "id": "614cdcfa2c6d4773419e",
@@ -335,18 +347,6 @@
       "published_at": "2026-12-10",
       "date_kind": "published",
       "title_zh": "美国商务部放宽对叙利亚出口管制，调整先进计算物项许可审查政策，相关规则已于12月8日生效",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "34d4aebbbdc025dc2e5c",
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "安全研究机构披露7月针对美国供水行业的大规模网络攻击，逾百家供水单位受到影响",
       "translation_model": "assistant-zh-v1"
     }
   ],
