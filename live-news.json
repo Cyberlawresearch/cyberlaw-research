@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T18:24:54.069Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-12T20:19:17.427Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 5,
   "items": [
     {
       "id": "fc7346e1d133e05a00a1",
@@ -336,12 +336,24 @@
       "date_kind": "published",
       "title_zh": "美国商务部调整叙利亚出口管制国别分组，放宽先进计算物项许可审查政策，新规已生效",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "6194098cd7d0ae2c9975",
+      "title": "G7 Cybersecurity Working Group concludes its 2026 session in Paris",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/g7-cybersecurity-working-group-concludes-its-2026-session-paris",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "欧盟公布七国集团网络安全工作组年度会议情况，欧盟网络安全局成为全球CVE漏洞编号体系三大顶层管理机构之一",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
   }
