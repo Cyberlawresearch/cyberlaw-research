@@ -3,7 +3,7 @@
   "column": "brief",
   "state": "draft",
   "page": "articles/2026-12-12-tech-law-brief.html",
-  "updated_at": "2026-12-12T10:59:02.152Z",
+  "updated_at": "2026-12-12T11:01:59.057Z",
   "base_main_sha": "2d04119ef45984adc796f3bb69748b4bba253d5b",
   "phase": "verified_candidates",
   "items": [
@@ -565,8 +565,41 @@
   ],
   "last_error": null,
   "publication": {
-    "article_written": false,
-    "pages_status": null
+    "article_written": true,
+    "main_commit": "8d127073875423bac48cc9834feac34f393c5bb2",
+    "pages_run_id": 48966212870,
+    "pages_status": "in_progress",
+    "online_verified": null
   },
-  "last_news_scan_at": "2026-12-12T10:59:02.152Z"
+  "last_news_scan_at": "2026-12-12T10:59:02.152Z",
+  "post_commit_supplement": {
+    "state": "verified_draft",
+    "checked_at": "2026-12-12T11:01:59.057Z",
+    "reason": "首次正式提交后继续反向检索发现；已核验众议院书记官处表决原文。避免中断正在进行的Pages部署，保存补刊材料。",
+    "items": [
+      {
+        "date": "2026-12-10",
+        "event_date": "2026-12-10",
+        "event_time": "2026-12-10T15:32:00-05:00",
+        "jurisdiction": "美国",
+        "agency": "美国众议院",
+        "title": "美国众议院否决包含芯片出口管制条款的国防授权法案审议规则",
+        "original_title": "Roll Call 351 | Bill Number: H. Res. 1691",
+        "source_name": "美国众议院书记官处",
+        "url": "https://clerk.house.gov/Votes/2026351",
+        "fact": "12月10日，美国众议院以197票赞成、224票反对否决H.Res.1691号决议。该决议旨在为2027财年国防授权法案（H.R.11244）及另一项法案安排院会审议程序，国防授权法案文本此前已纳入先进芯片出口管制等条款。此次表决未通过的是审议规则，并非国防授权法案本身。",
+        "legal_status": "院会审议程序决议被否决",
+        "domestic": false,
+        "source_checked": true,
+        "source_checked_at": "2026-12-12T11:01:59.057Z",
+        "seven_day_dedup_checked": true,
+        "deduplication_note": "12月10日简报报道协商文本；本条报道其后12月10日美国东部时间15:32发生的院会程序表决，属于独立实质进展；12月12日已提交正文未收录。",
+        "background": "",
+        "outlook": "",
+        "source_evidence": {
+          "direct_open_success": true
+        }
+      }
+    ]
+  }
 }
