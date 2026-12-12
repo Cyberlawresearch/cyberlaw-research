@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "base_main_sha": "c47ba49fe7d468cb46353cfabe80c2d2048a3ae5",
-  "phase": "ready",
+  "phase": "committed_pending_pages",
   "publication_ready": true,
   "items": [
     {
@@ -157,10 +157,9 @@
     "Australia": "贸易救济委员会已巡视",
     "Vietnam": "政府门户、工贸部报已核验"
   },
-  "last_error": null,
+  "last_error": "公开页面读取失败：Internal Error / URL is not accessible via this tool；最终提交Pages工作流仍pending。",
   "next_actions": [
-    "写入正文、首页、归档",
-    "核验部署"
+    "核对最终提交对应Pages完成状态及线上三页正文、入口、来源专项结果"
   ],
   "dedup": {
     "dates": [
@@ -180,5 +179,37 @@
   },
   "issue_number": "095",
   "summary": "美国公布量子与半导体技术出口管制新规则及电池第232条调查通知，欧盟提出欧洲产品法案，美国对华购物车启动双反调查，越南公布商贸法律修正案。",
-  "final_scan": "完成规定法域、半导体及其他重点地区终扫；新增越南法律，排除重复和缺少具体来源的事项。"
+  "final_scan": "完成规定法域、半导体及其他重点地区终扫；新增越南法律，排除重复和缺少具体来源的事项。",
+  "publication_attempt": {
+    "main_sha": "2d04119ef45984adc796f3bb69748b4bba253d5b",
+    "files_written": [
+      "trade-watch/issues/2026-12-12.html",
+      "trade-watch/index.html",
+      "trade-watch/archive.html"
+    ],
+    "readback": "7条正文、9个来源URL、最新入口及95期归档一致",
+    "pages_run_id": 48910851473,
+    "pages_status": "pending",
+    "guard_run_id": 48910856893,
+    "guard_status": "success",
+    "source_diagnostics_run_id": 48910856877,
+    "source_diagnostics_status": "skipped",
+    "public_check": {
+      "attempts": 3,
+      "result": "not accessible via this tool",
+      "details": "三份公开页面均返回 Internal Error，含带提交参数及无参数请求。未完成部署后正文及来源验收。",
+      "refs": [
+        "turn823147view0",
+        "turn823147view1",
+        "turn823147view2",
+        "turn686260view0",
+        "turn686260view1",
+        "turn686260view2",
+        "turn777655view0",
+        "turn777655view1",
+        "turn777655view2"
+      ]
+    },
+    "fully_published": false
+  }
 }
