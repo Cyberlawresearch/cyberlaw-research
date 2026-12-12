@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T03:25:57.244Z",
+  "checked_at": "2026-12-12T04:23:17Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -326,27 +326,27 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "1dbaedce1ca1b37a3fff",
-      "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
-      "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
-      "source_id": "record",
-      "category": "个人信息与数据",
+      "id": "46204eab7c6d03a8973e",
+      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+      "source": "美国《联邦公报》",
+      "source_id": "federal-register-bis",
+      "category": "芯片与算力",
       "published_at": "2026-12-10",
-      "title_zh": "研究人员披露泰国反对派政治人物手机感染新型Paragon间谍软件，常规系统更新可能无法阻止持续监控",
-      "source": "The Record",
       "date_kind": "published",
+      "title_zh": "美国商务部放宽对叙利亚出口管制，调整先进计算物项许可审查政策，相关规则已于12月8日生效",
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "6194098cd7d0ae2c9975",
-      "title": "G7 Cybersecurity Working Group concludes its 2026 session in Paris",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/g7-cybersecurity-working-group-concludes-its-2026-session-paris",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
+      "id": "34d4aebbbdc025dc2e5c",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-10",
       "date_kind": "published",
-      "title_zh": "欧盟披露七国集团网络安全工作组年度会议成果：加强人工智能安全及后量子密码迁移合作",
+      "title_zh": "安全研究机构披露7月针对美国供水行业的大规模网络攻击，逾百家供水单位受到影响",
       "translation_model": "assistant-zh-v1"
     }
   ],
