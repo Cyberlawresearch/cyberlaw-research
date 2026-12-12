@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T17:24:23.356Z",
-  "sources_ok": 14,
+  "checked_at": "2026-12-12T18:24:54.069Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "fc7346e1d133e05a00a1",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-12T10:00:00-08:00",
+      "date_kind": "published",
+      "title_zh": "OpenAI和Anthropic前安全人员加入人工智能政策倡议机构，推动立法限制前沿人工智能研发速度",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "089c508b4a7ee05bd757",
       "title": "挪威输华水产品首次通过检验检疫证书联网核查通关",
@@ -56,15 +68,15 @@
       "date_kind": "published"
     },
     {
-      "id": "ae974a2158d68d1270d2",
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "id": "5c6824066ad9658c236c",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
       "source": "BleepingComputer",
       "source_id": "bc",
-      "category": "网络安全",
+      "category": "个人信息与数据",
       "published_at": "2026-12-12",
       "date_kind": "published",
-      "title_zh": "安全研究人员发现，游戏诱饵可在实验中延缓部分人工智能智能体发起的网络攻击",
+      "title_zh": "《星战前夜》游戏开发商披露数据泄露事件，玩家真实身份与游戏角色的对应关系遭泄露，密码及支付信息未受影响",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -89,18 +101,6 @@
       "published_at": "2026-12-11T21:02:00+00:00",
       "date_kind": "published",
       "title_zh": "美国金融服务商Principal遭网络攻击，数百万客户无法访问退休金账户，部分服务已恢复",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "a2eb26cd40fb67a78120",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-11T12:57:00-08:00",
-      "date_kind": "published",
-      "title_zh": "美国数据中心供电设施遭居民噪声诉讼，SpaceX拟修建隔音墙缓解扰民问题",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -208,6 +208,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "2e82b942f11ad7f22fff",
+      "title": "17岁少女为何瞒着家人打赏50万元？钱款能否追回？",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746911.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-11T16:15:03+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "614cdcfa2c6d4773419e",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
@@ -304,16 +314,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "e988b9aa439bcd1a0ef1",
-      "title": "美国会提出法案拟要求平台登记下载中国AI工具的人员 中方回应",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746183.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-10T15:51:13+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "01a2e0ff684fa2db2ccc",
       "title": "FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions",
       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
@@ -336,24 +336,12 @@
       "date_kind": "published",
       "title_zh": "美国商务部调整叙利亚出口管制国别分组，放宽先进计算物项许可审查政策，新规已生效",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1dbaedce1ca1b37a3fff",
-      "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
-      "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "研究人员披露泰国反对党领导人手机遭新型Paragon间谍软件入侵，可持续窃取通信信息，常规系统更新难以清除",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
