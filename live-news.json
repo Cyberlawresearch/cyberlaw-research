@@ -189,7 +189,9 @@
       "source_id": "cisa-alerts",
       "category": "网络安全",
       "published_at": "2026-12-11T12:00:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国CISA将Vite一处已知遭利用漏洞纳入目录",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "3eb49802400ec65bef1c",
@@ -295,7 +297,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-10T18:15:51-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "安全研究人员通过暴露的勒索软件攻击服务器发现，27个国家的238台FortiGate防火墙遭入侵",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "34d4aebbbdc025dc2e5c",
@@ -305,7 +309,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-10T16:38:10-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "安全研究人员披露新型工控恶意软件TurnTag篡改供水系统设备设置，7月攻击波及美国逾百家供水单位",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "f556b4ec62ae5c113753",
@@ -327,7 +333,9 @@
       "source_id": "techcrunch",
       "category": "人工智能治理",
       "published_at": "2026-12-10T21:09:57+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "金融人工智能企业Rogo再获4亿美元融资，距上轮大额融资仅8个月，估值达37.5亿美元",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "854f72304e0671a025ee",
@@ -345,8 +353,8 @@
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 18,
-    "pending": 4,
+    "translated": 22,
+    "pending": 0,
     "error": null
   }
 }
