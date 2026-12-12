@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T16:24:23.783Z",
-  "sources_ok": 12,
+  "checked_at": "2026-12-12T17:24:23.356Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 3,
   "items": [
     {
       "id": "089c508b4a7ee05bd757",
@@ -268,6 +268,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "093a3ce70b0e05a2f2bc",
+      "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
+      "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "美国参议院国土安全委员会通过CISA局长及国家网络总监提名，尚待参议院全体表决",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "f556b4ec62ae5c113753",
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
@@ -335,18 +347,6 @@
       "published_at": "2026-12-10",
       "date_kind": "published",
       "title_zh": "研究人员披露泰国反对党领导人手机遭新型Paragon间谍软件入侵，可持续窃取通信信息，常规系统更新难以清除",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f2d3f2389a4558309ed1",
-      "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
-      "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "雀巢确认发生数据泄露，涉及员工、消费者及商业伙伴，已通知有关监管机构和受影响人员",
       "translation_model": "assistant-zh-v1"
     }
   ],
