@@ -1,20 +1,10 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T23:22:22.255Z",
+  "checked_at": "2026-12-12T00:23:33.000Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
-    {
-      "id": "6767dca311edb966c81b",
-      "title": "德国大众汽车将自主研发芯片",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747272.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "芯片与算力",
-      "published_at": "2026-12-12T06:33:10+08:00",
-      "date_kind": "published"
-    },
     {
       "id": "a2eb26cd40fb67a78120",
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -184,6 +174,18 @@
       "date_kind": "published"
     },
     {
+      "id": "614cdcfa2c6d4773419e",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source_id": "techcrunch",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-10T23:41:00-08:00",
+      "title_zh": "Meta拟于12月14日在多数地区限制第三方智能体接入WhatsApp，Instinct推出独立应用应对",
+      "source": "TechCrunch",
+      "date_kind": "published",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "d11ee9d50db31d268784",
       "title": "罚没金额1.99亿元 市场监管总局公布13件民生领域违法广告典型案例",
       "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746867.shtml",
@@ -204,6 +206,16 @@
       "date_kind": "published",
       "title_zh": "媒体称美国网络司令部内部网络遭入侵，五角大楼另遭软件供应链攻击",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f8e1fbd76e5b2669fa7c",
+      "title": "利用黑客技术窃取公民个人信息 公安网安部门打掉犯罪团伙",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746635.shtml",
+      "source_id": "cns-law",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-11T08:29:07+08:00",
+      "source": "中国新闻网",
+      "date_kind": "published"
     },
     {
       "id": "d4d2af9b348dd39a35b8",
@@ -314,18 +326,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "157522e8de9b10b3b123",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-09T16:38:00-08:00",
-      "date_kind": "published",
-      "title_zh": "英伟达提交季度报告，披露芯片出口合规可能面临重大罚款，并审查涉政府安全许可的履约情况",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "01a2e0ff684fa2db2ccc",
       "title": "FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions",
       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
@@ -338,15 +338,15 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "129504534b4255dfffaf",
-      "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
-      "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
-      "source": "英国竞争与市场管理局",
-      "source_id": "cma",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-09",
+      "id": "1dbaedce1ca1b37a3fff",
+      "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+      "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-10",
+      "title_zh": "研究人员披露泰国反对派政治人物手机感染新型Paragon间谍软件，常规系统更新可能无法阻止持续监控",
+      "source": "The Record",
       "date_kind": "published",
-      "title_zh": "英国竞争与市场管理局对Meta涉嫌限制竞争对手智能体接入WhatsApp启动调查，并考虑采取临时措施",
       "translation_model": "assistant-zh-v1"
     }
   ],
