@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T08:17:19Z",
+  "checked_at": "2026-12-12T09:26:46.583Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
@@ -77,18 +77,6 @@
       "published_at": "2026-12-11T13:20:25-05:00",
       "date_kind": "published",
       "title_zh": "捷克内政部为遏制网络攻击暂停信息系统运行，多项电子政务服务中断",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "4e4babceed0bc230df57",
-      "title": "Unpatched critical orjson Python library flaws allow code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-11T12:48:00-05:00",
-      "date_kind": "published",
-      "title_zh": "安全研究人员披露Python开源库orjson存在多处尚未修复的严重漏洞，可能导致数据泄露或任意代码执行",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -347,6 +335,18 @@
       "published_at": "2026-12-10",
       "date_kind": "published",
       "title_zh": "美国商务部放宽对叙利亚出口管制，调整先进计算物项许可审查政策，相关规则已于12月8日生效",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "38239fe1baf98aeb03d2c",
+      "title": "UK’s governing Labour Party hit by cyber incident",
+      "url": "https://therecord.media/uk-labour-party-cyberattack",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "英国执政党工党遭遇网络安全事件，暂停竞选和党员管理数字工具，正调查个人信息是否受到影响",
       "translation_model": "assistant-zh-v1"
     }
   ],
