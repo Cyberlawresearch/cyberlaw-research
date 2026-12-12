@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T00:23:33.000Z",
+  "checked_at": "2026-12-12T01:23:31.990Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
+    {
+      "id": "eade95ccc70afc7e191b",
+      "title": "因政府机构遭到网络攻击 美国马里兰州进入紧急状态",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747290.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "网络安全",
+      "published_at": "2026-12-12T08:46:45+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "a2eb26cd40fb67a78120",
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -120,16 +130,6 @@
       "date_kind": "published"
     },
     {
-      "id": "0345f2305751b16c7192",
-      "title": "广西推动中国—东盟数字法治合作 优化面向东盟法治化营商环境",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-11/10747126.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-11T19:56:11+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "06d7e7d1b42ca8b9c7cb",
       "title": "中国牵头制定的全球首个法定数字货币ISO国际标准发布",
       "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747109.shtml",
@@ -174,6 +174,16 @@
       "date_kind": "published"
     },
     {
+      "id": "c9bfaf8a10314cf674e5",
+      "title": "市语新说 | 甘肃广告合规一键智能检测小程序上线运行",
+      "url": "https://www.gs.chinanews.com.cn/news/2026/12-11/398785.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-11T16:31+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "614cdcfa2c6d4773419e",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
@@ -184,16 +194,6 @@
       "source": "TechCrunch",
       "date_kind": "published",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "d11ee9d50db31d268784",
-      "title": "罚没金额1.99亿元 市场监管总局公布13件民生领域违法广告典型案例",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746867.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-11T15:18:17+08:00",
-      "date_kind": "published"
     },
     {
       "id": "70e95a10eac110f1aa83",
@@ -239,18 +239,6 @@
       "published_at": "2026-12-11",
       "date_kind": "published",
       "title_zh": "美国金融服务商Principal遭网络攻击，数百万客户无法访问退休金账户，部分服务已恢复",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ce55a6ec022abdc65a5d",
-      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
-      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "美国劳工部协调各州应对失业保险系统遭网络攻击事件，十余州服务中断",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -352,8 +340,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
