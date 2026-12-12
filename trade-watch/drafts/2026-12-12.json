@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
   "base_main_sha": "c47ba49fe7d468cb46353cfabe80c2d2048a3ae5",
-  "phase": "source_verified",
-  "publication_ready": false,
+  "phase": "ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "us-quantum",
@@ -159,8 +159,8 @@
   },
   "last_error": null,
   "next_actions": [
-    "终扫记录",
-    "发布"
+    "写入正文、首页、归档",
+    "核验部署"
   ],
   "dedup": {
     "dates": [
@@ -177,5 +177,8 @@
   "source_check": {
     "count": 9,
     "result": "逐一打开并核对内容；钢钉和范围公告官方直接页面访问受限，采用Justia公报全文。"
-  }
+  },
+  "issue_number": "095",
+  "summary": "美国公布量子与半导体技术出口管制新规则及电池第232条调查通知，欧盟提出欧洲产品法案，美国对华购物车启动双反调查，越南公布商贸法律修正案。",
+  "final_scan": "完成规定法域、半导体及其他重点地区终扫；新增越南法律，排除重复和缺少具体来源的事项。"
 }
