@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-12",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-12-harrington-commonwealth-of-oceana.html",
+  "target_path": "articles/2026-12-12-harrington-commonwealth-of-oceana.html",
+  "book": {
+    "author": "James Harrington",
+    "original_title": "The Commonwealth of Oceana",
+    "publisher": "",
+    "year": 1656,
+    "edition": "初版",
+    "title_zh": "大洋国",
+    "text_used": "Henry Morley编订，G. Routledge and Sons，1887年版完整电子文本（Project Gutenberg #2801；书首H.M.导言不作作者正文）"
+  },
+  "source_urls": [
+    "https://www.gutenberg.org/cache/epub/2801/pg2801-images.html",
+    "https://classicslaunch.org/works/harrington-oceana/read/",
+    "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp82470",
+    "https://www.cambridge.org/core/books/abs/harrington-the-commonwealth-of-oceana-and-a-system-of-politics/commonwealth-of-oceana/FA79A6081158197A77F6DFF685CD7F51",
+    "https://commons.wikimedia.org/wiki/File%3AThe_common-wealth_of_Oceana_.._%28IA_commonwealthofoc00harr%29.pdf",
+    "https://catalog.etoncollege.com/B26705",
+    "https://files.core.ac.uk/download/227276783.pdf#page=198",
+    "https://www.cambridge.org/core/books/abs/soldiers-writers-and-statesmen-of-the-english-revolution/equality-in-an-unequal-commonwealth-james-harringtons-republicanism-and-the-meaning-of-equality/4F4C31B52F3B07E87E5075BEDCA22B7F",
+    "https://academic.oup.com/book/35203/chapter-abstract/299648990",
+    "https://academic.oup.com/book/35203/chapter-abstract/299648670",
+    "https://www.rep.routledge.com/articles/biographical/harrington-james-1611-77/v-1",
+    "https://constitutioncenter.org/the-constitution/historic-document-library/detail/james-harringtonthe-commonwealth-of-oceana-1656",
+    "https://press-pubs.uchicago.edu/founders/documents/v1ch18s2.html",
+    "https://www.cambridge.org/core/books/abs/experience-of-revolution-in-stuart-britain-and-ireland/james-harringtons-prescription-for-healing-and-settling/FE5B59CFFCACD2A9ACEAB62D55D84A06"
+  ],
+  "original_verification": "以Gutenberg全本为底本分布式核对四部分和结尾Description of Oceana。重点核对第一部分法与人、财产基础、利益、分饼、职能与轮换；第二部分制宪比较与听取意见；第三部分资格、基层选举、土地法、委员会、审议、公布与人民确认、财政、教育、行省、再次征询；第四部分制度推演、财政与创制者退出；末尾国情与农业论。非逐句通读；未对1656年两个印本逐页校勘。",
+  "chapter_sources": [
+    {
+      "chapter": "第一部分 The Preliminaries",
+      "url": "https://www.gutenberg.org/cache/epub/2801/pg2801-images.html"
+    },
+    {
+      "chapter": "第二部分 The Council of Legislators",
+      "url": "https://www.gutenberg.org/cache/epub/2801/pg2801-images.html"
+    },
+    {
+      "chapter": "第三部分 The Model of the Commonwealth of Oceana",
+      "url": "https://www.gutenberg.org/cache/epub/2801/pg2801-images.html"
+    },
+    {
+      "chapter": "第四部分 The Corollary",
+      "url": "https://www.gutenberg.org/cache/epub/2801/pg2801-images.html"
+    },
+    {
+      "chapter": "Description of Oceana",
+      "url": "https://www.gutenberg.org/cache/epub/2801/pg2801-images.html"
+    }
+  ],
+  "critics": [
+    {
+      "name": "Matthew Wren",
+      "work": "Considerations on Mr. Harrington's Common-wealth of Oceana (1657)",
+      "url": "https://catalog.etoncollege.com/B26705",
+      "checked": "馆藏书目及Yun 2019论文第186页学术转引核验；未读Wren全本",
+      "additional_urls": [
+        "https://files.core.ac.uk/download/227276783.pdf#page=198"
+      ]
+    },
+    {
+      "name": "J. C. Davis",
+      "work": "Equality in an Unequal Commonwealth: James Harrington's Republicanism and the Meaning of Equality",
+      "url": "https://www.cambridge.org/core/books/abs/soldiers-writers-and-statesmen-of-the-english-revolution/equality-in-an-unequal-commonwealth-james-harringtons-republicanism-and-the-meaning-of-equality/4F4C31B52F3B07E87E5075BEDCA22B7F",
+      "checked": "公开章节摘要"
+    },
+    {
+      "name": "Rachel Hammersley",
+      "work": "The Limits of Harrington’s Republicanism (2019)",
+      "url": "https://academic.oup.com/book/35203/chapter-abstract/299648990",
+      "checked": "公开章节摘要"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html",
+    "classics-history.html",
+    "data/books.json",
+    "main recursive tree"
+  ],
+  "duplicate_found": false,
+  "sections": 54,
+  "prose_length": 10727,
+  "han_characters": 9572,
+  "checked_at": "2026-12-12",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "base_main_sha": "8833af631bde1f80afa766cb2c38b7cf9b75d92b",
+  "prior_other_columns": {
+    "brief": {
+      "path": "articles/2026-12-12-tech-law-brief.html",
+      "date": "2026-12-12",
+      "sha": "3394c5200c14f681e2087df16128248a297f13a8"
+    },
+    "paper": {
+      "path": "articles/2026-12-12-ojanen-technology-neutrality.html",
+      "date": "2026-12-12",
+      "sha": "ccf22f483b83a4bdff3ab82c5f47e06da002b331"
+    },
+    "newworks": {
+      "path": "articles/2026-12-11-new-works.html",
+      "date": "2026-12-11",
+      "sha": "e5b725cf2b01e26c228758fbae6197813b44c35f"
+    }
+  },
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
