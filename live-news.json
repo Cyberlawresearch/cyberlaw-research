@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T20:19:17.427Z",
+  "checked_at": "2026-12-12T21:21:29Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
+    {
+      "id": "448c1ad557ea839cd771",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-12T12:50:00-08:00",
+      "date_kind": "published",
+      "title_zh": "媒体称谷歌已暂停与AI数据标注企业Mercor合作，知情人士称此举与其在华业务无关",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "fc7346e1d133e05a00a1",
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
@@ -35,16 +47,6 @@
       "source_id": "cns-finance",
       "category": "平台与数字竞争",
       "published_at": "2026-12-12T18:28:10+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "7f8acebaebd8919d27c9",
-      "title": "（经济观察）封关一年，海南商业航天加速出海",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747433.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-12T15:47:52+08:00",
       "date_kind": "published"
     },
     {
@@ -152,18 +154,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "3ba506ed22e3b9baecbc",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-11T16:05:06+00:00",
-      "date_kind": "published",
-      "title_zh": "媒体称美国政府与人工智能企业正讨论加强前沿人工智能研发的国家安全管控，研究人员安全审查面临障碍",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "e35f5455754c472157fa",
       "title": "Jensen Huang had another bad day in Congress",
       "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
@@ -228,6 +218,16 @@
       "date_kind": "published",
       "title_zh": "Meta拟于12月14日在多数地区限制第三方智能体接入WhatsApp，Instinct推出独立应用应对",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f8e1fbd76e5b2669fa7c",
+      "title": "利用黑客技术窃取公民个人信息 公安网安部门打掉犯罪团伙",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746635.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-11T08:29:07+08:00",
+      "date_kind": "published"
     },
     {
       "id": "ce55a6ec022abdc65a5d",
