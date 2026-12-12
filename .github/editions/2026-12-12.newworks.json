@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-12",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-12-new-works.html",
+  "page_blob_sha": "51a9d8d4c02e72415d592a03441f8a42b3c3a5f4",
+  "newworks_count": 3,
+  "checked_at": "2026-12-12",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": true,
+    "exhaustive_historical_body_scan": false,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "archive.html",
+      "main recursive tree",
+      "全仓库DOI、原题关键词及作者检索",
+      "最近12期正文"
+    ],
+    "historical_body_paths": 115,
+    "scope_note": "三项逐一按DOI、作者、原题关键词检索，原题含括号的检索返回422后改用原题关键词，核查检索命中为其他文章；最近12期正文逐页比对未见重复。全量扫描调用触及工具上限，无法确认其余103篇逐页核查，索引可能滞后。",
+    "version_distinction": "三项均为正式期刊刊载或在线发表，未用工作论文DOI。"
+  },
+  "items": [
+    {
+      "cn_title": "人工智能监管竞争如何重塑国际经济法",
+      "author": "Georgios Dimitropoulos、Alexandros Bakos",
+      "original_title": "The AI (Regulation) Race, Industrial Development, and International Economic Law: Towards New Digital Economy Frameworks",
+      "journal": "World Trade Review",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-12-04",
+      "volume": null,
+      "issue": null,
+      "pages": "1–25",
+      "article_number": null,
+      "doi": "10.1017/S1474745626101645",
+      "publisher_page": "https://www.cambridge.org/core/journals/world-trade-review/article/ai-regulation-race-industrial-development-and-international-economic-law-towards-new-digital-economy-frameworks/CCCD8F0CF3397AE8AF81D22551C5BB96",
+      "version": "正式期刊在线发表（First View）",
+      "source_access": "打开剑桥出版社正式论文页面并查阅正文、书目及DOI。"
+    },
+    {
+      "cn_title": "中国超级平台提供公共服务时的消费者权益保护",
+      "author": "Peng Guo",
+      "original_title": "Safeguarding Consumers in Public Services on China’s Digital Super Platforms",
+      "journal": "Asian Journal of Law and Society",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-12-10",
+      "volume": null,
+      "issue": null,
+      "pages": "1–28",
+      "article_number": null,
+      "doi": "10.1017/als.2026.10081",
+      "publisher_page": "https://www.cambridge.org/core/publications/open-access/listing?aggs%5BproductSubject%5D%5Bfilters%5D=7C9FB6788DD8D7E6696263BC774F4D5B&aggs%5BproductTypes%5D%5Bfilters%5D=JOURNAL_ARTICLE&searchWithinIds=7275BA1E84CA769210167A6A66523B47&sort=canonical.date%3Adesc",
+      "version": "正式期刊在线发表（First View）",
+      "source_access": "打开剑桥出版社正式期刊公开目录及摘要（含作者、日期、页码）；DOI经Ethnos书目交叉核对，DOI直连未成功，未获得全文。"
+    },
+    {
+      "cn_title": "人工智能聊天机器人对非用户隐私的影响",
+      "author": "Alicia Patterson",
+      "original_title": "The Indirect Privacy Costs of AI Chatbots; or, Should You Be Giving Tech Giants Personal Information About Your Family and Friends?",
+      "journal": "Public Humanities",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-12-01",
+      "volume": "2",
+      "issue": null,
+      "pages": null,
+      "article_number": "e204",
+      "doi": "10.1017/pub.2026.10309",
+      "publisher_page": "https://www.cambridge.org/core/journals/public-humanities/article/indirect-privacy-costs-of-ai-chatbots-or-should-you-be-giving-tech-giants-personal-information-about-your-family-and-friends/311C6615A48CD498DFBB9E9193800EB1",
+      "version": "正式期刊第2卷",
+      "source_access": "打开剑桥出版社正式论文页面并查阅正文、书目及DOI。"
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "325aa70b98cf13a15f0d0115585af4d04db1cf2a",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
