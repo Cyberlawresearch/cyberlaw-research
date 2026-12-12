@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T02:21:02Z",
+  "checked_at": "2026-12-12T03:25:57.244Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "title": "18部门联合印发《家庭教育发展“十五五”规划》",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747321.shtml",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-12T10:17:50+08:00",
+      "id": "b270ee9adb4a36cab0cb",
+      "source": "中国新闻网",
+      "date_kind": "published"
+    },
+    {
+      "title": "国家医保局：截至11月底 共追回医保基金312亿元",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747307.shtml",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-12T09:35:27+08:00",
+      "id": "e7d8193bdcd63fee228a",
+      "source": "中国新闻网",
+      "date_kind": "published"
+    },
     {
       "id": "eade95ccc70afc7e191b",
       "title": "因政府机构遭到网络攻击 美国马里兰州进入紧急状态",
@@ -14,18 +34,6 @@
       "category": "网络安全",
       "published_at": "2026-12-12T08:46:45+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "a2eb26cd40fb67a78120",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-11T12:57:00-08:00",
-      "date_kind": "published",
-      "title_zh": "SpaceX拟在为数据中心供电的电厂周边建隔音墙，附近居民已就噪声污染提起诉讼",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "1b26112c146fc375fa5d",
@@ -164,16 +172,6 @@
       "date_kind": "published"
     },
     {
-      "id": "c9bfaf8a10314cf674e5",
-      "title": "市语新说 | 甘肃广告合规一键智能检测小程序上线运行",
-      "url": "https://www.gs.chinanews.com.cn/news/2026/12-11/398785.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-11T16:31+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "614cdcfa2c6d4773419e",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
@@ -198,13 +196,15 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "f8e1fbd76e5b2669fa7c",
-      "title": "利用黑客技术窃取公民个人信息 公安网安部门打掉犯罪团伙",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746635.shtml",
-      "source_id": "cns-law",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-11T08:29:07+08:00",
-      "source": "中国新闻网",
+      "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
+      "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "title_zh": "美国参议院国土安全委员会通过CISA局长和国家网络总监提名，尚待参议院全体表决确认",
+      "translation_model": "assistant-zh-v1",
+      "id": "093a3ce70b0e05a2f2bc",
+      "source": "The Record",
       "date_kind": "published"
     },
     {
