@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T05:24:36.062Z",
+  "checked_at": "2026-12-12T07:18:34.000Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
+    {
+      "id": "a733b35e95d655798a44",
+      "title": "自动驾驶新能源汽车将规模应用（解码“十五五”专项规划）",
+      "url": "https://www.chinanews.com/cj/2026/12-12/10747403.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-12T14:17:31+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "6f73a057895cdd826ca4",
+      "title": "微短剧专项治理新规落地 平台内容推荐发生了什么变化？",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747389.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-12T13:32:36+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "2d9504ee77f87326c6db",
       "title": "海口让数据“活”起来 数字产业“链”起来",
@@ -26,16 +46,6 @@
       "date_kind": "published"
     },
     {
-      "title": "国家医保局：截至11月底 共追回医保基金312亿元",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747307.shtml",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-12T09:35:27+08:00",
-      "id": "e7d8193bdcd63fee228a",
-      "source": "中国新闻网",
-      "date_kind": "published"
-    },
-    {
       "id": "eade95ccc70afc7e191b",
       "title": "因政府机构遭到网络攻击 美国马里兰州进入紧急状态",
       "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747290.shtml",
@@ -44,18 +54,6 @@
       "category": "网络安全",
       "published_at": "2026-12-12T08:46:45+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "a2eb26cd40fb67a78120",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-11T12:57-08:00",
-      "date_kind": "published",
-      "title_zh": "SpaceX拟在为数据中心供电的电厂周边建隔音墙，附近居民此前已就噪声污染提起诉讼",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "1b26112c146fc375fa5d",
@@ -79,6 +77,18 @@
       "published_at": "2026-12-11T13:20:25-05:00",
       "date_kind": "published",
       "title_zh": "捷克内政部为遏制网络攻击暂停信息系统运行，多项电子政务服务中断",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "4e4babceed0bc230df57",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-11T12:48:00-05:00",
+      "date_kind": "published",
+      "title_zh": "安全研究人员披露Python开源库orjson存在多处尚未修复的严重漏洞，可能导致数据泄露或任意代码执行",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -147,16 +157,6 @@
       "source_id": "cns-scroll",
       "category": "个人信息与数据",
       "published_at": "2026-12-11T23:32:04+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "06d7e7d1b42ca8b9c7cb",
-      "title": "中国牵头制定的全球首个法定数字货币ISO国际标准发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747109.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-11T19:14:22+08:00",
       "date_kind": "published"
     },
     {
