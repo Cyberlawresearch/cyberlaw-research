@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T10:23:37Z",
-  "sources_ok": 12,
+  "checked_at": "2026-12-12T10:58:57.582671+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 2,
   "items": [
     {
       "id": "7f8acebaebd8919d27c9",
@@ -23,6 +23,16 @@
       "source_id": "cns-finance",
       "category": "人工智能治理",
       "published_at": "2026-12-12T14:17:31+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "bd638a5732485c3cedae",
+      "title": "潇湘兴算力：永州布局绿能智算打造湘南具身智能产业高地",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747398.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-12T14:03:26+08:00",
       "date_kind": "published"
     },
     {
@@ -54,6 +64,30 @@
       "category": "网络安全",
       "published_at": "2026-12-12T08:46:45+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "d4d2af9b348dd39a35b8",
+      "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+      "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-11T21:22:00+00:00",
+      "date_kind": "published",
+      "title_zh": "美国国土安全部监察长报告指出，CISA未按规定测试即向近百家联邦机构部署网络安全工具",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "c5bbfe2ac31776aab85e",
+      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+      "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-11T21:02:00+00:00",
+      "date_kind": "published",
+      "title_zh": "美国金融服务商Principal遭网络攻击，数百万客户无法访问退休金账户，部分服务已恢复",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "1b26112c146fc375fa5d",
@@ -148,6 +182,16 @@
       "date_kind": "published"
     },
     {
+      "id": "747319368ff03fcda81b",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "美国CISA",
+      "source_id": "cisa-alerts",
+      "category": "网络安全",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "3eb49802400ec65bef1c",
       "title": "GitHub says hackers breached 4,300 internal repos in May incident",
       "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
@@ -172,25 +216,15 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "95a9c309b0eae242fdea",
-      "title": "湖北建立网络餐饮“互联网+AI监管”系统",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746943.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-11T16:34:34+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "614cdcfa2c6d4773419e",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch",
       "source_id": "techcrunch",
       "category": "平台与数字竞争",
       "published_at": "2026-12-10T23:41:00-08:00",
-      "title_zh": "Meta拟于12月14日在多数地区限制第三方智能体接入WhatsApp，Instinct推出独立应用应对",
-      "source": "TechCrunch",
       "date_kind": "published",
+      "title_zh": "Meta拟于12月14日在多数地区限制第三方智能体接入WhatsApp，Instinct推出独立应用应对",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -206,39 +240,15 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "093a3ce70b0e05a2f2bc",
       "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
       "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
+      "source": "The Record",
       "source_id": "record",
       "category": "网络安全",
       "published_at": "2026-12-11",
+      "date_kind": "published",
       "title_zh": "美国参议院国土安全委员会通过CISA局长和国家网络总监提名，尚待参议院全体表决确认",
-      "translation_model": "assistant-zh-v1",
-      "id": "093a3ce70b0e05a2f2bc",
-      "source": "The Record",
-      "date_kind": "published"
-    },
-    {
-      "id": "d4d2af9b348dd39a35b8",
-      "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
-      "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "美国国土安全部监察长报告指出，CISA未按规定测试即向近百家联邦机构部署网络安全工具",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c5bbfe2ac31776aab85e",
-      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
-      "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "美国金融服务商Principal遭网络攻击，数百万客户无法访问退休金账户，部分服务已恢复",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -278,6 +288,26 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "3452fe20104f71c124a0",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-10T18:15:51-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "34d4aebbbdc025dc2e5c",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-10T16:38:10-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "f556b4ec62ae5c113753",
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
@@ -290,6 +320,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "dbf968afd9cc379e8481",
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-10T21:09:57+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "854f72304e0671a025ee",
       "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
       "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
@@ -300,49 +340,13 @@
       "date_kind": "published",
       "title_zh": "美国众议员称，FBI遭网络攻击致至少10万人个人信息泄露，要求局长就两起数据泄露事件出席听证会",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "01a2e0ff684fa2db2ccc",
-      "title": "FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
-      "source": "美国联邦贸易委员会",
-      "source_id": "ftc",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "美国FTC联合五州起诉理财应用Rocket Money，指控其虚假宣传省钱效果并设置退订障碍，拟议和解金额为2750万美元",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "46204eab7c6d03a8973e",
-      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
-      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
-      "source": "美国《联邦公报》",
-      "source_id": "federal-register-bis",
-      "category": "芯片与算力",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "美国商务部放宽对叙利亚出口管制，调整先进计算物项许可审查政策，相关规则已于12月8日生效",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "38239fe1baf98aeb03d2c",
-      "title": "UK’s governing Labour Party hit by cyber incident",
-      "url": "https://therecord.media/uk-labour-party-cyberattack",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "英国执政党工党遭遇网络安全事件，暂停竞选和党员管理数字工具，正调查个人信息是否受到影响",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
-    "pending": 0,
+    "english": 22,
+    "translated": 18,
+    "pending": 4,
     "error": null
   }
 }
