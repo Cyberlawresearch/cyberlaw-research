@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T09:26:46.583Z",
+  "checked_at": "2026-12-12T10:23:37Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
@@ -172,6 +172,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "95a9c309b0eae242fdea",
+      "title": "湖北建立网络餐饮“互联网+AI监管”系统",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746943.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-11T16:34:34+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "614cdcfa2c6d4773419e",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
@@ -229,18 +239,6 @@
       "published_at": "2026-12-11",
       "date_kind": "published",
       "title_zh": "美国金融服务商Principal遭网络攻击，数百万客户无法访问退休金账户，部分服务已恢复",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "b53b9adbc16472c2d210",
-      "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
-      "url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "英国数字礼品卡服务商Runa遭遇网络安全事件，消费者反映余额被盗用，英国信息专员办公室已收到数据泄露报告并开展评估",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -304,16 +302,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "c9e4fc130824ed949b00",
-      "title": "上海临港升级AI出海服务体系",
-      "url": "https://www.sh.chinanews.com.cn/jinrong/2026-12-10/151857.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-10T11:11+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "01a2e0ff684fa2db2ccc",
       "title": "FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions",
       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
@@ -352,8 +340,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
