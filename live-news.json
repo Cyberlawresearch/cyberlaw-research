@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T14:19:25Z",
+  "checked_at": "2026-12-12T15:19:07.751Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
     {
-      "id": "089c508b4a7ee05bd7574",
+      "id": "089c508b4a7ee05bd757",
       "title": "挪威输华水产品首次通过检验检疫证书联网核查通关",
       "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747590.shtml",
       "source": "中国新闻网",
@@ -33,16 +33,6 @@
       "source_id": "cns-finance",
       "category": "个人信息与数据",
       "published_at": "2026-12-12T15:47:52+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "a733b35e95d655798a44",
-      "title": "自动驾驶新能源汽车将规模应用（解码“十五五”专项规划）",
-      "url": "https://www.chinanews.com/cj/2026/12-12/10747403.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-12T14:17:31+08:00",
       "date_kind": "published"
     },
     {
@@ -152,6 +142,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "60e7f5bc1650fa38928e",
+      "title": "内地与澳门“跨境支付通”12月14日上线 支持双向即时跨境转账",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747269.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-11T23:40:29+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "1a45c7163a43cb07932f",
       "title": "中国官方就电信网络诈骗问题约谈哔哩哔哩平台",
       "url": "https://www.chinanews.com/cj/2026/12-11/10747255.shtml",
@@ -220,18 +220,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "b53b9adbc16472c2d2104",
-      "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
-      "url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "欧洲多家礼品卡服务商遭网络攻击，英国消费者反映卡内余额异常减少，英国数据保护监管机构正评估相关报告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "ce55a6ec022abdc65a5d",
       "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
       "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
@@ -241,18 +229,6 @@
       "published_at": "2026-12-11",
       "date_kind": "published",
       "title_zh": "美国多州失业保险系统遭网络攻击，劳工部正协调各州应对服务中断",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "093a3ce70b0e05a2f2bc",
-      "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
-      "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "美国参议院国土安全委员会通过CISA局长和国家网络总监提名，尚待参议院全体表决确认",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -347,6 +323,30 @@
       "published_at": "2026-12-10",
       "date_kind": "published",
       "title_zh": "美国商务部调整叙利亚出口管制国别分组，放宽先进计算物项许可审查政策，新规已生效",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "1dbaedce1ca1b37a3fff",
+      "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+      "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "研究人员披露泰国反对党领导人手机遭新型Paragon间谍软件入侵，可持续窃取通信信息，常规系统更新难以清除",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f2d3f2389a4558309ed1",
+      "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+      "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-10",
+      "date_kind": "published",
+      "title_zh": "雀巢确认发生数据泄露，涉及员工、消费者及商业伙伴，已通知有关监管机构和受影响人员",
       "translation_model": "assistant-zh-v1"
     }
   ],
