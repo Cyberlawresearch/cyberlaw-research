@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T12:27:32.842Z",
+  "checked_at": "2026-12-12T14:19:25Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
+    {
+      "id": "089c508b4a7ee05bd7574",
+      "title": "挪威输华水产品首次通过检验检疫证书联网核查通关",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747590.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-12T21:31:52+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "8398f777c24cb089e06e",
       "title": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问",
@@ -43,16 +53,6 @@
       "source_id": "cns-scroll",
       "category": "平台与数字竞争",
       "published_at": "2026-12-12T13:32:36+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "2d9504ee77f87326c6db",
-      "title": "海口让数据“活”起来 数字产业“链”起来",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747363.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-12T12:56:42+08:00",
       "date_kind": "published"
     },
     {
@@ -172,18 +172,6 @@
       "date_kind": "published"
     },
     {
-      "id": "747319368ff03fcda81b",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-11T12:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国CISA将Vite一处已知遭利用漏洞纳入目录",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "3eb49802400ec65bef1c",
       "title": "GitHub says hackers breached 4,300 internal repos in May incident",
       "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
@@ -229,6 +217,18 @@
       "published_at": "2026-12-11T02:04:46-05:00",
       "date_kind": "published",
       "title_zh": "媒体称美国网络司令部内部网络遭入侵，五角大楼另遭软件供应链攻击",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "b53b9adbc16472c2d2104",
+      "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
+      "url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "欧洲多家礼品卡服务商遭网络攻击，英国消费者反映卡内余额异常减少，英国数据保护监管机构正评估相关报告",
       "translation_model": "assistant-zh-v1"
     },
     {
