@@ -3,7 +3,7 @@
   "column": "brief",
   "state": "draft",
   "page": "articles/2026-12-12-tech-law-brief.html",
-  "updated_at": "2026-12-12T10:57:45.866Z",
+  "updated_at": "2026-12-12T10:59:02.152Z",
   "base_main_sha": "2d04119ef45984adc796f3bb69748b4bba253d5b",
   "phase": "verified_candidates",
   "items": [
@@ -340,28 +340,78 @@
       "jurisdiction": "英国",
       "agency": "英格兰及威尔士上诉法院",
       "title": "英国上诉法院驳回Getty Images对Stability AI的上诉",
-      "original_title": "Getty Images loses UK appeal in copyright dispute with Stability AI",
-      "source_name": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/world/getty-images-loses-uk-appeal-in-copyright-dispute-with-stability-ai/4154794",
-      "fact": "12月10日，英国上诉法院驳回Getty Images的上诉，维持原审对Stable Diffusion模型进口及分发所涉间接著作权侵权主张的处理结果。法院未支持将不包含作品复制件的模型认定为侵权复制件的主张；此前有关模型训练的直接侵权请求已撤回，本次裁判并未推翻原审有关部分生成图像商标侵权的认定。",
+      "original_title": "Getty Images (US) Inc & Ors v Stability AI Limited [2026] EWCA Civ 1599",
+      "source_name": "英国国家档案馆（裁判原文）",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
+      "fact": "12月10日，英格兰及威尔士上诉法院驳回Getty Images的上诉，维持原审对Stable Diffusion模型进口、分发所涉间接著作权侵权主张的处理结果。本案中，Getty承认模型并未包含其作品全部或实质部分的复制件；有关模型训练的直接侵权请求此前已撤回。本次上诉裁判不涉及推翻原审已认定的有限商标侵权。",
       "legal_status": "上诉裁判",
       "domestic": false,
       "source_checked": true,
-      "source_checked_at": "2026-12-12T10:57:45.866Z",
+      "source_checked_at": "2026-12-12T10:59:02.152Z",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月5日至11日正式核验记录标题，无同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "method": "直接查阅判决正文及结论"
+      }
+    },
+    {
+      "id": "research-item-15",
+      "key": "20261212-15",
+      "date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "jurisdiction": "欧盟",
+      "agency": "欧盟理事会、欧洲议会",
+      "title": "欧盟就欧洲企业数字钱包立法达成临时协议",
+      "original_title": "Commission welcomes political agreement on European Business Wallets",
+      "source_name": "欧盟委员会",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets",
+      "fact": "12月11日，欧盟理事会与欧洲议会就欧洲企业数字钱包立法达成临时协议。拟议框架支持企业及个体经营者跨境核验身份、电子签名和盖章、安全交换文件，并管理代表企业行事的人员权限；钱包提供者需满足共同的安全和可靠性要求。协议仍须两机构正式批准。",
+      "legal_status": "立法临时协议",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": "2026-12-12T10:59:02.152Z",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月5日至11日正式核验记录标题，无同一新增事项。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "method": "直接查阅正文并对照欧盟理事会通报"
+      }
+    },
+    {
+      "id": "research-item-16",
+      "key": "20261212-16",
+      "date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "jurisdiction": "欧盟",
+      "agency": "欧洲网络安全能力中心（ECCC）",
+      "title": "欧盟启动1500万欧元人工智能辅助漏洞修复专项竞赛",
+      "original_title": "EU launches Grand Challenge on AI-assisted vulnerability remediation",
+      "source_name": "欧洲网络安全能力中心",
+      "url": "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en?prefLang=ro",
+      "fact": "12月11日，欧洲网络安全能力中心宣布启动一项1500万欧元的人工智能辅助漏洞分析与修复竞赛，资金来自数字欧洲网络安全工作计划。项目将采用贴近实际运营的任务及共同基准，对参赛技术进行测试、比较和评估，并为选定团队提供研发支持及奖励，推动相关技术部署。",
+      "legal_status": "政策行动及研发支持项目发布",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": "2026-12-12T10:59:02.152Z",
       "seven_day_dedup_checked": true,
       "deduplication_note": "对照12月5日至11日正式核验记录标题，无同一新增事项。",
       "background": "",
       "outlook": "",
       "source_evidence": {
         "direct_open_success": false,
-        "method": "检索返回具体原文正文及日期，核对所引事实；部分单独打开失败"
+        "method": "检索返回具体官方正文、日期及项目安排；独立打开失败"
       }
     }
   ],
-  "news_count": 14,
+  "news_count": 16,
   "distribution": {
     "domestic": 6,
-    "foreign": 8
+    "foreign": 10
   },
   "coverage": {
     "domestic_sources": [
@@ -408,7 +458,93 @@
         "notes": "检索返回具体原文正文及日期，核对所引事实；部分单独打开失败"
       }
     ],
-    "notes": "中央及地方、媒体和专题反查已开展；个别直接打开失败但检索返回实质正文。日本越南检索无适格新增；其他扩展来源未全部巡视。"
+    "notes": "中央及地方、媒体和专题反查已开展；个别直接打开失败但检索返回实质正文。日本越南检索无适格新增；其他扩展来源未全部巡视。",
+    "international_sources": [
+      {
+        "source": "韩国政府政策简报",
+        "entry_url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793173",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-12T10:57:45.866Z",
+        "notes": "检索返回具体原文正文及日期，核对所引事实；部分单独打开失败"
+      },
+      {
+        "source": "白宫",
+        "entry_url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-12T10:57:45.866Z",
+        "notes": "直接打开并查阅正文"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-12T10:57:45.866Z",
+        "notes": "直接打开并查阅正文"
+      },
+      {
+        "source": "GitHub Blog",
+        "entry_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-12T10:57:45.866Z",
+        "notes": "直接打开并查阅正文"
+      },
+      {
+        "source": "美联社",
+        "entry_url": "https://apnews.com/article/f1b7a062c2e6266ad4f1fb999c92f292",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-12T10:57:45.866Z",
+        "notes": "直接打开并查阅正文"
+      },
+      {
+        "source": "美联社",
+        "entry_url": "https://apnews.com/article/935a0f82c42f3f5ba257548ef330cd5e",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-12T10:57:45.866Z",
+        "notes": "直接打开并查阅正文"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-12T10:57:45.866Z",
+        "notes": "直接打开并查阅正文"
+      },
+      {
+        "source": "英国国家档案馆（裁判原文）",
+        "entry_url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-12T10:59:02.152Z",
+        "notes": "直接查阅判决正文及结论"
+      },
+      {
+        "source": "欧盟委员会",
+        "entry_url": "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-12T10:59:02.152Z",
+        "notes": "直接查阅正文并对照欧盟理事会通报"
+      },
+      {
+        "source": "欧洲网络安全能力中心",
+        "entry_url": "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en?prefLang=ro",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-12T10:59:02.152Z",
+        "notes": "检索返回具体官方正文、日期及项目安排；独立打开失败"
+      },
+      {
+        "source": "日本、越南",
+        "status": "not_checked",
+        "notes": "本次检索未取得可纳入的已核验实质新增，不能据此宣称完整巡视"
+      },
+      {
+        "source": "其他国际监管及媒体",
+        "status": "not_checked",
+        "notes": "扩展巡视尚未全部完成"
+      }
+    ],
+    "limitations": [
+      "独立打开部分中国及国际具体网页返回不可访问；使用检索抓取的实际正文、具体日期与内容交叉核对，未使用仅有新闻摘要的候选。",
+      "部分核心来源和扩展来源未逐站完整访问，保留覆盖检查缺口。"
+    ]
   },
   "checks": {
     "sources": true,
@@ -417,18 +553,20 @@
     "timeliness": true,
     "previous_day_event_deduplication": true,
     "seven_day_history_deduplication": true,
-    "local_language_scan_korea_japan_vietnam": true,
+    "local_language_scan_korea_japan_vietnam": false,
     "domestic_major_omission_review": false,
     "natural_chinese_reviewed": true,
     "foreign_layout": false,
-    "final_recent_rescan": false
+    "final_recent_rescan": true
   },
   "next_actions": [
-    "完成正文及入口、复扫与部署验收"
+    "按及时发布规则正式写入main、更新入口并验收",
+    "补查未完整巡视的来源"
   ],
   "last_error": null,
   "publication": {
     "article_written": false,
     "pages_status": null
-  }
+  },
+  "last_news_scan_at": "2026-12-12T10:59:02.152Z"
 }
