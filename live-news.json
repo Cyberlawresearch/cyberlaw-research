@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-13T04:26:24.628Z",
+  "checked_at": "2026-12-13T06:21:26.110Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
@@ -188,18 +188,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "e35f5455754c472157fa",
-      "title": "Jensen Huang had another bad day in Congress",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-11T07:59:00-08:00",
-      "date_kind": "published",
-      "title_zh": "黄仁勋出席美国众议院情报委员会闭门听证会，议员对芯片出口管制执行仍存疑虑",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "1a45c7163a43cb07932f",
       "title": "中国官方就电信网络诈骗问题约谈哔哩哔哩平台",
       "url": "https://www.chinanews.com/cj/2026/12-11/10747255.shtml",
@@ -232,13 +220,13 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "06d7e7d1b42ca8b9c7cb",
-      "title": "中国牵头制定的全球首个法定数字货币ISO国际标准发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747109.shtml",
+      "id": "0345f2305751b16c7192",
+      "title": "广西推动中国—东盟数字法治合作 优化面向东盟法治化营商环境",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-11/10747126.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "网络安全",
-      "published_at": "2026-12-11T19:14:22+08:00",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-11T19:56:11+08:00",
       "date_kind": "published"
     },
     {
@@ -347,6 +335,18 @@
       "published_at": "2026-12-11",
       "date_kind": "published",
       "title_zh": "欧盟委员会启动人工智能辅助漏洞修复竞赛，安排1500万欧元预算支持技术研发及应用",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f556b4ec62ae5c113753",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-10T13:20:00-08:00",
+      "date_kind": "published",
+      "title_zh": "黄仁勋向美国国会提出芯片防转售方案：英伟达将保留向云服务商交付的AI计算系统所有权，并要求披露最终用户",
       "translation_model": "assistant-zh-v1"
     }
   ],
