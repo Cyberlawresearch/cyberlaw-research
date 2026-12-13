@@ -1,34 +1,102 @@
 {
   "date": "2026-12-13",
   "base_main_sha": "09a66940b8d02f37b19393cdd1556bfd120b4388",
-  "phase": "researching",
+  "phase": "verification",
   "publication_ready": false,
   "items": [
     {
+      "id": "us-mexico-301",
+      "date": "2026-12-11",
+      "jurisdiction": "美国",
+      "agency": "美国贸易代表办公室（USTR）",
+      "rank": 5,
+      "title": "美国对墨西哥制造业产能问题作出第301条肯定性认定",
+      "stage": "正式认定，尚未提出新增关税",
+      "fact": "USTR认定墨西哥制造业结构性过剩产能相关政策对美国商业造成负担或限制，符合第301(b)条采取行动的条件。报告涉及出口导向税收优惠、非市场经济投入与投资、劳动保护等。具体应对措施将另行提出。",
+      "scope": "墨西哥制造业及输美商品，尤其是汽车、钢铝等跨境供应链。",
+      "impact": "在墨西哥设厂的中国企业需测算后续加税情景，保存当地加工、原材料和投资来源记录，并与美国进口商明确税负变化的合同承担。",
+      "deadline": "12月11日作出认定，具体措施及生效日期尚未公布。",
+      "sources": [
+        [
+          "美国贸易代表办公室：第301条认定",
+          "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and"
+        ]
+      ]
+    },
+    {
       "id": "eu-bopa",
       "date": "2026-12-11",
+      "jurisdiction": "欧盟",
+      "agency": "欧盟委员会",
+      "rank": 5,
       "title": "欧盟对中国和秘鲁双向拉伸聚酰胺薄膜启动反倾销调查",
-      "source": "https://infoboe.es/doue/articulos/C_202606520/",
-      "case": "AD770 / C/2026/6520",
-      "stage": "立案，拟登记，尚未征税",
-      "deadline": "抽样7日，产品范围10日",
-      "impact": "核对薄膜规格、成本和原产地，准备应诉并约定潜在追溯税负"
+      "stage": "正式立案，拟实施进口登记，尚未征税",
+      "fact": "欧盟12月11日公布C/2026/6520号立案公告，调查中国及秘鲁原产双向拉伸聚酰胺薄膜（BOPA），不论厚度、宽度及是否经表面处理，参考TARIC编码3920920010。委员会拟在调查早期发布进口登记条例，登记货物可能面临追溯征税。",
+      "scope": "涉案薄膜生产商、出口商、包装材料供应链及欧盟进口商。",
+      "impact": "企业应核对产品规格和实际原产地，准备销售、成本、原料及抽样资料，并与进口商约定登记后可能产生的追溯税款承担。",
+      "deadline": "公告后7日内提交出口商抽样资料，10日内提交产品范围意见；临时措施最迟在公告后8个月内实施（如决定征收）。",
+      "sources": [
+        [
+          "欧盟官方公报C/2026/6520（西班牙文全文转载）",
+          "https://infoboe.es/doue/articulos/C_202606520/"
+        ]
+      ]
+    },
+    {
+      "id": "ca-in-cepa",
+      "date": "2026-12-12",
+      "jurisdiction": "加拿大、印度",
+      "agency": "加拿大总理办公室、印度政府",
+      "rank": 5,
+      "title": "加拿大与印度宣布完成全面经济伙伴关系协定谈判",
+      "stage": "谈判完成，尚未生效",
+      "fact": "加拿大总理办公室12月12日宣布，两国已完成全面经济伙伴关系协定（CEPA）谈判。加方预计协定全面实施后将减少或消除超过95%双边贸易涉及的关税及非关税壁垒。尚未公布可据以报关的完整税率表和原产地规则。",
+      "scope": "加拿大与印度双边贸易、能源、农业、关键矿产及制造业供应链。",
+      "impact": "在两国布局生产的中国企业可评估区域采购和加工成本，但现阶段不能据此申报优惠税率；待协定文本公布后核对产品特定原产地规则、累积规则及证明文件。",
+      "deadline": "12月12日宣布完成谈判；签署、批准及生效日期尚未确定。",
+      "sources": [
+        [
+          "加拿大总理办公室：加印伙伴关系公告",
+          "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
+        ]
+      ]
+    },
+    {
+      "id": "us-amine",
+      "date": "2026-12-11",
+      "jurisdiction": "美国",
+      "agency": "商务部国际贸易管理局",
+      "rank": 4,
+      "title": "美国延后对华特定胺类化合物反补贴初裁",
+      "stage": "调查期限正式调整，尚未初裁",
+      "fact": "美国商务部在C-570-246号调查中接受申请方延期请求，将原定2026年12月23日的反补贴初裁推迟至2027年2月26日，以便进一步完善调查记录。",
+      "scope": "中国原产涉案胺类化合物生产商、出口商及美国进口商。",
+      "impact": "出口商可按修订后的调查进度安排证据和答卷工作，但仍须遵守各项单独通知的提交期限；进口商应按可能的初裁时点重新测算保证金及在途订单风险。",
+      "deadline": "12月11日公告适用；初裁最迟2027年2月26日，终裁原则上为初裁后75日。",
+      "sources": [
+        [
+          "美国政府出版局：联邦公报2026-25233",
+          "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25233.htm"
+        ]
+      ]
     }
   ],
   "coverage": {
     "US": "BIS, Federal Register, OFAC and Reuters searched; quantum/battery duplicate",
     "EU": "AD770 verified via Commission case and Official Journal reproduction; EUR-Lex open failed",
-    "UK": "OTSI new appeal guidance identified, further check",
+    "UK": "OTSI change only hyperlink, excluded",
     "Japan": "METI searches",
     "Korea": "MOTIR searches",
-    "India": "DGTR searches",
-    "Canada": "CBSA and Gazette searches; cable/steel racks duplicate",
-    "Australia": "Anti-Dumping Commission searches"
+    "India": "CEPA and DGTR search",
+    "Canada": "PM announcement verified; older cable and racks cases excluded",
+    "Australia": "Anti-Dumping Commission searches",
+    "Mexico": "USTR 301 determination verified"
   },
   "last_error": null,
   "next_actions": [
-    "jurisdiction searches",
-    "deduplication",
-    "source verification"
-  ]
+    "final search",
+    "check additional candidate",
+    "publish"
+  ],
+  "dedup": "Compared full issues 2026-12-06 through 12-12; four items distinct"
 }
