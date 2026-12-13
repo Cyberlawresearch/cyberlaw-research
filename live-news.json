@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-12T22:23:20Z",
+  "checked_at": "2026-12-13T00:22:44.782Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
@@ -14,7 +14,7 @@
       "category": "人工智能治理",
       "published_at": "2026-12-12T12:50:00-08:00",
       "date_kind": "published",
-      "title_zh": "媒体称谷歌已暂停与AI数据标注企业Mercor合作，知情人士称此举与其在华业务无关",
+      "title_zh": "媒体称谷歌或已暂停与AI数据标注企业Mercor合作，知情人士称此举与其在华业务无关",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -79,6 +79,18 @@
       "published_at": "2026-12-12",
       "date_kind": "published",
       "title_zh": "《星战前夜》游戏开发商披露数据泄露事件，玩家真实身份与游戏角色的对应关系遭泄露，密码及支付信息未受影响",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ae974a2158d68d1270d2",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "人工智能治理",
+      "published_at": "2026-12-12",
+      "date_kind": "published",
+      "title_zh": "安全研究人员通过实验发现，游戏诱饵可延缓部分人工智能智能体发起的模拟网络攻击",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -290,6 +302,30 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "b54d0e4b953a6716ad0a",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "F5警告其访问管理和人工智能安全产品的两项零日漏洞已遭实际利用，敦促客户安装补丁",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "70e95a10eac110f1aa83",
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "媒体称美国网络司令部遭网络入侵，五角大楼软件供应链亦遭另一起攻击",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "f556b4ec62ae5c113753",
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
@@ -311,42 +347,6 @@
       "published_at": "2026-12-10T21:09:39+00:00",
       "date_kind": "published",
       "title_zh": "美国众议员称，FBI遭网络攻击致至少10万人个人信息泄露，要求局长就两起数据泄露事件出席听证会",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "01a2e0ff684fa2db2ccc",
-      "title": "FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
-      "source": "美国联邦贸易委员会",
-      "source_id": "ftc",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "美国联邦贸易委员会联合五州起诉理财应用Rocket Money，指控其虚假宣传省钱效果、设置退订障碍，拟以2750万美元达成和解",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "46204eab7c6d03a8973e",
-      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
-      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
-      "source": "美国《联邦公报》",
-      "source_id": "federal-register-bis",
-      "category": "芯片与算力",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "美国商务部调整叙利亚出口管制国别分组，放宽先进计算物项许可审查政策，新规已生效",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "6194098cd7d0ae2c9975",
-      "title": "G7 Cybersecurity Working Group concludes its 2026 session in Paris",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/g7-cybersecurity-working-group-concludes-its-2026-session-paris",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "网络安全",
-      "published_at": "2026-12-10",
-      "date_kind": "published",
-      "title_zh": "欧盟公布七国集团网络安全工作组年度会议情况，欧盟网络安全局成为全球CVE漏洞编号体系三大顶层管理机构之一",
       "translation_model": "assistant-zh-v1"
     }
   ],
