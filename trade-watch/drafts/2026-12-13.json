@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "base_main_sha": "09a66940b8d02f37b19393cdd1556bfd120b4388",
-  "phase": "verified",
+  "phase": "main_written_pending_public_verification",
   "publication_ready": true,
   "items": [
     {
@@ -130,15 +130,43 @@
     "Australia": "Trade remedies searches, no verified material new decision; existing September steel measure excluded",
     "Mexico": "USTR 301 determination verified"
   },
-  "last_error": null,
+  "last_error": {
+    "stage": "public page verification",
+    "action": "open public URLs",
+    "error": "Internal Error: URL is not accessible via this tool (issue, index and archive, all three attempts)",
+    "retries": 2,
+    "date": "2026-12-13"
+  },
   "next_actions": [
-    "publish complete issue and update index/archive",
-    "verify main and Pages"
+    "Verify current commit Pages deployment and public issue, index and archive; verify deployed source URLs and corresponding source-check workflow"
   ],
   "dedup": "Full issues 12-06 through 12-12 reviewed; six distinct developments",
   "final_sweep": "Fresh December 12–13 broad search plus semiconductor-specific scan; quantum/battery duplicate; US-Vietnam expected signing not yet completed, excluded",
   "source_verification": {
     "opened": 6,
     "failed_alternative": "EUR-Lex C/2026/6520 direct URL inaccessible; official notice Spanish reproduction opened and verified; Commission case confirms AD770."
+  },
+  "publication_attempt": {
+    "date": "2026-12-13",
+    "stage": "Pages/public verification",
+    "main_commit": "63772360b35412b988c37efa41e3b66a8fcb2101",
+    "main_files": [
+      "trade-watch/issues/2026-12-13.html",
+      "trade-watch/index.html",
+      "trade-watch/archive.html"
+    ],
+    "main_readback": "all three correct, 6 items, 96 archive entries, six source URLs match opened URLs",
+    "workflow": [
+      {
+        "id": 49048661515,
+        "name": "Deploy static site to Pages",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "public_attempts": 3,
+    "public_error": "Internal Error: URL is not accessible via this tool (issue, index and archive, all three attempts)",
+    "missing_main_files": [],
+    "published_verified": false
   }
 }
