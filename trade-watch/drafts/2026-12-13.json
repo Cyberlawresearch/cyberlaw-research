@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
   "base_main_sha": "09a66940b8d02f37b19393cdd1556bfd120b4388",
-  "phase": "verification",
-  "publication_ready": false,
+  "phase": "verified",
+  "publication_ready": true,
   "items": [
     {
       "id": "us-mexico-301",
@@ -79,24 +79,66 @@
           "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25233.htm"
         ]
       ]
+    },
+    {
+      "id": "us-mexico-labor",
+      "date": "2026-12-10",
+      "jurisdiction": "美国、墨西哥",
+      "agency": "美国贸易代表办公室（USTR）",
+      "rank": 4,
+      "title": "美国启动墨西哥汽车座椅套工厂劳工快速反应程序",
+      "stage": "正式请求审查，已暂停相关进口清算，尚无最终裁定",
+      "fact": "12月10日，USTR依据《美墨加协定》附件31-A要求墨西哥审查Hansuh Automotive México工厂涉嫌侵害结社和集体谈判权的情况，并指示暂停该工厂货物尚未完成的进口清算。启动程序不等于已作出最终侵权认定。",
+      "scope": "该工厂汽车座椅套及采购该厂产品的北美汽车供应链。",
+      "impact": "车企和零部件采购商应识别工厂来源，核对尚未清算的美国进口记录，并审查墨西哥供应商劳动关系、申诉渠道和整改安排，以降低后续优惠关税待遇受限的风险。",
+      "deadline": "墨西哥有10日决定是否接受审查；接受后45日内完成审查。",
+      "sources": [
+        [
+          "美国贸易代表办公室：Hansuh工厂审查请求及暂停清算公告",
+          "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-hansuh-automotive-mexico"
+        ]
+      ]
+    },
+    {
+      "id": "us-jp-steel",
+      "date": "2026-12-11",
+      "jurisdiction": "美国、日本",
+      "agency": "美国商务部国际贸易管理局",
+      "rank": 4,
+      "title": "美国对日本热轧钢板反倾销复审初裁，部分企业幅度达26.87%",
+      "stage": "行政复审初裁，现行保证金率尚未调整",
+      "fact": "美国商务部公布A-588-874案2024—2025年度复审初裁，日本制铁相关企业合并幅度为26.87%，东京制铁为3.10%，未单独审查的相关企业为25.45%。另拟终止两家企业的复审。",
+      "scope": "日本原产涉案热轧钢板及美国进口商。",
+      "impact": "使用日本钢材的跨国供应链应区分直接输美涉案钢板与加工后产品，核对产品范围、原产地和制造商，评估终裁对采购成本的影响。初裁幅度不能直接用于新订单的保证金申报。",
+      "deadline": "12月11日公布；案件书面意见在公告后21日内提交，反驳意见在其后5日内提交。",
+      "sources": [
+        [
+          "美国政府出版局：联邦公报2026-25234",
+          "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25234.htm"
+        ]
+      ]
     }
   ],
   "coverage": {
     "US": "BIS, Federal Register, OFAC and Reuters searched; quantum/battery duplicate",
     "EU": "AD770 verified via Commission case and Official Journal reproduction; EUR-Lex open failed",
     "UK": "OTSI change only hyperlink, excluded",
-    "Japan": "METI searches",
-    "Korea": "MOTIR searches",
-    "India": "CEPA and DGTR search",
+    "Japan": "METI and trade searches, US Japan steel case verified",
+    "Korea": "MOTIR, Korean customs and chip searches; routine stats excluded",
+    "India": "DGTR and Canada-India negotiations searched",
     "Canada": "PM announcement verified; older cable and racks cases excluded",
-    "Australia": "Anti-Dumping Commission searches",
+    "Australia": "Trade remedies searches, no verified material new decision; existing September steel measure excluded",
     "Mexico": "USTR 301 determination verified"
   },
   "last_error": null,
   "next_actions": [
-    "final search",
-    "check additional candidate",
-    "publish"
+    "publish complete issue and update index/archive",
+    "verify main and Pages"
   ],
-  "dedup": "Compared full issues 2026-12-06 through 12-12; four items distinct"
+  "dedup": "Full issues 12-06 through 12-12 reviewed; six distinct developments",
+  "final_sweep": "Fresh December 12–13 broad search plus semiconductor-specific scan; quantum/battery duplicate; US-Vietnam expected signing not yet completed, excluded",
+  "source_verification": {
+    "opened": 6,
+    "failed_alternative": "EUR-Lex C/2026/6520 direct URL inaccessible; official notice Spanish reproduction opened and verified; Commission case confirms AD770."
+  }
 }
