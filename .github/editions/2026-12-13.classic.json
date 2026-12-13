@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-13",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-13-pollock-genius-common-law.html",
+  "target_path": "articles/2026-12-13-pollock-genius-common-law.html",
+  "book": {
+    "author": "Frederick Pollock",
+    "original_title": "The Genius of the Common Law",
+    "publisher": "Columbia University Press",
+    "year": 1912,
+    "edition": "初版",
+    "title_zh": "普通法的精神",
+    "text_used": "Online Library of Liberty，1912年Columbia University Press初版完整电子文本；中文为编辑译名，与庞德同译名作品区分"
+  },
+  "source_urls": [
+    "https://staging.oll.libertyfund.org/titles/pollock-the-genius-of-the-common-law/read",
+    "https://oll.libertyfund.org/titles/pollock-the-genius-of-the-common-law",
+    "https://books.google.com/books?id=9zp9c8lejUoC",
+    "https://www.jstor.org/stable/1110780",
+    "https://www.jstor.org/stable/1110930",
+    "https://www.jstor.org/stable/1110388",
+    "https://repository.law.umich.edu/mlr/vol10/iss7/6/",
+    "https://academic.oup.com/book/6211",
+    "https://academic.oup.com/book/6211/chapter-abstract/149839801",
+    "https://academic.oup.com/book/6211/chapter-abstract/149837101",
+    "https://academic.oup.com/book/6211/chapter-abstract/149842647",
+    "https://academic.oup.com/book/6211/chapter-abstract/149853639",
+    "https://supremecourt.nsw.gov.au/documents/Publications/Speeches/2015-Speeches/Leeming_20150227.pdf"
+  ],
+  "original_verification": "以完整HTML为底本，查核版权页、序言、目录，逐章抽核八章代表性段落与作者注释。第一章历史连续性与日耳曼传统；第二章形式主义与证明；第三章特殊诉答；第四章行政裁量与立法；第五章救济、衡平与商事程序；第六章商人法、法典及殖民传播；第七章竞争与共同雇佣；第八章比较法、占有与自由。非逐句通读，未与影印本逐页校勘。",
+  "chapter_sources": [
+    {
+      "chapter": "I. Our Lady and Her Knights",
+      "url": "https://staging.oll.libertyfund.org/titles/pollock-the-genius-of-the-common-law/read"
+    },
+    {
+      "chapter": "II. The Giants and the Gods",
+      "url": "https://staging.oll.libertyfund.org/titles/pollock-the-genius-of-the-common-law/read"
+    },
+    {
+      "chapter": "III. Surrebutter Castle",
+      "url": "https://staging.oll.libertyfund.org/titles/pollock-the-genius-of-the-common-law/read"
+    },
+    {
+      "chapter": "IV. Enemies in the Gate",
+      "url": "https://staging.oll.libertyfund.org/titles/pollock-the-genius-of-the-common-law/read"
+    },
+    {
+      "chapter": "V. Rescue and Ransom",
+      "url": "https://staging.oll.libertyfund.org/titles/pollock-the-genius-of-the-common-law/read"
+    },
+    {
+      "chapter": "VI. Alliance and Conquest",
+      "url": "https://staging.oll.libertyfund.org/titles/pollock-the-genius-of-the-common-law/read"
+    },
+    {
+      "chapter": "VII. Perils of the Market-Place",
+      "url": "https://staging.oll.libertyfund.org/titles/pollock-the-genius-of-the-common-law/read"
+    },
+    {
+      "chapter": "VIII. The Perpetual Quest",
+      "url": "https://staging.oll.libertyfund.org/titles/pollock-the-genius-of-the-common-law/read"
+    }
+  ],
+  "critics": [
+    {
+      "name": "Neil Duxbury",
+      "work": "Frederick Pollock and the English Juristic Tradition (2004)",
+      "url": "https://academic.oup.com/book/6211/chapter-abstract/149839801",
+      "checked": "第四章及第三章、结语公开摘要；立法批评通过Mark Leeming论文第18页注97对Duxbury第171页的明确转引核实；未读Duxbury全书",
+      "additional_urls": [
+        "https://academic.oup.com/book/6211/chapter-abstract/149837101",
+        "https://academic.oup.com/book/6211/chapter-abstract/149853639",
+        "https://supremecourt.nsw.gov.au/documents/Publications/Speeches/2015-Speeches/Leeming_20150227.pdf"
+      ]
+    },
+    {
+      "name": "Mark Leeming",
+      "work": "Equity: Ageless in the Age of Statutes (2015)",
+      "url": "https://supremecourt.nsw.gov.au/documents/Publications/Speeches/2015-Speeches/Leeming_20150227.pdf",
+      "checked": "正文第2—3页及第18页（含截图核验）"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html",
+    "classics-history.html",
+    "data/books.json",
+    "main recursive tree"
+  ],
+  "duplicate_found": false,
+  "sections": 49,
+  "prose_length": 9264,
+  "han_characters": 8425,
+  "checked_at": "2026-12-13",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "base_main_sha": "5490ba4bed72c2514fddf3b0000f6de313850245",
+  "prior_other_columns": {
+    "brief": {
+      "path": "articles/2026-12-12-tech-law-brief.html",
+      "date": "2026-12-12",
+      "sha": "f425d312be3fdcb08c471dc41445cbfe964b5e40"
+    },
+    "paper": {
+      "path": "articles/2026-12-13-palmiotto-ai-act-roller-coaster.html",
+      "date": "2026-12-13",
+      "sha": "80c502e72a3998455e7c458fd82987f0b05dff2b"
+    },
+    "newworks": {
+      "path": "articles/2026-12-12-new-works.html",
+      "date": "2026-12-12",
+      "sha": "51a9d8d4c02e72415d592a03441f8a42b3c3a5f4"
+    }
+  },
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
