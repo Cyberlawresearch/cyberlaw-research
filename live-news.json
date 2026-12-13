@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-13T02:45:36.054542+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-13T04:26:24.628Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 5,
   "items": [
     {
       "id": "448c1ad557ea839cd771",
@@ -94,6 +94,16 @@
       "date_kind": "published"
     },
     {
+      "id": "2d9504ee77f87326c6db",
+      "title": "海口让数据“活”起来 数字产业“链”起来",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747363.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-12T12:56:42+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "d4d2af9b348dd39a35b8",
       "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
       "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
@@ -178,18 +188,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "3ba506ed22e3b9baecbc",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-11T16:05:06+00:00",
-      "date_kind": "published",
-      "title_zh": "媒体称美国政府与头部AI企业讨论加强前沿人工智能研发的国家安全管控，研究人员的安全审查资格成为难题",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "e35f5455754c472157fa",
       "title": "Jensen Huang had another bad day in Congress",
       "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
@@ -268,16 +266,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "95a9c309b0eae242fdea",
-      "title": "湖北建立网络餐饮“互联网+AI监管”系统",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746943.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-11T16:34:34+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "614cdcfa2c6d4773419e",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
@@ -299,6 +287,18 @@
       "published_at": "2026-12-11T02:04:46-05:00",
       "date_kind": "published",
       "title_zh": "媒体称美国网络司令部遭网络入侵，五角大楼软件供应链亦遭另一起攻击",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "dc2bd8dbb1077c1f6195",
+      "title": "Commission welcomes political agreement on European Business Wallets",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "欧洲议会与欧盟理事会就欧洲企业数字钱包达成政治协议，拟简化跨境电子签名及可信信息交换",
       "translation_model": "assistant-zh-v1"
     },
     {
