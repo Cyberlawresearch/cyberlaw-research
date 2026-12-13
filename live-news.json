@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-13T15:24:38.433Z",
+  "checked_at": "2026-12-13T17:17:36.605Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
+    {
+      "id": "e09c4e9a2870d8e080b7",
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-13T10:26-05:00",
+      "date_kind": "published",
+      "title_zh": "因比利时法院要求屏蔽侵权网站，Cloudflare将于2027年1月2日停止在比利时提供1.1.1.1公共DNS解析服务",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "dad021ca15fc15cf45fa",
       "title": "“在亦庄、为全球” 北京经开区发布“十五五”营商环境建设规划",
@@ -275,18 +287,6 @@
       "published_at": "2026-12-10T23:41:00-08:00",
       "date_kind": "published",
       "title_zh": "Meta拟于12月14日在多数地区限制第三方智能体接入WhatsApp，Instinct推出独立应用应对",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "70e95a10eac110f1aa83",
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-11T02:04:46-05:00",
-      "date_kind": "published",
-      "title_zh": "媒体称美国网络司令部遭网络入侵，五角大楼软件供应链亦遭另一起攻击",
       "translation_model": "assistant-zh-v1"
     },
     {
