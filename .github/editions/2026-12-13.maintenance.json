@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-13",
+  "base_main_sha": "6ee0d558cc1a038a8d359341353d766271bfeb97",
+  "phase": "publishing",
+  "news_supplement": {
+    "title": "美国将对关键量子与半导体技术实施全球出口许可要求",
+    "url": "https://public-inspection.federalregister.gov/2026-25447.pdf",
+    "previous_count": 13,
+    "new_count": 14,
+    "source_verified": true,
+    "history_records_checked": "2026-12-06—2026-12-13",
+    "source_time": "2026-12-11",
+    "publication": "尚未完成本次部署和线上验收"
+  },
+  "archive_repair": "媒体摘编归档卡片从第21期（19篇）改为第22期（18篇）；与本日媒体目录及首页一致。",
+  "historical_file_index_check": {
+    "start": "2026-11-14",
+    "end": "2026-12-13",
+    "expected": 159,
+    "missing": [],
+    "edition_record_count": 120,
+    "course_files": 56,
+    "scope": "目录入口、正式分支文件存在性；未逐期重核正文或运行记录"
+  },
+  "previous_deploy": {
+    "run_id": 49119278167,
+    "conclusion": "success",
+    "head": "6ee0d558cc1a038a8d359341353d766271bfeb97"
+  },
+  "previous_trade_checks": {
+    "guard": 49119998934,
+    "sources": 49119999008,
+    "conclusion": "success"
+  },
+  "remaining": {
+    "news_delivery_gate": {
+      "run_id": 49119998946,
+      "error": "AssertionError: news fact verification checks incomplete: domestic_major_omission_review",
+      "issue": 110,
+      "action": "保持未完成审计false；不修改或降低现有测试。继续来源审计。"
+    },
+    "historical_sources": "未全面复验历史贸易来源及逐期正文",
+    "deployment": "等待实际提交后验收"
+  }
+}

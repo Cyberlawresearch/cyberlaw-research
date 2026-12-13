@@ -357,9 +357,36 @@
       },
       "id": "research-item-13",
       "key": "20261213-13"
+    },
+    {
+      "id": "research-item-14",
+      "key": "20261213-14",
+      "date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "published_date": "2026-12-11",
+      "jurisdiction": "美国",
+      "agency": "美国商务部工业与安全局（BIS）",
+      "title": "美国将对关键量子与半导体技术实施全球出口许可要求",
+      "original_title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+      "source_name": "美国《联邦公报》预公开文件",
+      "url": "https://public-inspection.federalregister.gov/2026-25447.pdf",
+      "fact": "12月11日，美国商务部工业与安全局预公开临时最终规则，拟对大型氦制冷系统、低温电子计算机辅助设计软件、超稳谐振腔以及半导体背面供电软件和技术实施全球出口许可要求。规则新增4个出口管制分类编码、修订4个现有编码，计划于12月15日在《联邦公报》刊登并于当日生效，刊登后60日内接受公众意见。",
+      "legal_status": "临时最终规则已预公开；计划12月15日刊登并生效",
+      "domestic": false,
+      "source_checked": true,
+      "source_checked_at": null,
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "复查12月6日至13日各期正式新闻核验记录，未见同一规则；12月12日贸易简报已报道，全球科技法简报未收录，按当期补刊规则纳入。",
+      "background": "",
+      "outlook": "",
+      "source_evidence": {
+        "direct_open_success": true,
+        "method": "2026-12-13本次维护读取50页官方预公开PDF正文并核对首页截图；交叉核查12月11日发文及12月15日预计刊登日期。",
+        "additional_source": "https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/"
+      }
     }
   ],
-  "news_count": 13,
+  "news_count": 14,
   "coverage": {
     "domestic_sources": [
       {
@@ -520,7 +547,8 @@
     "limitations": [
       "部分具体网页直接打开失败，以精确检索返回的实质原文和可靠报道核验；未核实的候选不收录。",
       "国内核心、地方、媒体及主题反查已开展，日韩越关键词检索已尝试，但未完成全部逐站巡视；国内重大遗漏审计、完整终扫及扩展国际法域巡视不标记完成。",
-      "排除已刊瑞安航空、GitHub、马里兰、CISA监察、网安标委等；Chaos查封公告12月8日发布、事件11月，排除。英国AISI12月10日文件未核实精确发布时间是否符合本期72小时窗口，排除。"
+      "排除已刊瑞安航空、GitHub、马里兰、CISA监察、网安标委等；Chaos查封公告12月8日发布、事件11月，排除。英国AISI12月10日文件未核实精确发布时间是否符合本期72小时窗口，排除。",
+      "12月13日巡检新增一条经官方原文核验的国际出口管制新闻；未完成的国内来源覆盖检查保持false，不伪填。"
     ],
     "domestic_low_count_review": {
       "required": true,
@@ -553,7 +581,7 @@
     "all_sources_successfully_accessed": false
   },
   "next_actions": [
-    "生成事实版正文及全部入口，原子提交main后跟踪Pages部署；覆盖缺口后续补查"
+    "检查本次补刊提交对应Pages部署和线上入口；继续核查未完成的国内来源覆盖及扩展巡视。"
   ],
   "last_error": null,
   "publication": {
@@ -567,7 +595,7 @@
   },
   "distribution": {
     "domestic": 5,
-    "foreign": 8
+    "foreign": 9
   },
   "deduplication": {
     "reviewed_dates": [
@@ -584,6 +612,13 @@
         "title": "美国众议院否决包含芯片出口管制条款的国防授权法案审议规则",
         "original_edition": "2026-12-12",
         "reason": "12月12日正式正文未收录的已保存补刊稿；本期重新核对表决原文和准确时刻"
+      },
+      {
+        "title": "美国将对关键量子与半导体技术实施全球出口许可要求",
+        "original_edition": "2026-12-12",
+        "event_date": "2026-12-11",
+        "actual_supplement_date": "2026-12-13",
+        "reason": "12月12日贸易简报报道；全球科技法简报12月12日及13日原正文未刊载，本轮重新核对官方原文后补刊一次。"
       }
     ]
   },
@@ -606,13 +641,14 @@
     "research-item-10",
     "research-item-11",
     "research-item-12",
-    "research-item-13"
+    "research-item-13",
+    "research-item-14"
   ],
   "final_html_summary": {
     "page": "articles/2026-12-13-tech-law-brief.html",
-    "items": 13,
+    "items": 14,
     "domestic": 5,
-    "foreign": 8,
+    "foreign": 9,
     "first_title": "天津签约运营数字贸易国际合作城市法律服务平台",
     "source_urls": [
       "https://www.chinanews.com/cj/2026/12-13/10747828.shtml",
@@ -627,7 +663,8 @@
       "https://digital-strategy.ec.europa.eu/en/news/eu-and-uk-deepen-cooperation-cyber-security-4th-cyber-dialogue-london",
       "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "https://therecord.media/runa-britain-gift-card-cyberattacks",
-      "https://therecord.media/key-cyber-nominees-clear-senate-panel"
+      "https://therecord.media/key-cyber-nominees-clear-senate-panel",
+      "https://public-inspection.federalregister.gov/2026-25447.pdf"
     ]
   }
 }
