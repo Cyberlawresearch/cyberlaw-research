@@ -185,7 +185,9 @@
       "source_id": "techcrunch",
       "category": "人工智能治理",
       "published_at": "2026-12-11T16:05:06+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "媒体称美国政府与头部AI企业讨论加强前沿人工智能研发的国家安全管控，研究人员的安全审查资格成为难题",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e35f5455754c472157fa",
@@ -227,7 +229,9 @@
       "source_id": "cisa-alerts",
       "category": "网络安全",
       "published_at": "2026-12-11T12:00:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国CISA将一项已知遭利用漏洞纳入目录",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "06d7e7d1b42ca8b9c7cb",
@@ -349,8 +353,8 @@
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 20,
-    "pending": 2,
+    "translated": 22,
+    "pending": 0,
     "error": null
   }
 }
