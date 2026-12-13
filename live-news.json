@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-13T02:19:40.061Z",
-  "sources_ok": 12,
+  "checked_at": "2026-12-13T02:45:36.054542+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 2,
   "items": [
     {
       "id": "448c1ad557ea839cd771",
@@ -24,20 +24,44 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "category": "人工智能治理",
-      "published_at": "2026-12-12T10:00:00-08:00",
+      "published_at": "2026-12-12T18:00:00+00:00",
       "date_kind": "published",
       "title_zh": "OpenAI和Anthropic前安全人员加入人工智能政策倡议机构，推动立法限制前沿人工智能研发速度",
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "5c6824066ad9658c236c",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-12T12:50:56-05:00",
+      "date_kind": "published",
+      "title_zh": "《星战前夜》游戏开发商披露数据泄露事件，玩家真实身份与游戏角色的对应关系遭泄露，密码及支付信息未受影响",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ae974a2158d68d1270d2",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "人工智能治理",
+      "published_at": "2026-12-12T10:16:54-05:00",
+      "date_kind": "published",
+      "title_zh": "安全研究人员通过实验发现，游戏诱饵可延缓部分人工智能智能体发起的模拟网络攻击",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "089c508b4a7ee05bd757",
       "title": "挪威输华水产品首次通过检验检疫证书联网核查通关",
       "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747590.shtml",
       "source": "中国新闻网",
       "source_id": "cns-finance",
       "category": "个人信息与数据",
       "published_at": "2026-12-12T21:31:52+08:00",
-      "date_kind": "published",
-      "id": "089c508b4a7ee05bd757"
+      "date_kind": "published"
     },
     {
       "id": "8398f777c24cb089e06e",
@@ -70,30 +94,6 @@
       "date_kind": "published"
     },
     {
-      "id": "5c6824066ad9658c236c",
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-12",
-      "date_kind": "published",
-      "title_zh": "《星战前夜》游戏开发商披露数据泄露事件，玩家真实身份与游戏角色的对应关系遭泄露，密码及支付信息未受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ae974a2158d68d1270d2",
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "人工智能治理",
-      "published_at": "2026-12-12",
-      "date_kind": "published",
-      "title_zh": "安全研究人员通过实验发现，游戏诱饵可延缓部分人工智能智能体发起的模拟网络攻击",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "d4d2af9b348dd39a35b8",
       "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
       "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
@@ -118,6 +118,7 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "a2eb26cd40fb67a78120",
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "source": "TechCrunch",
@@ -126,8 +127,7 @@
       "published_at": "2026-12-11T12:57:00-08:00",
       "date_kind": "published",
       "title_zh": "美国居民就数据中心供电设施噪声提起诉讼，SpaceX拟修建隔音墙",
-      "translation_model": "assistant-zh-v1",
-      "id": "a2eb26cd40fb67a78120"
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "1b26112c146fc375fa5d",
@@ -178,6 +178,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "3ba506ed22e3b9baecbc",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-11T16:05:06+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "e35f5455754c472157fa",
       "title": "Jensen Huang had another bad day in Congress",
       "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
@@ -210,6 +220,16 @@
       "date_kind": "published"
     },
     {
+      "id": "747319368ff03fcda81b",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "美国CISA",
+      "source_id": "cisa-alerts",
+      "category": "网络安全",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "06d7e7d1b42ca8b9c7cb",
       "title": "中国牵头制定的全球首个法定数字货币ISO国际标准发布",
       "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747109.shtml",
@@ -232,6 +252,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "b54d0e4b953a6716ad0a",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "人工智能治理",
+      "published_at": "2026-12-11T04:34:17-05:00",
+      "date_kind": "published",
+      "title_zh": "F5警告其访问管理和人工智能安全产品的两项零日漏洞已遭实际利用，敦促客户安装补丁",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "95a9c309b0eae242fdea",
       "title": "湖北建立网络餐饮“互联网+AI监管”系统",
       "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746943.shtml",
@@ -251,6 +283,18 @@
       "published_at": "2026-12-10T23:41:00-08:00",
       "date_kind": "published",
       "title_zh": "Meta拟于12月14日在多数地区限制第三方智能体接入WhatsApp，Instinct推出独立应用应对",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "70e95a10eac110f1aa83",
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-11T02:04:46-05:00",
+      "date_kind": "published",
+      "title_zh": "媒体称美国网络司令部遭网络入侵，五角大楼软件供应链亦遭另一起攻击",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -300,61 +344,13 @@
       "date_kind": "published",
       "title_zh": "欧盟委员会启动人工智能辅助漏洞修复竞赛，安排1500万欧元预算支持技术研发及应用",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "dc2bd8dbb1077c1f6195",
-      "title": "Commission welcomes political agreement on European Business Wallets",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "欧洲议会与欧盟理事会就欧洲企业数字钱包立法达成政治协议，拟便利跨境身份认证和电子文件交换",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "093a3ce70b0e05a2f2bc",
-      "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
-      "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "美国参议院国土安全委员会通过CISA局长及国家网络总监提名，尚待参议院全体表决",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "b54d0e4b953a6716ad0a",
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "F5警告其访问管理和人工智能安全产品的两项零日漏洞已遭实际利用，敦促客户安装补丁",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "70e95a10eac110f1aa83",
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "媒体称美国网络司令部遭网络入侵，五角大楼软件供应链亦遭另一起攻击",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 22,
-    "pending": 0,
+    "translated": 20,
+    "pending": 2,
     "error": null
   }
 }
