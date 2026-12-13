@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-13",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-13-new-works.html",
+  "page_blob_sha": "d371a605aa7e538736e43c396ff4aabf19f062c5",
+  "newworks_count": 3,
+  "checked_at": "2026-12-13",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": true,
+    "exhaustive_historical_body_scan": false,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "archive.html",
+      "main recursive tree",
+      "全仓库DOI、原题及作者检索（含SSRN编号）",
+      "2026-12-01至12-12全部12期正文"
+    ],
+    "historical_body_paths": 116,
+    "scope_note": "三项按DOI、作者、原题检索均返回0；最近12期正文逐页比对无匹配。全量扫描两次触及工具调用上限，其他104个历史路径逐页核查未确认；搜索索引可能滞后。",
+    "version_distinction": "均为正式期刊发表版本；Izyumenko另有SSRN工作论文，未将其DOI当作期刊DOI。"
+  },
+  "items": [
+    {
+      "cn_title": "欧盟数字法规生效与合规配套机制之间的时间差",
+      "author": "Amadeus Brandes",
+      "original_title": "Direct Applicability Is Not Operational Readiness: Standards, Verifiers and the Commencement Gap in EU Regulation",
+      "journal": "European Journal of Risk Regulation",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-12-02",
+      "volume": null,
+      "issue": null,
+      "pages": "1–15",
+      "article_number": null,
+      "doi": "10.1017/err.2026.10190",
+      "publisher_page": "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/article/direct-applicability-is-not-operational-readiness-standards-verifiers-and-the-commencement-gap-in-eu-regulation/E4A2F62A5CFAC04F2102E0456D14E11A",
+      "version": "正式期刊在线发表（First View）",
+      "source_access": "已打开出版社开放获取全文的大学代理网页并核对论述、书目及DOI；出版社直连失败。"
+    },
+    {
+      "cn_title": "人工智能训练使用作品时原始创作者的报酬权保障",
+      "author": "Elena Izyumenko",
+      "original_title": "A Human Right to AI Remuneration? What Human Rights Law Tells Us Copyright Owes Creators",
+      "journal": "European Journal of Risk Regulation",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-12-02",
+      "volume": null,
+      "issue": null,
+      "pages": "1–12",
+      "article_number": null,
+      "doi": "10.1017/err.2026.10187",
+      "publisher_page": "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/article/human-right-to-ai-remuneration-what-human-rights-law-tells-us-copyright-owes-creators/2DE8A7EBB9F09C8368081A94907095E0",
+      "version": "正式期刊在线发表（First View）",
+      "source_access": "已打开出版社开放获取全文的大学代理网页并核对论述、书目及DOI；出版社直连失败。",
+      "working_paper_doi": "10.2139/ssrn.7621139",
+      "working_paper_date": "2026-10-16"
+    },
+    {
+      "cn_title": "委托第三人行使个人信息查阅权的制度障碍",
+      "author": "Adamu Adamu Habu、Ian Miguel、Simon Dobson",
+      "original_title": "Delegating digital rights: Empirical evidence and policy pathways for effective data access",
+      "journal": "Data & Policy",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-12-10",
+      "volume": "8",
+      "issue": null,
+      "pages": null,
+      "article_number": "e67",
+      "doi": "10.1017/dap.2026.10112",
+      "publisher_page": "https://www.cambridge.org/core/journals/data-and-policy/latest-issue",
+      "version": "正式期刊第8卷",
+      "source_access": "已打开出版社正式期刊目录和公开摘要，论文页与DOI直连失败；DOI由2026-12-10公开研究报道书目交叉确认，未取得全文。"
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "3734f97c7d1a13dbb17443ae3ddfa86c3e524c52",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
