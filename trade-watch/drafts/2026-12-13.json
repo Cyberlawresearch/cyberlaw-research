@@ -3,8 +3,28 @@
   "base_main_sha": "09a66940b8d02f37b19393cdd1556bfd120b4388",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "eu-bopa",
+      "date": "2026-12-11",
+      "title": "欧盟对中国和秘鲁双向拉伸聚酰胺薄膜启动反倾销调查",
+      "source": "https://infoboe.es/doue/articulos/C_202606520/",
+      "case": "AD770 / C/2026/6520",
+      "stage": "立案，拟登记，尚未征税",
+      "deadline": "抽样7日，产品范围10日",
+      "impact": "核对薄膜规格、成本和原产地，准备应诉并约定潜在追溯税负"
+    }
+  ],
+  "coverage": {
+    "US": "BIS, Federal Register, OFAC and Reuters searched; quantum/battery duplicate",
+    "EU": "AD770 verified via Commission case and Official Journal reproduction; EUR-Lex open failed",
+    "UK": "OTSI new appeal guidance identified, further check",
+    "Japan": "METI searches",
+    "Korea": "MOTIR searches",
+    "India": "DGTR searches",
+    "Canada": "CBSA and Gazette searches; cable/steel racks duplicate",
+    "Australia": "Anti-Dumping Commission searches"
+  },
   "last_error": null,
   "next_actions": [
     "jurisdiction searches",
