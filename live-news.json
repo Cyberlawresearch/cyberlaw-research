@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-13T01:22:14.580Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-13T02:19:40.061Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 5,
   "items": [
     {
       "id": "448c1ad557ea839cd771",
@@ -28,6 +28,16 @@
       "date_kind": "published",
       "title_zh": "OpenAI和Anthropic前安全人员加入人工智能政策倡议机构，推动立法限制前沿人工智能研发速度",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "title": "挪威输华水产品首次通过检验检疫证书联网核查通关",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747590.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-12T21:31:52+08:00",
+      "date_kind": "published",
+      "id": "089c508b4a7ee05bd757"
     },
     {
       "id": "8398f777c24cb089e06e",
@@ -106,6 +116,18 @@
       "date_kind": "published",
       "title_zh": "美国金融服务商Principal遭网络攻击，数百万客户无法访问退休金账户，部分服务已恢复",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-11T12:57:00-08:00",
+      "date_kind": "published",
+      "title_zh": "美国居民就数据中心供电设施噪声提起诉讼，SpaceX拟修建隔音墙",
+      "translation_model": "assistant-zh-v1",
+      "id": "a2eb26cd40fb67a78120"
     },
     {
       "id": "1b26112c146fc375fa5d",
@@ -232,16 +254,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "d11ee9d50db31d268784",
-      "title": "罚没金额1.99亿元 市场监管总局公布13件民生领域违法广告典型案例",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746867.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-11T15:18:17+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "b53b9adbc16472c2d210",
       "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
       "url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
@@ -335,18 +347,6 @@
       "published_at": "2026-12-11",
       "date_kind": "published",
       "title_zh": "媒体称美国网络司令部遭网络入侵，五角大楼软件供应链亦遭另一起攻击",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f556b4ec62ae5c113753",
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-10T13:20:00-08:00",
-      "date_kind": "published",
-      "title_zh": "黄仁勋向美国国会介绍英伟达防止芯片违规转移的新方案：保留整机所有权、要求云服务商披露最终用户并依法取得许可",
       "translation_model": "assistant-zh-v1"
     }
   ],
