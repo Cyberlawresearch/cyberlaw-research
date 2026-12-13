@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-13",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-13-palmiotto-ai-act-roller-coaster.html",
+  "selection": "The AI Act Roller Coaster: The Evolution of Fundamental Rights Protection in the Legislative Process and the Future of the Regulation",
+  "bibliography": {
+    "type": "article",
+    "author": "Francesca Palmiotto",
+    "originalTitle": "The AI Act Roller Coaster: The Evolution of Fundamental Rights Protection in the Legislative Process and the Future of the Regulation",
+    "journal": "European Journal of Risk Regulation",
+    "year": "2025",
+    "volume": "16",
+    "issue": "2",
+    "pages": "770–793",
+    "doi": "10.1017/err.2024.97",
+    "url": "https://doi.org/10.1017/err.2024.97",
+    "cnTitle": "欧盟人工智能法的立法博弈：基本权利保障为何有进有退"
+  },
+  "versions": {
+    "full_text": "Publisher final HTML sections I–V and selected footnotes read; figure/table textual descriptions read, embedded graphics not independently inspected.",
+    "publication": "Published online 17 January 2025; June 2025, volume 16 issue 2; formal journal metadata and Hertie School research announcement cross-checked."
+  },
+  "sources": [
+    "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/article/ai-act-roller-coaster-the-evolution-of-fundamental-rights-protection-in-the-legislative-process-and-the-future-of-the-regulation/5B512DDF859B55D549A7F5D21792AD73",
+    "https://www.hertie-school.org/en/content/detail/content/flawed-or-fundamental-the-ai-act-roller-coaster",
+    "https://doi.org/10.1017/err.2024.97",
+    "https://www.consilium.europa.eu/en/policies/artificial-intelligence-act/timeline-artificial-intelligence/",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1689",
+    "https://eur-lex.europa.eu/eli/reg/2024/1689",
+    "https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "papers.html (97 rows incl archive link), papers-history-1.html (13 rows), recursive main tree 1104 entries; prior same-author paper checked by DOI and original title; distinct article.",
+  "related_reading": [
+    {
+      "page": "articles/2026-12-01-palmiotto-automated-decision-taxonomy.html",
+      "reason": "Original footnote 110 cites When Is a Decision Automated? in discussing limitations of GDPR Article 22."
+    }
+  ],
+  "timeline": null,
+  "body_length": 2561,
+  "checked_at": "2026-12-13",
+  "base_main_sha": "1497e91085586af3895cc7d801e0c6764cd9140a",
+  "publication": {
+    "content_main_sha": null,
+    "validated_main_sha": null,
+    "pages_run_id": null,
+    "pages_conclusion": null,
+    "current_columns": null,
+    "live_page": null,
+    "live_entry_points": null
+  },
+  "last_error": null,
+  "limitations": "Embedded figures/tables not independently inspected; selected notes only. Legislative history dates follow Council's official timeline rather than inconsistent dates in the article. Current 2026 consolidated version identified; no comprehensive 2026 amendment analysis or citation count claimed."
+}
