@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-13T14:20:45.281Z",
+  "checked_at": "2026-12-13T15:24:38.433Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
@@ -159,6 +159,18 @@
       "published_at": "2026-12-11T15:16:48-05:00",
       "date_kind": "published",
       "title_zh": "瑞安航空第三方支付服务商发生数据泄露，约50万名乘客个人信息受到影响，航空公司称支付信息未泄露",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2ad2e7e5b98179f5c49f",
+      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+      "url": "https://www.federalregister.gov/public-inspection/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+      "source": "美国《联邦公报》",
+      "source_id": "federal-register-bis",
+      "category": "芯片与算力",
+      "published_at": "2026-12-11T14:00:00-05:00",
+      "date_kind": "published",
+      "title_zh": "美国BIS预公开关键量子及半导体技术出口管制新规，全球许可要求拟于12月15日正式刊登时生效",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -335,18 +347,6 @@
       "published_at": "2026-12-11",
       "date_kind": "published",
       "title_zh": "欧盟委员会启动人工智能辅助漏洞修复竞赛，安排1500万欧元预算支持技术研发及应用",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f556b4ec62ae5c113753",
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-10T13:20:00-08:00",
-      "date_kind": "published",
-      "title_zh": "黄仁勋向美国国会介绍防止芯片违规转移的方案：英伟达将保留向云服务商交付的AI计算系统所有权，并要求披露最终用户",
       "translation_model": "assistant-zh-v1"
     }
   ],
