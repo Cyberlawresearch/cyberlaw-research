@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-13T07:18:35.499Z",
+  "checked_at": "2026-12-13T08:21:32.596Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
@@ -74,16 +74,6 @@
       "date_kind": "published"
     },
     {
-      "id": "f0c6766f8cf11d095131",
-      "title": "自动驾驶新能源汽车将规模应用（解码“十五五”专项规划）",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747403.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-12T14:17:31+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "6f73a057895cdd826ca4",
       "title": "微短剧专项治理新规落地 平台内容推荐发生了什么变化？",
       "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747389.shtml",
@@ -101,6 +91,16 @@
       "source_id": "cns-finance",
       "category": "个人信息与数据",
       "published_at": "2026-12-12T12:56:42+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "eade95ccc70afc7e191b",
+      "title": "因政府机构遭到网络攻击 美国马里兰州进入紧急状态",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747290.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "网络安全",
+      "published_at": "2026-12-12T08:46:45+08:00",
       "date_kind": "published"
     },
     {
@@ -278,6 +278,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "093a3ce70b0e05a2f2bc",
+      "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
+      "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "美国参议院国土安全委员会通过CISA局长及国家网络总监提名，尚待参议院全院确认",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "dc2bd8dbb1077c1f6195",
       "title": "Commission welcomes political agreement on European Business Wallets",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets",
@@ -299,18 +311,6 @@
       "published_at": "2026-12-11",
       "date_kind": "published",
       "title_zh": "英国数字礼品卡服务商Runa遭网络安全事件，多名消费者余额被盗，英国信息专员办公室正评估相关数据泄露报告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ce55a6ec022abdc65a5d",
-      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
-      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "美国多州失业保险系统遭网络攻击，劳工部正协调各州应对服务中断",
       "translation_model": "assistant-zh-v1"
     },
     {
