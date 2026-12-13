@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-13T17:25:52.158829+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-13T18:24:27.386Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 5,
   "items": [
     {
       "id": "e09c4e9a2870d8e080b7",
@@ -222,16 +222,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "3ba506ed22e3b9baecbc",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-11T16:05:06+00:00",
-      "date_kind": "published"
-    },
-    {
       "id": "1a45c7163a43cb07932f",
       "title": "中国官方就电信网络诈骗问题约谈哔哩哔哩平台",
       "url": "https://www.chinanews.com/cj/2026/12-11/10747255.shtml",
@@ -346,13 +336,25 @@
       "date_kind": "published",
       "title_zh": "欧盟与英国举行第四次网络安全对话，讨论关键服务保护、人工智能安全及网络犯罪应对合作",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "41b77c44db9aeaff0a3b",
+      "title": "Commission launches challenge on AI-powered cybersecurity",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "网络安全",
+      "published_at": "2026-12-11",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会启动人工智能辅助漏洞修复竞赛，安排1500万欧元预算支持技术研发及应用",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 21,
-    "pending": 1,
+    "translated": 22,
+    "pending": 0,
     "error": null
   }
 }
