@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-13T12:17:42.000Z",
-  "sources_ok": 11,
+  "checked_at": "2026-12-13T13:18:27.691Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 6,
+  "sources_failed": 5,
   "items": [
+    {
+      "id": "dad021ca15fc15cf45fa",
+      "title": "“在亦庄、为全球” 北京经开区发布“十五五”营商环境建设规划",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747965.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-13T20:11:58+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "4905c76dec3875aeabfa",
       "title": "数字贸易国际合作城市法律服务平台在天津签约",
@@ -62,16 +72,6 @@
       "date_kind": "published",
       "title_zh": "安全研究人员通过实验发现，游戏诱饵可延缓部分人工智能智能体发起的模拟网络攻击",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "089c508b4a7ee05bd757",
-      "title": "挪威输华水产品首次通过检验检疫证书联网核查通关",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747590.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-12T21:31:52+08:00",
-      "date_kind": "published"
     },
     {
       "id": "8398f777c24cb089e06e",
