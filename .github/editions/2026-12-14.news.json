@@ -3,7 +3,7 @@
   "column": "brief",
   "state": "draft",
   "page": "articles/2026-12-14-tech-law-brief.html",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-14T19:03:07+08:00",
   "base_main_sha": "bfe51a0228bfa2365c758771b4f297a403293d99",
   "phase": "final_review",
   "items": [
@@ -23,7 +23,7 @@
       "domestic": true,
       "published_date": "2026-12-14",
       "source_checked": true,
-      "source_checked_at": null,
+      "source_checked_at": "2026-12-14T19:03:07+08:00",
       "seven_day_dedup_checked": true,
       "deduplication_note": "对照12月7日至13日正式新闻记录；加州为12月11日行政命令，乐天为12月14日拟诉讼，区别于既刊立法提案及补偿安排。",
       "background": "",
@@ -45,7 +45,7 @@
       "domestic": true,
       "published_date": "2026-12-12",
       "source_checked": true,
-      "source_checked_at": null,
+      "source_checked_at": "2026-12-14T19:03:07+08:00",
       "seven_day_dedup_checked": true,
       "deduplication_note": "对照12月7日至13日正式新闻记录；加州为12月11日行政命令，乐天为12月14日拟诉讼，区别于既刊立法提案及补偿安排。",
       "background": "",
@@ -54,6 +54,31 @@
     {
       "id": "research-item-3",
       "key": "20261214-3",
+      "date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "jurisdiction": "中国",
+      "agency": "高途教育",
+      "title": "高途披露部分业务系统数据遭未经授权获取",
+      "original_title": "Gaotu Techedu Issues Statement on Cybersecurity Incident",
+      "source_name": "美国证券交易委员会披露文件",
+      "url": "https://www.sec.gov/Archives/edgar/data/1768259/000119312526493946/gotu-ex99_1.htm",
+      "fact": "12月11日，高途披露9日发现的业务系统安全事件，初步调查显示，未经授权的第三方获取大量数据，可能包括手机号、用户显示名称、课程及订单信息。公司称已阻断未授权访问并修复漏洞，向中国有关主管部门报告，受影响人数仍在调查中。",
+      "legal_status": "企业事件公告",
+      "domestic": true,
+      "published_date": "2026-12-11",
+      "source_checked": true,
+      "source_checked_at": "2026-12-14T19:03:07+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "对照12月7日至13日正式记录，未见同一新增动作。 财联社12月11日22:22北京时间已报道。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        "https://finance.eastmoney.com/a/202612113953875540.html"
+      ]
+    },
+    {
+      "id": "research-item-4",
+      "key": "20261214-4",
       "date": "2026-12-14",
       "event_date": "2026-12-14",
       "jurisdiction": "中国",
@@ -67,15 +92,15 @@
       "domestic": true,
       "published_date": "2026-12-14",
       "source_checked": true,
-      "source_checked_at": null,
+      "source_checked_at": "2026-12-14T19:03:07+08:00",
       "seven_day_dedup_checked": true,
       "deduplication_note": "对照12月7日至13日正式新闻记录；加州为12月11日行政命令，乐天为12月14日拟诉讼，区别于既刊立法提案及补偿安排。",
       "background": "",
       "outlook": ""
     },
     {
-      "id": "research-item-4",
-      "key": "20261214-4",
+      "id": "research-item-5",
+      "key": "20261214-5",
       "date": "2026-12-14",
       "event_date": "2026-12-14",
       "jurisdiction": "中国",
@@ -89,29 +114,7 @@
       "domestic": true,
       "published_date": "2026-12-14",
       "source_checked": true,
-      "source_checked_at": null,
-      "seven_day_dedup_checked": true,
-      "deduplication_note": "对照12月7日至13日正式新闻记录；加州为12月11日行政命令，乐天为12月14日拟诉讼，区别于既刊立法提案及补偿安排。",
-      "background": "",
-      "outlook": ""
-    },
-    {
-      "id": "research-item-5",
-      "key": "20261214-5",
-      "date": "2026-12-11",
-      "event_date": "2026-12-11",
-      "jurisdiction": "美国",
-      "agency": "加利福尼亚州州长办公室",
-      "title": "加州行政命令部署AI自主改进限制及紧急关停制度准备工作",
-      "original_title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
-      "source_name": "加州州长办公室",
-      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
-      "fact": "当地时间12月11日，加州州长发布行政命令，要求州机构为待审议的前沿人工智能安全立法开展实施准备，包括拟定递归式自我改进的披露指标、制定紧急关停及风险控制指引，并更新州政府加密标准。命令要求州机构提前建立实施能力，限制开发和授权关停的立法仍在审议。",
-      "legal_status": "行政命令；配套立法待审",
-      "domestic": false,
-      "published_date": "2026-12-11",
-      "source_checked": true,
-      "source_checked_at": null,
+      "source_checked_at": "2026-12-14T19:03:07+08:00",
       "seven_day_dedup_checked": true,
       "deduplication_note": "对照12月7日至13日正式新闻记录；加州为12月11日行政命令，乐天为12月14日拟诉讼，区别于既刊立法提案及补偿安排。",
       "background": "",
@@ -120,6 +123,32 @@
     {
       "id": "research-item-6",
       "key": "20261214-6",
+      "date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "jurisdiction": "美国",
+      "agency": "加利福尼亚州州长办公室",
+      "title": "加州行政命令部署AI自主改进限制及紧急关停制度准备工作",
+      "original_title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+      "source_name": "加州州长办公室",
+      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "fact": "当地时间12月11日，加州州长发布行政命令，要求州机构为待审议的前沿人工智能安全立法开展实施准备，包括拟定递归式自我改进的披露指标、制定紧急关停及风险控制指引，并更新州政府加密标准。命令要求州机构提前建立实施能力，限制开发和授权关停的立法仍在审议。同日，州参议员McNerney说明，SB 11拟暂时暂停存在重大风险的递归式自我改进研发，SB 13拟建立独立机构持续监督及紧急关停制度。",
+      "legal_status": "行政命令；配套立法待审",
+      "domestic": false,
+      "published_date": "2026-12-11",
+      "source_checked": true,
+      "source_checked_at": "2026-12-14T19:03:07+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "12月9日已刊SB27；本条为12月11日行政命令及议员回应，属于新的制度动作。彭博报道时间12月11日18:04 UTC。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        "https://sd05.senate.ca.gov/news/mcnerney-applauds-newsoms-executive-order-accelerating-ai-safety-legislation",
+        "https://news.bgov.com/bloomberg-government-news/newsom-orders-agencies-to-prepare-for-proposed-ai-safety-rules"
+      ]
+    },
+    {
+      "id": "research-item-7",
+      "key": "20261214-7",
       "date": "2026-12-14",
       "event_date": "2026-12-14",
       "jurisdiction": "英国",
@@ -133,15 +162,15 @@
       "domestic": false,
       "published_date": "2026-12-14",
       "source_checked": true,
-      "source_checked_at": null,
+      "source_checked_at": "2026-12-14T19:03:07+08:00",
       "seven_day_dedup_checked": true,
       "deduplication_note": "对照12月7日至13日正式新闻记录；加州为12月11日行政命令，乐天为12月14日拟诉讼，区别于既刊立法提案及补偿安排。",
       "background": "",
       "outlook": ""
     },
     {
-      "id": "research-item-7",
-      "key": "20261214-7",
+      "id": "research-item-8",
+      "key": "20261214-8",
       "date": "2026-12-14",
       "event_date": "2026-12-14",
       "jurisdiction": "英国",
@@ -155,15 +184,15 @@
       "domestic": false,
       "published_date": "2026-12-14",
       "source_checked": true,
-      "source_checked_at": null,
+      "source_checked_at": "2026-12-14T19:03:07+08:00",
       "seven_day_dedup_checked": true,
       "deduplication_note": "对照12月7日至13日正式新闻记录；加州为12月11日行政命令，乐天为12月14日拟诉讼，区别于既刊立法提案及补偿安排。",
       "background": "",
       "outlook": ""
     },
     {
-      "id": "research-item-8",
-      "key": "20261214-8",
+      "id": "research-item-9",
+      "key": "20261214-9",
       "date": "2026-12-14",
       "event_date": "2026-12-14",
       "jurisdiction": "欧盟",
@@ -177,15 +206,15 @@
       "domestic": false,
       "published_date": "2026-12-14",
       "source_checked": true,
-      "source_checked_at": null,
+      "source_checked_at": "2026-12-14T19:03:07+08:00",
       "seven_day_dedup_checked": true,
       "deduplication_note": "对照12月7日至13日正式新闻记录；加州为12月11日行政命令，乐天为12月14日拟诉讼，区别于既刊立法提案及补偿安排。",
       "background": "",
       "outlook": ""
     },
     {
-      "id": "research-item-9",
-      "key": "20261214-9",
+      "id": "research-item-10",
+      "key": "20261214-10",
       "date": "2026-12-14",
       "event_date": "2026-12-14",
       "jurisdiction": "韩国",
@@ -199,15 +228,15 @@
       "domestic": false,
       "published_date": "2026-12-14",
       "source_checked": true,
-      "source_checked_at": null,
+      "source_checked_at": "2026-12-14T19:03:07+08:00",
       "seven_day_dedup_checked": true,
       "deduplication_note": "对照12月7日至13日正式新闻记录；加州为12月11日行政命令，乐天为12月14日拟诉讼，区别于既刊立法提案及补偿安排。",
       "background": "",
       "outlook": ""
     },
     {
-      "id": "research-item-10",
-      "key": "20261214-10",
+      "id": "research-item-11",
+      "key": "20261214-11",
       "date": "2026-12-14",
       "event_date": "2026-12-14",
       "jurisdiction": "日本",
@@ -221,15 +250,15 @@
       "domestic": false,
       "published_date": "2026-12-14",
       "source_checked": true,
-      "source_checked_at": null,
+      "source_checked_at": "2026-12-14T19:03:07+08:00",
       "seven_day_dedup_checked": true,
       "deduplication_note": "对照12月7日至13日正式新闻记录；加州为12月11日行政命令，乐天为12月14日拟诉讼，区别于既刊立法提案及补偿安排。",
       "background": "",
       "outlook": ""
     },
     {
-      "id": "research-item-11",
-      "key": "20261214-11",
+      "id": "research-item-12",
+      "key": "20261214-12",
       "date": "2026-12-13",
       "event_date": "2026-12-13",
       "jurisdiction": "比利时",
@@ -243,14 +272,39 @@
       "domestic": false,
       "published_date": "2026-12-13",
       "source_checked": true,
-      "source_checked_at": null,
+      "source_checked_at": "2026-12-14T19:03:07+08:00",
       "seven_day_dedup_checked": true,
       "deduplication_note": "对照12月7日至13日正式新闻记录；加州为12月11日行政命令，乐天为12月14日拟诉讼，区别于既刊立法提案及补偿安排。",
       "background": "",
       "outlook": ""
+    },
+    {
+      "id": "research-item-13",
+      "key": "20261214-13",
+      "date": "2026-12-12",
+      "event_date": "2026-12-12",
+      "jurisdiction": "美国",
+      "agency": "美国总统、国会",
+      "title": "美国签署拨款法案，将网络安全信息共享授权延至2027年3月",
+      "original_title": "Congressional Bill H.R. 1520 Signed into Law",
+      "source_name": "白宫",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+      "fact": "12月12日，美国总统签署H.R.1520号法案。该法案第105节将《2015年网络安全信息共享法》的有效期由2026年12月11日延长至2027年3月19日，延续现有网络安全威胁信息自愿共享机制。",
+      "legal_status": "总统签署成为法律",
+      "domestic": false,
+      "published_date": "2026-12-12",
+      "source_checked": true,
+      "source_checked_at": "2026-12-14T19:03:07+08:00",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "12月9日已刊临时拨款法案拟延续共享法律；本条为12月12日签署生效的实质新增进展。",
+      "background": "",
+      "outlook": "",
+      "additional_sources": [
+        "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eah/xhtml/BILLS-119hr1520eah.html"
+      ]
     }
   ],
-  "news_count": 11,
+  "news_count": 13,
   "coverage": {
     "domestic_sources": [
       {
@@ -284,14 +338,55 @@
         "candidate_titles": [
           "沈阳警方披露利用在线协作文档实施电信网络诈骗的案件"
         ]
+      },
+      {
+        "source": "国家网信办",
+        "entry_url": "https://www.cac.gov.cn/wxzw/wxfb/A093702index_1.htm",
+        "status": "checked_no_qualifying_item",
+        "notes": "最新12月4日，超窗口"
+      },
+      {
+        "source": "工信部",
+        "entry_url": "https://wap.miit.gov.cn/xwfb/index.html",
+        "status": "checked_no_qualifying_item",
+        "notes": "12月11日海缆决议报道14:15，早于本期72小时窗口；12月14日地方传达学习会议新闻不入选"
+      },
+      {
+        "source": "国家数据局",
+        "entry_url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_mobile.html",
+        "status": "checked_no_qualifying_item",
+        "notes": "12月8日意见反馈已刊"
+      },
+      {
+        "source": "中国AI监管信息聚合（CAC、MIIT、TC260）",
+        "entry_url": "https://chinaairecord.com/rules",
+        "status": "checked_no_qualifying_item",
+        "notes": "最新个人信息识别指南12月12日已刊"
+      },
+      {
+        "source": "21世纪经济报道",
+        "entry_url": "https://m.21jingji.com/article/20261213/herald/e53c7e14f404d66c50ee03e84d119cf1.html",
+        "status": "checked_with_candidates",
+        "notes": "高途数据泄露追溯SEC披露；其他已刊或超窗口"
+      },
+      {
+        "source": "财联社",
+        "entry_url": "https://finance.eastmoney.com/a/202612113953875540.html",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "高途披露部分业务系统数据遭未经授权获取"
+        ]
       }
     ],
     "domestic_low_count_review": {
       "completed": false,
-      "notes": "已反查中央部门、地方、标准、司法、媒体，部分来源未逐个访问。"
+      "notes": "国内专项反查部委、地方、标准、司法、媒体及企业披露；未逐一巡视全部机构；公安部大模型监督检查原通报12月6日，排除12月14日评论转载；MiniMax 12月11日12:18报道超过72小时。"
     },
     "international": {
       "notes": "已检索美欧英日韩越及实时快讯；部分来源直开失败，使用可读的具体正文；未完整覆盖所有机构。"
+    },
+    "carryover": {
+      "notes": "用户指出的加州12月11日行政命令已补入；12月7日SB11/SB13仅作为行政命令同日议员回应的背景；弗州12月10日提案与Anthropic 12月10日风险报告超72小时，未发现可核实窗口内新增进展，不作为当期独立条目。"
     }
   },
   "checks": {
@@ -303,10 +398,10 @@
     "seven_day_history_deduplication": true,
     "local_language_scan_korea_japan_vietnam": true,
     "domestic_major_omission_review": false,
-    "domestic_under_six_special_search": false,
+    "domestic_under_six_special_search": true,
     "natural_chinese_reviewed": true,
     "foreign_layout": false,
-    "final_recent_rescan": false,
+    "final_recent_rescan": true,
     "prior_background_checked": false,
     "background_outlook": false,
     "all_sources_successfully_accessed": false
@@ -322,7 +417,23 @@
     "online_verified": null
   },
   "distribution": {
-    "domestic": 4,
-    "foreign": 7
+    "domestic": 5,
+    "foreign": 8
+  },
+  "checked_at": "2026-12-14T19:03:07+08:00",
+  "last_news_scan_at": "2026-12-14T19:03:07+08:00",
+  "freshness_72h_verified_ids": [
+    "research-item-6",
+    "research-item-3"
+  ],
+  "deduplication": {
+    "notes": "12月7—13日正文核验记录标题与实质进展比对；12月13日正文抽核。",
+    "carryover_exceptions": [
+      {
+        "id": "research-item-6",
+        "original_period": "2026-12-12",
+        "reason": "行政命令漏收；在72小时窗口内补刊。"
+      }
+    ]
   }
 }
