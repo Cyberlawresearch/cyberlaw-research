@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-14T10:24:50+00:00",
-  "sources_ok": 12,
+  "checked_at": "2026-12-14T12:21:21+00:00",
+  "sources_ok": 11,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 6,
   "items": [
+    {
+      "id": "075b2a2471930017fe91",
+      "title": "一封感谢信背后的警医守护：天津警方斩断医院倒号黑链条",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748559.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-14T20:06:11+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "1fc18cdb93b28b720e4a",
+      "title": "建智慧系统组“数据战队” 吉林多举措提升环境执法质效",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748541.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-14T19:43:09+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "3d67edd855e5188ed432",
       "title": "聚焦中央经济工作会议丨中央财办有关负责同志详解2026年中央经济工作会议精神",
@@ -44,6 +64,18 @@
       "category": "人工智能治理",
       "published_at": "2026-12-14T09:42:57+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "1c675b23fd6db7a776a0",
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-14",
+      "date_kind": "published",
+      "title_zh": "德勤披露美国业务发生数据泄露，员工薪酬及个人信息遭未经授权访问，称客户系统未受影响",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "ab31c75f2f11f51f6a34",
@@ -152,16 +184,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "8398f777c24cb089e06e",
-      "title": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747502.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-12T18:28:10+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "6f73a057895cdd826ca4",
       "title": "微短剧专项治理新规落地 平台内容推荐发生了什么变化？",
       "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747389.shtml",
@@ -266,36 +288,12 @@
       "date_kind": "published",
       "title_zh": "安全研究人员披露六国移民管理系统存在漏洞，大量护照及签证信息可能被未经授权访问",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "747319368ff03fcda81b",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-11T12:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国CISA将一项已知遭利用漏洞纳入目录",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "3eb49802400ec65bef1c",
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-11T05:58:58-05:00",
-      "date_kind": "published",
-      "title_zh": "GitHub公布5月网络安全事件调查进展：约4300个内部代码仓库遭入侵，未发现客户数据受到影响",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 18,
-    "translated": 18,
+    "english": 17,
+    "translated": 17,
     "pending": 0,
     "error": null
   }
