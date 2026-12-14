@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-13T22:26:20Z",
+  "checked_at": "2026-12-14T00:18:23.856Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
+    {
+      "id": "89b665fc8f1b3fe05172",
+      "title": "新规实施后开机广告并未消失，“一键看电视”还有哪些门槛？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748052.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-14T06:41:01+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "e09c4e9a2870d8e080b7",
       "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
@@ -232,16 +242,6 @@
       "date_kind": "published"
     },
     {
-      "id": "71dd0fcafc2cbc669ad3",
-      "title": "（粤港澳大湾区）横琴与澳门签署个人信息跨境流动标准合同",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-11/10747254.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-11T23:32:04+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "747319368ff03fcda81b",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -288,72 +288,12 @@
       "date_kind": "published",
       "title_zh": "Meta拟于12月14日在多数地区限制第三方智能体接入WhatsApp，Instinct推出独立应用应对",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "093a3ce70b0e05a2f2bc",
-      "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
-      "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "美国参议院国土安全委员会通过CISA局长及国家网络总监提名，尚待参议院全院确认",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "dc2bd8dbb1077c1f6195",
-      "title": "Commission welcomes political agreement on European Business Wallets",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "欧洲议会与欧盟理事会就欧洲企业数字钱包达成政治协议，拟简化跨境电子签名及可信信息交换",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "b53b9adbc16472c2d210",
-      "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
-      "url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "英国数字礼品卡服务商Runa遭网络安全事件，多名消费者余额被盗，英国信息专员办公室正评估相关数据泄露报告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1e28733d97456df3e71e",
-      "title": "EU and UK deepen cooperation on cyber security at 4th Cyber Dialogue in London",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-and-uk-deepen-cooperation-cyber-security-4th-cyber-dialogue-london",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "欧盟与英国举行第四次网络安全对话，讨论关键服务保护、人工智能安全及网络犯罪应对合作",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "41b77c44db9aeaff0a3b",
-      "title": "Commission launches challenge on AI-powered cybersecurity",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "网络安全",
-      "published_at": "2026-12-11",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会启动人工智能辅助漏洞修复竞赛，安排1500万欧元预算支持技术研发及应用",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 17,
+    "translated": 17,
     "pending": 0,
     "error": null
   }
