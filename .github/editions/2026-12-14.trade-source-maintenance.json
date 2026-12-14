@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-14",
+  "base_main_sha": "b8318d0a800b122590a7da69f362bdba9a4bf8a5",
+  "phase": "publishing",
+  "trade_watch": {
+    "issue": 97,
+    "path": "trade-watch/issues/2026-12-14.html",
+    "news_count": 4,
+    "source_diagnostics_run": 49288972110,
+    "source_diagnostics_job": 151651080012,
+    "replacements": [
+      {
+        "old": "https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/",
+        "url": "https://www.straitstimes.com/world/united-states/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says",
+        "label": "路透社：美国贸易代表12月13日披露美越协议条款",
+        "newLabel": "《海峡时报》转载路透社：美国贸易代表12月13日披露美越协议条款",
+        "error": "401 Client Error: HTTP Forbidden",
+        "verified": "已阅读转载正文，核对工业品、农产品关税、拟签署日期和美方税率尚未披露。"
+      },
+      {
+        "old": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349174&amp;reg=48&amp;lang=2",
+        "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10743_20261213_20412301.pdf",
+        "label": "印度政府新闻局：加印CEPA具体市场准入安排",
+        "newLabel": "印度政府新闻局：加印CEPA具体市场准入安排（官方PDF）",
+        "error": "403 Client Error: Forbidden",
+        "verified": "已读取印度政府新闻局12月13日正式17页PDF第1—3页及第2、3页截图，核对97.77%、97.16%、84%、敏感产品、区别化减让及2027年拟签署。"
+      }
+    ],
+    "body_unchanged": true,
+    "previous_deploy_run": 49287906143,
+    "previous_public_guard": 49288971938,
+    "verification": "替代来源内容已真实查阅；修复版尚未完成部署、来源专项检查。"
+  },
+  "historical_check": {
+    "start": "2026-11-15",
+    "end": "2026-12-14",
+    "expected": 159,
+    "missing": [],
+    "edition_records": 120,
+    "course_files": 56,
+    "scope": "main递归树及全部栏目目录；11月20日经典误计论文导航链接已核对为非目录条目；未逐期重审正文及独立运行记录。"
+  },
+  "previous_news_supplement": {
+    "date": "2026-12-13",
+    "count": 14,
+    "source": "https://public-inspection.federalregister.gov/2026-25447.pdf",
+    "retained_in_main": true,
+    "previous_run": 49126099367,
+    "previous_error": "Playwright Page.wait_for_function timeout 30000ms after deploy; news content check passed but search/account group failed; current-columns remote check skipped.",
+    "latest_deploy_run": 49287906143,
+    "latest_reading_check": 49288971875
+  },
+  "remaining": [
+    "最新提交的Pages与来源专项验收",
+    "历史贸易来源异常复验",
+    "近30日逐期独立运行和正文深核",
+    "国内来源覆盖缺项继续补查"
+  ]
+}
