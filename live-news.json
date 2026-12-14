@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-14T17:26:17Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-14T19:24:44Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 5,
   "items": [
+    {
+      "id": "7ce666b206b068e8f985",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-14T09:00:00-08:00",
+      "date_kind": "published",
+      "title_zh": "谷歌在美国、加拿大、澳大利亚和韩国推出新款Gemini智能体，支持跨应用访问个人信息及代用户执行任务",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "0d6673b4b2537be72454",
       "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
@@ -206,6 +218,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "e87952a3d820bc88dd70",
+      "title": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+      "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+      "source": "英国竞争与市场管理局",
+      "source_id": "cma",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-14",
+      "date_kind": "published",
+      "title_zh": "英国竞争与市场管理局采取临时措施，责令Meta在反垄断调查期间允许竞争对手的人工智能智能体继续接入WhatsApp",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "147ee710fd9342b7d31e",
       "title": "Claude users’ biggest request is AI safety",
       "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
@@ -324,24 +348,12 @@
       "date_kind": "published",
       "title_zh": "瑞安航空第三方支付服务商发生数据泄露，约50万名乘客个人信息受到影响，航空公司称支付信息未泄露",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "2ad2e7e5b98179f5c49f",
-      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
-      "url": "https://www.federalregister.gov/public-inspection/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
-      "source": "美国《联邦公报》",
-      "source_id": "federal-register-bis",
-      "category": "芯片与算力",
-      "published_at": "2026-12-11T14:00:00-05:00",
-      "date_kind": "published",
-      "title_zh": "美国BIS预公开关键量子及半导体技术出口管制新规，全球许可要求拟于12月15日正式刊登时生效",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
   }
