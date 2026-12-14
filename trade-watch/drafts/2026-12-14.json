@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "base_main_sha": "e3f49304de4da3735a6b45ba7a30eec9b036cb9c",
-  "phase": "verified",
+  "phase": "main_written",
   "publication_ready": true,
   "items": [
     {
@@ -92,13 +92,45 @@
     "India": "已核实13日PIB关税细节",
     "Australia": "已补查贸易救济，无独立新增事件"
   },
-  "last_error": null,
+  "last_error": {
+    "stage": "public_page_verification",
+    "tool": "web.open",
+    "paths": [
+      "trade-watch/issues/2026-12-14.html",
+      "trade-watch/index.html",
+      "trade-watch/archive.html"
+    ],
+    "error": "Internal Error: URL is not accessible via this tool",
+    "time": "2026-12-14 Asia/Shanghai morning run",
+    "retry_count": 2
+  },
   "next_actions": [
-    "正式写入正文、首页、归档并验收"
+    "Verify corresponding Pages deployment and public DOM content, then source diagnostics for current commit"
   ],
   "verification": {
     "dedup": "main 12月7日至13日七期全文；加印仅收录13日新增具体减让承诺，其他三条无重合",
     "sources": "四条链接均已打开核验；路透社首次直接打开失败，按搜索结果重新打开成功；PIB参数原样保留，HTML转义",
     "final_scan": "12月14日早间终扫G20、各主要法域及半导体，无符合条件的新增独立进展"
+  },
+  "publication_attempt": {
+    "date": "2026-12-14",
+    "commit_sha": "bfe51a0228bfa2365c758771b4f297a403293d99",
+    "main_files": {
+      "trade-watch/issues/2026-12-14.html": "b1fe501ee5a14e08a3bf53972e1b78ad0535ad3d",
+      "trade-watch/index.html": "ac2e5d7ed9087cc1af305fff9fdfd255c66d128c",
+      "trade-watch/archive.html": "2ed7d1b09d630ef2157410d216e78ca04af4f620"
+    },
+    "repository_readback": "4 articles, issue 097, archive 97, homepage latest and three focus anchors verified; four escaped source hrefs decoded and reopened",
+    "workflow_runs": [
+      {
+        "name": "Deploy static site to Pages",
+        "id": 49191827527,
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "public_verified": false,
+    "source_workflow_verified": false,
+    "public_attempts": 3
   }
 }
