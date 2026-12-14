@@ -5,7 +5,7 @@
   "page": "articles/2026-12-14-tech-law-brief.html",
   "updated_at": "2026-12-14T19:03:07+08:00",
   "base_main_sha": "bfe51a0228bfa2365c758771b4f297a403293d99",
-  "phase": "final_review",
+  "phase": "deployment_check",
   "items": [
     {
       "id": "research-item-1",
@@ -407,14 +407,15 @@
     "all_sources_successfully_accessed": false
   },
   "next_actions": [
-    "终检最新来源和重大遗漏，生成正文并原子发布"
+    "核验Pages工作流完成状态及部署后线上检查"
   ],
   "last_error": null,
   "publication": {
-    "status": "VERIFIED_DRAFT",
-    "commit_sha": null,
-    "pages_run_id": null,
-    "online_verified": null
+    "status": "COMMITTED",
+    "commit_sha": "fbda6cff13bb608789c5826783a2df90739929be",
+    "pages_run_id": 49271612612,
+    "online_verified": null,
+    "main_readback": true
   },
   "distribution": {
     "domestic": 5,
