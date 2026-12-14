@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-14T21:18:38.628Z",
+  "checked_at": "2026-12-14T22:19:13.680Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
@@ -132,6 +132,18 @@
       "category": "芯片与算力",
       "published_at": "2026-12-14T10:09:00+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "898c6464c1b008c70fce",
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-14",
+      "date_kind": "published",
+      "title_zh": "Mailbird官方Windows安装及更新软件包遭供应链攻击，被植入恶意软件",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "7fc521142999e141535b",
@@ -335,18 +347,6 @@
       "published_at": "2026-12-12T12:50:56-05:00",
       "date_kind": "published",
       "title_zh": "《星战前夜》游戏开发商披露数据泄露事件，玩家真实身份与游戏角色的对应关系遭泄露，密码及支付信息未受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ae974a2158d68d1270d2",
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "人工智能治理",
-      "published_at": "2026-12-12T10:16:54-05:00",
-      "date_kind": "published",
-      "title_zh": "安全研究人员通过实验发现，游戏诱饵可延缓部分人工智能智能体发起的模拟网络攻击",
       "translation_model": "assistant-zh-v1"
     }
   ],
