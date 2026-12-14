@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-14",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-14-new-works.html",
+  "page_blob_sha": "a5dd3726594c1cb7b48c39badb106325e5e8ec72",
+  "newworks_count": 3,
+  "checked_at": "2026-12-14",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": true,
+    "exhaustive_historical_body_scan": true,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "archive.html",
+      "main recursive tree",
+      "全仓库 DOI、原题与第一作者检索",
+      "全部117个历史研究新作正文逐页读取"
+    ],
+    "historical_body_paths": 117,
+    "scope_note": "分八批读取117个正文，逐项按DOI、原题及第一作者匹配，未发现重复；全仓库检索亦未发现入选条目。另有四项候选因已收录排除。",
+    "version_distinction": "三项均核对出版社正式在线版本；第二、三项2026年12月4日正式上线，刊载于2027年第7卷。未检索到另有不同DOI的工作论文版本。"
+  },
+  "items": [
+    {
+      "cn_title": "平台内容审核中的赔偿责任与合同条款效力",
+      "author": "Hesam Nourooz Pour",
+      "original_title": "Liability Without Invalidity: Article 54 of the DSA and the Limits of Private Enforcement in Content Moderation",
+      "journal": "German Law Journal",
+      "publisher": "Cambridge University Press",
+      "year": 2026,
+      "publication_date": "2026-12-02",
+      "volume": null,
+      "issue": null,
+      "pages": "1–23",
+      "article_number": null,
+      "doi": "10.1017/glj.2026.10259",
+      "publisher_page": "https://www.cambridge.org/core/journals/german-law-journal/article/liability-without-invalidity-article-54-of-the-dsa-and-the-limits-of-private-enforcement-in-content-moderation/DFE77E353D93FC2CAC2281A8B376AE40",
+      "version": "正式期刊在线发表（First View）",
+      "source_access": "已打开出版社开放获取正文，核对论述、书目和DOI。"
+    },
+    {
+      "cn_title": "人工智能开发中原住民族拒绝提供文化知识的权利",
+      "author": "Bindi Bennett、Han Reardon-Smith、Suzanne Evans、Tilia O’Donnell-Barber",
+      "original_title": "Who has the right to say no? Indigenous governance, refusal and relational safety in AI",
+      "journal": "AI and Ethics",
+      "publisher": "Springer Nature",
+      "year": 2027,
+      "publication_date": "2026-12-04",
+      "volume": "7",
+      "issue": null,
+      "pages": null,
+      "article_number": "5",
+      "doi": "10.1007/s43681-026-01572-8",
+      "publisher_page": "https://link.springer.com/article/10.1007/s43681-026-01572-8",
+      "version": "正式出版版本（2026年在线，2027年卷次）",
+      "source_access": "已打开出版社开放获取正文，核对论述、书目和DOI。"
+    },
+    {
+      "cn_title": "推荐算法对用户注意力和停止使用决定的干预及其规制",
+      "author": "Andy Kristiansen",
+      "original_title": "Algorithmic operating-state disruption: salience manipulation, attentional capture, and the governance gap in adaptive AI systems",
+      "journal": "AI and Ethics",
+      "publisher": "Springer Nature",
+      "year": 2027,
+      "publication_date": "2026-12-04",
+      "volume": "7",
+      "issue": null,
+      "pages": null,
+      "article_number": "6",
+      "doi": "10.1007/s43681-026-01574-6",
+      "publisher_page": "https://link.springer.com/article/10.1007/s43681-026-01574-6",
+      "version": "正式出版版本（2026年在线，2027年卷次）",
+      "source_access": "已打开出版社开放获取正文，核对论述、书目和DOI。"
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "ed28afadadad365e851b7cb4a65b48cabb639565",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
