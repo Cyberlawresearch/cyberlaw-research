@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-14T06:23:49.703Z",
+  "checked_at": "2026-12-14T07:23:29.259Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
+    {
+      "id": "257efeba45de553795cd",
+      "title": "骗子借WPS协作引流设“钓鱼”陷阱 警方起底新型电诈骗局",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748308.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "网络安全",
+      "published_at": "2026-12-14T14:47:15+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "6471c4eebc5823bdacc0",
       "title": "商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单",
@@ -24,6 +34,18 @@
       "category": "人工智能治理",
       "published_at": "2026-12-14T09:42:57+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "60f0279043f850b0d498",
+      "title": "nexfibre / Substantial merger blocked over broadband price rise concerns",
+      "url": "https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns",
+      "source": "英国竞争与市场管理局",
+      "source_id": "cma",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-14",
+      "date_kind": "published",
+      "title_zh": "英国竞争与市场管理局因担忧宽带涨价，禁止nexfibre以20亿英镑收购Substantial",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "89b665fc8f1b3fe05172",
@@ -46,16 +68,6 @@
       "date_kind": "published",
       "title_zh": "因比利时法院要求屏蔽侵权网站，Cloudflare将于2027年1月2日停止在比利时提供1.1.1.1公共DNS解析服务",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "dad021ca15fc15cf45fa",
-      "title": "“在亦庄、为全球” 北京经开区发布“十五五”营商环境建设规划",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747965.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-13T20:11:58+08:00",
-      "date_kind": "published"
     },
     {
       "id": "448c1ad557ea839cd771",
@@ -292,8 +304,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 17,
-    "translated": 17,
+    "english": 18,
+    "translated": 18,
     "pending": 0,
     "error": null
   }
