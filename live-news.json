@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-14T07:23:29.259Z",
-  "sources_ok": 12,
+  "checked_at": "2026-12-14T07:42:46.498334+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 2,
   "items": [
     {
       "id": "257efeba45de553795cd",
@@ -16,8 +16,28 @@
       "date_kind": "published"
     },
     {
+      "id": "61cd334ecb9a3b6ffe5a",
+      "title": "中国商务部将德国辛德豪瑟材料有限公司移出出口管制管控名单",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748234.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-14T13:10:14+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "90e72f862dc31ea183a9",
+      "title": "商务部就将德国辛德豪瑟材料有限公司移出出口管制管控名单答记者问",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748143.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-14T10:31:41+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "6471c4eebc5823bdacc0",
-      "title": "商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单",
+      "title": "商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单",
       "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748117.shtml",
       "source": "中国新闻网",
       "source_id": "cns-finance",
@@ -55,6 +75,16 @@
       "source_id": "cns-scroll",
       "category": "平台与数字竞争",
       "published_at": "2026-12-14T06:41:01+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "147ee710fd9342b7d31e",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-13T19:33:17+00:00",
       "date_kind": "published"
     },
     {
@@ -135,16 +165,6 @@
       "source_id": "cns-scroll",
       "category": "平台与数字竞争",
       "published_at": "2026-12-12T13:32:36+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "eade95ccc70afc7e191b",
-      "title": "因政府机构遭到网络攻击 美国马里兰州进入紧急状态",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747290.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "网络安全",
-      "published_at": "2026-12-12T08:46:45+08:00",
       "date_kind": "published"
     },
     {
@@ -244,16 +264,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "1a45c7163a43cb07932f",
-      "title": "中国官方就电信网络诈骗问题约谈哔哩哔哩平台",
-      "url": "https://www.chinanews.com/cj/2026/12-11/10747255.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-11T23:32:10+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "747319368ff03fcda81b",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -288,25 +298,13 @@
       "date_kind": "published",
       "title_zh": "F5警告其访问管理和人工智能安全产品的两项零日漏洞已遭实际利用，敦促客户安装补丁",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "614cdcfa2c6d4773419e",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-10T23:41:00-08:00",
-      "date_kind": "published",
-      "title_zh": "Meta拟于12月14日在多数地区限制第三方智能体接入WhatsApp，Instinct推出独立应用应对",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 18,
-    "translated": 18,
-    "pending": 0,
+    "translated": 17,
+    "pending": 1,
     "error": null
   }
 }
