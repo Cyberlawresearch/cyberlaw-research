@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-14",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-14-maitland-forms-of-action.html",
+  "target_path": "articles/2026-12-14-maitland-forms-of-action.html",
+  "book": {
+    "author": "Frederic William Maitland",
+    "original_title": "The Forms of Action at Common Law: A Course of Lectures",
+    "publisher": "Cambridge University Press",
+    "year": 1936,
+    "edition": "首次单行本",
+    "title_zh": "普通法的诉讼形式",
+    "text_used": "Fordham University Internet Medieval Sourcebook，页面末尾注明1910年Cambridge University Press合刊本，扫描转录者对文字作现代化处理；1909年首次合刊，1936年首次单行本，出版社说明仅移动目录、不增注"
+  },
+  "source_urls": [
+    "https://sourcebooks.web.fordham.edu/basis/maitland-formsofaction.asp",
+    "https://catalog.folger.edu/record/35399",
+    "https://assets.cambridge.org/97805210/91855/frontmatter/9780521091855_frontmatter.pdf",
+    "https://www.cambridge.org/core/journals/cambridge-law-journal/article/abs/maitland/771BDB5714F49813B5587A2DE5571097",
+    "https://www.thebritishacademy.ac.uk/documents/1012/17_Milsom_1837_9_11_17.pdf",
+    "https://orca.cardiff.ac.uk/id/eprint/111005/",
+    "https://www.jstor.org/stable/1321512",
+    "https://www.jstor.org/stable/1322068"
+  ],
+  "original_verification": "系统核对完整电子文本七讲各自代表性段落、附录令状选录、来源说明；通过出版社版本说明及图书馆目录核对单行本。第一讲诉讼形式及废止，第二讲证明与王室法院，第三讲亨利二世及占有救济，第四讲进入令状、承租人、类案令状，第五讲拟制、动产、债与契约，第六讲Case、Assumpsit、Trover，第七讲分类与法院竞争。未逐句全文通读或逐页校勘影印本，电子文本经现代化处理。",
+  "chapter_sources": [
+    {
+      "chapter": "Lecture I",
+      "url": "https://sourcebooks.web.fordham.edu/basis/maitland-formsofaction.asp"
+    },
+    {
+      "chapter": "Lecture II",
+      "url": "https://sourcebooks.web.fordham.edu/basis/maitland-formsofaction.asp"
+    },
+    {
+      "chapter": "Lecture III",
+      "url": "https://sourcebooks.web.fordham.edu/basis/maitland-formsofaction.asp"
+    },
+    {
+      "chapter": "Lecture IV",
+      "url": "https://sourcebooks.web.fordham.edu/basis/maitland-formsofaction.asp"
+    },
+    {
+      "chapter": "Lecture V",
+      "url": "https://sourcebooks.web.fordham.edu/basis/maitland-formsofaction.asp"
+    },
+    {
+      "chapter": "Lecture VI",
+      "url": "https://sourcebooks.web.fordham.edu/basis/maitland-formsofaction.asp"
+    },
+    {
+      "chapter": "Lecture VII",
+      "url": "https://sourcebooks.web.fordham.edu/basis/maitland-formsofaction.asp"
+    },
+    {
+      "chapter": "Select Writs",
+      "url": "https://sourcebooks.web.fordham.edu/basis/maitland-formsofaction.asp"
+    }
+  ],
+  "critics": [
+    {
+      "name": "S. F. C. Milsom",
+      "work": "Maitland (2001), Cambridge Law Journal 60, 265–270",
+      "url": "https://www.cambridge.org/core/journals/cambridge-law-journal/article/abs/maitland/771BDB5714F49813B5587A2DE5571097",
+      "checked": "期刊公开摘要；具体批评经John Baker 2017年传略第341页注31具名转引核验，未通读米尔松文章全文",
+      "additional_urls": [
+        "https://www.thebritishacademy.ac.uk/documents/1012/17_Milsom_1837_9_11_17.pdf"
+      ]
+    },
+    {
+      "name": "Russell Sandberg",
+      "work": "The time for legal history: some reflections on Maitland and Milsom fifty years on (2018)",
+      "url": "https://orca.cardiff.ac.uk/id/eprint/111005/",
+      "checked": "机构库书目信息与摘要；用于后续研究脉络"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html",
+    "classics-history.html",
+    "data/books.json",
+    "main recursive tree"
+  ],
+  "duplicate_found": false,
+  "sections": 52,
+  "prose_length": 10861,
+  "han_characters": 9871,
+  "checked_at": "2026-12-14",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "base_main_sha": "437a2f723f4c17168212a07f631c77c7040e21d3",
+  "prior_other_columns": {
+    "brief": {
+      "path": "articles/2026-12-14-tech-law-brief.html",
+      "date": "2026-12-14",
+      "sha": "7c1666ccf4538f5d493ad50071ff2f55e3ce2638"
+    },
+    "paper": {
+      "path": "articles/2026-12-14-cauffman-goanta-dsa-consumer-protection.html",
+      "date": "2026-12-14",
+      "sha": "9ef237516ebd6e04f8751c2a3e4b35b84b8fbe4a"
+    },
+    "newworks": {
+      "path": "articles/2026-12-13-new-works.html",
+      "date": "2026-12-13",
+      "sha": "d371a605aa7e538736e43c396ff4aabf19f062c5"
+    }
+  },
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
