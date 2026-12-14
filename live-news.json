@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-14T12:21:21+00:00",
-  "sources_ok": 11,
+  "checked_at": "2026-12-14T13:20:11+00:00",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 6,
+  "sources_failed": 5,
   "items": [
+    {
+      "id": "506239b49af4e22d70de",
+      "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748620.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-14T21:04:58+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "075b2a2471930017fe91",
       "title": "一封感谢信背后的警医守护：天津警方斩断医院倒号黑链条",
@@ -56,14 +66,16 @@
       "date_kind": "published"
     },
     {
-      "id": "cc964e0c92b8e3d93709",
-      "title": "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748103.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-14T09:42:57+08:00",
-      "date_kind": "published"
+      "id": "9715289c95729577b3a7",
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-14",
+      "date_kind": "published",
+      "title_zh": "微软正调查部分Windows 11设备无法安装12月安全更新的问题",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "1c675b23fd6db7a776a0",
@@ -292,8 +304,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 17,
-    "translated": 17,
+    "english": 18,
+    "translated": 18,
     "pending": 0,
     "error": null
   }
