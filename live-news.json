@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-14T22:19:13.680Z",
+  "checked_at": "2026-12-14T23:17:08Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
@@ -132,6 +132,18 @@
       "category": "芯片与算力",
       "published_at": "2026-12-14T10:09:00+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "b9b5ae5da7aee7c87b4b",
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-14",
+      "date_kind": "published",
+      "title_zh": "WordPress插件Popup Maker遭供应链攻击，约30万个网站面临后门植入风险",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "898c6464c1b008c70fce",
@@ -335,18 +347,6 @@
       "published_at": "2026-12-12T18:00:00+00:00",
       "date_kind": "published",
       "title_zh": "OpenAI和Anthropic前安全人员加入人工智能政策倡议机构，推动立法限制前沿人工智能研发速度",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "5c6824066ad9658c236c",
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-12T12:50:56-05:00",
-      "date_kind": "published",
-      "title_zh": "《星战前夜》游戏开发商披露数据泄露事件，玩家真实身份与游戏角色的对应关系遭泄露，密码及支付信息未受影响",
       "translation_model": "assistant-zh-v1"
     }
   ],
