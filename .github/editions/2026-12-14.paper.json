@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-14",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-14-cauffman-goanta-dsa-consumer-protection.html",
+  "selection": "A New Order: The Digital Services Act and Consumer Protection",
+  "bibliography": {
+    "type": "article",
+    "author": "Caroline Cauffman、Catalina Goanta",
+    "originalTitle": "A New Order: The Digital Services Act and Consumer Protection",
+    "journal": "European Journal of Risk Regulation",
+    "year": "2021",
+    "volume": "12",
+    "issue": "4",
+    "pages": "758–774",
+    "doi": "10.1017/err.2021.8",
+    "url": "https://doi.org/10.1017/err.2021.8",
+    "cnTitle": "平台提供交易便利，也应承担消费者保护责任吗？"
+  },
+  "versions": {
+    "full_text": "Publisher final HTML sections I–VI read; selected notes and relevant final DSA passages checked.",
+    "publication": "Online 15 April 2021; December 2021 issue; publisher and university repository metadata agree."
+  },
+  "sources": [
+    "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/article/new-order-the-digital-services-act-and-consumer-protection/8E34BA8A209C61C42A1E7ADB6BB904B1",
+    "https://cris.maastrichtuniversity.nl/en/publications/a-new-order-the-digital-services-act-and-consumer-protection/",
+    "https://doi.org/10.1017/err.2021.8",
+    "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng",
+    "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/most-cited?pageNum=1"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "papers.html and papers-history-1.html (98 and 13 rows), recursive main tree 1116 entries; no matching author/title/DOI/path.",
+  "related_reading": [
+    {
+      "page": "articles/2026-12-03-liesenfeld-dsa-independent-research.html",
+      "reason": "原文第四部分讨论研究者数据访问与平台风险评估的外部监督；该文专门研究正式DSA第40条数据访问及第34条勤勉风险评估义务。"
+    }
+  ],
+  "timeline": null,
+  "body_length": 3049,
+  "checked_at": "2026-12-14",
+  "base_main_sha": "fbda6cff13bb608789c5826783a2df90739929be",
+  "publication": {
+    "content_main_sha": null,
+    "validated_main_sha": null,
+    "pages_run_id": null,
+    "pages_conclusion": null,
+    "current_columns": null,
+    "live_page": null,
+    "live_entry_points": null
+  },
+  "last_error": null,
+  "limitations": "Selected notes, not every cited reference independently read. Final DSA comparison limited to identified provisions; no full 2026 enforcement survey or numerical citation count."
+}
