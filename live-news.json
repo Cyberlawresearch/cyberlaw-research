@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-14T13:20:11+00:00",
-  "sources_ok": 12,
+  "checked_at": "2026-12-14T14:26:31.119Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 4,
   "items": [
     {
       "id": "506239b49af4e22d70de",
@@ -13,6 +13,16 @@
       "source_id": "cns-finance",
       "category": "芯片与算力",
       "published_at": "2026-12-14T21:04:58+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "6df24cc12e691d2ff486",
+      "title": "四川探索健全新就业群体劳动权益保障机制",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748591.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-14T20:49:05+08:00",
       "date_kind": "published"
     },
     {
@@ -64,6 +74,30 @@
       "category": "芯片与算力",
       "published_at": "2026-12-14T10:09:00+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "bf1601f51e87cd7516f6",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-14",
+      "date_kind": "published",
+      "title_zh": "Microsoft 365漏洞被利用，攻击者冒充逾百个品牌发送钓鱼邮件，微软已修复",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2d099c20ed55b1a5c2ce",
+      "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
+      "url": "https://therecord.media/poland-airline-cyberattack-europe",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-14",
+      "date_kind": "published",
+      "title_zh": "波兰航空确认遭网络攻击并发生数据泄露，事件与其他欧洲航司近期泄露事件无关",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "9715289c95729577b3a7",
@@ -196,16 +230,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "6f73a057895cdd826ca4",
-      "title": "微短剧专项治理新规落地 平台内容推荐发生了什么变化？",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747389.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-12T13:32:36+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "d4d2af9b348dd39a35b8",
       "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
       "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
@@ -278,18 +302,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "0d050d0a2e1157bddd6e",
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-11T12:09:20-05:00",
-      "date_kind": "published",
-      "title_zh": "德国警方披露已查封Chaos勒索软件团伙网站，确认该团伙与BlackSuit系同一组织，4名嫌疑人在乌克兰被捕",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "50f4aacab0e1e96f4368",
       "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
       "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
@@ -304,8 +316,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 18,
-    "translated": 18,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
