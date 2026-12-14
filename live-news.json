@@ -16,26 +16,6 @@
       "date_kind": "published"
     },
     {
-      "id": "61cd334ecb9a3b6ffe5a",
-      "title": "中国商务部将德国辛德豪瑟材料有限公司移出出口管制管控名单",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748234.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-14T13:10:14+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "90e72f862dc31ea183a9",
-      "title": "商务部就将德国辛德豪瑟材料有限公司移出出口管制管控名单答记者问",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748143.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-14T10:31:41+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "6471c4eebc5823bdacc0",
       "title": "商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单",
       "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748117.shtml",
@@ -85,7 +65,9 @@
       "source_id": "techcrunch",
       "category": "人工智能治理",
       "published_at": "2026-12-13T19:33:17+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "Anthropic近49万名Claude用户调查显示，更安全地开发人工智能是受访者最常提出的诉求",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e09c4e9a2870d8e080b7",
@@ -303,8 +285,8 @@
   "translation": {
     "model": "assistant-zh-v1",
     "english": 18,
-    "translated": 17,
-    "pending": 1,
+    "translated": 18,
+    "pending": 0,
     "error": null
   }
 }
