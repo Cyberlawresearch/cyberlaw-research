@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-14T09:20:00+00:00",
+  "checked_at": "2026-12-14T10:24:50+00:00",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
+    {
+      "id": "3d67edd855e5188ed432",
+      "title": "聚焦中央经济工作会议丨中央财办有关负责同志详解2026年中央经济工作会议精神",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748425.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-14T17:34:46+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "257efeba45de553795cd",
       "title": "骗子借WPS协作引流设“钓鱼”陷阱 警方起底新型电诈骗局",
@@ -280,24 +290,12 @@
       "date_kind": "published",
       "title_zh": "GitHub公布5月网络安全事件调查进展：约4300个内部代码仓库遭入侵，未发现客户数据受到影响",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "b54d0e4b953a6716ad0a",
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "人工智能治理",
-      "published_at": "2026-12-11T04:34:17-05:00",
-      "date_kind": "published",
-      "title_zh": "F5警告其访问管理和人工智能安全产品的两项零日漏洞已遭实际利用，敦促客户安装补丁",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 18,
+    "translated": 18,
     "pending": 0,
     "error": null
   }
