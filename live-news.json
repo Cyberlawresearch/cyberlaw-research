@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-14T14:26:31.119Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-14T15:23:00Z",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 5,
   "items": [
     {
       "id": "506239b49af4e22d70de",
@@ -74,6 +74,30 @@
       "category": "芯片与算力",
       "published_at": "2026-12-14T10:09:00+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "e69e3525fd44ad965505",
+      "title": "Social Security Administration cuts links to state systems",
+      "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-14",
+      "date_kind": "published",
+      "title_zh": "美国多州失业保险系统遭网络攻击，联邦社会保障署暂时切断与相关州系统的连接",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "7d5f097a3ed9f31ba80e",
+      "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+      "url": "https://therecord.media/iran-cyberattacks-france-eu",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-14",
+      "date_kind": "published",
+      "title_zh": "欧盟因法国超市制冷系统遭网络破坏，对伊朗革命卫队一网络部队及三名相关人员实施制裁",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "bf1601f51e87cd7516f6",
@@ -316,8 +340,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
