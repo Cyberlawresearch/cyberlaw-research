@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-14T07:42:46.498334+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-14T09:20:00+00:00",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 5,
   "items": [
     {
       "id": "257efeba45de553795cd",
@@ -34,6 +34,18 @@
       "category": "人工智能治理",
       "published_at": "2026-12-14T09:42:57+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "ab31c75f2f11f51f6a34",
+      "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+      "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-14",
+      "date_kind": "published",
+      "title_zh": "英国政府指认俄罗斯联邦安全局第16中心涉嫌对英国能源行业发动网络攻击，并对该机构实施制裁",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "60f0279043f850b0d498",
@@ -284,8 +296,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 18,
-    "translated": 18,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
