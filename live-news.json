@@ -1,19 +1,29 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T13:25:24.618Z",
-  "sources_ok": 11,
+  "checked_at": "2026-12-15T14:20:47.614122+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 6,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "fbb2703466ef203606e6",
+      "title": "AI《我爱我家》“续集” 被要求下架",
+      "url": "https://www.chinanews.com.cn/cj/shipin/2026/12-15/news1078003.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-15T21:28:50+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "d91ae3d9e55f5680c311",
       "title": "广东制造业优化升级：23条实招让经济强省装上“新引擎”",
       "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749233.shtml",
-      "published_at": "2026-12-15T19:42:32+08:00",
-      "date_kind": "published",
       "source": "中国新闻网",
       "source_id": "cns-finance",
-      "category": "芯片与算力"
+      "category": "芯片与算力",
+      "published_at": "2026-12-15T19:42:32+08:00",
+      "date_kind": "published"
     },
     {
       "id": "d008bb3e28feb97a5cf6",
@@ -100,16 +110,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "04addc174476b2fcc030",
-      "title": "实名账号被“养熟”后高价转卖 6人因侵犯公民个人信息罪获刑",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748725.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-15T08:01:24+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "3b9b77ab4d14304d11f3",
       "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
       "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
@@ -132,26 +132,6 @@
       "date_kind": "published",
       "title_zh": "Kodiak AI在美国得州公共公路开展无驾驶员商业货运服务",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "7dfc50eadf38b439de55",
-      "title": "七部门联合部署加强职业技能评价协同监管",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748706.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-15T07:10:45+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "b71cb2e38f2235b997b0",
-      "title": "商务部解读中方与贸发会议联合发布G20相关报告",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748700.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-15T06:49:58+08:00",
-      "date_kind": "published"
     },
     {
       "id": "b9b5ae5da7aee7c87b4b",
@@ -208,7 +188,7 @@
       "source": "BleepingComputer",
       "source_id": "bc",
       "category": "网络安全",
-      "published_at": "2026-12-14T19:32:22.000Z",
+      "published_at": "2026-12-14T19:32:22+00:00",
       "date_kind": "published",
       "title_zh": "Python开源库fastcore的严重安全漏洞披露五个月后仍未修复，最新版本依然受影响",
       "translation_model": "assistant-zh-v1"
@@ -286,16 +266,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "cc08d0963503b06e96b6",
-      "title": "从“企业找政策”到“政策找企业” 海南亮出安商惠企“组合拳”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748673.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-14T22:53:46+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "17d571d1721aeda6d19f",
       "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
       "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
@@ -314,7 +284,7 @@
       "source": "The Record",
       "source_id": "record",
       "category": "网络安全",
-      "published_at": "2026-12-14T14:30:00.000Z",
+      "published_at": "2026-12-14T14:30:00+00:00",
       "date_kind": "published",
       "title_zh": "欧盟因法国超市制冷系统遭网络破坏，对伊朗革命卫队一网络部队及三名相关人员实施制裁",
       "translation_model": "assistant-zh-v1"
@@ -326,7 +296,7 @@
       "source": "The Record",
       "source_id": "record",
       "category": "网络安全",
-      "published_at": "2026-12-14T14:24:00.000Z",
+      "published_at": "2026-12-14T14:24:00+00:00",
       "date_kind": "published",
       "title_zh": "美国多州失业保险系统遭网络攻击，联邦社会保障署暂时切断与相关州系统的连接",
       "translation_model": "assistant-zh-v1"
