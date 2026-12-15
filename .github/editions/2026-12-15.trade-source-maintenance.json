@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-15",
+  "checked_at": "2026-12-15T23:01:08.262+08:00",
+  "base_main_sha": "870d1db905934185fb372494c1d7fae2bce01062",
+  "trade_watch": {
+    "issue": 98,
+    "path": "trade-watch/issues/2026-12-15.html",
+    "news_count": 7,
+    "source_diagnostics_run": 49541783910,
+    "source_diagnostics_job": 152532608372,
+    "replacements": [
+      {
+        "old": "https://regulations.justia.com/regulations/fedreg/2026/12/14/2026-25374.html",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25374.htm",
+        "a": "联邦公报2026-25374（Justia全文转载）",
+        "b": "美国《联邦公报》：2026-25374号终裁",
+        "reason": "Justia 返回403；核对 GovInfo 原文和比亚迪相关企业6.96%补贴率。"
+      },
+      {
+        "old": "https://www.industry.gov.au/australian-trade-remedies-commission/current-cases-and-electronic-public-record-epr/732",
+        "url": "https://www.industry.gov.au/sites/default/files/atrc/public-record/2026-12/732-2-notice-trn-2026-174-consideration-accelerated-review-732.pdf",
+        "a": "澳大利亚贸易救济委员会：第732号案件及2026/174号公告",
+        "b": "澳大利亚贸易救济委员会：第2026/174号公告（PDF）",
+        "reason": "案件入口诊断超时；核读同案官方立案公告及其复审范围和期限。"
+      }
+    ],
+    "body_unchanged": true
+  },
+  "historical_check": {
+    "start": "2026-11-16",
+    "end": "2026-12-15",
+    "expected": 158,
+    "missing": [],
+    "scope": "main递归树、六栏目线上索引与近30日应发日历；发布当期正文逐项打开。未复核每期单独通知送达。"
+  },
+  "phase": "publishing"
+}

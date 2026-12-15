@@ -3,8 +3,8 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-15-tech-law-brief.html",
-  "updated_at": "2026-12-15T11:06:01.389Z",
-  "base_main_sha": "67389dd8d35a456a7c88ddce18096fee2c851aa5",
+  "updated_at": "2026-12-15T23:01:08.262+08:00",
+  "base_main_sha": "870d1db905934185fb372494c1d7fae2bce01062",
   "phase": "publishing",
   "items": [
     {
@@ -314,9 +314,90 @@
       "source_checked_at": "2026-12-15T11:05:34.251Z",
       "seven_day_dedup_checked": true,
       "deduplication_note": "对照12月8日至14日核验记录及前一期正文，未刊登同一进展。"
+    },
+    {
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "广东省委办公厅、广东省政府办公厅",
+      "title": "广东公布传统制造业升级意见，部署工业数据和行业模型建设",
+      "original_title": "中共广东省委办公厅 广东省人民政府办公厅关于加快推进传统制造业优化升级的意见",
+      "source_url": "https://www.gdjct.gd.gov.cn/ttxw/content/post_212141.html",
+      "source_name": "南粤清风网｜广东两办意见全文",
+      "event_date": "2026-12-15",
+      "legal_status": "产业政策文件公开",
+      "fact": "12月15日，广东公开省委办公厅、省政府办公厅关于加快推进传统制造业优化升级的意见，文件落款为7月2日。意见提出培育行业数据合作联合体，推动企业完善覆盖研发、生产和供应链的数据资源管理体系，并推动行业模型开发与数据集建设相结合。广东将支持研发面向质检、工艺优化和设备运维的行业模型及工业智能体。",
+      "id": "research-item-13",
+      "key": "20261215-13",
+      "date": "2026-12-15",
+      "published_date": "2026-12-15",
+      "url": "https://www.gdjct.gd.gov.cn/ttxw/content/post_212141.html",
+      "checked_at": "2026-12-15T23:01:08.262+08:00",
+      "source_checked": true,
+      "source_checked_at": "2026-12-15T23:01:08.262+08:00",
+      "event_key": "https://www.gdjct.gd.gov.cn/ttxw/content/post_212141.html",
+      "seven_day_dedup_checked": true,
+      "deduplication": "复核12月8日至15日的正式新闻核验记录；未发现同一具体进展。",
+      "deduplication_note": "复核12月8日至15日的正式新闻核验记录；未发现同一具体进展。",
+      "background": "",
+      "outlook": "",
+      "supplement_reason": "正式全文12月15日上午已公开，首发漏收；19:42报道提供线索，复核了文件落款与公开日期。"
+    },
+    {
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "美国参议院银行委员会两党议员",
+      "title": "美国两党参议员要求商务部撤销或暂停部分英伟达芯片出口许可",
+      "original_title": "Ahead of Public Testimony, Bipartisan Banking Committee Members Call on Lutnick to Take Action to Prevent Diversion of Advanced AI Chips",
+      "source_url": "https://www.banking.senate.gov/newsroom/minority/ahead-of-public-testimony-bipartisan-banking-committee-members-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/",
+      "source_name": "美国参议院银行委员会｜会前公开信",
+      "event_date": "2026-12-14",
+      "legal_status": "国会监督函",
+      "fact": "12月14日，沃伦、班克斯等四名美国参议员在商务部长卢特尼克出席12月17日听证会前联合致函，要求商务部撤销或暂停面向中国及经部分东南亚中间商出口英伟达人工智能芯片与服务器的现行许可证。他们还提出扩大实体清单覆盖范围、更新出口商客户核查指引等建议。联名函属于国会监督，不是商务部作出的许可决定。",
+      "id": "research-item-14",
+      "key": "20261215-14",
+      "date": "2026-12-14",
+      "published_date": "2026-12-14",
+      "url": "https://www.banking.senate.gov/newsroom/minority/ahead-of-public-testimony-bipartisan-banking-committee-members-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/",
+      "checked_at": "2026-12-15T23:01:08.262+08:00",
+      "source_checked": true,
+      "source_checked_at": "2026-12-15T23:01:08.262+08:00",
+      "event_key": "https://www.banking.senate.gov/newsroom/minority/ahead-of-public-testimony-bipartisan-banking-committee-members-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/",
+      "seven_day_dedup_checked": true,
+      "deduplication": "复核12月8日至15日的正式新闻核验记录；未发现同一具体进展。",
+      "deduplication_note": "复核12月8日至15日的正式新闻核验记录；未发现同一具体进展。",
+      "background": "",
+      "outlook": "",
+      "supplement_reason": "复扫核实12月14日两党新联名函，与3月旧函、单独索要许可记录，以及12月15日生效的量子和半导体许可规则均为不同事项。"
+    },
+    {
+      "domestic": false,
+      "jurisdiction": "英国",
+      "agency": "英国政府、下议院",
+      "title": "英国政府披露拟为关键服务制定智能体事件处置要求",
+      "original_title": "Update on AI and AI Resilience",
+      "source_url": "https://commonsbusiness.parliament.uk/Document/109808/Pdf?subType=Standard",
+      "source_name": "英国下议院｜部长声明预发文本",
+      "event_date": "2026-12-15",
+      "legal_status": "部长政策声明，拟制定配套规则",
+      "fact": "12月15日，英国下议院发布人工智能部长关于人工智能及韧性的声明文本。政府拟根据《网络安全与韧性法案》的授权，制定规则，要求关键服务运营者降低智能体失控风险、保全事件数据，并在事故处置期间遇到智能体异常时通知供应商或其他受影响机构。声明称，该法案已完成议会审议，尚待御准。",
+      "id": "research-item-15",
+      "key": "20261215-15",
+      "date": "2026-12-15",
+      "published_date": "2026-12-15",
+      "url": "https://commonsbusiness.parliament.uk/Document/109808/Pdf?subType=Standard",
+      "checked_at": "2026-12-15T23:01:08.262+08:00",
+      "source_checked": true,
+      "source_checked_at": "2026-12-15T23:01:08.262+08:00",
+      "event_key": "https://commonsbusiness.parliament.uk/Document/109808/Pdf?subType=Standard",
+      "seven_day_dedup_checked": true,
+      "deduplication": "复核12月8日至15日的正式新闻核验记录；未发现同一具体进展。",
+      "deduplication_note": "复核12月8日至15日的正式新闻核验记录；未发现同一具体进展。",
+      "background": "",
+      "outlook": "",
+      "supplement_reason": "19点首发后复核到下议院当日公开的部长声明；与英国竞争与市场管理局的WhatsApp平台临时指令为不同事项。"
     }
   ],
-  "news_count": 12,
+  "news_count": 15,
   "coverage": {
     "domestic_sources": [
       {
@@ -390,6 +471,17 @@
         "source": "人民网社会法治",
         "entry_url": "https://society.people.com.cn/n1/2026/1215/c1008-40851657.html",
         "result": "AI快递客服案例正文未打开，未收录。"
+      },
+      {
+        "group": "重点地方",
+        "source": "南粤清风网／广东两办原文",
+        "entry_url": "https://www.gdjct.gd.gov.cn/ttxw/content/post_212141.html",
+        "checked_at": "2026-12-15T23:01:08.262+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "广东公布传统制造业升级意见，部署工业数据和行业模型建设"
+        ],
+        "notes": "正式全文12月15日上午已公开，首发漏收；19:42报道提供线索，复核了文件落款与公开日期。"
       }
     ],
     "domestic_low_count_review": {
@@ -430,11 +522,11 @@
     "online_verified": null
   },
   "distribution": {
-    "domestic": 5,
-    "foreign": 7
+    "domestic": 6,
+    "foreign": 9
   },
-  "checked_at": "2026-12-15T11:06:01.389Z",
-  "last_news_scan_at": "2026-12-15T11:06:01.389Z",
+  "checked_at": "2026-12-15T23:01:08.262+08:00",
+  "last_news_scan_at": "2026-12-15T23:01:08.262+08:00",
   "freshness_72h_verified_ids": [
     "research-item-1",
     "research-item-2",
@@ -447,12 +539,43 @@
     "research-item-9",
     "research-item-10",
     "research-item-11",
-    "research-item-12"
+    "research-item-12",
+    "research-item-13",
+    "research-item-14",
+    "research-item-15"
   ],
   "deduplication": {
     "reviewed_from": "2026-12-08",
     "reviewed_to": "2026-12-14",
-    "carryover_exceptions": []
+    "carryover_exceptions": [
+      {
+        "id": "research-item-13",
+        "event_date": "2026-12-15",
+        "published_date": "2026-12-15",
+        "original_issue_date": "2026-12-15",
+        "supplement_issue_date": "2026-12-15",
+        "reason": "正式全文12月15日上午已公开，首发漏收；19:42报道提供线索，复核了文件落款与公开日期。",
+        "prior_historical_entry": null
+      },
+      {
+        "id": "research-item-14",
+        "event_date": "2026-12-14",
+        "published_date": "2026-12-14",
+        "original_issue_date": "2026-12-15",
+        "supplement_issue_date": "2026-12-15",
+        "reason": "复扫核实12月14日两党新联名函，与3月旧函、单独索要许可记录，以及12月15日生效的量子和半导体许可规则均为不同事项。",
+        "prior_historical_entry": null
+      },
+      {
+        "id": "research-item-15",
+        "event_date": "2026-12-15",
+        "published_date": "2026-12-15",
+        "original_issue_date": "2026-12-15",
+        "supplement_issue_date": "2026-12-15",
+        "reason": "19点首发后复核到下议院当日公开的部长声明；与英国竞争与市场管理局的WhatsApp平台临时指令为不同事项。",
+        "prior_historical_entry": null
+      }
+    ]
   },
   "content_verified": true,
   "publication_ready": true,
@@ -460,9 +583,9 @@
   "analysis_pending": true,
   "final_html_summary": {
     "page": "articles/2026-12-15-tech-law-brief.html",
-    "items": 12,
-    "domestic": 5,
-    "foreign": 7,
+    "items": 15,
+    "domestic": 6,
+    "foreign": 9,
     "first_title": "苹果首次在中国推出 Apple 智能，部分功能接入千问",
     "source_urls": [
       "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
@@ -476,8 +599,29 @@
       "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
       "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/",
       "https://www.nbcchicago.com/news/local/barnes-noble-alerts-customers-of-data-breach-involving-third-party-provider/4029365/",
-      "https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea"
+      "https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea",
+      "https://www.gdjct.gd.gov.cn/ttxw/content/post_212141.html",
+      "https://www.banking.senate.gov/newsroom/minority/ahead-of-public-testimony-bipartisan-banking-committee-members-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/",
+      "https://commonsbusiness.parliament.uk/Document/109808/Pdf?subType=Standard"
     ],
-    "sha256": "1d9340af2019dbe0057042f3a9c915068c7ea801fcaa3f058f641e3384a2ab4b"
+    "sha256": "074a0f1e97ee3c377ef871ab62e6fa7ea996303d9a8c08d2feb713605b47dafd"
+  },
+  "supplement_review": {
+    "checked_at": "2026-12-15T23:01:08.262+08:00",
+    "checked": [
+      {
+        "title": "广东公布传统制造业升级意见，部署工业数据和行业模型建设",
+        "url": "https://www.gdjct.gd.gov.cn/ttxw/content/post_212141.html"
+      },
+      {
+        "title": "美国两党参议员要求商务部撤销或暂停部分英伟达芯片出口许可",
+        "url": "https://www.banking.senate.gov/newsroom/minority/ahead-of-public-testimony-bipartisan-banking-committee-members-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/"
+      },
+      {
+        "title": "英国政府披露拟为关键服务制定智能体事件处置要求",
+        "url": "https://commonsbusiness.parliament.uk/Document/109808/Pdf?subType=Standard"
+      }
+    ],
+    "limitations": "本轮定向补查；未把尚未完成的全量国内来源覆盖标为完成。"
   }
 }
