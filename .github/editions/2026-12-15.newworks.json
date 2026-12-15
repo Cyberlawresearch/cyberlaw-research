@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-15",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-15-new-works.html",
+  "page_blob_sha": "a1345c424633a66cbc10b1b960a8954eb0b6a57d",
+  "newworks_count": 3,
+  "checked_at": "2026-12-15T12:31:59.339Z",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": false,
+    "exhaustive_historical_body_scan": true,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "checked_sources": [
+      "new-works.html",
+      "new-works-history.html",
+      "main recursive tree",
+      "全部193个新作索引、正文及核验记录按原题、作者和DOI对照"
+    ],
+    "historical_body_paths": 118,
+    "scope_note": "按完整树中的新作路径下载193份HTML/JSON（118篇正文），剔除重复候选；三项拟收录无匹配。",
+    "version_distinction": "采用正式期刊在线版本；未核实的卷期或页码留空。"
+  },
+  "items": [
+    {
+      "cn_title": "临床人工智能何时有必要解释：从模型透明到决策可质疑",
+      "short": "临床人工智能的有条件解释义务",
+      "author": "Iva Paiva、Liliana Teixeira、Francisca Rêgo、Ricardo Correia、João C. Ferreira、Miguel Mascarenhas",
+      "original_title": "Clinical explainable AI and its bioethical implications under a conditional duty to explain",
+      "journal": "BMC Medical Ethics",
+      "publisher": "Springer Nature",
+      "year": 2026,
+      "publication_date": "2026-12-11",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "article_number": null,
+      "doi": "10.1186/s12910-026-01686-y",
+      "publisher_page": "https://link.springer.com/article/10.1186/s12910-026-01686-y",
+      "version": "正式在线发表",
+      "source_access": "查阅出版社开放正文与Crossref书目。",
+      "summary": "临床人工智能是否每次给出预测都须解释？作者提出的是有条件的说明责任：应让患者和专业人员获得足以理解、审查或质疑具体决定的信息，并不一概要求解释每次预测。文章区分告知使用人工智能、披露系统性能、解释个别预测和提供异议渠道。若解释本身不可靠，应视具体用途考虑增加复核、限制使用或不部署；作者同时指出，这一判断方法还需实证检验。"
+    },
+    {
+      "cn_title": "欧盟生物技术法案拟议机制能否补上健康数据质量治理缺口",
+      "short": "欧盟健康数据质量治理",
+      "author": "Ruoxin Su、Wenkai Li、Paul Quinn",
+      "original_title": "Bridging the data quality gap? The ‘Biotechnology Data Quality Accelerator’ proposed in the EU Biotech Act at the crossroads of EHDS, GDPR, and AI innovation",
+      "journal": "Journal of Law and the Biosciences",
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "publication_date": "2026-11-24",
+      "volume": "13",
+      "issue": "2",
+      "pages": null,
+      "article_number": "lsag032",
+      "doi": "10.1093/jlb/lsag032",
+      "publisher_page": "https://academic.oup.com/jlb/article/13/2/lsag032/9121299",
+      "verified_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13795342/",
+      "source_access": "查阅PubMed Central所载正式全文和Crossref书目，核对期刊、日期、文章号及DOI。",
+      "version": "正式期刊版本",
+      "summary": "作者认为，欧盟现有规则分别保障个人数据准确性、健康数据可访问与互操作，以及高风险人工智能的训练数据质量，却未充分处理数据整理环节。文章以《欧盟生物技术法案》提案中的数据质量提升机制为对象，分析其公共利益定位能否与个人数据处理依据衔接、经质量提升的数据如何纳入欧洲健康数据空间的访问规则，以及谁应对实施决定负责。"
+    },
+    {
+      "cn_title": "欧盟数字立法为何转向简化：从权利保护到竞争力的政策叙事",
+      "short": "欧盟数字规制简化的政策叙事",
+      "author": "Fabian M Teichmann",
+      "original_title": "From the Brussels Effect to Simplification: Narrative Practices and the Remaking of the European Union’s Digital Rulebook",
+      "journal": "Global Studies Quarterly",
+      "publisher": "Oxford University Press",
+      "year": 2026,
+      "publication_date": "2026-12-04",
+      "volume": "6",
+      "issue": "4",
+      "pages": null,
+      "article_number": "ksag158",
+      "doi": "10.1093/isagsq/ksag158",
+      "publisher_page": "https://academic.oup.com/isagsq/article/6/4/ksag158/9190684",
+      "source_access": "核对Crossref正式出版登记、出版方公开的正文方法和立法分析。",
+      "version": "正式期刊版本",
+      "summary": "作者分析2019年至2026年欧盟机构文件、发言及公开争论，追踪人工智能立法中的理由如何变化：原先被视为建立信任和输出规则的权利保障，后来也被描述为创新与投资的负担。文章以《人工智能法》的简化修订为例，说明欧盟机构如何用「简化而非放松监管」解释延期与减负，同时维持制度连续性的自我表述。研究考察的是公共论证，并未测量减负的实际成效。"
+    }
+  ],
+  "related_reading": [],
+  "timelines": [],
+  "prior_other_columns": {
+    "classic": {
+      "path": "articles/2026-12-15-hobbes-dialogue-common-laws.html",
+      "date": "2026-12-15",
+      "sha": "0e69787bb9d564d327e33236d18bd4a321d1e058"
+    },
+    "brief": {
+      "path": "articles/2026-12-15-tech-law-brief.html",
+      "date": "2026-12-15",
+      "sha": "ccb89438f04da1276df90b901685bc924feffcba"
+    },
+    "paper": {
+      "path": "articles/2026-12-15-selvadurai-integrated-ai-regulation.html",
+      "date": "2026-12-15",
+      "sha": "7c7c24960189554609e295e680f204278ce82289"
+    }
+  },
+  "publication": {
+    "phase": "publishing",
+    "body_commit_sha": "39818390f557ed0f7b8fb5099b8c20f3ae26da6f",
+    "last_complete_commit_sha": null,
+    "pages_run_id": null,
+    "pages_deploy_status": null,
+    "live_verified": null
+  }
+}
