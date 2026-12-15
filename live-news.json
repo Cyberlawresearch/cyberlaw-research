@@ -154,16 +154,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "a4dc86bc650702884526",
-      "title": "International law enforcement maneuver takes down Akira ransomware gang",
-      "url": "https://therecord.media/akira-ransomware-takedown",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-14T17:09:00+00:00",
-      "date_kind": "published"
-    },
-    {
       "id": "7ce666b206b068e8f985",
       "title": "Google’s new Gemini agent takes on Muse and Instinct",
       "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
@@ -217,7 +207,9 @@
       "source_id": "record",
       "category": "网络安全",
       "published_at": "2026-12-14T14:45:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "莫斯科一所影视院校网站遭入侵，校方暂停一名教师职务并调查性骚扰指控",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "bf1601f51e87cd7516f6",
@@ -348,9 +340,9 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 20,
-    "pending": 2,
+    "english": 21,
+    "translated": 21,
+    "pending": 0,
     "error": null
   }
 }
