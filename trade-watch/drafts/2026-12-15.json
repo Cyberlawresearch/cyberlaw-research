@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
   "base_main_sha": "7006b00eff0d5cc8aa2b50a0df2e0b7c018c834c",
-  "phase": "verified_candidates",
-  "publication_ready": false,
+  "phase": "publication_ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "eu-iaa",
@@ -160,8 +160,7 @@
   },
   "last_error": null,
   "next_actions": [
-    "最终断点回读",
-    "生成正文、首页、归档并上线验收"
+    "写入并回读main三文件，核验Pages"
   ],
   "dedup": {
     "dates": "2026-12-08至2026-12-14",
