@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "base_main_sha": "7006b00eff0d5cc8aa2b50a0df2e0b7c018c834c",
-  "phase": "publication_ready",
+  "phase": "main_written_pages_unverified",
   "publication_ready": true,
   "items": [
     {
@@ -158,9 +158,15 @@
     "China": "商务部名单更新检索",
     "Vietnam": "白宫联合声明"
   },
-  "last_error": null,
+  "last_error": {
+    "date": "2026-12-15",
+    "action": "公开页面核验",
+    "target": "trade-watch/issues/2026-12-15.html, trade-watch/index.html, trade-watch/archive.html",
+    "error": "Internal Error: URL is not accessible via this tool",
+    "retries": 2
+  },
   "next_actions": [
-    "写入并回读main三文件，核验Pages"
+    "对应提交Pages部署完成后验收公开正文、首页及归档，核对DOM实际URL和来源专项工作流"
   ],
   "dedup": {
     "dates": "2026-12-08至2026-12-14",
@@ -174,5 +180,31 @@
     ],
     "fallback": "光伏复审采用Justia全文转载"
   },
-  "final_sweep": "已追加12月14日最新消息及半导体专项检索；未重复收录既有量子芯片预公开规则及国会法案评论。"
+  "final_sweep": "已追加12月14日最新消息及半导体专项检索；未重复收录既有量子芯片预公开规则及国会法案评论。",
+  "publication_attempt": {
+    "date": "2026-12-15",
+    "stage": "Pages公开页面验收",
+    "commit_sha": "67389dd8d35a456a7c88ddce18096fee2c851aa5",
+    "main_files": {
+      "issue": true,
+      "index": true,
+      "archive": true
+    },
+    "archive_count": 98,
+    "item_count": 7,
+    "source_count": 9,
+    "source_urls_reopened": true,
+    "workflow_runs": [
+      {
+        "id": 49434565936,
+        "name": "Deploy static site to Pages",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "public_page_verified": false,
+    "attempts": 3,
+    "error": "web.open: Internal Error — URL is not accessible via this tool（正文、首页、归档均无法访问）",
+    "unwritten_files": []
+  }
 }
