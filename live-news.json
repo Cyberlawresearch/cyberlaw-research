@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T16:21:17.780163+00:00",
-  "sources_ok": 11,
+  "checked_at": "2026-12-15T17:17:50.638539+00:00",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 6,
+  "sources_failed": 5,
   "items": [
     {
       "id": "6043eb3673f217d24592",
@@ -167,6 +167,18 @@
       "published_at": "2026-12-15",
       "date_kind": "published",
       "title_zh": "美国针对特定量子和半导体技术的出口许可新规正式生效",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "14a6436aaf2efbe57532",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-15",
+      "date_kind": "published",
+      "title_zh": "趋势科技披露合作伙伴门户数据泄露，已重置受影响账号密码",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -335,18 +347,6 @@
       "published_at": "2026-12-14T14:24:00+00:00",
       "date_kind": "published",
       "title_zh": "美国多州失业保险系统遭网络攻击，联邦社会保障署暂时切断与相关州系统的连接",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "bf1601f51e87cd7516f6",
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-14T09:04:56-05:00",
-      "date_kind": "published",
-      "title_zh": "Microsoft 365漏洞被利用，攻击者冒充逾百个品牌发送钓鱼邮件，微软已修复",
       "translation_model": "assistant-zh-v1"
     }
   ],
