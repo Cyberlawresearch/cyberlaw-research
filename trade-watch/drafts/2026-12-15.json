@@ -3,10 +3,43 @@
   "base_main_sha": "7006b00eff0d5cc8aa2b50a0df2e0b7c018c834c",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "us-vn",
+      "source": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+      "new_fact": "联合声明签署，实质结束谈判，协定待签署"
+    },
+    {
+      "id": "eu-iaa",
+      "source": "https://www.euronews.com/2026/12/14/meps-back-made-in-europe-car-rules-despite-chinese-retaliation-threats",
+      "new_fact": "三委员会表决"
+    },
+    {
+      "id": "us-truck",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25276.htm",
+      "new_fact": "正式反补贴税令"
+    },
+    {
+      "id": "de-list",
+      "source": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_f7a61ffe07444bd5acce841b155faf35.html",
+      "new_fact": "德国材料公司移出管控名单"
+    }
+  ],
+  "coverage": {
+    "US": "FR、白宫、OFAC已检索",
+    "EU": "议会、媒体已检索",
+    "UK": "政府贸易救济公告已检索",
+    "Japan": "METI与半导体专项检索",
+    "Korea": "产业通商部及日韩贸易政策检索",
+    "India": "DGTR检索",
+    "Canada": "CBSA检索",
+    "Australia": "贸易救济委员会检索",
+    "China": "商务部名单更新检索",
+    "Vietnam": "白宫联合声明"
+  },
   "last_error": null,
   "next_actions": [
-    "法域检索、去重、来源核验"
+    "补充光伏、气球、制裁及其他来源核验",
+    "终扫、去重及正式发布"
   ]
 }
