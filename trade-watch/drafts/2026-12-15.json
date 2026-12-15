@@ -1,28 +1,149 @@
 {
   "date": "2026-12-15",
   "base_main_sha": "7006b00eff0d5cc8aa2b50a0df2e0b7c018c834c",
-  "phase": "researching",
+  "phase": "verified_candidates",
   "publication_ready": false,
   "items": [
     {
-      "id": "us-vn",
-      "source": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
-      "new_fact": "联合声明签署，实质结束谈判，协定待签署"
+      "id": "eu-iaa",
+      "region": "欧盟",
+      "agency": "欧洲议会产业、国际贸易及内部市场委员会",
+      "date": "2026-12-14",
+      "stage": "联合委员会通过修订文本，尚待全会和理事会审议",
+      "rank": 5,
+      "title": "欧洲议会委员会通过工业加速器法案修订文本，收紧汽车本地化要求",
+      "body": "12月14日，据Euronews报道，欧洲议会三个委员会联合表决通过《工业加速器法案》修订文本。汽车零部件（电池除外）拟须有75%在欧洲生产，电池本地化要求分阶段提高；日本、韩国产品可在部分条款下获得待遇，但部分公共采购和企业车队支持仍拟限于欧盟、英国及欧洲自由贸易联盟国家。与此前理事会讨论不同，本次新增的是议会委员会表决。",
+      "scope": "汽车及电池、清洁技术、钢铝等战略产业；公共采购、产业补贴和外资项目。",
+      "impact": "拟在欧洲设厂的中国车企应测算零部件本地采购比例，区分整车销售与政府采购、补贴资格，并评估当地合资及研发投入要求；现阶段不改变普通进口报关税率。",
+      "deadline": "12月14日委员会表决；全会表决日期未定，后续仍需与理事会协商。",
+      "sources": [
+        [
+          "Euronews：12月14日委员会表决及修订内容",
+          "https://www.euronews.com/2026/12/14/meps-back-made-in-europe-car-rules-despite-chinese-retaliation-threats"
+        ]
+      ]
     },
     {
-      "id": "eu-iaa",
-      "source": "https://www.euronews.com/2026/12/14/meps-back-made-in-europe-car-rules-despite-chinese-retaliation-threats",
-      "new_fact": "三委员会表决"
+      "id": "us-vn",
+      "region": "美国、越南",
+      "agency": "两国政府、美国白宫",
+      "date": "2026-12-14",
+      "stage": "签署联合声明，协定实质谈判完成，待正式签署及生效",
+      "rank": 5,
+      "title": "美越签署贸易联合声明，确认实质完成互惠贸易协定谈判",
+      "body": "12月14日，两国领导人签署联合声明，确认互惠、公平和平衡贸易协定谈判实质结束，并将启动各自国内程序，为正式签署和生效作准备。白宫同时披露，越南拟取消几乎全部美国工业品和农产品关税，并认可美国机动车安全和排放标准等。此次并非协定本身已经生效，美国最终对越税率仍未公布。",
+      "scope": "美越双边货物贸易、汽车、化工、医疗器械和越南制造业供应链。",
+      "impact": "在越南设厂的中国企业应分别评估美国进口投入品的成本和越南成品输美税负，保留当地加工和原产地证明；在正式税率与实施日期公布前，仍按现行税率申报和报价。",
+      "deadline": "12月14日签署联合声明；协定签署及生效日期未公布。",
+      "sources": [
+        [
+          "白宫：美越贸易联合声明",
+          "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
+        ],
+        [
+          "白宫：贸易安排事实清单",
+          "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/"
+        ]
+      ]
+    },
+    {
+      "id": "us-solar",
+      "region": "美国",
+      "agency": "商务部国际贸易管理局",
+      "date": "2026-12-14",
+      "stage": "反补贴行政复审终裁，保证金率调整",
+      "rank": 5,
+      "title": "美国对华晶硅光伏电池反补贴复审终裁，比亚迪相关企业税率6.96%",
+      "body": "美国商务部12月14日公布2023年度复审终裁，比亚迪香港及公告列明的共同所有权关联企业补贴率为6.96%，Vietnam Sunergy及相关企业为0.53%，九家未被单独审查的复审企业为5.87%。商务部依据企业意见调整了相关计算。",
+      "scope": "中国原产晶硅光伏电池及组装组件，公告所列企业与美国进口商。",
+      "impact": "涉案企业应按生产商及出口商适用的终裁保证金率调整报价、核对2023年尚未清算的进口记录；未参与复审的企业继续适用自身现行税率，不能直接套用上述税率或据此推定第三国原产。",
+      "deadline": "12月14日适用；预计公告后5日内披露计算结果，最早公告后35日下达清算指令。",
+      "sources": [
+        [
+          "联邦公报2026-25374（Justia全文转载）",
+          "https://regulations.justia.com/regulations/fedreg/2026/12/14/2026-25374.html"
+        ]
+      ]
+    },
+    {
+      "id": "cn-de-list",
+      "region": "中国、德国",
+      "agency": "中国商务部",
+      "date": "2026-12-14",
+      "stage": "正式移出出口管制管控名单",
+      "rank": 5,
+      "title": "商务部将德国辛德豪瑟材料有限公司移出出口管制管控名单",
+      "body": "商务部发布2026年第68号公告，依据《出口管制法》第十八条和《两用物项出口管制条例》第三十条，对Sindlhauser Materials GmbH提出的移出申请审查评估后，决定将其移出管控名单。公告自公布之日起实施。",
+      "scope": "向该德国企业供应两用物项的中国出口商、材料及工业设备供应链。",
+      "impact": "供应商应更新交易对手筛查记录，对此前受名单限制的订单重新进行合规评估；移出名单不等于取消物项本身的管制，仍须核查物项分类、最终用途、最终用户及适用许可证。",
+      "deadline": "12月14日公布并实施。",
+      "sources": [
+        [
+          "商务部公告2026年第68号",
+          "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_f7a61ffe07444bd5acce841b155faf35.html"
+        ]
+      ]
     },
     {
       "id": "us-truck",
-      "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25276.htm",
-      "new_fact": "正式反补贴税令"
+      "region": "美国",
+      "agency": "商务部国际贸易管理局、海关与边境保护局",
+      "date": "2026-12-14",
+      "stage": "正式反补贴税令发布",
+      "rank": 5,
+      "title": "美国发布对华皮卡车货厢盖反补贴税令，其他企业税率43.43%",
+      "body": "美国商务部发布C-570-224号反补贴税令：常州Sunwood为77.17%，杭州Golden Sun为11.60%，六家列名企业为142.11%，其他企业为43.43%。与此前产业损害终裁相比，本次新增正式征税令及保证金执行安排。",
+      "scope": "中国原产皮卡车货厢盖、汽车配件出口企业及美国进口商。",
+      "impact": "按供应商实际适用税率核算保证金及未清算货物的税款，并核查入境日期：2026年11月28日至12月6日属于临时措施与损害终裁之间的免征反补贴税间隔期。",
+      "deadline": "税令12月14日发布；保证金征收自12月7日损害终裁公告日起恢复。",
+      "sources": [
+        [
+          "美国政府出版局：联邦公报2026-25276",
+          "https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25276.htm"
+        ]
+      ]
     },
     {
-      "id": "de-list",
-      "source": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_f7a61ffe07444bd5acce841b155faf35.html",
-      "new_fact": "德国材料公司移出管控名单"
+      "id": "us-ru-gl",
+      "region": "美国",
+      "agency": "财政部外国资产控制办公室（OFAC）",
+      "date": "2026-12-14",
+      "stage": "通用许可证修订及官方解释更新",
+      "rank": 4,
+      "title": "美国更新涉俄萨哈林2号及民用核能交易通用许可证",
+      "body": "OFAC发布GL 55G及GL 115E，并修订八项官方问答。GL 55G将萨哈林2号项目部分服务的授权延长至2027年6月18日；GL 115E涉及符合条件的民用核能交易，官方解释明确其范围主要为2024年11月21日已经启动或在建的项目。",
+      "scope": "涉俄能源贸易、核燃料、设备服务、银行结算及相关供应商。",
+      "impact": "企业和金融机构应逐笔核对项目、受制裁交易对手、许可范围和期限，更新付款审核和合同交付安排；不得将特定项目授权理解为全面解除对俄制裁。",
+      "deadline": "12月14日发布修订；GL 55G相关授权延至2027年6月18日。",
+      "sources": [
+        [
+          "OFAC：12月14日通用许可证更新",
+          "https://ofac.treasury.gov/recent-actions/20261214"
+        ],
+        [
+          "OFAC：同日更新官方问答",
+          "https://ofac.treasury.gov/faqs/updated/2026-12-14"
+        ]
+      ]
+    },
+    {
+      "id": "au-al732",
+      "region": "澳大利亚",
+      "agency": "澳大利亚贸易救济委员会",
+      "date": "2026-12-14",
+      "stage": "新出口商加速复审立案，尚未确定新税率",
+      "rank": 4,
+      "title": "澳大利亚启动对肇庆永兴铝型材出口商的加速复审",
+      "body": "澳大利亚贸易救济委员会12月14日公布第732号案件，对Zhaoqing Yongxing Metal Products Co Ltd提出的铝型材加速复审申请启动审查，复审期为2025年10月1日至2026年9月30日。本案针对特定新出口商，与此前面向全部中国出口商的第730号复审不同。",
+      "scope": "该出口商输澳涉案铝型材及其进口商。",
+      "impact": "相关进口商应单独核对该生产商和出口商身份、货物范围及担保要求，留存订单、成本及销售资料；其他中国出口商不得套用该案将来确定的个别税率。",
+      "deadline": "12月14日公布；2027年1月4日初步意见截止，3月3日前提交最终建议。",
+      "sources": [
+        [
+          "澳大利亚贸易救济委员会：第732号案件及2026/174号公告",
+          "https://www.industry.gov.au/australian-trade-remedies-commission/current-cases-and-electronic-public-record-epr/732"
+        ]
+      ]
     }
   ],
   "coverage": {
@@ -39,7 +160,20 @@
   },
   "last_error": null,
   "next_actions": [
-    "补充光伏、气球、制裁及其他来源核验",
-    "终扫、去重及正式发布"
-  ]
+    "最终断点回读",
+    "生成正文、首页、归档并上线验收"
+  ],
+  "dedup": {
+    "dates": "2026-12-08至2026-12-14",
+    "result": "已读取七期正文；美越联合声明、欧盟委员会表决、货厢盖税令、铝型材新出口商复审均为新增程序，其他三条独立事件。"
+  },
+  "source_verification": {
+    "status": "opened",
+    "excluded": [
+      "气球双反公告官方单篇无法打开，未采用",
+      "加拿大钢管复审公告无法打开，未采用"
+    ],
+    "fallback": "光伏复审采用Justia全文转载"
+  },
+  "final_sweep": "已追加12月14日最新消息及半导体专项检索；未重复收录既有量子芯片预公开规则及国会法案评论。"
 }
