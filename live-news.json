@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T08:25:43.458139+00:00",
+  "checked_at": "2026-12-15T09:22:22Z",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "91abaccb937e6db27bf9",
+      "title": "湖南建强涉外知识产权服务平台 护航湘企出海",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749046.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-15T17:00:45+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "c21cd2555f3203e07067",
       "title": "Barnes & Noble discloses data breach exposing customer info",
@@ -26,6 +36,18 @@
       "category": "人工智能治理",
       "published_at": "2026-12-15T15:21:17+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "3b9b77ab4d14304d11f3",
+      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+      "source": "美国《联邦公报》",
+      "source_id": "federal-register-bis",
+      "category": "芯片与算力",
+      "published_at": "2026-12-15",
+      "date_kind": "published",
+      "title_zh": "美国针对特定量子和半导体技术的出口许可新规正式生效",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e340d01d1fb72fd52720",
@@ -322,36 +344,12 @@
       "date_kind": "published",
       "title_zh": "微软正调查部分Windows 11设备无法安装12月安全更新的问题",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1c675b23fd6db7a776a0",
-      "title": "Deloitte discloses data breach affecting employee payroll info",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-14T05:40:07-05:00",
-      "date_kind": "published",
-      "title_zh": "德勤披露美国业务发生数据泄露，员工薪酬及个人信息遭未经授权访问，称客户系统未受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "60f0279043f850b0d498",
-      "title": "nexfibre / Substantial merger blocked over broadband price rise concerns",
-      "url": "https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns",
-      "source": "英国竞争与市场管理局",
-      "source_id": "cma",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-14T07:00:38+00:00",
-      "date_kind": "published",
-      "title_zh": "英国竞争与市场管理局因担忧宽带涨价，禁止nexfibre以20亿英镑收购Substantial",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
