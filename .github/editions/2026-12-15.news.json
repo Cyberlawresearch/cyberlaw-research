@@ -1,11 +1,11 @@
 {
   "date": "2026-12-15",
   "column": "brief",
-  "state": "draft",
+  "state": "verified",
   "page": "articles/2026-12-15-tech-law-brief.html",
-  "updated_at": "2026-12-15T11:06:01.389Z",
+  "updated_at": "2026-12-15T11:12:53.647Z",
   "base_main_sha": "67389dd8d35a456a7c88ddce18096fee2c851aa5",
-  "phase": "final_review",
+  "phase": "completed",
   "items": [
     {
       "jurisdiction": "中国",
@@ -419,15 +419,18 @@
     "background_outlook": false,
     "all_sources_successfully_accessed": false
   },
-  "next_actions": [
-    "核验 Pages 部署与线上入口、桌面及移动阅读"
-  ],
+  "next_actions": [],
   "last_error": null,
   "publication": {
-    "status": "READY",
-    "commit_sha": null,
-    "pages_run_id": null,
-    "online_verified": null
+    "status": "ONLINE_VERIFIED",
+    "commit_sha": "edb958ee52e8d4a90a6ac040a2c18e4558f78609",
+    "pages_run_id": 49525720198,
+    "pages_result": "success",
+    "online_verified": true,
+    "reader_desktop_mobile": "passed via deployed GitHub Actions contextual reading test",
+    "current_columns": "passed",
+    "direct_http": "index, briefs, archive, current-edition and brief each 200 and consistent",
+    "reader_push": null
   },
   "distribution": {
     "domestic": 5,
