@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T17:17:50.638539+00:00",
+  "checked_at": "2026-12-15T18:16:14.064815+00:00",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
@@ -182,6 +182,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "c157087e4efda944e37e",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-15",
+      "date_kind": "published",
+      "title_zh": "澳大利亚零售商Woolworths称，网络安全事件导致销售额减少约1.8亿澳元",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "0e247d0967825f35b145",
       "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
       "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
@@ -335,18 +347,6 @@
       "published_at": "2026-12-14T14:30:00+00:00",
       "date_kind": "published",
       "title_zh": "欧盟因法国超市制冷系统遭网络破坏，对伊朗革命卫队一网络部队及三名相关人员实施制裁",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e69e3525fd44ad965505",
-      "title": "Social Security Administration cuts links to state systems",
-      "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-14T14:24:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国多州失业保险系统遭网络攻击，联邦社会保障署暂时切断与相关州系统的连接",
       "translation_model": "assistant-zh-v1"
     }
   ],
