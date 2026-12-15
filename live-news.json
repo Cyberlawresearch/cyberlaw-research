@@ -1,10 +1,32 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T07:19:54.463613+00:00",
+  "checked_at": "2026-12-15T08:25:43.458139+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "c21cd2555f3203e07067",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-15T02:29:12-05:00",
+      "date_kind": "published",
+      "title_zh": "美国书商Barnes & Noble披露第三方服务商数据泄露，称客户支付信息未受影响",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f8bde1367372e73b1b92",
+      "title": "中国国家统计局：人工智能对经济的赋能作用逐步显现",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748942.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-15T15:21:17+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "e340d01d1fb72fd52720",
       "title": "加拿大发布首份《国防关键矿产框架》",
@@ -324,36 +346,12 @@
       "date_kind": "published",
       "title_zh": "英国竞争与市场管理局因担忧宽带涨价，禁止nexfibre以20亿英镑收购Substantial",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "2d099c20ed55b1a5c2ce",
-      "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
-      "url": "https://therecord.media/poland-airline-cyberattack-europe",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-14",
-      "date_kind": "published",
-      "title_zh": "波兰航空确认遭网络攻击并发生数据泄露，事件与其他欧洲航司近期泄露事件无关",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "5c6824066ad9658c236c",
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-12T17:50:56.000Z",
-      "date_kind": "published",
-      "title_zh": "《EVE Online》开发商确认数据泄露，部分玩家的游戏角色可与真实身份关联",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
