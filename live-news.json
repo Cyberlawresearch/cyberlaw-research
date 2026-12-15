@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T22:16:44.407049+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-15T23:22:08.490241+00:00",
+  "sources_ok": 12,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 5,
   "items": [
+    {
+      "id": "f6ddfd728bedd904b85e",
+      "title": "中方代表“全球治理之友小组”就人工智能发展提三点建议",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749396.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T06:20:49+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "2dd4128428d987719d4a",
       "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
@@ -158,16 +168,6 @@
       "date_kind": "published",
       "title_zh": "美国书商Barnes & Noble披露第三方服务商数据泄露，称客户支付信息未受影响",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f8bde1367372e73b1b92",
-      "title": "中国国家统计局：人工智能对经济的赋能作用逐步显现",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748942.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T15:21:17+08:00",
-      "date_kind": "published"
     },
     {
       "id": "bc03beb9cef9b4dace7e",
