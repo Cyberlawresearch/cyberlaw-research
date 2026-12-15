@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T04:57:37.030458+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-15T06:17:06Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
     {
       "id": "e340d01d1fb72fd52720",
@@ -118,6 +118,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "bf850b9468922aabd285",
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-14T19:32:22.000Z",
+      "date_kind": "published",
+      "title_zh": "Python开源库fastcore的严重安全漏洞披露五个月后仍未修复，最新版本依然受影响",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "9659f4d3730957243fdb",
       "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
       "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
@@ -212,6 +224,30 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "7d5f097a3ed9f31ba80e",
+      "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+      "url": "https://therecord.media/iran-cyberattacks-france-eu",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-14T14:30:00.000Z",
+      "date_kind": "published",
+      "title_zh": "欧盟因法国超市制冷系统遭网络破坏，对伊朗革命卫队一网络部队及三名相关人员实施制裁",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "e69e3525fd44ad965505",
+      "title": "Social Security Administration cuts links to state systems",
+      "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-14T14:24:00.000Z",
+      "date_kind": "published",
+      "title_zh": "美国多州失业保险系统遭网络攻击，联邦社会保障署暂时切断与相关州系统的连接",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "bf1601f51e87cd7516f6",
       "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
       "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
@@ -254,6 +290,18 @@
       "date_kind": "published"
     },
     {
+      "id": "9715289c95729577b3a7",
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-14T11:46:23.000Z",
+      "date_kind": "published",
+      "title_zh": "微软正调查部分Windows 11设备无法安装12月安全更新的问题",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "1c675b23fd6db7a776a0",
       "title": "Deloitte discloses data breach affecting employee payroll info",
       "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
@@ -278,42 +326,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "bf850b9468922aabd285",
-      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-14",
-      "date_kind": "published",
-      "title_zh": "Python开源库fastcore的严重安全漏洞披露五个月后仍未修复，最新版本依然受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e69e3525fd44ad965505",
-      "title": "Social Security Administration cuts links to state systems",
-      "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-14",
-      "date_kind": "published",
-      "title_zh": "美国多州失业保险系统遭网络攻击，联邦社会保障署暂时切断与相关州系统的连接",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "7d5f097a3ed9f31ba80e",
-      "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
-      "url": "https://therecord.media/iran-cyberattacks-france-eu",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-14",
-      "date_kind": "published",
-      "title_zh": "欧盟因法国超市制冷系统遭网络破坏，对伊朗革命卫队一网络部队及三名相关人员实施制裁",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "2d099c20ed55b1a5c2ce",
       "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
       "url": "https://therecord.media/poland-airline-cyberattack-europe",
@@ -326,22 +338,22 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "9715289c95729577b3a7",
-      "title": "Microsoft says December security updates may fail on some PCs",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "id": "5c6824066ad9658c236c",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
       "source": "BleepingComputer",
       "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-14",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-12T17:50:56.000Z",
       "date_kind": "published",
-      "title_zh": "微软正调查部分Windows 11设备无法安装12月安全更新的问题",
+      "title_zh": "《EVE Online》开发商确认数据泄露，部分玩家的游戏角色可与真实身份关联",
       "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
   }
