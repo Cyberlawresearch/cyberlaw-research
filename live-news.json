@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T21:21:34.696579+00:00",
-  "sources_ok": 12,
+  "checked_at": "2026-12-15T22:16:44.407049+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 4,
   "items": [
     {
       "id": "2dd4128428d987719d4a",
@@ -84,6 +84,18 @@
       "category": "人工智能治理",
       "published_at": "2026-12-15T21:28:50+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "66227075c50ffc9f519c",
+      "title": "FTC Secures $16 Million Order Against Buy Now, Pay Later Fintech Klarna for Falsely Promising Buyer Protection",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+      "source": "美国联邦贸易委员会",
+      "source_id": "ftc",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-15T07:00:00-05:00",
+      "date_kind": "published",
+      "title_zh": "美国FTC指控Klarna误导消费者，拟以1600万美元就退款保障争议达成和解",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "d91ae3d9e55f5680c311",
@@ -335,18 +347,6 @@
       "published_at": "2026-12-14T11:36:17-05:00",
       "date_kind": "published",
       "title_zh": "13国联合打击Akira勒索软件团伙，查封或中断逾300个服务器及域名，拘捕一名嫌疑人",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "17d571d1721aeda6d19f",
-      "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
-      "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-14T14:45:00+00:00",
-      "date_kind": "published",
-      "title_zh": "莫斯科一所影视院校网站遭入侵，校方暂停一名教师职务并调查性骚扰指控",
       "translation_model": "assistant-zh-v1"
     }
   ],
