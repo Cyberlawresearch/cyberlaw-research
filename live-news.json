@@ -1,10 +1,32 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-14T23:17:08Z",
+  "checked_at": "2026-12-15T00:20:46.888Z",
   "sources_ok": 12,
   "sources_total": 17,
   "sources_failed": 5,
   "items": [
+    {
+      "id": "04addc174476b2fcc030",
+      "title": "实名账号被“养熟”后高价转卖 6人因侵犯公民个人信息罪获刑",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748725.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-15T08:01:24+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "0e247d0967825f35b145",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-14T15:13:00-08:00",
+      "date_kind": "published",
+      "title_zh": "Kodiak AI在美国得州公共公路开展无驾驶员商业货运服务",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "025a559b3b58a01e2ea7",
       "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
@@ -121,16 +143,6 @@
       "source_id": "cns-scroll",
       "category": "网络安全",
       "published_at": "2026-12-14T14:47:15+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "6471c4eebc5823bdacc0",
-      "title": "商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748117.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-14T10:09:00+08:00",
       "date_kind": "published"
     },
     {
@@ -302,6 +314,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "34e55cba747a31a5055e",
+      "title": "Cyber Resilience Act: turning Europe's ambition into stronger product security",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/cyber-resilience-act-turning-europes-ambition-stronger-product-security",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "网络安全",
+      "published_at": "2026-12-14",
+      "date_kind": "published",
+      "title_zh": "欧盟通报《网络韧性法》实施进展，介绍统一报告平台及合格评定工作",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "147ee710fd9342b7d31e",
       "title": "Claude users’ biggest request is AI safety",
       "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
@@ -323,30 +347,6 @@
       "published_at": "2026-12-13T10:26:00-05:00",
       "date_kind": "published",
       "title_zh": "因比利时法院要求屏蔽侵权网站，Cloudflare将于2027年1月2日停止在比利时提供1.1.1.1公共DNS解析服务",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "448c1ad557ea839cd771",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-12T12:50:00-08:00",
-      "date_kind": "published",
-      "title_zh": "媒体称谷歌或已暂停与AI数据标注企业Mercor合作，知情人士称此举与其在华业务无关",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "fc7346e1d133e05a00a1",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-12T18:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "OpenAI和Anthropic前安全人员加入人工智能政策倡议机构，推动立法限制前沿人工智能研发速度",
       "translation_model": "assistant-zh-v1"
     }
   ],
