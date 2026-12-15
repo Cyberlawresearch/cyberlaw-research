@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T11:25:27.584646+00:00",
+  "checked_at": "2026-12-15T12:25:50.962773+00:00",
   "sources_ok": 11,
   "sources_total": 17,
   "sources_failed": 6,
   "items": [
+    {
+      "id": "d91ae3d9e55f5680c311",
+      "title": "广东制造业优化升级：23条实招让经济强省装上“新引擎”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749233.shtml",
+      "published_at": "2026-12-15T19:42:32+08:00",
+      "date_kind": "published",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力"
+    },
     {
       "id": "d008bb3e28feb97a5cf6",
       "title": "北京打造智能经济新形态 2030年将建成全球数字经济标杆城市",
@@ -332,16 +342,6 @@
       "date_kind": "published",
       "title_zh": "Microsoft 365漏洞被利用，攻击者冒充逾百个品牌发送钓鱼邮件，微软已修复",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "506239b49af4e22d70de",
-      "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748620.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-14T21:04:58+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
