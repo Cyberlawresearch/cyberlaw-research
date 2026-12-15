@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T04:18:25.848Z",
-  "sources_ok": 11,
+  "checked_at": "2026-12-15T04:57:37.030458+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 6,
+  "sources_failed": 2,
   "items": [
     {
       "id": "e340d01d1fb72fd52720",
@@ -44,7 +44,7 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "category": "人工智能治理",
-      "published_at": "2026-12-14T15:13:00-08:00",
+      "published_at": "2026-12-14T23:13:28+00:00",
       "date_kind": "published",
       "title_zh": "Kodiak AI在美国得州公共公路开展无驾驶员商业货运服务",
       "translation_model": "assistant-zh-v1"
@@ -70,13 +70,37 @@
       "date_kind": "published"
     },
     {
+      "id": "b9b5ae5da7aee7c87b4b",
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-14T16:56:54-05:00",
+      "date_kind": "published",
+      "title_zh": "WordPress插件Popup Maker遭供应链攻击，约30万个网站面临后门植入风险",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "898c6464c1b008c70fce",
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-14T15:59:49-05:00",
+      "date_kind": "published",
+      "title_zh": "Mailbird官方Windows安装及更新软件包遭供应链攻击，被植入恶意软件",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "7fc521142999e141535b",
       "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
       "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
       "source": "The Record",
       "source_id": "record",
       "category": "网络安全",
-      "published_at": "2026-12-14T20:00:00.000Z",
+      "published_at": "2026-12-14T20:00:00+00:00",
       "date_kind": "published",
       "title_zh": "美国和新西兰联合打击Kazu勒索软件团伙基础设施，一名嫌疑人在摩洛哥被捕",
       "translation_model": "assistant-zh-v1"
@@ -111,9 +135,9 @@
       "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
       "source": "英国竞争与市场管理局",
       "source_id": "cma",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-14T18:11:24.000Z",
-      "date_kind": "published",
+      "category": "人工智能治理",
+      "published_at": "2026-12-14T18:11:24+00:00",
+      "date_kind": "updated",
       "title_zh": "英国竞争与市场管理局采取临时措施，要求Meta在反垄断调查期间允许第三方AI助手和智能体继续接入WhatsApp",
       "translation_model": "assistant-zh-v1"
     },
@@ -128,6 +152,16 @@
       "date_kind": "published",
       "title_zh": "微软调查影响Teams等多项Microsoft 365服务的新一轮故障，主要波及欧洲用户",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "a4dc86bc650702884526",
+      "title": "International law enforcement maneuver takes down Akira ransomware gang",
+      "url": "https://therecord.media/akira-ransomware-takedown",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-14T17:09:00+00:00",
+      "date_kind": "published"
     },
     {
       "id": "7ce666b206b068e8f985",
@@ -147,10 +181,22 @@
       "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
       "source": "TechCrunch",
       "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-14T08:38:00-08:00",
+      "category": "人工智能治理",
+      "published_at": "2026-12-14T16:38:52+00:00",
       "date_kind": "published",
       "title_zh": "安全研究人员发现，新一轮利用人工智能工具的网络攻击波及至少80个美国政府信息系统",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f78f25fc8e8c0eb5f895",
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-14T11:36:17-05:00",
+      "date_kind": "published",
+      "title_zh": "13国联合打击Akira勒索软件团伙，查封或中断逾300个服务器及域名，拘捕一名嫌疑人",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -162,6 +208,28 @@
       "category": "人工智能治理",
       "published_at": "2026-12-14T22:53:46+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "17d571d1721aeda6d19f",
+      "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+      "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-14T14:45:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "bf1601f51e87cd7516f6",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-14T09:04:56-05:00",
+      "date_kind": "published",
+      "title_zh": "Microsoft 365漏洞被利用，攻击者冒充逾百个品牌发送钓鱼邮件，微软已修复",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "506239b49af4e22d70de",
@@ -194,39 +262,27 @@
       "date_kind": "published"
     },
     {
+      "id": "1c675b23fd6db7a776a0",
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-14T05:40:07-05:00",
+      "date_kind": "published",
+      "title_zh": "德勤披露美国业务发生数据泄露，员工薪酬及个人信息遭未经授权访问，称客户系统未受影响",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "60f0279043f850b0d498",
       "title": "nexfibre / Substantial merger blocked over broadband price rise concerns",
       "url": "https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns",
       "source": "英国竞争与市场管理局",
       "source_id": "cma",
       "category": "平台与数字竞争",
-      "published_at": "2026-12-14T07:00:38.000Z",
+      "published_at": "2026-12-14T07:00:38+00:00",
       "date_kind": "published",
       "title_zh": "英国竞争与市场管理局因担忧宽带涨价，禁止nexfibre以20亿英镑收购Substantial",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "b9b5ae5da7aee7c87b4b",
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-14",
-      "date_kind": "published",
-      "title_zh": "WordPress插件Popup Maker遭供应链攻击，约30万个网站面临后门植入风险",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "898c6464c1b008c70fce",
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-14",
-      "date_kind": "published",
-      "title_zh": "Mailbird官方Windows安装及更新软件包遭供应链攻击，被植入恶意软件",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -266,18 +322,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "bf1601f51e87cd7516f6",
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-14",
-      "date_kind": "published",
-      "title_zh": "Microsoft 365漏洞被利用，攻击者冒充逾百个品牌发送钓鱼邮件，微软已修复",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "2d099c20ed55b1a5c2ce",
       "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
       "url": "https://therecord.media/poland-airline-cyberattack-europe",
@@ -300,61 +344,13 @@
       "date_kind": "published",
       "title_zh": "微软正调查部分Windows 11设备无法安装12月安全更新的问题",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1c675b23fd6db7a776a0",
-      "title": "Deloitte discloses data breach affecting employee payroll info",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-14",
-      "date_kind": "published",
-      "title_zh": "德勤披露美国业务发生数据泄露，员工薪酬及个人信息遭未经授权访问，称客户系统未受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ab31c75f2f11f51f6a34",
-      "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
-      "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-14",
-      "date_kind": "published",
-      "title_zh": "英国政府指认俄罗斯联邦安全局第16中心涉嫌对英国能源行业发动网络攻击，并对该机构实施制裁",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f78f25fc8e8c0eb5f895",
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-14",
-      "date_kind": "published",
-      "title_zh": "13国联合打击Akira勒索软件团伙，查封或中断逾300个服务器及域名，拘捕一名嫌疑人",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "34e55cba747a31a5055e",
-      "title": "Cyber Resilience Act: turning Europe's ambition into stronger product security",
-      "url": "https://digital-strategy.ec.europa.eu/en/library/cyber-resilience-act-turning-europes-ambition-stronger-product-security",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "网络安全",
-      "published_at": "2026-12-14",
-      "date_kind": "published",
-      "title_zh": "欧盟通报《网络韧性法》实施进展，介绍统一报告平台及合格评定工作",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 22,
-    "pending": 0,
+    "translated": 20,
+    "pending": 2,
     "error": null
   }
 }
