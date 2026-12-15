@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T00:20:46.888Z",
-  "sources_ok": 12,
+  "checked_at": "2026-12-15T01:20:39.433Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "bc03beb9cef9b4dace7e",
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-14T17:06:00-08:00",
+      "date_kind": "published",
+      "title_zh": "甲骨文称微软不再续租GPU集群后，已迅速以高出原价12%的价格转租给新客户",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "04addc174476b2fcc030",
       "title": "实名账号被“养熟”后高价转卖 6人因侵犯公民个人信息罪获刑",
@@ -26,6 +38,26 @@
       "date_kind": "published",
       "title_zh": "Kodiak AI在美国得州公共公路开展无驾驶员商业货运服务",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "7dfc50eadf38b439de55",
+      "title": "七部门联合部署加强职业技能评价协同监管",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748706.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-15T07:10:45+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "b71cb2e38f2235b997b0",
+      "title": "商务部解读中方与贸发会议联合发布G20相关报告",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748700.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-15T06:49:58+08:00",
+      "date_kind": "published"
     },
     {
       "id": "025a559b3b58a01e2ea7",
@@ -123,26 +155,6 @@
       "source_id": "cns-china",
       "category": "人工智能治理",
       "published_at": "2026-12-14T19:43:09+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "3d67edd855e5188ed432",
-      "title": "聚焦中央经济工作会议丨中央财办有关负责同志详解2026年中央经济工作会议精神",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748425.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-14T17:34:46+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "257efeba45de553795cd",
-      "title": "骗子借WPS协作引流设“钓鱼”陷阱 警方起底新型电诈骗局",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748308.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "网络安全",
-      "published_at": "2026-12-14T14:47:15+08:00",
       "date_kind": "published"
     },
     {
@@ -335,18 +347,6 @@
       "published_at": "2026-12-13T19:33:17+00:00",
       "date_kind": "published",
       "title_zh": "Anthropic近49万名Claude用户调查显示，更安全地开发人工智能是受访者最常提出的诉求",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e09c4e9a2870d8e080b7",
-      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-13T10:26:00-05:00",
-      "date_kind": "published",
-      "title_zh": "因比利时法院要求屏蔽侵权网站，Cloudflare将于2027年1月2日停止在比利时提供1.1.1.1公共DNS解析服务",
       "translation_model": "assistant-zh-v1"
     }
   ],
