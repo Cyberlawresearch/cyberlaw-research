@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-15",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-15-hobbes-dialogue-common-laws.html",
+  "target_path": "articles/2026-12-15-hobbes-dialogue-common-laws.html",
+  "book": {
+    "author": "Thomas Hobbes",
+    "original_title": "A Dialogue between a Philosopher and a Student of the Common Laws of England",
+    "publisher": "John Bohn",
+    "year": 1840,
+    "edition": "William Molesworth 编《霍布斯英文著作》第六卷",
+    "title_zh": "论英格兰普通法的对话",
+    "text_used": "1840年完整英文对话的古登堡转录；1681初刊为书目信息；未将1971年校订本当作通读版本"
+  },
+  "source_urls": [
+    "https://www.gutenberg.org/files/77338/77338-h/77338-h.htm",
+    "https://prosody.princeton.edu/archive/A43971/",
+    "https://press.uchicago.edu/ucp/books/book/chicago/D/bo26180955.html",
+    "https://www.cambridge.org/core/journals/cambridge-law-journal/article/abs/hobbies-and-hale-on-law-legislation-and-the-soverign/1BEF7C4D6445BB5CDE1F0A13343A0BB4",
+    "https://openyls.law.yale.edu/bitstream/20.500.13051/8820/2/56_103YaleLJ1651_May1994_.pdf"
+  ],
+  "original_verification": "系统核对整部英文对话的十个边注主题及各主题代表性首段、中段和后段；书目分别核对1840年卷首、1681年书目与1971年校订本出版社说明。未对1840年转录进行逐字校勘。",
+  "chapter_sources": [
+    {
+      "chapter": "Of the law of reason",
+      "url": "https://www.gutenberg.org/files/77338/77338-h/77338-h.htm"
+    },
+    {
+      "chapter": "Of sovereign power",
+      "url": "https://www.gutenberg.org/files/77338/77338-h/77338-h.htm"
+    },
+    {
+      "chapter": "The King is the supreme judge",
+      "url": "https://www.gutenberg.org/files/77338/77338-h/77338-h.htm"
+    },
+    {
+      "chapter": "Of Courts",
+      "url": "https://www.gutenberg.org/files/77338/77338-h/77338-h.htm"
+    },
+    {
+      "chapter": "Of crimes capital",
+      "url": "https://www.gutenberg.org/files/77338/77338-h/77338-h.htm"
+    },
+    {
+      "chapter": "Of heresy",
+      "url": "https://www.gutenberg.org/files/77338/77338-h/77338-h.htm"
+    },
+    {
+      "chapter": "Of premunire",
+      "url": "https://www.gutenberg.org/files/77338/77338-h/77338-h.htm"
+    },
+    {
+      "chapter": "Of punishments",
+      "url": "https://www.gutenberg.org/files/77338/77338-h/77338-h.htm"
+    },
+    {
+      "chapter": "Of pardoning",
+      "url": "https://www.gutenberg.org/files/77338/77338-h/77338-h.htm"
+    },
+    {
+      "chapter": "Of the laws of meum and tuum",
+      "url": "https://www.gutenberg.org/files/77338/77338-h/77338-h.htm"
+    }
+  ],
+  "critics": [
+    {
+      "name": "Matthew Hale",
+      "work": "Reflections by the Lord Chief Justice Hale on Mr. Hobbes his Dialogue of the Law; first published 1921",
+      "url": "https://www.cambridge.org/core/journals/cambridge-law-journal/article/abs/hobbies-and-hale-on-law-legislation-and-the-soverign/1BEF7C4D6445BB5CDE1F0A13343A0BB4",
+      "additional_urls": [
+        "https://openyls.law.yale.edu/bitstream/20.500.13051/8820/2/56_103YaleLJ1651_May1994_.pdf"
+      ],
+      "checked": "对读《剑桥法律杂志》论文的公开正文节选，核对伯曼论文中的具名引证及论点。"
+    }
+  ],
+  "dedup_checked": [
+    "classics.html",
+    "classics-history.html",
+    "data/books.json",
+    "main recursive tree"
+  ],
+  "duplicate_found": false,
+  "sections": 42,
+  "prose_length": 6909,
+  "han_characters": 6300,
+  "checked_at": "2026-12-15T12:04:42.583Z",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "base_main_sha": "edb958ee52e8d4a90a6ac040a2c18e4558f78609",
+  "prior_other_columns": {
+    "brief": {
+      "path": "articles/2026-12-15-tech-law-brief.html",
+      "date": "2026-12-15",
+      "sha": "ccb89438f04da1276df90b901685bc924feffcba"
+    },
+    "paper": {
+      "path": "articles/2026-12-14-cauffman-goanta-dsa-consumer-protection.html",
+      "date": "2026-12-14",
+      "sha": "7e47566f90b19ce35f57281b84ffa64e20d5e23c"
+    },
+    "newworks": {
+      "path": "articles/2026-12-14-new-works.html",
+      "date": "2026-12-14",
+      "sha": "a5dd3726594c1cb7b48c39badb106325e5e8ec72"
+    }
+  },
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
