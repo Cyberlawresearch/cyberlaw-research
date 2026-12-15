@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T10:22:06.123559+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-15T11:25:27.584646+00:00",
+  "sources_ok": 11,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 6,
   "items": [
+    {
+      "id": "d008bb3e28feb97a5cf6",
+      "title": "北京打造智能经济新形态 2030年将建成全球数字经济标杆城市",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749204.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-15T19:05:34+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "19bf94a0790acad93460",
+      "title": "一枚芯片管住无证焊工 山西探路电气焊“智防”监管",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749201.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-15T18:57:11+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "91abaccb937e6db27bf9",
       "title": "湖南建强涉外知识产权服务平台 护航湘企出海",
@@ -48,18 +68,6 @@
       "date_kind": "published"
     },
     {
-      "id": "3b9b77ab4d14304d11f3",
-      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
-      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
-      "source": "美国《联邦公报》",
-      "source_id": "federal-register-bis",
-      "category": "芯片与算力",
-      "published_at": "2026-12-15",
-      "date_kind": "published",
-      "title_zh": "美国针对特定量子和半导体技术的出口许可新规正式生效",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "e340d01d1fb72fd52720",
       "title": "加拿大发布首份《国防关键矿产框架》",
       "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748797.shtml",
@@ -90,6 +98,18 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-15T08:01:24+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "3b9b77ab4d14304d11f3",
+      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+      "source": "美国《联邦公报》",
+      "source_id": "federal-register-bis",
+      "category": "芯片与算力",
+      "published_at": "2026-12-15",
+      "date_kind": "published",
+      "title_zh": "美国针对特定量子和半导体技术的出口许可新规正式生效",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "0e247d0967825f35b145",
@@ -321,26 +341,6 @@
       "source_id": "cns-finance",
       "category": "芯片与算力",
       "published_at": "2026-12-14T21:04:58+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "6df24cc12e691d2ff486",
-      "title": "四川探索健全新就业群体劳动权益保障机制",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748591.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-14T20:49:05+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "075b2a2471930017fe91",
-      "title": "一封感谢信背后的警医守护：天津警方斩断医院倒号黑链条",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748559.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-14T20:06:11+08:00",
       "date_kind": "published"
     }
   ],
