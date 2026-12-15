@@ -1,10 +1,34 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T14:20:47.614122+00:00",
+  "checked_at": "2026-12-15T15:17:24.015575+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "6043eb3673f217d24592",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-15T15:11:14+00:00",
+      "date_kind": "published",
+      "title_zh": "据报道，英伟达暂停向中国交付部分人工智能芯片",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "36e8742778d84d02bfd7",
+      "title": "MetLife confirms data breach after November cyberattack",
+      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-15T14:28:43+00:00",
+      "date_kind": "published",
+      "title_zh": "美国大都会人寿确认11月网络安全事件导致数据泄露",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "fbb2703466ef203606e6",
       "title": "AI《我爱我家》“续集” 被要求下架",
@@ -107,6 +131,18 @@
       "published_at": "2026-12-14T17:06:00-08:00",
       "date_kind": "published",
       "title_zh": "甲骨文称微软不再续租GPU集群后，已迅速以高出原价12%的价格转租给新客户",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "9a0f0161f54d4fbc15b6",
+      "title": "Executive Vice-President Virkkunen and MEPs reaffirm commitment to an open, free internet at IGF 2026",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-and-meps-reaffirm-commitment-open-free-internet-igf-2026",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台与互联网治理",
+      "published_at": "2026-12-15",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会执行副主席与欧洲议会议员在互联网治理论坛重申维护开放互联网",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -242,18 +278,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "0d6673b4b2537be72454",
-      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
-      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-14T16:38:52+00:00",
-      "date_kind": "published",
-      "title_zh": "安全研究人员发现，新一轮利用人工智能工具的网络攻击波及至少80个美国政府信息系统",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "f78f25fc8e8c0eb5f895",
       "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
       "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
@@ -316,8 +340,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
