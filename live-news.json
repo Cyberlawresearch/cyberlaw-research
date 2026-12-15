@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T09:22:22Z",
+  "checked_at": "2026-12-15T10:22:06.123559+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -13,6 +13,16 @@
       "source_id": "cns-finance",
       "category": "平台与数字竞争",
       "published_at": "2026-12-15T17:00:45+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "4157173a5ed4fe0b9ddb",
+      "title": "“中国洋浦港”国际船舶登记智能体上线",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749044.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-15T16:15:02+08:00",
       "date_kind": "published"
     },
     {
@@ -332,24 +342,12 @@
       "category": "平台与数字竞争",
       "published_at": "2026-12-14T20:06:11+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "9715289c95729577b3a7",
-      "title": "Microsoft says December security updates may fail on some PCs",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-14T11:46:23.000Z",
-      "date_kind": "published",
-      "title_zh": "微软正调查部分Windows 11设备无法安装12月安全更新的问题",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 20,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
