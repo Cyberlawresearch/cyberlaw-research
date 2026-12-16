@@ -3,9 +3,9 @@
   "column": "brief",
   "state": "draft",
   "page": "articles/2026-12-16-tech-law-brief.html",
-  "updated_at": "2026-12-16T11:00:27.700Z",
+  "updated_at": "2026-12-16T11:02:29.695Z",
   "base_main_sha": "1d1e78c2084f8652e290c70a003e41e4cffe3714",
-  "phase": "research",
+  "phase": "final_review",
   "items": [
     {
       "jurisdiction": "中国",
@@ -34,6 +34,51 @@
       "source_name": "北京市经济和信息化局",
       "checked_at": "2026-12-16T11:00:27.700Z",
       "event_key": "https://jxj.beijing.gov.cn/jxdt/gzdt/202612/t20261216_4995757.html",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "jurisdiction": "中国",
+      "agency": "中国国际文化艺术中心",
+      "title": "《我爱我家》权利方要求下架人工智能生成的所谓续集",
+      "original_title": "AI《我爱我家》“续集” 被要求下架",
+      "source_url": "https://www.chinanews.com.cn/cj/shipin/2026/12-15/news1078003.shtml",
+      "fact": "12月15日，《我爱我家》著作权方委托律师发布声明，称网络账号未经许可制作并传播人工智能生成的所谓续集，要求停止传播并下架视频。涉事账号当天公开道歉并承诺不再发布相关内容。",
+      "legal_status": "权利方声明",
+      "event_date": "2026-12-15",
+      "source_name": "中国新闻网",
+      "checked_at": "2026-12-16T11:02:29.695Z",
+      "event_key": "https://www.chinanews.com.cn/cj/shipin/2026/12-15/news1078003.shtml",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "jurisdiction": "中国",
+      "agency": "文昌航天超算智慧科技有限公司",
+      "title": "文昌航天超算企业披露遥感数据服务已覆盖29个国家",
+      "original_title": "从“做成一单”到“做成一条通道” 海南文昌航天数据出海提速",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-15/10749381.shtml",
+      "fact": "12月15日，文昌航天超算智慧科技有限公司在海南自贸港案例分享会上披露，企业在完成向新加坡出口遥感卫星数据的首单后，已将遥感服务拓展至29个国家。该公司介绍了境外数据在文昌加工后向境外提供服务的实践。",
+      "legal_status": "企业披露",
+      "event_date": "2026-12-15",
+      "source_name": "中国新闻网",
+      "checked_at": "2026-12-16T11:02:29.695Z",
+      "event_key": "https://www.chinanews.com.cn/cj/2026/12-15/10749381.shtml",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "jurisdiction": "中国",
+      "agency": "海南宏旺半导体",
+      "title": "海口披露存储芯片封测项目累计产值达2.74亿元",
+      "original_title": "海口江东新区：修飞机“老把式”，造芯片“新面孔”",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-16/10749608.shtml",
+      "fact": "据中国新闻网12月16日报道，海口江东新区的海南宏旺半导体项目已投产，企业披露截至11月累计产值为2.74亿元。项目使用进口料件进行封装测试等加工，产品面向服务器、人工智能及工业控制等领域。",
+      "legal_status": "产业进展",
+      "event_date": "2026-12-16",
+      "source_name": "中国新闻网",
+      "checked_at": "2026-12-16T11:02:29.695Z",
+      "event_key": "https://www.chinanews.com.cn/cj/2026/12-16/10749608.shtml",
       "background": "",
       "outlook": ""
     },
@@ -81,11 +126,182 @@
       "event_key": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
       "background": "",
       "outlook": ""
+    },
+    {
+      "jurisdiction": "日本",
+      "agency": "个人信息保护委员会",
+      "title": "日本就两家出行企业约679万账户数据泄露或疑似泄露作出行政指导",
+      "original_title": "パーク24株式会社及びタイムズモビリティ株式会社に対する個人情報の保護に関する法律に基づく行政上の対応について",
+      "source_url": "https://www.ppc.go.jp/files/pdf/261216_houdou.pdf",
+      "fact": "12月16日，日本个人信息保护委员会依据个人信息保护法第147条对Park24和Times Mobility作出行政指导。两家公司上报的泄露或疑似泄露范围约为679万个账户，其中约236万个涉及身份证明文件图像；该统计含重复账户。",
+      "legal_status": "行政指导",
+      "event_date": "2026-12-16",
+      "source_name": "日本个人信息保护委员会",
+      "checked_at": "2026-12-16T11:02:29.695Z",
+      "event_key": "https://www.ppc.go.jp/files/pdf/261216_houdou.pdf",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "jurisdiction": "法国",
+      "agency": "竞争管理局",
+      "title": "法国因限制独立广告验证服务对Meta罚款2.75亿欧元",
+      "original_title": "Publicité en ligne : l’Autorité sanctionne Meta à hauteur de 275 millions d’euros pour des pratiques abusives à l’encontre des vérificateurs publicitaires indépendants",
+      "source_url": "https://www.autoritedelaconcurrence.fr/fr/communiques-de-presse/publicite-en-ligne-lautorite-sanctionne-meta-hauteur-de-275-millions-deuros",
+      "fact": "法国竞争管理局12月15日认定，Meta在法国社交媒体展示广告市场滥用支配地位，对独立广告验证机构设置不公平的准入条件，并歧视性地拒绝Adloox接入。该局处罚2.75亿欧元，并责令Meta在指定媒体刊登决定摘要。",
+      "legal_status": "行政处罚",
+      "event_date": "2026-12-15",
+      "source_name": "法国竞争管理局",
+      "checked_at": "2026-12-16T11:02:29.695Z",
+      "event_key": "https://www.autoritedelaconcurrence.fr/fr/communiques-de-presse/publicite-en-ligne-lautorite-sanctionne-meta-hauteur-de-275-millions-deuros",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "jurisdiction": "英国",
+      "agency": "数字、文化、媒体和体育大臣",
+      "title": "英国以通信服务连续性为由批准英国电信收购TalkTalk",
+      "original_title": "Written statement HCWS593",
+      "source_url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/hcws593",
+      "fact": "12月16日，英国数字、文化、媒体和体育大臣向议会说明，接受竞争与市场管理局关于该收购可能显著减损竞争的判断。大臣衡量通信服务中断对公众健康、重要公共服务和弱势用户的影响后，认为公共利益足以抵销竞争损害，决定不转入第二阶段调查。",
+      "legal_status": "公共利益审查决定",
+      "event_date": "2026-12-16",
+      "source_name": "英国议会",
+      "checked_at": "2026-12-16T11:02:29.695Z",
+      "event_key": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/hcws593",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "jurisdiction": "英国",
+      "agency": "政府数字服务局",
+      "title": "英国政府问答助手更新隐私告知，明确对话数据处理依据",
+      "original_title": "GOV.UK Chat: privacy notice",
+      "source_url": "https://www.gov.uk/government/publications/govuk-chat-privacy-notice/govuk-chat-privacy-notice",
+      "fact": "英国政府数字服务局12月15日更新GOV.UK Chat隐私告知，进一步说明处理对话数据的法律依据、处理范围及用途。告知说明，获授权人员可抽查对话，以评估答复质量、改进服务和排查安全问题。",
+      "legal_status": "隐私告知更新",
+      "event_date": "2026-12-15",
+      "source_name": "英国政府数字服务局",
+      "checked_at": "2026-12-16T11:02:29.695Z",
+      "event_key": "https://www.gov.uk/government/publications/govuk-chat-privacy-notice/govuk-chat-privacy-notice",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "jurisdiction": "韩国",
+      "agency": "科学技术信息通信部",
+      "title": "韩国面向公众正式开放三款免费人工智能服务",
+      "original_title": "视频丨韩国“全民人工智能”服务正式上线",
+      "source_url": "https://news.cri.cn/20261216/73d961ae-3bbf-4cc3-b0de-d7c169b2ae43.html",
+      "fact": "韩国12月15日正式向公众开放此前宣布的“全民人工智能”服务。项目由韩国科学技术信息通信部牵头，首批三款智能体经应用、网站或电话等渠道向公众免费提供，可协助查询福利或办理预约；后续政府系统对接仍属于项目安排。",
+      "legal_status": "公共服务上线",
+      "event_date": "2026-12-15",
+      "source_name": "央视新闻客户端（国际在线转载）",
+      "checked_at": "2026-12-16T11:02:29.695Z",
+      "event_key": "https://news.cri.cn/20261216/73d961ae-3bbf-4cc3-b0de-d7c169b2ae43.html",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "jurisdiction": "美国",
+      "agency": "联邦贸易委员会",
+      "title": "美国联邦贸易委员会就买家保障宣传起诉Klarna，提出1600万美元和解方案",
+      "original_title": "Klarna, Inc.",
+      "source_url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2523123-klarna-inc",
+      "fact": "美国联邦贸易委员会12月15日公开对先买后付服务商Klarna的起诉书及和解令文本。委员会指称，Klarna宣传每笔交易都享有买家保障、未收到商品可获快速全额退款，但实际保障并非覆盖所有交易；和解文本列明1600万美元的支付安排。",
+      "legal_status": "起诉及和解令文本",
+      "event_date": "2026-12-15",
+      "source_name": "美国联邦贸易委员会",
+      "checked_at": "2026-12-16T11:02:29.695Z",
+      "event_key": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2523123-klarna-inc",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "jurisdiction": "西班牙",
+      "agency": "Redsys",
+      "title": "西班牙支付服务商Redsys披露约50万张银行卡数据可能受影响",
+      "original_title": "Ciberataque a Redsys: cómo saber si tu tarjeta está afectada y qué hacer para evitar fraudes",
+      "source_url": "https://www.rtve.es/noticias/20261215/ciberataque-redsys-tarjeta-afectada-evitar-fraudes/17359206.shtml",
+      "fact": "西班牙公共广播电视机构12月15日报道，支付服务商Redsys披露，11月底发生的网络安全事件影响其部分线上支付服务，涉及约50万张银行卡的数据。西班牙相关金融机构已开展监测，并按各自流程联系可能受影响的持卡人。",
+      "legal_status": "企业披露及银行响应",
+      "event_date": "2026-12-15",
+      "source_name": "西班牙广播电视公司",
+      "checked_at": "2026-12-16T11:02:29.695Z",
+      "event_key": "https://www.rtve.es/noticias/20261215/ciberataque-redsys-tarjeta-afectada-evitar-fraudes/17359206.shtml",
+      "background": "",
+      "outlook": ""
     }
   ],
-  "news_count": 5,
+  "news_count": 15,
   "coverage": {
-    "status": "国内外核心来源搜索已开展，继续核验与七日去重"
+    "domestic_sources": [
+      {
+        "group": "重点地方",
+        "source": "北京市经信局",
+        "entry_url": "https://jxj.beijing.gov.cn/jxdt/gzdt/202612/t20261216_4995757.html",
+        "notes": "发布会实录，入选",
+        "checked_at": "2026-12-16T11:02:29.695Z"
+      },
+      {
+        "group": "权威媒体",
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/scroll-news/news1.html",
+        "notes": "复扫17时至18时，资管指南入选",
+        "checked_at": "2026-12-16T11:02:29.695Z"
+      },
+      {
+        "group": "权威媒体",
+        "source": "中国新闻网·法治",
+        "entry_url": "https://www.chinanews.com.cn/fazhi/",
+        "notes": "反查AI侵权、网络治理；旧司法案例排除",
+        "checked_at": "2026-12-16T11:02:29.695Z"
+      },
+      {
+        "group": "中央机关",
+        "source": "中央网信办",
+        "entry_url": "https://www.cac.gov.cn/wxzw/A0937index_1.htm",
+        "notes": "检索虚假带货与生成合成，仿冒公众人物通报为11月旧闻",
+        "checked_at": "2026-12-16T11:02:29.695Z"
+      },
+      {
+        "group": "中央机关",
+        "source": "国家数据局",
+        "entry_url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html",
+        "notes": "数据规则意见反馈已刊，不重复",
+        "checked_at": "2026-12-16T11:02:29.695Z"
+      },
+      {
+        "group": "标准评测",
+        "source": "中国电子商会",
+        "entry_url": "https://www.cecc.org.cn/standard/cat_id/18.html",
+        "notes": "发现2026年9月征求意见链接，未核实新发布原件，不采用",
+        "checked_at": "2026-12-16T11:02:29.695Z"
+      },
+      {
+        "group": "科技网安媒体",
+        "source": "36氪",
+        "entry_url": "https://www.36kr.com/newsflashes",
+        "notes": "查企业技术快讯；相关单篇入口未稳定打开，未采用",
+        "checked_at": "2026-12-16T11:02:29.695Z"
+      }
+    ],
+    "domestic_low_count_review": {
+      "completed": false,
+      "notes": "定向复查了地方、网信、司法、标准与产业；尚未覆盖清单全部来源。"
+    },
+    "international": {
+      "checked": [
+        "法国竞争管理局",
+        "日本个人信息保护委员会",
+        "英国竞争与市场管理局及议会",
+        "美国联邦贸易委员会",
+        "荷兰车辆管理局",
+        "西班牙公共广播电视机构",
+        "韩国科技政策及越南语政务检索"
+      ],
+      "limitations": "新加坡、越南进行了定向检索，未采用未经原文核验的新候选；未完成所有法域和机构的全面巡视。"
+    }
   },
   "next_actions": [
     "继续核验日本、韩国、欧洲及国内重点来源，完成历史去重并发布"
