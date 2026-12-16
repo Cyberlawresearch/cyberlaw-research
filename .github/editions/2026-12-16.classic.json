@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-16",
+  "column": "classic",
+  "state": "verified",
+  "page": "articles/2026-12-16-paine-agrarian-justice.html",
+  "target_path": "articles/2026-12-16-paine-agrarian-justice.html",
+  "book": {
+    "author": "Thomas Paine",
+    "original_title": "Agrarian Justice, Opposed to Agrarian Law, and to Agrarian Monopoly",
+    "publisher": "Printed by R. Folwell, for Benjamin Franklin Bache",
+    "year": 1797,
+    "edition": "",
+    "title_zh": "土地正义",
+    "text_used": "美国社会保障署历史档案英文全文转录；独立核对 1797 年费城版书目，不假定转录等同于特定印本。"
+  },
+  "source_urls": [
+    "https://www.ssa.gov/history/paine4.html",
+    "https://search.worldcat.org/title/145080550",
+    "https://www.ssa.gov/history/tpaine3.html",
+    "https://www.marxists.org/history/england/britdem/people/spence/infants/infants.htm",
+    "https://catalog.folger.edu/record/843571"
+  ],
+  "original_verification": "从献辞、自序至正文的土地、地租、基金、财政演算、动产章节和执行办法逐段核对。",
+  "chapter_sources": [
+    {
+      "chapter": "献辞与成书自序",
+      "url": "https://www.ssa.gov/history/paine4.html"
+    },
+    {
+      "chapter": "财产权区分与补偿",
+      "url": "https://www.ssa.gov/history/paine4.html"
+    },
+    {
+      "chapter": "基金给付",
+      "url": "https://www.ssa.gov/history/paine4.html"
+    },
+    {
+      "chapter": "继承筹资与预算",
+      "url": "https://www.ssa.gov/history/paine4.html"
+    },
+    {
+      "chapter": "动产及共和国",
+      "url": "https://www.ssa.gov/history/paine4.html"
+    },
+    {
+      "chapter": "执行办法",
+      "url": "https://www.ssa.gov/history/paine4.html"
+    }
+  ],
+  "critics": [
+    {
+      "name": "Thomas Spence",
+      "work": "The Rights of Infants (1797)",
+      "url": "https://www.marxists.org/history/england/britdem/people/spence/infants/infants.htm",
+      "additional_urls": [
+        "https://catalog.folger.edu/record/843571"
+      ],
+      "checked": "核对前言及两种安排对照附录。"
+    }
+  ],
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "duplicate_found": false,
+  "dedup_checked": [
+    "classics.html",
+    "classics-history.html",
+    "data/books.json",
+    "main recursive tree"
+  ],
+  "sections": 22,
+  "prose_length": 5336,
+  "checked_at": "2026-12-16T12:09:24.754Z",
+  "base_main_sha": "bb43d168747b998c38d8428a6f3c40e663c22bfc",
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "pages_status": null,
+    "live_verified": null
+  }
+}
