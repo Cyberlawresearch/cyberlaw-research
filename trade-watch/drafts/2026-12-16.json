@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "base_main_sha": "953cd2e1befe352f708c3fd3cc4de200d1d5110a",
-  "phase": "main_written_pending_deployment",
+  "phase": "published_verified",
   "publication_ready": true,
   "items": [
     {
@@ -193,9 +193,7 @@
     "CN": "商务部公告、中国贸易救济信息网；12月14日名单调整为上一期"
   },
   "last_error": null,
-  "next_actions": [
-    "验收包含全部三份内容的最新Pages部署、公开正文及入口"
-  ],
+  "next_actions": [],
   "checks": {
     "dedup": "完整回读12月9日至15日7期；排除12月12日已刊量子及芯片技术规则、12月10日已刊国防授权法文本、12月15日已刊第68号公告及萨哈林许可证更新。",
     "verified": "访问9条具体原文；两份加拿大总理府正文经网页检索全文核对；美国联邦公报全文、BOE、英国立法库、USITC和路透转载也经HTTP检查。已避开阅览时鉴权失败的链接。",
@@ -203,12 +201,22 @@
   },
   "publication_attempt": {
     "at": "2026-12-16T01:08:04.013Z",
-    "stage": "main_written_pending_deployment",
+    "stage": "published_verified",
     "body_commit": "f7fc6685d3e79b9a516ed7e45049e2a8d9ac3cbe",
     "home_commit": "9325dfcf92fb16095f4f077500b2e80bf8e79e5f",
     "archive_commit": "855d704a6e5e80d19c05491bb9628b281fa7b5b2",
     "body_exists_on_main": true,
     "entry_checks_passed": true,
-    "exact_rendered_links_confirmed": true
+    "exact_rendered_links_confirmed": true,
+    "pages_head_sha": "1d1e78c2084f8652e290c70a003e41e4cffe3714",
+    "pages_run_id": 49689918145,
+    "pages_conclusion": "success",
+    "public_verified_at": "2026-12-16T01:16:15.732Z",
+    "public_body_items": 9,
+    "public_home_latest_ok": true,
+    "public_archive_first_ok": true,
+    "post_deploy_sources_passed": 10,
+    "post_deploy_sources_total": 10,
+    "source_retry": "英国立法库首次读取超时，复试HTTP 200、标题和生效条款一致"
   }
 }
