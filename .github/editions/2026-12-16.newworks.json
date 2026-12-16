@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-16",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-16-new-works.html",
+  "page_blob_sha": "81218de6bbc2300becd30478a182aea6c83a8356",
+  "newworks_count": 3,
+  "checked_at": "2026-12-16T12:30:06.075Z",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": false,
+    "exhaustive_historical_body_scan": true,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "scope": "new-works.html、new-works-history.html、仓库 main 121 个历期正文及核验目录；比对 DOI、标题、作者、版本。",
+    "excluded": "排除已刊候选；11月25日 van den Boom 合著为另一篇。"
+  },
+  "items": [
+    {
+      "cn_title": "脑机接口产生的神经数据，如何按用途划分保护责任",
+      "short": "医疗脑机接口的神经数据治理",
+      "author": "Jinrun Jia、Jiaqi Liu、Shemin Deng",
+      "original_title": "Ethical and legal governance of neural data risks in medical brain–computer interfaces: a study in the context of China’s healthcare regulation",
+      "journal": "BMC Medical Ethics",
+      "publisher": "Springer Nature",
+      "publication_date": "2026-12-16",
+      "article_number": null,
+      "doi": "10.1186/s12910-026-01692-0",
+      "publisher_page": "https://link.springer.com/article/10.1186/s12910-026-01692-0",
+      "summary": "作者把医疗脑机接口产生的数据分为原始信号、解码输出和进一步推断的信息，逐一考察中国个人信息保护、医疗器械监管及伦理审查规则。文章将临床诊疗、额外研究和设备安全监测分开，提出应分别确认处理目的、医院与注册人的责任及保存期限。停试、取出设备或企业停止支持时，患者仍可能需要随访；个别记录依法应当保存，也不意味着全部神经数据可以一直保留。",
+      "source_access": "期刊开放正文",
+      "year": 2026,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "version": "正式在线发表"
+    },
+    {
+      "cn_title": "数据构成发明贡献时，专利保护的边界在哪里",
+      "short": "数据型发明的专利保护",
+      "author": "Toshiko Takenaka",
+      "original_title": "Patent Protection of Data-Centered Inventions: US Patentability Challenges in a Comparative European Perspective",
+      "journal": "GRUR International",
+      "publisher": "Oxford University Press",
+      "publication_date": "2026-12-14",
+      "article_number": "ikag115",
+      "doi": "10.1093/grurint/ikag115",
+      "publisher_page": "https://academic.oup.com/grurint/advance-article-abstract/doi/10.1093/grurint/ikag115/9231796",
+      "summary": "当数据不只是训练材料，而是发明贡献的一部分，谁是发明人、如何表述权利要求、需要公开多少数据？文章以美国专利法为主，并与《欧洲专利公约》比较，区分数据作为发明贡献、权利要求限制和应披露内容的不同作用。作者把数据提供者的贡献、公开使用对新颖性的影响，以及充分公开与保存专有数据之间的张力放在同一分析中，并非主张数据集当然可获专利。",
+      "source_access": "期刊正式出版页及公开摘要",
+      "year": 2026,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "version": "正式在线发表"
+    },
+    {
+      "cn_title": "数字平台监管为何从事后执法转向事前工具",
+      "short": "平台竞争的事前监管工具",
+      "author": "Jasper van den Boom、Anush Ganesh、Sebastian Steinert",
+      "original_title": "Between cooperation and coercion: ex post enforcement, market investigation tools, and digital regulation in the EU, UK, and Germany",
+      "journal": "Journal of Antitrust Enforcement",
+      "publisher": "Oxford University Press",
+      "publication_date": "2026-12-11",
+      "article_number": "jnag025",
+      "doi": "10.1093/jaenfo/jnag025",
+      "publisher_page": "https://academic.oup.com/antitrust/advance-article-abstract/doi/10.1093/jaenfo/jnag025/9221997",
+      "summary": "作者比较欧盟、英国和德国的数字监管与市场调查工具，追问监管从事后查处转向事前设规则，是否必然意味着更依赖和企业合作。研究发现，事前工具确实增加了监管对话的机会，却也可能出于扩大执法范围、调整举证门槛或拓展监管目标等考虑。相似的程序架构由此可能服务于不同立法目的，不能仅凭是否设有监管对话来判断执法的约束力。",
+      "source_access": "期刊正式出版页及公开摘要",
+      "year": 2026,
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "version": "正式在线发表"
+    }
+  ],
+  "related_reading": [
+    "articles/2026-11-25-new-works.html#research-item-2"
+  ],
+  "timelines": [],
+  "prior_other_columns": {
+    "brief": {
+      "path": "articles/2026-12-16-tech-law-brief.html",
+      "date": "2026-12-16",
+      "sha": "7a102c1bfb32e4fb6615c4ffb80abe34eb609528"
+    },
+    "paper": {
+      "path": "articles/2026-12-16-brenncke-autonomy-dark-patterns.html",
+      "date": "2026-12-16",
+      "sha": "e8ff400f660d1ab433dfa4baee7a90428c4819d0"
+    },
+    "classic": {
+      "path": "articles/2026-12-16-paine-agrarian-justice.html",
+      "date": "2026-12-16",
+      "sha": "5330907d7f968665d1bcd81bf0424e4b85be6f54"
+    }
+  },
+  "publication": {
+    "main_commit": null,
+    "pages_run_id": null,
+    "status": "READY"
+  }
+}
