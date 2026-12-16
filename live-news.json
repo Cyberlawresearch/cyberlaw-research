@@ -13,7 +13,9 @@
       "source_id": "techcrunch",
       "category": "人工智能治理",
       "published_at": "2026-12-15T23:48:41+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国保险商Allstate披露服务中断，称疑遭人工智能驱动的网络攻击",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "806193fe1593be8790f2",
@@ -23,7 +25,9 @@
       "source_id": "techcrunch",
       "category": "人工智能治理",
       "published_at": "2026-12-15T23:35:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "人工智能安全评估机构Goodfire完成2亿美元C轮融资，估值21亿美元",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "f6ddfd728bedd904b85e",
@@ -53,7 +57,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-15T15:53:52-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "西班牙支付平台Redsys披露网络安全事件，约50万张银行卡信息可能受影响",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "efb8d0597200d8959bd8",
@@ -63,7 +69,9 @@
       "source_id": "techcrunch",
       "category": "网络安全",
       "published_at": "2026-12-15T20:49:47+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "安全研究人员报告一种针对编程智能体的新型网络安全威胁",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "2dd4128428d987719d4a",
@@ -76,16 +84,6 @@
       "date_kind": "published",
       "title_zh": "美国检方公布对一名中国公民的指控：涉嫌为缅甸诈骗园区提供网络服务",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "56c6dab42d0ee630e093",
-      "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
-      "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-15T18:26:00+00:00",
-      "date_kind": "published"
     },
     {
       "id": "4e5d57f2fd89d6c23df6",
@@ -185,7 +183,9 @@
       "source_id": "techcrunch",
       "category": "人工智能治理",
       "published_at": "2026-12-15T12:41:58+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "英国竞争监管机构采取临时措施，要求Meta允许第三方AI助手和智能体继续在WhatsApp上运行",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "4c54a2c7e8508ba133b5",
@@ -195,7 +195,9 @@
       "source_id": "cisa-alerts",
       "category": "网络安全",
       "published_at": "2026-12-15T12:00:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国CISA将两项已知遭利用漏洞纳入目录，敦促优先修复",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "66227075c50ffc9f519c",
@@ -247,7 +249,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-15T03:55:30-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "研究人员发现可自行传播的恶意软件正利用微软IIS漏洞",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "c21cd2555f3203e07067",
@@ -336,9 +340,9 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 14,
-    "pending": 8,
+    "english": 21,
+    "translated": 21,
+    "pending": 0,
     "error": null
   }
 }
