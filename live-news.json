@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T18:16:40.901Z",
+  "checked_at": "2026-12-16T19:16:43.421Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "ea8eb6cc78eee08274df",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "title_zh": "谷歌就儿童隐私案与美国FTC达成10亿美元和解协议，将允许学校关闭搜索中的AI功能",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "个人信息保护",
+      "published_at": "2026-12-16T09:39:00-08:00",
+      "translation_model": "assistant-zh-v1",
+      "date_kind": "published"
+    },
     {
       "id": "d03961aee73e1cc716d3",
       "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
@@ -84,38 +96,6 @@
       "date_kind": "published"
     },
     {
-      "id": "7a4b9d8c32e22b46aa33",
-      "title": "韩国“全民人工智能”服务正式上线",
-      "url": "https://www.chinanews.com.cn/gj/shipin/2026/12-16/news1078052.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16T12:12:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "7bb8b418d31d612ef7b1",
-      "title": "习近平出席美国总统特朗普举行的晚宴",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749567.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "芯片与算力",
-      "published_at": "2026-12-16T12:11:46+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "559b11a7864c08811fde",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T19:42:00-08:00",
-      "date_kind": "published",
-      "title_zh": "Meta在印度推出Muse智能体，此前已将Instinct等竞争对手的智能体移出WhatsApp",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "27aa52c2bc309783193d",
       "title": "Report: Completed acquisition by British Telecommunications Limited of TalkTalk Telecommunications Limited and Platformx Communications Limited",
       "url": "https://assets.publishing.service.gov.uk/media/6b2159b379d576f302ed269b/BT_TT_CMA_PIIIN_Report__PUBLICATION_VERSION_-2.pdf",
@@ -173,6 +153,28 @@
       "published_at": "2026-12-16",
       "date_kind": "published",
       "title_zh": "欧委会发布《数字服务法》可信举报人指南，平台仍须自行判断内容是否违法",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "7a4b9d8c32e22b46aa33",
+      "title": "韩国“全民人工智能”服务正式上线",
+      "url": "https://www.chinanews.com.cn/gj/shipin/2026/12-16/news1078052.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T12:12:00+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "559b11a7864c08811fde",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-15T19:42:00-08:00",
+      "date_kind": "published",
+      "title_zh": "Meta在印度推出Muse智能体，此前已将Instinct等竞争对手的智能体移出WhatsApp",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -280,18 +282,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "4e5d57f2fd89d6c23df6",
-      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
-      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T09:25:00-08:00",
-      "date_kind": "published",
-      "title_zh": "特斯拉驾驶辅助系统获准在欧盟使用，驾驶员仍须随时接管",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "14a6436aaf2efbe57532",
       "title": "Trend Micro discloses data breach after NemesIIS attacks",
       "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
@@ -346,6 +336,16 @@
       "date_kind": "published",
       "title_zh": "美国CISA将两项已知遭利用漏洞纳入目录，敦促优先修复",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "4157173a5ed4fe0b9ddb",
+      "title": "“中国洋浦港”国际船舶登记智能体上线",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749044.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-15T16:15:02+08:00",
+      "date_kind": "published"
     }
   ],
   "translation": {
