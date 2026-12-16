@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T15:22:48.038Z",
+  "checked_at": "2026-12-16T16:19:43.601Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -137,6 +137,18 @@
       "published_at": "2026-12-16",
       "date_kind": "published",
       "title_zh": "英国信息监管机构因患者数据泄露对苏格兰一家卫生机构罚款10.29万英镑",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ceed1e59aaf75682e620",
+      "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
+      "url": "https://therecord.media/czech-republic-cyberattack-babis",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-16",
+      "date_kind": "published",
+      "title_zh": "捷克总理称内政部网络安全事件暴露长期防护失误",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -333,18 +345,6 @@
       "published_at": "2026-12-15T07:00:00-05:00",
       "date_kind": "published",
       "title_zh": "美国FTC指控Klarna误导消费者，拟以1600万美元就退款保障争议达成和解",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "83d46b96bd2709573986",
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-15T03:55:30-05:00",
-      "date_kind": "published",
-      "title_zh": "安全研究人员发现针对微软IIS已知漏洞的自传播恶意软件",
       "translation_model": "assistant-zh-v1"
     }
   ],
