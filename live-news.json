@@ -13,7 +13,9 @@
       "source_id": "bc",
       "category": "个人信息与数据",
       "published_at": "2026-12-16T16:37:40-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "住宿预订平台Hostelworld通报数据泄露，住客预订和联系信息可能外泄",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "cd71043d7290133214f4",
@@ -23,7 +25,9 @@
       "source_id": "record",
       "category": "人工智能治理",
       "published_at": "2026-12-16T21:00:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国参议员沃纳拟将人工智能列为参议院情报委员会工作重点",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "688d050c9b7d7e9c51c3",
@@ -33,7 +37,9 @@
       "source_id": "record",
       "category": "网络安全",
       "published_at": "2026-12-16T20:52:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国CISA与安全研究机构警告：勒索软件团伙正利用微软IIS漏洞",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "fbae1bb278ce51c48b0b",
@@ -67,7 +73,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-16T15:42:34-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "安全研究机构发现FortiWeb已修复的严重漏洞仍遭攻击者利用",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "c0a2bc366fa1e4fb4196",
@@ -77,7 +85,9 @@
       "source_id": "techcrunch",
       "category": "网络安全",
       "published_at": "2026-12-16T19:13:34+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "智能体安全企业Cyera宣布完成10亿美元融资",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "066f79af961a404722a6",
@@ -92,16 +102,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "7b1e4f4683ea56b3d403",
-      "title": "States sue AI giants to halt development of new models",
-      "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16T18:54:00+00:00",
-      "date_kind": "published"
-    },
-    {
       "id": "4d78e6cfa35c4916ffe5",
       "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
       "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
@@ -109,7 +109,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-16T13:15:05-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "研究人员披露存在约24年的甲骨文数据库严重漏洞，厂商已发布修复",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "ea8eb6cc78eee08274df",
@@ -131,17 +133,9 @@
       "source_id": "record",
       "category": "网络安全",
       "published_at": "2026-12-16T17:24:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "f087f77a4acf2cfc1a3c",
-      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
-      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-16T16:03:47+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "网络攻击导致美国奥马哈市和道格拉斯县部分政府办公室关闭",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "d03961aee73e1cc716d3",
@@ -163,7 +157,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-16T10:28:51-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国CISA警告：VMware vCenter Server和ONLYOFFICE Workspace各有一项严重漏洞已遭利用",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "22171ce007e44ec9c328",
@@ -185,16 +181,6 @@
       "source_id": "cns-scroll",
       "category": "个人信息与数据",
       "published_at": "2026-12-16T21:46:43+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "70397dbb36c5089c5d86",
-      "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
-      "source": "美国联邦贸易委员会",
-      "source_id": "ftc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-16T07:00:00-05:00",
       "date_kind": "published"
     },
     {
@@ -250,28 +236,6 @@
       "category": "芯片与算力",
       "published_at": "2026-12-16T13:36:40+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "7a4b9d8c32e22b46aa33",
-      "title": "韩国“全民人工智能”服务正式上线",
-      "url": "https://www.chinanews.com.cn/gj/shipin/2026/12-16/news1078052.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16T12:12:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "559b11a7864c08811fde",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T19:42:00-08:00",
-      "date_kind": "published",
-      "title_zh": "Meta在印度推出Muse智能体，此前已将Instinct等竞争对手的智能体移出WhatsApp",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "27aa52c2bc309783193d",
@@ -332,13 +296,67 @@
       "date_kind": "published",
       "title_zh": "欧委会发布《数字服务法》可信举报人指南，平台仍须自行判断内容是否违法",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "7a4b9d8c32e22b46aa33",
+      "title": "韩国“全民人工智能”服务正式上线",
+      "url": "https://www.chinanews.com.cn/gj/shipin/2026/12-16/news1078052.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T12:12:00+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "559b11a7864c08811fde",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-15T19:42:00-08:00",
+      "date_kind": "published",
+      "title_zh": "Meta在印度推出Muse智能体，此前已将Instinct等竞争对手的智能体移出WhatsApp",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "210921403214c3042116",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-15T23:48:41+00:00",
+      "date_kind": "published",
+      "title_zh": "美国保险商Allstate披露服务中断，称疑遭人工智能驱动的网络攻击",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f6ddfd728bedd904b85e",
+      "title": "中方代表“全球治理之友小组”就人工智能发展提三点建议",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749396.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T06:20:49+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "7726f75961dce9ef0661",
+      "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749400.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T06:16:53+08:00",
+      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 25,
-    "translated": 14,
-    "pending": 11,
+    "english": 23,
+    "translated": 23,
+    "pending": 0,
     "error": null
   }
 }
