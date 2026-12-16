@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T14:26:29.444Z",
+  "checked_at": "2026-12-16T15:22:48.038Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -16,6 +16,16 @@
       "date_kind": "published",
       "title_zh": "Adobe为Photoshop和Lightroom推出关闭生成式AI功能的选项",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "df1bf1631dea5a689637",
+      "title": "北京朝阳打造全球首个数据商务区 面向全域业态开放场景供给",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750038.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-16T21:46:43+08:00",
+      "date_kind": "published"
     },
     {
       "id": "71c81d4293f1f9ffdd9e",
@@ -115,6 +125,18 @@
       "published_at": "2026-12-16",
       "date_kind": "published",
       "title_zh": "欧委会接受全球速卖通关于平台违法商品风险的整改计划",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "84c7488b5c0d9c7b5846",
+      "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+      "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-16",
+      "date_kind": "published",
+      "title_zh": "英国信息监管机构因患者数据泄露对苏格兰一家卫生机构罚款10.29万英镑",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -324,36 +346,12 @@
       "date_kind": "published",
       "title_zh": "安全研究人员发现针对微软IIS已知漏洞的自传播恶意软件",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c21cd2555f3203e07067",
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-15T02:29:12-05:00",
-      "date_kind": "published",
-      "title_zh": "美国书商Barnes & Noble披露第三方服务商客户数据泄露，支付信息未受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "3b9b77ab4d14304d11f3",
-      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
-      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
-      "source": "美国《联邦公报》",
-      "source_id": "federal-register-bis",
-      "category": "芯片与算力",
-      "published_at": "2026-12-15",
-      "date_kind": "published",
-      "title_zh": "美国对部分量子与半导体相关物项实施出口许可要求",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
