@@ -1,24 +1,191 @@
 {
   "date": "2026-12-16",
   "base_main_sha": "953cd2e1befe352f708c3fd3cc4de200d1d5110a",
-  "phase": "researching",
+  "phase": "source_verification",
   "publication_ready": false,
   "items": [
     {
-      "event": "NVIDIA中国出货暂停",
-      "stage": "路透报道"
+      "id": "nv-cn",
+      "area": "美国",
+      "authority": "英伟达",
+      "date": "2026-12-15",
+      "importance": 5,
+      "stage": "外媒援引知情人士报道，未见规则变更",
+      "title": "路透：英伟达暂停向中国交付部分符合美国出口规定的芯片",
+      "facts": "路透社援引两名知情人士称，英伟达通知中国客户暂停交付若干原可依法向中国销售的产品，包括L20、RTX Pro 5000和RTX Pro 6000D；原计划在12月进行的RTX Pro 5500小批量交付也据报取消。暂停原因、持续期限未获证实，报道发布时英伟达未立即回应。",
+      "scope": "在中国采购相关计算卡的云服务商、AI服务商和设备集成商。",
+      "impact": "已签约客户应分别核对供应商书面通知、各货号交期及合同的延期或退款条款，并独立核实替代产品所涉许可，不把商业停供视作监管新增禁令。",
+      "deadline": "12月15日报道；恢复交付时间未公布。",
+      "sources": [
+        {
+          "label": "路透社：独家报道",
+          "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+        },
+        {
+          "label": "路透社转载全文",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400"
+        }
+      ]
     },
     {
-      "event": "Sinopec PVA",
-      "stage": "欧盟终局反倾销执行条例"
+      "id": "eu-pva",
+      "area": "欧盟",
+      "authority": "欧盟委员会",
+      "date": "2026-12-15",
+      "importance": 5,
+      "stage": "执行条例生效，重定特定生产商反倾销税",
+      "title": "欧盟恢复中石化两家企业聚乙烯醇反倾销税，税率重定为10.6%",
+      "facts": "欧盟委员会执行条例（EU）2026/2713于12月14日刊登。应欧盟法院C-319/24 P号判决，委员会重新计算中石化集团两家涉案生产商的税率，由17.3%降为10.6%；新条例还规定对已登记进口征收相应反倾销税，停止原有登记。",
+      "scope": "中国原产特定聚乙烯醇（TARIC 3905 30 00 91）；10.6%税率针对公告所列的中石化重庆、宁夏两家生产商。",
+      "impact": "进口商应核对额外代码C553及商业发票的签署声明；曾按原条例多缴的合格税款，可按适用规则向成员国海关申请退还或减免。",
+      "deadline": "12月14日刊登、15日生效；条例规定从2020年9月30日起适用重新确定的个别税率。",
+      "sources": [
+        {
+          "label": "欧盟官方公报：执行条例（EU）2026/2713（PDF）",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202602713"
+        },
+        {
+          "label": "西班牙官方公报：条例全文",
+          "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81946"
+        }
+      ]
     },
     {
-      "event": "美国参议员去函",
-      "stage": "监督请求"
+      "id": "us-chip-letter",
+      "area": "美国",
+      "authority": "参议院银行委员会部分议员",
+      "date": "2026-12-14",
+      "importance": 5,
+      "stage": "跨党派监督函，未新增出口管制",
+      "title": "美国四名参议员要求商务部说明先进芯片防转移措施",
+      "facts": "参议院银行委员会公布四名两党议员致商务部长卢特尼克的信函，请商务部在公开听证前说明防止先进AI芯片转移的措施。议员将此次要求与此前审查既有出口许可的呼吁相区分；信函不新增管制清单，也不改变现行许可证条件。",
+      "scope": "涉及美国先进AI芯片的服务器、云服务及境外数据中心供应链。",
+      "impact": "设备出口商和算力服务商应复核交易记录能否对应实际最终用户、使用地点及转售授权，不能用采购方名称替代对实际用途的核查。",
+      "deadline": "12月14日公布；参议院听证安排在美国当地时间12月17日，议员要求会前答复。",
+      "sources": [
+        {
+          "label": "参议院银行委员会：12月14日监督函及说明",
+          "url": "https://www.banking.senate.gov/newsroom/minority/ahead-of-public-testimony-bipartisan-banking-committee-members-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/"
+        },
+        {
+          "label": "参议院银行委员会：出口管制听证安排",
+          "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+        }
+      ]
     },
     {
-      "event": "USITC定尺碳钢板",
-      "stage": "日落复审产业损害肯定裁定"
+      "id": "us-steel-sunset",
+      "area": "美国",
+      "authority": "美国国际贸易委员会（USITC）",
+      "date": "2026-12-14",
+      "importance": 5,
+      "stage": "第五次日落复审产业损害肯定裁定，既有措施维持",
+      "title": "美国维持中国和俄罗斯定尺碳素钢板反倾销措施",
+      "facts": "美国国际贸易委员会在第五次日落复审中认定，若撤销对中国和俄罗斯定尺碳素钢板反倾销税令、终止对乌克兰相关产品的中止调查，实质损害很可能在可合理预见的期间继续或再度发生。既有税令和乌克兰中止调查安排因而维持。",
+      "scope": "来自中国、俄罗斯的涉案定尺碳素钢板及乌克兰相关中止调查。",
+      "impact": "中国出口企业和美国进口商仍需按产品书面范围及现有生产商、出口商税率核对报关和保证金；复审结论不产生统一新税率。",
+      "deadline": "12月14日公布决定；公开报告预计于2027年1月21日前提供。",
+      "sources": [
+        {
+          "label": "USITC：第五次日落复审裁定",
+          "url": "https://www.usitc.gov/press_room/news_release/2026/er1214_69669.htm"
+        }
+      ]
+    },
+    {
+      "id": "ca-br-fta",
+      "area": "加拿大、巴西",
+      "authority": "加拿大总理府、巴西总统府",
+      "date": "2026-12-15",
+      "importance": 4,
+      "stage": "正式启动谈判，尚未达成协定",
+      "title": "加拿大与巴西启动双边贸易协定谈判",
+      "facts": "加拿大与巴西在二十国集团峰会期间宣布启动双边贸易协定谈判，以扩大市场准入和贸易投资。双方还拟纳入加入条款，让其他南方共同市场成员以后按共同商定条件加入；联合声明没有公布减让表。",
+      "scope": "加巴双边货物贸易、投资和区域供应链，未来参加方取决于谈判。",
+      "impact": "在两国布局产能或采购的企业可以比较供应商所在地与生产环节，但应继续按现行税率和原产地规则测算报关成本，不把拟议加入条款当作现有待遇。",
+      "deadline": "12月15日宣布启动；谈判完成、生效和减让时间均未公布。",
+      "sources": [
+        {
+          "label": "加拿大总理府：加巴启动谈判联合声明",
+          "url": "https://www.pm.gc.ca/en/news/statements/2026/12/15/joint-statement-launch-negotiations-trade-agreement-between-canada-and"
+        }
+      ]
+    },
+    {
+      "id": "us-india-pipe",
+      "area": "美国、印度",
+      "authority": "美国商务部国际贸易管理局",
+      "date": "2026-12-15",
+      "importance": 4,
+      "stage": "反补贴调查延期，尚无初裁",
+      "title": "美国将印度无缝碳钢及合金钢管反补贴初裁延至明年3月",
+      "facts": "美国商务部在C-533-957案中将原定2027年1月8日的反补贴初裁期限推迟至3月15日，以审查核心应诉企业的问卷答复并视需要补充发问。延期通知没有确定补贴率或要求缴纳新的临时反补贴保证金。",
+      "scope": "印度输美的涉案无缝碳钢和合金钢标准管、管线管和压力管。",
+      "impact": "美国进口商及在印度安排生产的供应商应保留产品规格、供应商和实际生产记录，并分别评估反补贴与其他贸易救济程序，不因本次延期改变现行报关。",
+      "deadline": "12月15日公告；初裁最迟2027年3月15日；终裁期限原则上仍为初裁后75日。",
+      "sources": [
+        {
+          "label": "美国《联邦公报》：2026-25528号延期通知",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25528.htm"
+        }
+      ]
+    },
+    {
+      "id": "ca-kr-minerals",
+      "area": "加拿大、韩国",
+      "authority": "加拿大总理府、韩国总统府",
+      "date": "2026-12-15",
+      "importance": 4,
+      "stage": "联合储备计划推进，尚未公布采购规则",
+      "title": "加拿大与韩国拟于明年初敲定关键矿产联合储备计划",
+      "facts": "两国领导人在二十国集团峰会期间确认，关键矿产联合储备计划已取得进展，拟于2027年初敲定。双方讨论加强加拿大矿产供应商与韩国工业用户的直接联系，未发布具体储备规模、矿产品种或采购资格。",
+      "scope": "加拿大关键矿产供应商与韩国工业、先进制造供应链。",
+      "impact": "为韩方供应电池及电子材料的企业可排查现有长期合同的来源追溯、交付承诺和供应集中度；无须因会谈结果改变当前报关或采购资格申报。",
+      "deadline": "12月15日公布会谈纪要；计划拟于2027年初敲定。",
+      "sources": [
+        {
+          "label": "加拿大总理府：加韩领导人会谈纪要",
+          "url": "https://www.pm.gc.ca/en/news/readouts/2026/12/15/prime-minister-carney-meets-president-republic-korea-lee-jae-myung"
+        }
+      ]
+    },
+    {
+      "id": "uk-bhutan",
+      "area": "英国、不丹",
+      "authority": "英国财政部、商业创新科学与贸易部",
+      "date": "2026-12-14",
+      "importance": 3,
+      "stage": "关税修订第2、3条生效",
+      "title": "英国调整不丹原产货物的进口关税优惠类别",
+      "facts": "英国《2026年海关（关税及其他修订）（第6号）条例》第2、3条于12月14日生效：不丹移出最不发达国家名单，列入其他合资格发展中国家，并在发展中国家贸易计划中纳入增强优惠类别。条例其他关税修订并非同一天生效。",
+      "scope": "符合条件的不丹原产货物及其英国进口商。",
+      "impact": "使用不丹产地的供应链应按具体税则号核对增强优惠及原产规则，不再套用原最不发达国家待遇；仅经不丹运输不改变货物原产地。",
+      "deadline": "12月14日为第2、3条生效日。",
+      "sources": [
+        {
+          "label": "英国立法库：SI 2026/984第1—3条及说明",
+          "url": "https://www.legislation.gov.uk/uksi/2026/984/made/data.html"
+        }
+      ]
+    },
+    {
+      "id": "us-bahrain-al",
+      "area": "美国、巴林",
+      "authority": "美国商务部国际贸易管理局",
+      "date": "2026-12-15",
+      "importance": 4,
+      "stage": "反补贴行政复审终裁，公布个别补贴率",
+      "title": "美国公布巴林普通合金铝板反补贴复审终裁，涉案企业税率12.88%",
+      "facts": "美国商务部公布2024年度行政复审终裁，经调整计算，对Gulf Aluminum Rolling Mill B.S.C.认定的净补贴率为12.88%。终裁针对列明的企业和复审期，未改变其他生产商、出口商现行适用率。",
+      "scope": "巴林输美的涉案普通合金铝板、列名生产商和美国进口商。",
+      "impact": "采购海湾地区铝板的企业应核对生产商、出口商及适用保证金率；对相关2024年历史报关单留存订单、完税凭证和清算记录。",
+      "deadline": "12月15日公告；预计公告后5日内披露计算，最早公告后35日发清算指令。",
+      "sources": [
+        {
+          "label": "美国《联邦公报》：2026-25525号终裁",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25525.htm"
+        }
+      ]
     }
   ],
   "coverage": {
@@ -35,6 +202,6 @@
   },
   "last_error": null,
   "next_actions": [
-    "补充贸易救济及新自贸谈判原文；完成来源链接复验、近7日事件去重及终扫"
+    "逐条确认可读来源、完成近7期复核和临发终扫后发布"
   ]
 }
