@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T02:26:00.816Z",
+  "checked_at": "2026-12-16T04:23:32.001Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -232,6 +232,16 @@
       "date_kind": "published"
     },
     {
+      "id": "5cf881b9bbad39fb986b",
+      "source_id": "cns-finance",
+      "source": "中国新闻网",
+      "category": "算力芯片",
+      "title": "报告称中国算电协同示范验证与机制完善并进 专家建言守安全底线",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749206.shtml",
+      "published_at": "2026-12-15T19:05:08+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "19bf94a0790acad93460",
       "title": "一枚芯片管住无证焊工 山西探路电气焊“智防”监管",
       "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749201.shtml",
@@ -275,6 +285,18 @@
       "published_at": "2026-12-14T17:06:00-08:00",
       "date_kind": "published",
       "title_zh": "甲骨文称微软不再续租GPU集群后，已迅速以高出原价12%的价格转租给新客户",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "8d63c077a15436a2c132",
+      "source_id": "cma",
+      "source": "英国竞争与市场管理局",
+      "category": "平台监管",
+      "title": "Google commitments update report",
+      "url": "https://www.gov.uk/government/publications/googles-app-certainty-commitments-update/google-commitments-update-report",
+      "published_at": "2026-12-15",
+      "date_kind": "published",
+      "title_zh": "英国竞争监管机构首次报告谷歌履行应用商店承诺的情况，未发现合规问题",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -324,36 +346,12 @@
       "date_kind": "published",
       "title_zh": "美国针对特定量子和半导体技术的出口许可新规正式生效",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c157087e4efda944e37e",
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-15",
-      "date_kind": "published",
-      "title_zh": "澳大利亚零售商Woolworths称，网络安全事件导致销售额减少约1.8亿澳元",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "b9b5ae5da7aee7c87b4b",
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-14T16:56:54-05:00",
-      "date_kind": "published",
-      "title_zh": "WordPress插件Popup Maker遭供应链攻击，约30万个网站面临后门植入风险",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
