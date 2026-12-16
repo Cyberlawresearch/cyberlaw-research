@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T23:22:08.490241+00:00",
-  "sources_ok": 12,
+  "checked_at": "2026-12-16T00:22:55.825083+00:00",
+  "sources_ok": 10,
   "sources_total": 17,
-  "sources_failed": 5,
+  "sources_failed": 7,
   "items": [
     {
       "id": "f6ddfd728bedd904b85e",
@@ -13,6 +13,16 @@
       "source_id": "cns-china",
       "category": "人工智能治理",
       "published_at": "2026-12-16T06:20:49+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "7726f75961dce9ef0661",
+      "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749400.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T06:16:53+08:00",
       "date_kind": "published"
     },
     {
@@ -145,16 +155,6 @@
       "source_id": "cns-finance",
       "category": "平台与数字竞争",
       "published_at": "2026-12-15T17:00:45+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "4157173a5ed4fe0b9ddb",
-      "title": "“中国洋浦港”国际船舶登记智能体上线",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749044.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T16:15:02+08:00",
       "date_kind": "published"
     },
     {
