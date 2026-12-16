@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T06:21:41.577Z",
+  "checked_at": "2026-12-16T07:22:40.965Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "6cc565a4afdf896d6b35",
+      "title": "海口江东新区：修飞机“老把式”，造芯片“新面孔”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749608.shtml",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-16T13:36:40+08:00",
+      "source": "中国新闻网",
+      "date_kind": "published"
+    },
     {
       "id": "7bb8b418d31d612ef7b1",
       "title": "习近平出席美国总统特朗普举行的晚宴",
@@ -57,6 +67,18 @@
       "source_id": "cns-china",
       "category": "人工智能治理",
       "published_at": "2026-12-16T06:16:53+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "eecd25eb3c4af6173ab9",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-15T13:34:00-08:00",
+      "title_zh": "英伟达发布首款开放权重的决策模型，用于智能体的常规判断",
+      "translation_model": "assistant-zh-v1",
+      "source": "TechCrunch",
       "date_kind": "published"
     },
     {
@@ -274,18 +296,6 @@
       "date_kind": "published"
     },
     {
-      "id": "c21cd2555f3203e07067",
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-15T02:29:12-05:00",
-      "date_kind": "published",
-      "title_zh": "美国书商Barnes & Noble披露第三方服务商数据泄露，称客户支付信息未受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "8d63c077a15436a2c132",
       "source_id": "cma",
       "source": "英国竞争与市场管理局",
@@ -322,18 +332,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "9a0f0161f54d4fbc15b6",
-      "title": "Executive Vice-President Virkkunen and MEPs reaffirm commitment to an open, free internet at IGF 2026",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-and-meps-reaffirm-commitment-open-free-internet-igf-2026",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台与互联网治理",
-      "published_at": "2026-12-15",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会执行副主席与欧洲议会议员在互联网治理论坛重申维护开放互联网",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "3b9b77ab4d14304d11f3",
       "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
       "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
@@ -348,8 +346,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 20,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
