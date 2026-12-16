@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T07:22:40.965Z",
-  "sources_ok": 14,
+  "checked_at": "2026-12-16T08:19:40.511Z",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 4,
   "items": [
     {
       "id": "6cc565a4afdf896d6b35",
@@ -166,16 +166,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "a43de4480114e92868e2",
-      "title": "HAIC2026在京举行 展示光合AI计算全栈解决方案",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749376.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "算力芯片",
-      "published_at": "2026-12-15T22:36:35+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "29ce8b558879176634d9",
       "title": "从“做成一单”到“做成一条通道” 海南文昌航天数据出海提速",
       "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749381.shtml",
@@ -286,16 +276,6 @@
       "date_kind": "published"
     },
     {
-      "id": "19bf94a0790acad93460",
-      "title": "一枚芯片管住无证焊工 山西探路电气焊“智防”监管",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749201.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T18:57:11+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "8d63c077a15436a2c132",
       "source_id": "cma",
       "source": "英国竞争与市场管理局",
@@ -342,6 +322,26 @@
       "date_kind": "published",
       "title_zh": "美国针对特定量子和半导体技术的出口许可新规正式生效",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f8fbe3daf79aedf30396",
+      "title": "中国商务部回应美对量子、半导体领域相关物项实施出口管制",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748641.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-14T21:29:57+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "6471c4eebc5823bdacc0",
+      "title": "商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748117.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-14T10:09:00+08:00",
+      "date_kind": "published"
     }
   ],
   "translation": {
