@@ -5,16 +5,16 @@
   "mode": "fact_only",
   "analysis_pending": true,
   "page": "articles/2026-12-16-tech-law-brief.html",
-  "updated_at": "2026-12-16T19:03:07.411+08:00",
-  "base_main_sha": "1d1e78c2084f8652e290c70a003e41e4cffe3714",
+  "updated_at": "2026-12-16T14:59:54.819Z",
+  "base_main_sha": "7424dd018aca2ac807a4c1f3c02669a28ac9b806",
   "phase": "publishing",
-  "news_count": 15,
+  "news_count": 18,
   "distribution": {
-    "domestic": 5,
-    "foreign": 10
+    "domestic": 6,
+    "foreign": 12
   },
-  "checked_at": "2026-12-16T19:03:07.411+08:00",
-  "last_news_scan_at": "2026-12-16T19:03:07.411+08:00",
+  "checked_at": "2026-12-16T14:59:54.819Z",
+  "last_news_scan_at": "2026-12-16T14:59:54.819Z",
   "checks": {
     "sources": true,
     "legal_status": true,
@@ -82,6 +82,18 @@
         "entry_url": "https://www.36kr.com/newsflashes",
         "notes": "查企业技术快讯；相关单篇入口未稳定打开，未采用",
         "checked_at": "2026-12-16T11:02:29.695Z"
+      },
+      {
+        "group": "中央机关",
+        "source": "交通运输部",
+        "entry_url": "https://xxgk.mot.gov.cn/2020/jigou/kjs/202612/t20261211_4229660.html",
+        "checked_at": "2026-12-16T14:59:54.819Z",
+        "query_or_section": "政府信息公开—科技司；交通运输行业高质量数据集",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "交通运输部办公厅 国家数据局综合司关于开展交通运输行业高质量数据集建设“百数争先”创新行动的通知"
+        ],
+        "notes": "核实公告日期、原文和推荐条件；与12月9日至16日已刊正文去重，补入本期。"
       }
     ],
     "domestic_low_count_review": {
@@ -96,9 +108,21 @@
         "美国联邦贸易委员会",
         "荷兰车辆管理局",
         "西班牙公共广播电视机构",
-        "韩国科技政策及越南语政务检索"
+        "韩国科技政策及越南语政务检索",
+        "欧盟普通法院（T-15/25）",
+        "欧盟委员会（速卖通整改）"
       ],
       "limitations": "新加坡、越南进行了定向检索，未采用未经原文核验的新候选；未完成所有法域和机构的全面巡视。"
+    },
+    "supplement": {
+      "date": "2026-12-16",
+      "checked_at": "2026-12-16T14:59:54.819Z",
+      "items": [
+        "research-item-16",
+        "research-item-17",
+        "research-item-18"
+      ],
+      "reason": "23时发布巡检：补充19时版遗漏的国内政策和当期未刊欧盟制度进展。前一期正刊与补刊未见同一新增进展。"
     }
   },
   "freshness_72h_verified_ids": [
@@ -107,6 +131,7 @@
     "research-item-3",
     "research-item-4",
     "research-item-5",
+    "research-item-16",
     "research-item-6",
     "research-item-7",
     "research-item-8",
@@ -116,7 +141,9 @@
     "research-item-12",
     "research-item-13",
     "research-item-14",
-    "research-item-15"
+    "research-item-15",
+    "research-item-17",
+    "research-item-18"
   ],
   "content_verified": true,
   "publication_ready": true,
@@ -245,6 +272,31 @@
       "source_checked_at": "2026-12-16T11:02:29.695Z",
       "seven_day_dedup_checked": true,
       "deduplication_note": "与近7日简报目录及前一期正文核对，无同一新增进展。"
+    },
+    {
+      "jurisdiction": "中国",
+      "agency": "交通运输部办公厅、国家数据局综合司",
+      "title": "交通运输部、国家数据局组织申报交通运输高质量数据集项目",
+      "original_title": "交通运输部办公厅 国家数据局综合司关于开展交通运输行业高质量数据集建设“百数争先”创新行动的通知",
+      "source_url": "https://xxgk.mot.gov.cn/2020/jigou/kjs/202612/t20261211_4229660.html",
+      "fact": "12月15日，交通运输部公开交通运输行业高质量数据集建设“百数争先”创新行动通知。2027年拟先期启动约100个项目，分为关键技术攻关和建设应用推广两类。建设应用推广类原则上由交通运输数据持有单位牵头。各地方可推荐不超过15个项目，各推荐单位须于2027年1月31日前报送材料。",
+      "legal_status": "组织申报通知",
+      "event_date": "2026-12-15",
+      "source_name": "交通运输部",
+      "checked_at": "2026-12-16T14:59:54.819Z",
+      "event_key": "https://xxgk.mot.gov.cn/2020/jigou/kjs/202612/t20261211_4229660.html",
+      "background": "",
+      "outlook": "",
+      "id": "research-item-16",
+      "key": "20261216-16",
+      "date": "2026-12-15",
+      "published_date": "2026-12-15",
+      "domestic": true,
+      "url": "https://xxgk.mot.gov.cn/2020/jigou/kjs/202612/t20261211_4229660.html",
+      "source_checked": true,
+      "source_checked_at": "2026-12-16T14:59:54.819Z",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "核对12月9日至16日正文及核验记录，无同一新增进展。"
     },
     {
       "jurisdiction": "荷兰／欧盟",
@@ -495,6 +547,56 @@
       "source_checked_at": "2026-12-16T11:02:29.695Z",
       "seven_day_dedup_checked": true,
       "deduplication_note": "与近7日简报目录及前一期正文核对，无同一新增进展。"
+    },
+    {
+      "jurisdiction": "欧盟",
+      "agency": "欧盟普通法院",
+      "title": "欧盟普通法院因移送逾期撤销欧委会审查英伟达收购Run:ai的决定",
+      "original_title": "Competition: the General Court annuls the Commission’s decision to review Nvidia’s acquisition of Run:ai",
+      "source_url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf",
+      "fact": "12月16日，欧盟普通法院认定，意大利竞争主管机关具备审查这宗未达欧盟申报门槛的交易的权限，欧委会也可在收到有效移送请求后审查。但意大利提出请求超过15个工作日的期限，法院因此撤销欧委会接受移送的决定。欧委会此前已于2024年12月无条件批准该收购。",
+      "legal_status": "普通法院判决",
+      "event_date": "2026-12-16",
+      "source_name": "欧盟法院新闻稿",
+      "checked_at": "2026-12-16T14:59:54.819Z",
+      "event_key": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf",
+      "background": "",
+      "outlook": "",
+      "id": "research-item-17",
+      "key": "20261216-17",
+      "date": "2026-12-16",
+      "published_date": "2026-12-16",
+      "domestic": false,
+      "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf",
+      "source_checked": true,
+      "source_checked_at": "2026-12-16T14:59:54.819Z",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "核对12月9日至16日正文及核验记录，无同一新增进展。"
+    },
+    {
+      "jurisdiction": "欧盟",
+      "agency": "欧盟委员会",
+      "title": "欧委会接受速卖通关于平台违法商品风险的整改计划",
+      "original_title": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
+      "fact": "12月16日，欧委会宣布接受速卖通提出的整改计划。速卖通将改进违法商品传播风险的评估指标，检查推荐和广告系统是否放大风险，并加强对重复上架违法商品的商家管理。平台须在2027年9月4日前落实计划，并在落实后六个月内提交独立外部审计报告。",
+      "legal_status": "接受整改计划",
+      "event_date": "2026-12-16",
+      "source_name": "欧盟委员会",
+      "checked_at": "2026-12-16T14:59:54.819Z",
+      "event_key": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
+      "background": "",
+      "outlook": "",
+      "id": "research-item-18",
+      "key": "20261216-18",
+      "date": "2026-12-16",
+      "published_date": "2026-12-16",
+      "domestic": false,
+      "url": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
+      "source_checked": true,
+      "source_checked_at": "2026-12-16T14:59:54.819Z",
+      "seven_day_dedup_checked": true,
+      "deduplication_note": "核对12月9日至16日正文及核验记录，无同一新增进展。"
     }
   ],
   "next_actions": [
@@ -509,9 +611,9 @@
   },
   "final_html_summary": {
     "page": "articles/2026-12-16-tech-law-brief.html",
-    "items": 15,
-    "domestic": 5,
-    "foreign": 10,
+    "items": 18,
+    "domestic": 6,
+    "foreign": 12,
     "first_title": "上海发布资产管理大模型应用实践指南",
     "source_urls": [
       "https://www.chinanews.com.cn/cj/2026/12-16/10749845.shtml",
@@ -519,6 +621,7 @@
       "https://www.chinanews.com.cn/cj/shipin/2026/12-15/news1078003.shtml",
       "https://www.chinanews.com.cn/cj/2026/12-15/10749381.shtml",
       "https://www.chinanews.com.cn/cj/2026/12-16/10749608.shtml",
+      "https://xxgk.mot.gov.cn/2020/jigou/kjs/202612/t20261211_4229660.html",
       "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving",
       "https://www.gov.uk/government/publications/apples-app-certainty-and-interoperability-commitments-update/apple-commitments-update-report",
       "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
@@ -528,7 +631,9 @@
       "https://www.gov.uk/government/publications/govuk-chat-privacy-notice/govuk-chat-privacy-notice",
       "https://news.cri.cn/20261216/73d961ae-3bbf-4cc3-b0de-d7c169b2ae43.html",
       "https://www.ftc.gov/legal-library/browse/cases-proceedings/2523123-klarna-inc",
-      "https://www.rtve.es/noticias/20261215/ciberataque-redsys-tarjeta-afectada-evitar-fraudes/17359206.shtml"
+      "https://www.rtve.es/noticias/20261215/ciberataque-redsys-tarjeta-afectada-evitar-fraudes/17359206.shtml",
+      "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf",
+      "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act"
     ]
   }
 }
