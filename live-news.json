@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T20:22:05.935Z",
+  "checked_at": "2026-12-16T21:18:44.943Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "fbae1bb278ce51c48b0b",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T12:48:00-08:00",
+      "date_kind": "published",
+      "title_zh": "美国四州检察长援引现行法律起诉中美人工智能企业，要求独立安全监督并暂缓高风险模型训练和发布",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "066f79af961a404722a6",
       "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
@@ -74,6 +86,16 @@
       "date_kind": "published"
     },
     {
+      "id": "6c9fe180bd6459d4b008",
+      "title": "全国首个全流程智能执法辅助系统在穗上线",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749793.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T16:46:03+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "acb43ccfffaa77ffee40",
       "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
@@ -108,15 +130,15 @@
       "date_kind": "published"
     },
     {
-      "id": "7b1e4f4683ea56b3d403",
-      "title": "States sue AI giants to halt development of new models",
-      "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+      "id": "76a7bbcd8c797bd37b9f",
+      "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+      "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
       "source": "The Record",
       "source_id": "record",
-      "category": "人工智能治理",
+      "category": "网络安全",
       "published_at": "2026-12-16",
       "date_kind": "published",
-      "title_zh": "美国四州起诉中美人工智能企业，要求独立安全监督并暂缓高风险模型训练和发布",
+      "title_zh": "澳大利亚多家机构接连遭遇网络攻击，总理拟召集会议讨论人工智能与网络安全",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -270,18 +292,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "efb8d0597200d8959bd8",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-15T20:49:47+00:00",
-      "date_kind": "published",
-      "title_zh": "安全研究人员报告一种针对编程智能体的新型网络安全威胁",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "d7f0924d219c0d15cb9b",
       "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
@@ -336,24 +346,12 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-15T22:35:01+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "05d56bd23e1c1afa584c",
-      "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
-      "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T14:05:00+00:00",
-      "date_kind": "published",
-      "title_zh": "乌克兰查处两伙电话诈骗团伙，部分嫌疑人利用深度伪造冒充政府官员",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
