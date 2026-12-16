@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T04:23:32.001Z",
+  "checked_at": "2026-12-16T05:24:59.563Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "7bb8b418d31d612ef7b1",
+      "title": "习近平出席美国总统特朗普举行的晚宴",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749567.shtml",
+      "source_id": "cns-china",
+      "category": "芯片与算力",
+      "published_at": "2026-12-16T12:11:46+08:00",
+      "source": "中国新闻网",
+      "date_kind": "published"
+    },
     {
       "id": "210921403214c3042116",
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -72,6 +82,18 @@
       "date_kind": "published",
       "title_zh": "安全研究人员报告一种针对编程智能体的新型网络安全威胁",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "d7f0924d219c0d15cb9b",
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-15T15:00:00-05:00",
+      "title_zh": "德国发动机制造商道依茨的诊断软件更新遭供应链攻击，微软称数百家机构受影响",
+      "translation_model": "assistant-zh-v1",
+      "source": "BleepingComputer",
+      "date_kind": "published"
     },
     {
       "id": "2dd4128428d987719d4a",
@@ -252,18 +274,6 @@
       "date_kind": "published"
     },
     {
-      "id": "83d46b96bd2709573986",
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-15T03:55:30-05:00",
-      "date_kind": "published",
-      "title_zh": "研究人员发现可自行传播的恶意软件正利用微软IIS漏洞",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "c21cd2555f3203e07067",
       "title": "Barnes & Noble discloses data breach exposing customer info",
       "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
@@ -273,18 +283,6 @@
       "published_at": "2026-12-15T02:29:12-05:00",
       "date_kind": "published",
       "title_zh": "美国书商Barnes & Noble披露第三方服务商数据泄露，称客户支付信息未受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "bc03beb9cef9b4dace7e",
-      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
-      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-14T17:06:00-08:00",
-      "date_kind": "published",
-      "title_zh": "甲骨文称微软不再续租GPU集群后，已迅速以高出原价12%的价格转租给新客户",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -350,8 +348,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
