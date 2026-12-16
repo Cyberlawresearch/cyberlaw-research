@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
   "base_main_sha": "953cd2e1befe352f708c3fd3cc4de200d1d5110a",
-  "phase": "source_verification",
-  "publication_ready": false,
+  "phase": "ready_to_publish",
+  "publication_ready": true,
   "items": [
     {
       "id": "nv-cn",
@@ -18,11 +18,7 @@
       "deadline": "12月15日报道；恢复交付时间未公布。",
       "sources": [
         {
-          "label": "路透社：独家报道",
-          "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
-        },
-        {
-          "label": "路透社转载全文",
+          "label": "路透社：独家报道全文（转载）",
           "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400"
         }
       ]
@@ -41,11 +37,7 @@
       "deadline": "12月14日刊登、15日生效；条例规定从2020年9月30日起适用重新确定的个别税率。",
       "sources": [
         {
-          "label": "欧盟官方公报：执行条例（EU）2026/2713（PDF）",
-          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202602713"
-        },
-        {
-          "label": "西班牙官方公报：条例全文",
+          "label": "西班牙官方公报转载欧盟执行条例（EU）2026/2713全文",
           "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81946"
         }
       ]
@@ -202,6 +194,11 @@
   },
   "last_error": null,
   "next_actions": [
-    "逐条确认可读来源、完成近7期复核和临发终扫后发布"
-  ]
+    "顺序提交正文、首页与归档；核对main及该次Pages部署后的公开页面和来源"
+  ],
+  "checks": {
+    "dedup": "完整回读12月9日至15日7期；排除12月12日已刊量子及芯片技术规则、12月10日已刊国防授权法文本、12月15日已刊第68号公告及萨哈林许可证更新。",
+    "verified": "访问9条具体原文；两份加拿大总理府正文经网页检索全文核对；美国联邦公报全文、BOE、英国立法库、USITC和路透转载也经HTTP检查。已避开阅览时鉴权失败的链接。",
+    "final_sweep": "本轮发布前重查中美会面、芯片管制、荷兰及日韩、商务部公告，未把磋商表态当作实际协议，也未重列旧事。"
+  }
 }
