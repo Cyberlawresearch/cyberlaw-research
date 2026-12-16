@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-16",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-16-brenncke-autonomy-dark-patterns.html",
+  "target_path": "articles/2026-12-16-brenncke-autonomy-dark-patterns.html",
+  "selection": "A Theory of Exploitation for Consumer Law: Online Choice Architectures, Dark Patterns, and Autonomy Violations",
+  "bibliography": {
+    "type": "article",
+    "author": "Martin Brenncke",
+    "originalTitle": "A Theory of Exploitation for Consumer Law: Online Choice Architectures, Dark Patterns, and Autonomy Violations",
+    "journal": "Journal of Consumer Policy",
+    "year": "2024",
+    "volume": "47",
+    "issue": "1",
+    "pages": "127–164",
+    "doi": "10.1007/s10603-023-09554-7",
+    "url": "https://link.springer.com/article/10.1007/s10603-023-09554-7",
+    "cnTitle": "界面怎样损害选择自主：欧盟消费者法如何识别不当利用"
+  },
+  "versions": {
+    "full_text": "已逐节核读 Springer 正式开放全文，包括概念、五处规范、四种理论与结论。",
+    "publication": "正式版 2023-12-15 在线，2024 年 47(1) 编卷，127–164 页。"
+  },
+  "sources": [
+    "https://link.springer.com/article/10.1007/s10603-023-09554-7",
+    "https://research.aston.ac.uk/en/publications/a-theory-of-exploitation-for-consumer-law-online-choice-architect/",
+    "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "papers.html、papers-history-1.html 和递归 main 目录，核对作者、原题及 DOI",
+  "related_reading": [
+    "articles/2026-11-13-luguri-strahilevitz-shining-a-light-on-dark-patterns.html"
+  ],
+  "timeline": null,
+  "body_length": 1532,
+  "checked_at": "2026-12-16T12:06:12.867Z",
+  "base_main_sha": "87877418b4964e06179f683444c3942550b4025c",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  }
+}
