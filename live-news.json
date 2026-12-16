@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T05:24:59.563Z",
+  "checked_at": "2026-12-16T06:21:41.577Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -16,6 +16,18 @@
       "date_kind": "published"
     },
     {
+      "id": "559b11a7864c08811fde",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-15T19:42:00-08:00",
+      "date_kind": "published",
+      "title_zh": "Meta在印度推出Muse智能体，此前已将Instinct等竞争对手的智能体移出WhatsApp",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "210921403214c3042116",
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
@@ -25,18 +37,6 @@
       "published_at": "2026-12-15T23:48:41+00:00",
       "date_kind": "published",
       "title_zh": "美国保险商Allstate披露服务中断，称疑遭人工智能驱动的网络攻击",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "806193fe1593be8790f2",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T23:35:00+00:00",
-      "date_kind": "published",
-      "title_zh": "人工智能安全评估机构Goodfire完成2亿美元C轮融资，估值21亿美元",
       "translation_model": "assistant-zh-v1"
     },
     {
