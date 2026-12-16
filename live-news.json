@@ -1,10 +1,40 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T21:18:44.943Z",
-  "sources_ok": 14,
+  "checked_at": "2026-12-16T21:39:07.675230+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "1e64354fdf3d7ace9931",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-16T16:37:40-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "cd71043d7290133214f4",
+      "title": "Warner plans AI focus as Senate Intel Committee chair",
+      "url": "https://therecord.media/warner-senate-intelligence-ai",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T21:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "688d050c9b7d7e9c51c3",
+      "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+      "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-16T20:52:00+00:00",
+      "date_kind": "published"
+    },
     {
       "id": "fbae1bb278ce51c48b0b",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
@@ -12,10 +42,42 @@
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "category": "人工智能治理",
-      "published_at": "2026-12-16T12:48:00-08:00",
+      "published_at": "2026-12-16T20:48:54+00:00",
       "date_kind": "published",
       "title_zh": "美国四州检察长援引现行法律起诉中美人工智能企业，要求独立安全监督并暂缓高风险模型训练和发布",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "76a7bbcd8c797bd37b9f",
+      "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+      "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T20:43:00+00:00",
+      "date_kind": "published",
+      "title_zh": "澳大利亚多家机构接连遭遇网络攻击，总理拟召集会议讨论人工智能与网络安全",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f01c21f5df2ef6042c26",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-16T15:42:34-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "c0a2bc366fa1e4fb4196",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-16T19:13:34+00:00",
+      "date_kind": "published"
     },
     {
       "id": "066f79af961a404722a6",
@@ -30,15 +92,55 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "7b1e4f4683ea56b3d403",
+      "title": "States sue AI giants to halt development of new models",
+      "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T18:54:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "4d78e6cfa35c4916ffe5",
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-16T13:15:05-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "ea8eb6cc78eee08274df",
       "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "title_zh": "谷歌就儿童隐私案与美国FTC达成10亿美元和解协议，将允许学校关闭搜索中的AI功能",
       "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
       "source": "TechCrunch",
       "source_id": "techcrunch",
       "category": "个人信息保护",
       "published_at": "2026-12-16T09:39:00-08:00",
-      "translation_model": "assistant-zh-v1",
+      "date_kind": "published",
+      "title_zh": "谷歌就儿童隐私案与美国FTC达成10亿美元和解协议，将允许学校关闭搜索中的AI功能",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "a0b424260c08aea0cc21",
+      "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+      "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-16T17:24:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "f087f77a4acf2cfc1a3c",
+      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-16T16:03:47+00:00",
       "date_kind": "published"
     },
     {
@@ -52,6 +154,16 @@
       "date_kind": "published",
       "title_zh": "Meta落实美国多州和解，在Instagram和Facebook推出青少年使用时长提醒",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "3e6b682001d0a82b9794",
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-16T10:28:51-05:00",
+      "date_kind": "published"
     },
     {
       "id": "22171ce007e44ec9c328",
@@ -73,6 +185,16 @@
       "source_id": "cns-scroll",
       "category": "个人信息与数据",
       "published_at": "2026-12-16T21:46:43+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "70397dbb36c5089c5d86",
+      "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "source": "美国联邦贸易委员会",
+      "source_id": "ftc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-16T07:00:00-05:00",
       "date_kind": "published"
     },
     {
@@ -130,15 +252,25 @@
       "date_kind": "published"
     },
     {
-      "id": "76a7bbcd8c797bd37b9f",
-      "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
-      "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-16",
+      "id": "7a4b9d8c32e22b46aa33",
+      "title": "韩国“全民人工智能”服务正式上线",
+      "url": "https://www.chinanews.com.cn/gj/shipin/2026/12-16/news1078052.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T12:12:00+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "559b11a7864c08811fde",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-15T19:42:00-08:00",
       "date_kind": "published",
-      "title_zh": "澳大利亚多家机构接连遭遇网络攻击，总理拟召集会议讨论人工智能与网络安全",
+      "title_zh": "Meta在印度推出Muse智能体，此前已将Instinct等竞争对手的智能体移出WhatsApp",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -200,159 +332,13 @@
       "date_kind": "published",
       "title_zh": "欧委会发布《数字服务法》可信举报人指南，平台仍须自行判断内容是否违法",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "7a4b9d8c32e22b46aa33",
-      "title": "韩国“全民人工智能”服务正式上线",
-      "url": "https://www.chinanews.com.cn/gj/shipin/2026/12-16/news1078052.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16T12:12:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "559b11a7864c08811fde",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T19:42:00-08:00",
-      "date_kind": "published",
-      "title_zh": "Meta在印度推出Muse智能体，此前已将Instinct等竞争对手的智能体移出WhatsApp",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "210921403214c3042116",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T23:48:41+00:00",
-      "date_kind": "published",
-      "title_zh": "美国保险商Allstate披露服务中断，称疑遭人工智能驱动的网络攻击",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "806193fe1593be8790f2",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T23:35:00+00:00",
-      "date_kind": "published",
-      "title_zh": "参与OpenAI安全评估的Goodfire融资2亿美元，媒体称估值达21亿美元",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f6ddfd728bedd904b85e",
-      "title": "中方代表“全球治理之友小组”就人工智能发展提三点建议",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749396.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16T06:20:49+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "7726f75961dce9ef0661",
-      "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749400.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16T06:16:53+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "eecd25eb3c4af6173ab9",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T13:34:00-08:00",
-      "date_kind": "published",
-      "title_zh": "英伟达发布首款开放权重的决策模型，用于智能体的常规判断",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1eb1a0c9f2bbd2e9a92d",
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-15T15:53:52-05:00",
-      "date_kind": "published",
-      "title_zh": "西班牙支付平台Redsys披露网络安全事件，约50万张银行卡信息可能受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "d7f0924d219c0d15cb9b",
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-15T15:00:00-05:00",
-      "date_kind": "published",
-      "title_zh": "德国发动机制造商道依茨的诊断软件更新遭供应链攻击，微软称数百家机构受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "2dd4128428d987719d4a",
-      "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
-      "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-15T19:31:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国检方公布对一名中国公民的指控：涉嫌为缅甸诈骗园区提供网络服务",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "14a6436aaf2efbe57532",
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-15T11:00:30-05:00",
-      "date_kind": "published",
-      "title_zh": "趋势科技披露合作伙伴门户数据泄露，已重置受影响账号密码",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "a43de4480114e92868e2",
-      "title": "HAIC2026在京举行 展示光合AI计算全栈解决方案",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749376.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-15T22:36:35+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "29ce8b558879176634d9",
-      "title": "从“做成一单”到“做成一条通道” 海南文昌航天数据出海提速",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749381.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-15T22:35:01+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
-    "pending": 0,
+    "english": 25,
+    "translated": 14,
+    "pending": 11,
     "error": null
   }
 }
