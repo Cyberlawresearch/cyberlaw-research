@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T19:16:43.421Z",
+  "checked_at": "2026-12-16T20:22:05.935Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "066f79af961a404722a6",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-16T14:04:00-05:00",
+      "date_kind": "published",
+      "title_zh": "思科通报防火墙产品存在已遭利用的严重漏洞，敦促用户更新",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "ea8eb6cc78eee08274df",
       "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
@@ -94,6 +106,18 @@
       "category": "芯片与算力",
       "published_at": "2026-12-16T13:36:40+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "7b1e4f4683ea56b3d403",
+      "title": "States sue AI giants to halt development of new models",
+      "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16",
+      "date_kind": "published",
+      "title_zh": "美国四州起诉中美人工智能企业，要求独立安全监督并暂缓高风险模型训练和发布",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "27aa52c2bc309783193d",
@@ -324,34 +348,12 @@
       "date_kind": "published",
       "title_zh": "乌克兰查处两伙电话诈骗团伙，部分嫌疑人利用深度伪造冒充政府官员",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "4c54a2c7e8508ba133b5",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-15T12:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国CISA将两项已知遭利用漏洞纳入目录，敦促优先修复",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "4157173a5ed4fe0b9ddb",
-      "title": "“中国洋浦港”国际船舶登记智能体上线",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749044.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T16:15:02+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
   }
