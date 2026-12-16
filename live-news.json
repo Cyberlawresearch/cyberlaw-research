@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T13:17:44.816Z",
+  "checked_at": "2026-12-16T14:26:29.444Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "22171ce007e44ec9c328",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T06:00:00-08:00",
+      "date_kind": "published",
+      "title_zh": "Adobe为Photoshop和Lightroom推出关闭生成式AI功能的选项",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "71c81d4293f1f9ffdd9e",
       "title": "聚焦AI落地与风险防控 资管大模型应用指南在上海发布",
@@ -264,18 +276,6 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-15T22:35:01+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "36e8742778d84d02bfd7",
-      "title": "MetLife confirms data breach after November cyberattack",
-      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-15T14:28:43+00:00",
-      "date_kind": "published",
-      "title_zh": "美国大都会人寿确认11月网络安全事件导致数据泄露",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "05d56bd23e1c1afa584c",
