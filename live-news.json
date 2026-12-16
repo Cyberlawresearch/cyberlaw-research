@@ -35,7 +35,9 @@
       "source_id": "record",
       "category": "网络安全",
       "published_at": "2026-12-16T07:00:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "安全研究机构披露：以色列一家与国防产业有关的企业曾遭破坏性网络攻击",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "6cc565a4afdf896d6b35",
@@ -80,16 +82,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "609105b068089f967c7b",
-      "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
-      "url": "https://therecord.media/trend-micro-nemesiis-breach",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
       "id": "27aa52c2bc309783193d",
       "title": "Report: Completed acquisition by British Telecommunications Limited of TalkTalk Telecommunications Limited and Platformx Communications Limited",
       "url": "https://assets.publishing.service.gov.uk/media/6b2159b379d576f302ed269b/BT_TT_CMA_PIIIN_Report__PUBLICATION_VERSION_-2.pdf",
@@ -121,7 +113,9 @@
       "source_id": "techcrunch",
       "category": "人工智能治理",
       "published_at": "2026-12-15T23:35:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "参与OpenAI安全评估的Goodfire融资2亿美元，媒体称估值达21亿美元",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "f6ddfd728bedd904b85e",
@@ -202,16 +196,6 @@
       "date_kind": "published",
       "title_zh": "美国检方公布对一名中国公民的指控：涉嫌为缅甸诈骗园区提供网络服务",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "56c6dab42d0ee630e093",
-      "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
-      "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-15T18:26:00+00:00",
-      "date_kind": "published"
     },
     {
       "id": "4e5d57f2fd89d6c23df6",
@@ -325,7 +309,9 @@
       "source_id": "bc",
       "category": "网络安全",
       "published_at": "2026-12-15T03:55:30-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "安全研究人员发现针对微软IIS已知漏洞的自传播恶意软件",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "c21cd2555f3203e07067",
@@ -335,14 +321,16 @@
       "source_id": "bc",
       "category": "个人信息与数据",
       "published_at": "2026-12-15T02:29:12-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国书商Barnes & Noble披露第三方服务商客户数据泄露，支付信息未受影响",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 16,
-    "pending": 6,
+    "english": 20,
+    "translated": 20,
+    "pending": 0,
     "error": null
   }
 }
