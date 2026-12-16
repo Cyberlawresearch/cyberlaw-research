@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T08:19:40.511Z",
-  "sources_ok": 13,
+  "checked_at": "2026-12-16T09:22:46.921Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 3,
   "items": [
     {
       "id": "6cc565a4afdf896d6b35",
@@ -35,6 +35,18 @@
       "published_at": "2026-12-15T19:42:00-08:00",
       "date_kind": "published",
       "title_zh": "Meta在印度推出Muse智能体，此前已将Instinct等竞争对手的智能体移出WhatsApp",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "27aa52c2bc309783193d",
+      "title": "Report: Completed acquisition by British Telecommunications Limited of TalkTalk Telecommunications Limited and Platformx Communications Limited",
+      "url": "https://assets.publishing.service.gov.uk/media/6b2159b379d576f302ed269b/BT_TT_CMA_PIIIN_Report__PUBLICATION_VERSION_-2.pdf",
+      "source": "英国竞争与市场管理局",
+      "source_id": "cma",
+      "category": "平台监管",
+      "published_at": "2026-12-16",
+      "date_kind": "published",
+      "title_zh": "英国竞争与市场管理局关于英国电信收购TalkTalk和PlatformX的竞争评估报告公开",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -246,16 +258,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "d91ae3d9e55f5680c311",
-      "title": "广东制造业优化升级：23条实招让经济强省装上“新引擎”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749233.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-15T19:42:32+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "d008bb3e28feb97a5cf6",
       "title": "北京打造智能经济新形态 2030年将建成全球数字经济标杆城市",
       "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749204.shtml",
@@ -346,8 +348,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
