@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T18:23:31.026Z",
+  "checked_at": "2026-12-17T19:16:42.810Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -14,6 +14,18 @@
       "category": "芯片与算力",
       "published_at": "2026-12-18T00:03:34+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "a12bc9dd0fdde736c93c",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-17T07:21:00-08:00",
+      "date_kind": "published",
+      "title_zh": "Transluce 发布报告：独立机构难以获得面向用户的 AI 聊天机器人测试权限",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "6ff1239756d736385cf7",
@@ -78,18 +90,6 @@
       "category": "人工智能治理",
       "published_at": "2026-12-17T11:09:00+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "9fa8a75a384ef94d8e8a",
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-16T20:34:34-05:00",
-      "date_kind": "published",
-      "title_zh": "美国司法部确认旧版应急通信系统遭网络攻击，正展开调查",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "818c5768af1a0cb8c588",
@@ -188,18 +188,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "fbae1bb278ce51c48b0b",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16T20:48:54+00:00",
-      "date_kind": "published",
-      "title_zh": "美国四州起诉多家中美人工智能企业，请求法院限制五家美国企业以AI主导高风险研发",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "76a7bbcd8c797bd37b9f",
       "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
       "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
@@ -244,6 +232,16 @@
       "date_kind": "published",
       "title_zh": "美国FTC指谷歌未取得家长同意即为儿童默认开启Gemini，拟以10亿美元和解，待法院批准",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "b0d48b7a02bf2ba75213",
+      "title": "15款被约谈、26款被通报，这些APP涉诈情况突出",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749887.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "网络安全",
+      "published_at": "2026-12-16T18:12:25+08:00",
+      "date_kind": "published"
     },
     {
       "id": "71c81d4293f1f9ffdd9e",
@@ -350,8 +348,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
