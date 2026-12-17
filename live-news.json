@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T23:19:22.518Z",
+  "checked_at": "2026-12-17T00:23:57.723Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -75,6 +75,18 @@
       "published_at": "2026-12-16T20:48:54+00:00",
       "date_kind": "published",
       "title_zh": "美国四州检察长援引现行法律起诉中美人工智能企业，要求独立安全监督并暂缓高风险模型训练和发布",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "af70d9bd71e2e700b0c4",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-16T15:46:00-05:00",
+      "date_kind": "published",
+      "title_zh": "餐厅预订平台Resy发现系统异常活动后暂时下线，正调查原因",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -341,18 +353,6 @@
       "published_at": "2026-12-15T19:42:00-08:00",
       "date_kind": "published",
       "title_zh": "Meta在印度推出Muse智能体，此前已将Instinct等竞争对手的智能体移出WhatsApp",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "210921403214c3042116",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T23:48:41+00:00",
-      "date_kind": "published",
-      "title_zh": "美国保险商Allstate披露服务中断，称疑遭人工智能驱动的网络攻击",
       "translation_model": "assistant-zh-v1"
     }
   ],
