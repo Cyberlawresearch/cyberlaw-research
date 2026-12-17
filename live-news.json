@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T02:14:50.806837+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-17T03:17:44.243Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 3,
   "items": [
+    {
+      "id": "9fa8a75a384ef94d8e8a",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-16T20:34:34-05:00",
+      "date_kind": "published",
+      "title_zh": "美国司法部确认旧版应急通信系统遭网络攻击，正展开调查",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "a054b7191c8600683eac",
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
@@ -74,7 +86,7 @@
       "category": "人工智能治理",
       "published_at": "2026-12-16T20:48:54+00:00",
       "date_kind": "published",
-      "title_zh": "美国四州检察长援引现行法律起诉中美人工智能企业，要求独立安全监督并暂缓高风险模型训练和发布",
+      "title_zh": "美国四州起诉多家中美人工智能企业，请求法院限制五家美国企业以AI主导高风险研发",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -111,18 +123,6 @@
       "published_at": "2026-12-16T15:42:34-05:00",
       "date_kind": "published",
       "title_zh": "安全研究机构发现FortiWeb已修复的严重漏洞仍遭攻击者利用",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "c0a2bc366fa1e4fb4196",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-16T19:13:34+00:00",
-      "date_kind": "published",
-      "title_zh": "智能体安全企业Cyera宣布完成10亿美元融资",
       "translation_model": "assistant-zh-v1"
     },
     {
