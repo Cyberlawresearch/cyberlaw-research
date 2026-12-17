@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T09:37:24.642695+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-17T11:19:01.466Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 3,
   "items": [
+    {
+      "id": "139a8a4cd4b75b3d6f8c",
+      "title": "北京城市副中心将壮大数字经济产业 力促张家湾智算中心建成",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750401.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-17T16:50:38+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "d7c3c07179cd2963ff80",
       "title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期",
@@ -35,6 +45,18 @@
       "published_at": "2026-12-16T20:34:34-05:00",
       "date_kind": "published",
       "title_zh": "美国司法部确认旧版应急通信系统遭网络攻击，正展开调查",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "8901de2c16adeafca3bd",
+      "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+      "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-17",
+      "date_kind": "published",
+      "title_zh": "瑞士国家网络安全中心通报：12月上半月收到逾百起关键基础设施网络攻击报告",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -202,16 +224,6 @@
       "date_kind": "published"
     },
     {
-      "id": "d03c58bd485f986a7d33",
-      "title": "西北网络辟谣联盟在西安启动",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749986.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "平台监管",
-      "published_at": "2026-12-16T21:02:09+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "70397dbb36c5089c5d86",
       "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
@@ -265,18 +277,6 @@
       "published_at": "2026-12-16T03:29:14-05:00",
       "date_kind": "published",
       "title_zh": "美国网络安全机构确认VMware Tools已有修补程序的漏洞被用于勒索软件攻击",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "be2c7fd9c62ae12dc5cb",
-      "title": "Hackers target Israeli company with military ties in destructive cyberattack",
-      "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-16T07:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "安全研究机构披露：以色列一家与国防产业有关的企业曾遭破坏性网络攻击",
       "translation_model": "assistant-zh-v1"
     },
     {
