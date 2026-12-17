@@ -1,18 +1,38 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T01:24:28.614Z",
-  "sources_ok": 14,
+  "checked_at": "2026-12-17T02:14:50.806837+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "9fa8a75a384ef94d8e8a",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-16T20:34:34-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "7fbfe78b4ab79ceb5b32",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-17T00:21:58+00:00",
+      "date_kind": "published"
+    },
     {
       "id": "a054b7191c8600683eac",
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
       "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
       "source": "BleepingComputer",
       "source_id": "bc",
-      "category": "个人信息保护",
-      "published_at": "2026-12-16T17:32:00-05:00",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-16T17:32:21-05:00",
       "date_kind": "published",
       "title_zh": "欧米茄通报网店客户数据泄露，称银行卡信息及密码未受影响",
       "translation_model": "assistant-zh-v1"
@@ -138,6 +158,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "7b1e4f4683ea56b3d403",
+      "title": "States sue AI giants to halt development of new models",
+      "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T18:54:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "4d78e6cfa35c4916ffe5",
       "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
       "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
@@ -172,6 +202,16 @@
       "date_kind": "published",
       "title_zh": "网络攻击导致美国奥马哈市和道格拉斯县部分政府办公室关闭",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f087f77a4acf2cfc1a3c",
+      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-16T16:03:47+00:00",
+      "date_kind": "published"
     },
     {
       "id": "d03961aee73e1cc716d3",
@@ -240,6 +280,26 @@
       "date_kind": "published"
     },
     {
+      "id": "70397dbb36c5089c5d86",
+      "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "source": "美国联邦贸易委员会",
+      "source_id": "ftc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-16T07:00:00-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "5d490b5b0726077fa822",
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "source": "美国CISA",
+      "source_id": "cisa-alerts",
+      "category": "网络安全",
+      "published_at": "2026-12-16T12:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "71c81d4293f1f9ffdd9e",
       "title": "聚焦AI落地与风险防控 资管大模型应用指南在上海发布",
       "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749845.shtml",
@@ -258,18 +318,6 @@
       "category": "人工智能治理",
       "published_at": "2026-12-16T16:46:03+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "acb43ccfffaa77ffee40",
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-16T03:29:14-05:00",
-      "date_kind": "published",
-      "title_zh": "美国CISA更新预警：VMware Tools一项已知漏洞已被用于勒索软件攻击",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "be2c7fd9c62ae12dc5cb",
@@ -292,71 +340,13 @@
       "category": "芯片与算力",
       "published_at": "2026-12-16T13:36:40+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "7a4b9d8c32e22b46aa33",
-      "title": "韩国“全民人工智能”服务正式上线",
-      "url": "https://www.chinanews.com.cn/gj/shipin/2026/12-16/news1078052.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16T12:12:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "559b11a7864c08811fde",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T19:42:00-08:00",
-      "date_kind": "published",
-      "title_zh": "Meta在印度推出Muse智能体，此前已将Instinct等竞争对手的智能体移出WhatsApp",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "27aa52c2bc309783193d",
-      "title": "Report: Completed acquisition by British Telecommunications Limited of TalkTalk Telecommunications Limited and Platformx Communications Limited",
-      "url": "https://assets.publishing.service.gov.uk/media/6b2159b379d576f302ed269b/BT_TT_CMA_PIIIN_Report__PUBLICATION_VERSION_-2.pdf",
-      "source": "英国竞争与市场管理局",
-      "source_id": "cma",
-      "category": "平台监管",
-      "published_at": "2026-12-16",
-      "date_kind": "published",
-      "title_zh": "英国竞争与市场管理局关于英国电信收购TalkTalk和PlatformX的竞争评估报告公开",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "41c7e98d31e45cacc257",
-      "title": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台监管",
-      "published_at": "2026-12-16",
-      "date_kind": "published",
-      "title_zh": "欧委会接受全球速卖通关于平台违法商品风险的整改计划",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "84c7488b5c0d9c7b5846",
-      "title": "Scottish health board warned twice before hackers stole two decades of patient data",
-      "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-16",
-      "date_kind": "published",
-      "title_zh": "英国信息监管机构因患者数据泄露对苏格兰一家卫生机构罚款10.29万英镑",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 23,
-    "translated": 23,
-    "pending": 0,
+    "english": 24,
+    "translated": 18,
+    "pending": 6,
     "error": null
   }
 }
