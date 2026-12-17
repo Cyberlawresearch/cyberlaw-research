@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T00:23:57.723Z",
+  "checked_at": "2026-12-17T01:24:28.614Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -220,6 +220,26 @@
       "date_kind": "published"
     },
     {
+      "id": "3f2d2b35ff1727f342b4",
+      "title": "SCNet科学智能体生态联盟成立 专家建言将AI能力送到末端",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749994.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T21:09:39+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "d03c58bd485f986a7d33",
+      "title": "西北网络辟谣联盟在西安启动",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749986.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "平台监管",
+      "published_at": "2026-12-16T21:02:09+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "71c81d4293f1f9ffdd9e",
       "title": "聚焦AI落地与风险防控 资管大模型应用指南在上海发布",
       "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749845.shtml",
@@ -274,6 +294,28 @@
       "date_kind": "published"
     },
     {
+      "id": "7a4b9d8c32e22b46aa33",
+      "title": "韩国“全民人工智能”服务正式上线",
+      "url": "https://www.chinanews.com.cn/gj/shipin/2026/12-16/news1078052.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T12:12:00+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "559b11a7864c08811fde",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-15T19:42:00-08:00",
+      "date_kind": "published",
+      "title_zh": "Meta在印度推出Muse智能体，此前已将Instinct等竞争对手的智能体移出WhatsApp",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "27aa52c2bc309783193d",
       "title": "Report: Completed acquisition by British Telecommunications Limited of TalkTalk Telecommunications Limited and Platformx Communications Limited",
       "url": "https://assets.publishing.service.gov.uk/media/6b2159b379d576f302ed269b/BT_TT_CMA_PIIIN_Report__PUBLICATION_VERSION_-2.pdf",
@@ -308,58 +350,12 @@
       "date_kind": "published",
       "title_zh": "英国信息监管机构因患者数据泄露对苏格兰一家卫生机构罚款10.29万英镑",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ceed1e59aaf75682e620",
-      "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
-      "url": "https://therecord.media/czech-republic-cyberattack-babis",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-16",
-      "date_kind": "published",
-      "title_zh": "捷克总理称内政部网络安全事件暴露长期防护失误",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "79821f7405938a973985",
-      "title": "Guidelines on trusted flaggers under the Digital Services Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台监管",
-      "published_at": "2026-12-16",
-      "date_kind": "published",
-      "title_zh": "欧委会发布《数字服务法》可信举报人指南，平台仍须自行判断内容是否违法",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "7a4b9d8c32e22b46aa33",
-      "title": "韩国“全民人工智能”服务正式上线",
-      "url": "https://www.chinanews.com.cn/gj/shipin/2026/12-16/news1078052.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16T12:12:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "559b11a7864c08811fde",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T19:42:00-08:00",
-      "date_kind": "published",
-      "title_zh": "Meta在印度推出Muse智能体，此前已将Instinct等竞争对手的智能体移出WhatsApp",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 25,
-    "translated": 25,
+    "english": 23,
+    "translated": 23,
     "pending": 0,
     "error": null
   }
