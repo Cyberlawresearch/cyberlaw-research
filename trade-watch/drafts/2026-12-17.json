@@ -1,45 +1,9 @@
 {
   "date": "2026-12-17",
   "base_main_sha": "508859ab18edda95a73524e6b684f32a51e8db01",
-  "phase": "checking",
-  "publication_ready": false,
+  "phase": "verified",
+  "publication_ready": true,
   "items": [
-    [
-      "entity-list",
-      "美国",
-      "出口管制",
-      5,
-      "美国两党参议员提案：实体清单列名建议久拖未决须向国会通报",
-      "美国参议院｜法案提出",
-      "12月15日，美国参议员皮特·里基茨与凯瑟琳·科尔特斯·马斯托提出《2026年实体清单透明度法案》（S.5970），交参议院银行、住房和城市事务委员会审议。按提案，跨部门列名建议45日未获最终决定且未撤回、遭否决但仍有参与机构支持，或在提议机构反对下撤回，商务部长须在最早触发情形发生后15日内向国会相关委员会通报；仍悬而未决的建议每90日更新。",
-      "提案不设自动列名机制，现有许可义务不变。半导体、设备和算力供应商签新单时应按实际名单、最终用户和用途判断，不把国会通报或列名建议当作执照条件；对待交付订单可约定名单变化后的暂停和复核。",
-      "法案原文",
-      "https://www.ricketts.senate.gov/wp-content/uploads/2026/12/Entity-List-Transparency-Act.pdf"
-    ],
-    [
-      "novogene",
-      "美国",
-      "名单变更",
-      5,
-      "美国国防部将诺禾致源移出第1260H条名单",
-      "美国国防部｜正式除名",
-      "12月16日刊登的联邦公报通知宣布将诺禾致源（Novogene Co., Ltd.）移出最新第1260H条名单，称该决定为遵循联邦哥伦比亚特区巡回上诉法院8月18日的禾赛科技案判决，并保留基于额外或补充依据重新列名的权力。",
-      "美国交易方可更新第1260H条筛查及涉及该名单的采购审查记录。第1260H条名单与商务部实体清单等制度相互独立，不应在筛查系统里一并解除其他命中项。",
-      "美国《联邦公报》通知",
-      "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/FR-2026-12-16.pdf#page=54"
-    ],
-    [
-      "uk-lldpe",
-      "英国",
-      "贸易救济",
-      4,
-      "英国对美国线性低密度聚乙烯实施临时反倾销担保",
-      "英国商业与贸易部｜临时措施",
-      "英国12月16日发布第2026/35号公告，对美国原产的涉案线性低密度聚乙烯自12月17日起要求担保。雪佛龙菲利普斯化工适用13.03%，埃克森美孚集团13.22%，其他出口商48.16%。可用银行保函、保证债券或现金；临时措施最长六个月，终局措施提前实施则提前结束。",
-      "从美国采购树脂并向英国发运的贸易商须把担保占款计入落地成本。适用指定企业税率须提交符合规定的商业发票及声明，否则按48.16%计提；措施不适用于中国原产涉案货物。",
-      "英国第2026/35号公告",
-      "https://www.gov.uk/government/publications/trade-remedies-notice-linear-low-density-polyethylene-from-the-usa/trade-remedies-notice-202635-provisional-anti-dumping-duty-on-lldpe-originating-from-the-usa"
-    ],
     [
       "us-connected",
       "美国",
@@ -71,6 +35,34 @@
         "欧盟理事会：签署和临时适用程序",
         "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
       ]
+    ],
+    [
+      "entity-list",
+      "美国",
+      "出口管制",
+      5,
+      "美国两党参议员提案：实体清单列名建议久拖未决须向国会通报",
+      "美国参议院｜法案提出",
+      "12月15日，美国参议员皮特·里基茨与凯瑟琳·科尔特斯·马斯托提出《2026年实体清单透明度法案》（S.5970），交参议院银行、住房和城市事务委员会审议。按提案，跨部门列名建议45日未获最终决定且未撤回、遭否决但仍有参与机构支持，或在提议机构反对下撤回，商务部长须在最早触发情形发生后15日内向国会相关委员会通报；仍悬而未决的建议每90日更新。",
+      "提案不设自动列名机制，现有许可义务不变。半导体、设备和算力供应商签新单时应按实际名单、最终用户和用途判断，不把国会通报或列名建议当作执照条件；对待交付订单可约定名单变化后的暂停和复核。",
+      "法案原文",
+      "https://www.ricketts.senate.gov/wp-content/uploads/2026/12/Entity-List-Transparency-Act.pdf",
+      [
+        "美国《国会记录》：S.5970",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15.pdf#page=127"
+      ]
+    ],
+    [
+      "novogene",
+      "美国",
+      "名单变更",
+      5,
+      "美国国防部将诺禾致源移出第1260H条名单",
+      "美国国防部｜正式除名",
+      "12月16日刊登的联邦公报通知宣布将诺禾致源（Novogene Co., Ltd.）移出最新第1260H条名单，称该决定为遵循联邦哥伦比亚特区巡回上诉法院8月18日的禾赛科技案判决，并保留基于额外或补充依据重新列名的权力。",
+      "美国交易方可更新第1260H条筛查及涉及该名单的采购审查记录。第1260H条名单与商务部实体清单等制度相互独立，不应在筛查系统里一并解除其他命中项。",
+      "美国《联邦公报》通知",
+      "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/FR-2026-12-16.pdf#page=54"
     ],
     [
       "eu-pva-review",
@@ -110,7 +102,19 @@
       "12月16日，欧盟委员会依据C/2026/6565号公告启动反倾销调查。法方海关通知确认涉案产品为聚四亚甲基醚二醇（PTMEG），又称聚四氢呋喃，涉及中国大陆、台湾地区及越南三个来源地。立案不等于认定倾销，也没有设定终局税率。",
       "向欧盟供货的原料生产商和氨纶供应链买方可立即核对原产地、交易及成本记录，并通过案件公告确认抽样与答卷时间；把越南货源简单当作不涉案的替代来源也不妥。",
       "法国海关：C/2026/6565涉案进口通知",
-      "https://www.douane.gouv.fr/sites/default/files/2026-12/16/2026-185%20Avis%20aux%20importateurs%20de%20polyt%C3%A9tram%C3%A9thyl%C3%A8ne%20%C3%A9ther%20glycol%20%28PTMEG%29%20originaire%20de%20la%20R%C3%A9publique%20populaire%20de%20Chine%2C%20de%20Ta%C3%AFwan%20et%20du%20Vi%C3%AAt%20Nam.pdf"
+      "https://www.douane.gouv.fr/sites/default/files/2026-12/16/2026-185%20Avis%20aux%20importateurs%20de%20polyt%C3%A9tram%C3%A9thyl%C3%A8ne%20%C3%A9ther%20glycol%20(PTMEG)%20originaire%20de%20la%20R%C3%A9publique%20populaire%20de%20Chine,%20de%20Ta%C3%AFwan%20et%20du%20Vi%C3%AAt%20Nam.pdf"
+    ],
+    [
+      "uk-lldpe",
+      "英国",
+      "贸易救济",
+      4,
+      "英国对美国线性低密度聚乙烯实施临时反倾销担保",
+      "英国商业与贸易部｜临时措施",
+      "英国12月16日发布第2026/35号公告，对美国原产的涉案线性低密度聚乙烯自12月17日起要求担保。雪佛龙菲利普斯化工适用13.03%，埃克森美孚集团13.22%，其他出口商48.16%。可用银行保函、保证债券或现金；临时措施最长六个月，终局措施提前实施则提前结束。",
+      "从美国采购树脂并向英国发运的贸易商须把担保占款计入落地成本。适用指定企业税率须提交符合规定的商业发票及声明，否则按48.16%计提；措施不适用于中国原产涉案货物。",
+      "英国第2026/35号公告",
+      "https://www.gov.uk/government/publications/trade-remedies-notice-linear-low-density-polyethylene-from-the-usa/trade-remedies-notice-202635-provisional-anti-dumping-duty-on-lldpe-originating-from-the-usa"
     ],
     [
       "eu-recycled-plastic",
@@ -119,7 +123,7 @@
       4,
       "欧盟统一再生塑料终止废物属性的认定条件",
       "欧盟委员会｜执行条例公布",
-      "12月16日，欧盟刊登执行条例（EU）2026/2737，自2027年7月1日起适用。条例规定了特定再生塑料脱离废物监管的输入、处理、成品和质量管理条件；成品异物低于干重1.9%是其中一项。生产商或进口商须按批签发电子符合性声明，传递给下一环节并至少保存五年。",
+      "12月16日，欧盟刊登执行条例（EU）2026/2737，自2027年7月1日起适用。条例规定了特定再生塑料脱离废物监管的输入、处理、成品和质量管理条件；成品异物低于干重1.9%是其中一项。生产商或进口商须按票货物签发电子符合性声明，传递给下一环节并至少保存五年。",
       "向欧盟供应再生塑料的企业应提前验证批次检测、可追溯记录及进口商所需的电子声明。未满足全部条件的货物不能只凭杂质检测作为非废物报运，仍需核对废物运输规则。",
       "欧盟公报：执行条例（EU）2026/2737",
       "https://publications.europa.eu/resource/cellar/4f39c9e2-f8f1-11f1-b38b-01aa75ed71a1.0006.01/DOC_1"
@@ -137,18 +141,6 @@
       "https://www.canada.ca/en/department-finance/programs/consultations/2026/consultation-potentialeasures-strengthen-canada-trade-remedy-system-improve-administrative-efficiency.html"
     ],
     [
-      "kr-jp-packaging",
-      "韩国、日本",
-      "半导体供应链",
-      3,
-      "韩国产业通商部否认政府参与协调SK海力士日本后道工厂",
-      "韩国产业通商部｜主管部门澄清",
-      "12月16日，韩国产业通商部回应有关SK海力士拟在日本宫城县新建半导体后道工厂的报道，表示韩国政府未就该事项与日本政府或企业磋商、协调。澄清针对韩国政府是否介入，并不等于公司已确认或放弃投资，也未公布新增许可或补贴。",
-      "封装设备及材料供应商不宜将媒体所报地点和产能作为订单依据；谈判中可把设备交付和备货安排与实际立项、项目审批或有约束力的采购订单挂钩。",
-      "韩国产业通商部：12月16日说明",
-      "https://www.motir.go.kr/kor/article/ATCLe0854704d/172549/view"
-    ],
-    [
       "us-colombia",
       "美国、哥伦比亚",
       "贸易协定",
@@ -159,11 +151,37 @@
       "向哥伦比亚出口汽车及医疗器械的中国企业不会随框架自动获得同等待遇，编制报价时仍应按现行认证和关税规则计算；美国同类商品进入当地市场的手续和相对成本可能变化。",
       "美国贸易代表办公室：框架要点",
       "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade"
+    ],
+    [
+      "kr-jp-packaging",
+      "韩国、日本",
+      "半导体供应链",
+      3,
+      "韩国产业通商部否认政府参与协调SK海力士日本后道工厂",
+      "韩国产业通商部｜主管部门澄清",
+      "12月16日，韩国产业通商部回应有关SK海力士拟在日本宫城县新建半导体后道工厂的报道，表示韩国政府未就该事项与日本政府或企业磋商、协调。澄清针对韩国政府是否介入，并不等于公司已确认或放弃投资，也未公布新增许可或补贴。",
+      "封装设备及材料供应商不宜将媒体所报地点和产能作为订单依据；谈判中可把设备交付和备货安排与实际立项、项目审批或有约束力的采购订单挂钩。",
+      "韩国产业通商部：12月16日说明",
+      "https://www.motir.go.kr/kor/article/ATCLe0854704d/172549/view"
     ]
   ],
-  "coverage": {},
+  "coverage": {
+    "US": "GovInfo、BIS、美国众议院、USTR、OFAC",
+    "EU": "欧盟公报、欧盟理事会、法国海关",
+    "UK": "TRA及商业与贸易部贸易救济公告",
+    "Japan": "经产省来源检索、韩国官方刊载日韩对话及新澄清",
+    "Korea": "韩国产业通商部",
+    "India": "印度DGTR、欧印联合公报",
+    "Canada": "加拿大财政部、政府公告",
+    "Australia": "ATRC登记及澳大利亚总理府",
+    "China": "商务部、贸易救济信息网",
+    "Netherlands": "荷兰政府公告及ASML专题反查",
+    "duplicates_checked_against": "2026-12-10至16日完整正文",
+    "terminal_sweep_at": "2026-12-17T00:59:54.485Z",
+    "source_count": 16
+  },
   "last_error": null,
   "next_actions": [
-    "校对正文、原文链接及最新阶段，再写入正式期刊"
+    "写入正文、首页、归档并验收 Pages"
   ]
 }
