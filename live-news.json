@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T14:21:40.710Z",
+  "checked_at": "2026-12-17T15:22:33.217Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -94,6 +94,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "6ff1239756d736385cf7",
+      "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+      "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-17",
+      "date_kind": "published",
+      "title_zh": "意大利两家奢侈品牌调查疑似勒索软件事件，数据是否外泄尚待核实",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "be112f803d70aa70bb8d",
       "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
       "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
@@ -103,18 +115,6 @@
       "published_at": "2026-12-16T14:30:00-08:00",
       "date_kind": "published",
       "title_zh": "特斯拉申请在加州公共道路测试无人驾驶汽车，加州车管局确认正在审查",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1e64354fdf3d7ace9931",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-16T16:37:40-05:00",
-      "date_kind": "published",
-      "title_zh": "住宿预订平台Hostelworld通报数据泄露，住客预订和联系信息可能外泄",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -175,18 +175,6 @@
       "published_at": "2026-12-16T14:04:00-05:00",
       "date_kind": "published",
       "title_zh": "思科通报防火墙产品存在已遭利用的严重漏洞，敦促用户更新",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "a0b424260c08aea0cc21",
-      "title": "City of Omaha and surrounding county government offices closed after cyberattack",
-      "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-16T17:24:00+00:00",
-      "date_kind": "published",
-      "title_zh": "网络攻击导致美国奥马哈市和道格拉斯县部分政府办公室关闭",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -345,6 +333,18 @@
       "published_at": "2026-12-15",
       "date_kind": "published",
       "title_zh": "英国首相办公室披露十年计划的人工智能安排，拟为公共服务重要决定保留人工纠错渠道",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "3b9b77ab4d14304d11f3",
+      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+      "source": "美国《联邦公报》",
+      "source_id": "federal-register-bis",
+      "category": "芯片与算力",
+      "published_at": "2026-12-15",
+      "date_kind": "published",
+      "title_zh": "美国商务部对指定量子及半导体设备、软件和技术实施全球许可要求",
       "translation_model": "assistant-zh-v1"
     }
   ],
