@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T19:16:42.810Z",
+  "checked_at": "2026-12-17T20:21:36.539Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "aa3ea7c82288f40e2443",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-17T09:42:00-08:00",
+      "date_kind": "published",
+      "title_zh": "美国参议院两党议员要求英伟达董事长及三名董事就芯片涉嫌转运赴华公开作证",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "cedb1ec9171715fd2fe0",
       "title": "欧盟对俄罗斯发起第22轮制裁",
@@ -92,6 +104,18 @@
       "date_kind": "published"
     },
     {
+      "id": "e4ecb6da9d95a11243b9",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-17",
+      "date_kind": "published",
+      "title_zh": "Redis 确认开发系统安全事件导致 26 个客户数据库的备份数据外泄",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "818c5768af1a0cb8c588",
       "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
       "url": "https://therecord.media/canada-alberta-cyberattack-data",
@@ -161,18 +185,6 @@
       "published_at": "2026-12-16T17:32:21-05:00",
       "date_kind": "published",
       "title_zh": "欧米茄通报网店客户数据泄露，称银行卡信息及密码未受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "be112f803d70aa70bb8d",
-      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "自动驾驶监管",
-      "published_at": "2026-12-16T14:30:00-08:00",
-      "date_kind": "published",
-      "title_zh": "特斯拉申请在加州公共道路测试无人驾驶汽车，加州车管局确认正在审查",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -319,18 +331,6 @@
       "published_at": "2026-12-16",
       "date_kind": "published",
       "title_zh": "日本趋势科技通报合作伙伴门户数据泄露，已重置受影响账户密码",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "d4e81427eba6e8795501",
-      "title": "Prime Minister: Plan for Britain will treat AI as foundational to the economy",
-      "url": "https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy",
-      "source": "英国科学创新与技术部",
-      "source_id": "dsit",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15",
-      "date_kind": "published",
-      "title_zh": "英国首相办公室披露十年计划的人工智能安排，拟为公共服务重要决定保留人工纠错渠道",
       "translation_model": "assistant-zh-v1"
     },
     {
