@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T13:22:38.858Z",
+  "checked_at": "2026-12-17T14:21:40.710Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "068d50bdc6cfe5dbb84c",
+      "title": "北京亦庄深入实施“人工智能+”行动 力争2030年智能经济产业规模突破4000亿元",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750709.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-17T21:55:42+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "139a8a4cd4b75b3d6f8c",
       "title": "北京城市副中心将壮大数字经济产业 力促张家湾智算中心建成",
@@ -60,15 +70,27 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "a054b7191c8600683eac",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-16T17:32:21-05:00",
+      "id": "10cce1e3ee91f3fa553d",
+      "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台监管",
+      "published_at": "2026-12-17",
       "date_kind": "published",
-      "title_zh": "欧米茄通报网店客户数据泄露，称银行卡信息及密码未受影响",
+      "title_zh": "欧委会认定TikTok未妥善应对成瘾性设计风险，依据《数字服务法》罚款19.1亿欧元",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "a6bbe617fdb1af77433f",
+      "title": "Germany commandeers Android malware to alert victims to device infections",
+      "url": "https://therecord.media/germany-android-malware-infection",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-17",
+      "date_kind": "published",
+      "title_zh": "德国联邦信息安全局首次在受感染的安卓设备上直接向用户发出警告",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -156,18 +178,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "4d78e6cfa35c4916ffe5",
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-16T13:15:05-05:00",
-      "date_kind": "published",
-      "title_zh": "研究人员披露存在约24年的甲骨文数据库严重漏洞，厂商已发布修复",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "a0b424260c08aea0cc21",
       "title": "City of Omaha and surrounding county government offices closed after cyberattack",
       "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
@@ -189,18 +199,6 @@
       "published_at": "2026-12-16T07:34:00-08:00",
       "date_kind": "published",
       "title_zh": "Meta落实美国多州和解，在Instagram和Facebook推出青少年使用时长提醒",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "3e6b682001d0a82b9794",
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-16T10:28:51-05:00",
-      "date_kind": "published",
-      "title_zh": "美国CISA警告：VMware vCenter Server和ONLYOFFICE Workspace各有一项严重漏洞已遭利用",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -352,8 +350,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
