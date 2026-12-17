@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T03:17:44.243Z",
+  "checked_at": "2026-12-17T04:22:19.254Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -186,18 +186,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "22171ce007e44ec9c328",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16T06:00:00-08:00",
-      "date_kind": "published",
-      "title_zh": "Adobe为Photoshop和Lightroom推出关闭生成式AI功能的选项",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "df1bf1631dea5a689637",
       "title": "北京朝阳打造全球首个数据商务区 面向全域业态开放场景供给",
       "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750038.shtml",
@@ -284,16 +272,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "6cc565a4afdf896d6b35",
-      "title": "海口江东新区：修飞机“老把式”，造芯片“新面孔”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749608.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-16T13:36:40+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "7a4b9d8c32e22b46aa33",
       "title": "韩国“全民人工智能”服务正式上线",
       "url": "https://www.chinanews.com.cn/gj/shipin/2026/12-16/news1078052.shtml",
@@ -350,12 +328,36 @@
       "date_kind": "published",
       "title_zh": "欧委会发布《数字服务法》可信举报人指南，平台仍须自行判断内容是否违法",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "84c7488b5c0d9c7b5846",
+      "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+      "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-16",
+      "date_kind": "published",
+      "title_zh": "英国数据保护监管机构就患者数据泄露对苏格兰一家公共卫生委员会罚款10.29万英镑",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "609105b068089f967c7b",
+      "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+      "url": "https://therecord.media/trend-micro-nemesiis-breach",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-16",
+      "date_kind": "published",
+      "title_zh": "日本趋势科技通报合作伙伴门户数据泄露，已重置受影响账户密码",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 23,
-    "translated": 23,
+    "english": 24,
+    "translated": 24,
     "pending": 0,
     "error": null
   }
