@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T22:17:59.131Z",
+  "checked_at": "2026-12-17T23:22:36.913Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "92a3a67a6a2dcc051846",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-17T14:55:00-08:00",
+      "date_kind": "published",
+      "title_zh": "特斯拉无人驾驶出租车在得州发生碰撞，美国交通安全监管机构尚未启动正式调查",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "6336f4b7be6d8b1f50ab",
       "title": "Mercor acknowledges customers paused projects after security incident",
@@ -186,18 +198,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "8901de2c16adeafca3bd",
-      "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
-      "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-17",
-      "date_kind": "published",
-      "title_zh": "瑞士国家网络安全中心通报：12月上半月收到逾百起关键基础设施网络攻击报告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "10cce1e3ee91f3fa553d",
       "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
@@ -296,6 +296,18 @@
       "date_kind": "published"
     },
     {
+      "id": "7b1e4f4683ea56b3d403",
+      "title": "States sue AI giants to halt development of new models",
+      "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16",
+      "date_kind": "published",
+      "title_zh": "美国四州起诉多家人工智能企业，请求法院暂停高风险模型训练与发布并引入独立评估",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "41c7e98d31e45cacc257",
       "title": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act",
       "url": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
@@ -317,18 +329,6 @@
       "published_at": "2026-12-16",
       "date_kind": "published",
       "title_zh": "欧委会发布《数字服务法》可信举报人指南，平台仍须自行判断内容是否违法",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "84c7488b5c0d9c7b5846",
-      "title": "Scottish health board warned twice before hackers stole two decades of patient data",
-      "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-16",
-      "date_kind": "published",
-      "title_zh": "英国数据保护监管机构就患者数据泄露对苏格兰一家公共卫生委员会罚款10.29万英镑",
       "translation_model": "assistant-zh-v1"
     },
     {
