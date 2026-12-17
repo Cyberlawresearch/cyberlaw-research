@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T11:19:01.466Z",
+  "checked_at": "2026-12-17T12:17:39.229Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -268,18 +268,6 @@
       "date_kind": "published"
     },
     {
-      "id": "acb43ccfffaa77ffee40",
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-16T03:29:14-05:00",
-      "date_kind": "published",
-      "title_zh": "美国网络安全机构确认VMware Tools已有修补程序的漏洞被用于勒索软件攻击",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "7a4b9d8c32e22b46aa33",
       "title": "韩国“全民人工智能”服务正式上线",
       "url": "https://www.chinanews.com.cn/gj/shipin/2026/12-16/news1078052.shtml",
@@ -347,6 +335,18 @@
       "published_at": "2026-12-16",
       "date_kind": "published",
       "title_zh": "日本趋势科技通报合作伙伴门户数据泄露，已重置受影响账户密码",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "d4e81427eba6e8795501",
+      "title": "Prime Minister: Plan for Britain will treat AI as foundational to the economy",
+      "url": "https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy",
+      "source": "英国科学创新与技术部",
+      "source_id": "dsit",
+      "category": "人工智能治理",
+      "published_at": "2026-12-15",
+      "date_kind": "published",
+      "title_zh": "英国首相办公室披露十年计划的人工智能安排，拟为公共服务重要决定保留人工纠错渠道",
       "translation_model": "assistant-zh-v1"
     }
   ],
