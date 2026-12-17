@@ -3,9 +3,9 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-17-tech-law-brief.html",
-  "updated_at": "2026-12-17T11:09:29.177Z",
+  "updated_at": "2026-12-17T11:16:18.479Z",
   "base_main_sha": "fc1e800f2ad6f796eff1ab5f412fabf30a4402b4",
-  "phase": "deployment_check",
+  "phase": "completed",
   "news_count": 17,
   "items": [
     {
@@ -455,15 +455,18 @@
       "limitations": "已对美欧英日韩、越南原文查证；新加坡定向检索获得的可溯原公告超出当期时效，其余扩展法域和来源未全面巡视。"
     }
   },
-  "next_actions": [
-    "跟踪正文对应的 Pages 部署及线上读者入口"
-  ],
+  "next_actions": [],
   "last_error": null,
   "publication": {
-    "status": "COMMITTED",
+    "status": "ONLINE_VERIFIED",
     "commit_sha": "da0ef8b17a9da8ce0665448f1a9488b8599c68a0",
     "pages_run_id": 50038881586,
-    "online_verified": null
+    "online_verified": true,
+    "pages_result": "success",
+    "verified_at": "2026-12-17T11:16:18.479Z",
+    "verified_by": "实际发布后的 Pages current-columns 和桌面、移动端 Chromium 阅读测试通过；云端直接 HTTP 探测超时不作为成功证据。",
+    "article_url": "https://cyberlawresearch.github.io/cyberlaw-research/articles/2026-12-17-tech-law-brief.html",
+    "pages_run_url": "https://github.com/Cyberlawresearch/cyberlaw-research/actions/runs/50038881586"
   },
   "mode": "fact_only",
   "analysis_pending": true,
