@@ -3,9 +3,9 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-17-tech-law-brief.html",
-  "updated_at": "2026-12-17T11:08:34.205Z",
+  "updated_at": "2026-12-17T11:09:29.177Z",
   "base_main_sha": "fc1e800f2ad6f796eff1ab5f412fabf30a4402b4",
-  "phase": "publishing",
+  "phase": "deployment_check",
   "news_count": 17,
   "items": [
     {
@@ -460,9 +460,9 @@
   ],
   "last_error": null,
   "publication": {
-    "status": "READY",
-    "commit_sha": null,
-    "pages_run_id": null,
+    "status": "COMMITTED",
+    "commit_sha": "da0ef8b17a9da8ce0665448f1a9488b8599c68a0",
+    "pages_run_id": 50038881586,
     "online_verified": null
   },
   "mode": "fact_only",
