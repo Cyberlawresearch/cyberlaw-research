@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-17",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-17-new-works.html",
+  "page_blob_sha": "fb3c909e660f0d6e134a0d3696fb8513c8da9463",
+  "newworks_count": 3,
+  "checked_at": "2026-12-17T12:37:21.116Z",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "github_code_search_done": false,
+    "exhaustive_historical_body_scan": true,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "scope": "new-works.html、new-works-history.html、main 全部108期新作正文及仓库既有 newworks 核验记录；按DOI、原题、作者及版本核对。",
+    "excluded": "已刊的德国AI监管论文、Guild与Barclay论文、Ryberg专著及越南个人数据法论文不重复选用。"
+  },
+  "items": [
+    {
+      "cn_title": "人工智能介入裁判，哪些职能不宜交给系统",
+      "short": "人工智能参与裁判的边界",
+      "author": "Shu Li、Alberto Quintavalla、Orlin Yalnazov",
+      "original_title": "The scope of AI in adjudication",
+      "journal": "Cambridge Forum on AI: Law and Governance",
+      "publisher": "Cambridge University Press",
+      "publication_date": "2026-12-16",
+      "volume": "2",
+      "article_number": "e30",
+      "doi": "10.1017/cfl.2026.10078",
+      "publisher_page": "https://www.cambridge.org/core/journals/cambridge-forum-on-ai-law-and-governance/article/scope-of-ai-in-adjudication/C5B60AE93F17816C387DFDEA8E053410",
+      "type": "article",
+      "summary": "作者不把法院采用人工智能理解为全用或不用，而把自动化程度放在连续谱上。文章分别讨论主持庭审、认定事实和在新案中发展判例等能力限制，以及理由不能说明、裁判缺乏调整余地等规范风险。这样划分后，论证的重点就不再是抽象地支持或反对自动裁判，而是说明哪项职能可以交由系统、在扩大使用之前应先解决哪些问题。",
+      "year": 2026,
+      "version": "期刊正式版",
+      "source_access": "出版社开放正文"
+    },
+    {
+      "cn_title": "临床人工智能协作治理如何让受影响者参与决策",
+      "short": "临床人工智能的协作治理",
+      "author": "Rahel Gubser、Jörg Pohle",
+      "original_title": "Towards Better Collaborative Governance of AI Systems Development and Use – the CoAIG Framework",
+      "journal": "Digital Society",
+      "publisher": "Springer Nature",
+      "publication_date": "2026-12-03",
+      "volume": "5",
+      "article_number": "63",
+      "doi": "10.1007/s44206-026-00297-9",
+      "publisher_page": "https://link.springer.com/article/10.1007/s44206-026-00297-9",
+      "type": "article",
+      "summary": "作者以临床决策支持系统为例，把参与治理拆成三个具体问题：哪些事项允许参与者共同决定，谁应参加，以及协作怎样组织。框架区分专家和受影响群体需要的信息与支持，把开发和使用过程中的决策拆成若干可反复检查的环节。文章因此不只讨论怎样征集意见，还要求明确参与者在哪些环节能够改变方案，而非只为开发者补充信息。",
+      "year": 2026,
+      "version": "期刊正式版",
+      "source_access": "出版社开放正文"
+    },
+    {
+      "cn_title": "欧盟数字监管实施中的网络安全与隐私规则",
+      "short": "欧盟网络安全与隐私规则的衔接",
+      "author": "Annika Selzer（主编）",
+      "original_title": "Aktuelle Entwicklungen des Rechtsrahmens der Cybersicherheit und Privatheit – 2026: Europäische Digitalregulierung zwischen Umsetzung, Resilienz und Innovation",
+      "journal": "",
+      "publisher": "Springer Vieweg Wiesbaden",
+      "publication_date": "2026-11-30",
+      "volume": "",
+      "article_number": "",
+      "doi": "10.1007/978-3-658-53119-5",
+      "publisher_page": "https://link.springer.com/book/10.1007/978-3-658-53119-5",
+      "type": "book",
+      "summary": "文集集中讨论欧盟数字立法进入实施后出现的衔接问题。其中一章对照《网络韧性法》《人工智能法》和《通用数据保护条例》的技术文档要求；另一章以能源部门为例，讨论怎样核验网络安全措施的落实。不同篇章处理的是各项义务如何同时履行，不把符合一种规则直接等同于符合全部规则。电子版于2026年11月30日出版，平装版于12月1日出版。",
+      "year": 2026,
+      "version": "正式电子版",
+      "source_access": "出版社简介、目录及电子版书目"
+    }
+  ],
+  "related_reading": [],
+  "timeline": null
+}
