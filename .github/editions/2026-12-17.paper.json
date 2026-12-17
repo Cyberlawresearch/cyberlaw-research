@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-17",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-17-cohen-what-privacy-is-for.html",
+  "target_path": "articles/2026-12-17-cohen-what-privacy-is-for.html",
+  "checked_at": "2026-12-17T12:07:33.044Z",
+  "base_main_sha": "da0ef8b17a9da8ce0665448f1a9488b8599c68a0",
+  "selection": "What Privacy Is For",
+  "source_urls": [
+    "https://harvardlawreview.org/wp-content/uploads/2013/05/vol126_cohen.pdf",
+    "https://scholarship.law.georgetown.edu/facpub/2526/",
+    "https://harvardlawreview.org/print/vol-126/what-privacy-is-for/"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "papers.html、历史续页及main递归文件名；核对原题与作者",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "bibliography": {
+    "type": "article",
+    "author": "Julie E. Cohen",
+    "originalTitle": "What Privacy Is For",
+    "journal": "Harvard Law Review",
+    "year": "2013",
+    "volume": "126",
+    "issue": "7",
+    "pages": "1904–1933",
+    "doi": "",
+    "url": "https://harvardlawreview.org/wp-content/uploads/2013/05/vol126_cohen.pdf",
+    "cnTitle": "隐私保护的不是秘密，而是改变自己的空间"
+  },
+  "versions": {
+    "full_text": "系统核读期刊30页原文的导言、各部分和结语，正式期刊书目信息与乔治敦大学记录互校。"
+  },
+  "sources": [
+    "https://harvardlawreview.org/wp-content/uploads/2013/05/vol126_cohen.pdf",
+    "https://scholarship.law.georgetown.edu/facpub/2526/",
+    "https://harvardlawreview.org/print/vol-126/what-privacy-is-for/"
+  ],
+  "related_reading": [],
+  "timeline": null,
+  "body_length": 2469
+}
