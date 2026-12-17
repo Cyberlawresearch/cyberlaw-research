@@ -1,12 +1,12 @@
 {
   "date": "2026-12-17",
   "column": "brief",
-  "state": "draft",
+  "state": "verified",
   "page": "articles/2026-12-17-tech-law-brief.html",
-  "updated_at": "2026-12-17T11:07:39.434Z",
+  "updated_at": "2026-12-17T11:08:34.205Z",
   "base_main_sha": "fc1e800f2ad6f796eff1ab5f412fabf30a4402b4",
-  "phase": "final_review",
-  "news_count": 16,
+  "phase": "publishing",
+  "news_count": 17,
   "items": [
     {
       "id": "research-item-1",
@@ -22,7 +22,7 @@
       "date": "2026-12-17",
       "published_date": "2026-12-17",
       "legal_status": "行动方案已公布",
-      "fact": "上海市八部门12月17日公开《加快上海市“人工智能+消费”发展行动方案（2026—2028年）》。方案安排在重点商圈建设智慧消费场景，支持客流分析、智能导购和支付等应用，并提出利用现有算力券、语料券、资源券降低应用成本。",
+      "fact": "上海市八部门12月17日公开《加快上海市“人工智能+消费”发展行动方案（2026—2028年）》。方案安排在重点商圈建设智慧消费场景，支持客流分析、智能导购和支付等应用，并提出利用现有算力券、语料券、模型券降低应用成本。",
       "checked_at": "2026-12-17T11:06:17.975Z",
       "deduplication": "与12月10日至16日简报对照，未刊同一新增动作。",
       "background": "",
@@ -44,6 +44,66 @@
       "legal_status": "发布典型案例",
       "fact": "最高人民法院12月17日发布七件依法惩处洗钱犯罪的典型案例。其中两件分别涉及通过网络直播平台转移犯罪所得、将受贿所得虚拟货币变现。",
       "checked_at": "2026-12-17T11:06:17.975Z",
+      "deduplication": "与12月10日至16日简报对照，未刊同一新增动作。",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "id": "research-item-7",
+      "key": "20261217-7",
+      "event_key": "https://www.bjnews.com.cn/detail/1797491774129441.html",
+      "jurisdiction": "中国",
+      "agency": "商务部",
+      "title": "商务部表示中美将落实吉隆坡经贸磋商联合安排进一步延期",
+      "original_title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期",
+      "source_url": "https://www.bjnews.com.cn/detail/1797491774129441.html",
+      "source_name": "新京报转载新华社",
+      "event_date": "2026-12-17",
+      "date": "2026-12-17",
+      "published_date": "2026-12-17",
+      "legal_status": "主管部门回应",
+      "fact": "商务部新闻发言人12月17日表示，中美经贸团队将继续沟通，落实吉隆坡经贸磋商联合安排进一步延期。发布会上未公布新的到期日或具体实施文件。",
+      "checked_at": "2026-12-17T11:07:39.434Z",
+      "deduplication": "与12月10日至16日简报对照，未刊同一新增动作。",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "id": "research-item-8",
+      "key": "20261217-8",
+      "event_key": "https://finance.eastmoney.com/a/202612163957141694.html",
+      "jurisdiction": "中国",
+      "agency": "北京市朝阳区",
+      "title": "北京朝阳披露数据商务区三年行动计划",
+      "original_title": "北京朝阳打造全球首个数据商务区 面向全域业态开放场景供给",
+      "source_url": "https://finance.eastmoney.com/a/202612163957141694.html",
+      "source_name": "东方财富转载中国新闻网",
+      "event_date": "2026-12-16",
+      "date": "2026-12-16",
+      "published_date": "2026-12-16",
+      "legal_status": "行动计划披露",
+      "fact": "北京市朝阳区12月16日在新闻发布会上介绍数据商务区建设进展。《朝阳区数据商务区（DBD）建设三年行动计划（2026—2028年）》已发布，将在机器人、视听、汽车流通和医疗等十个领域开放数据应用场景。",
+      "checked_at": "2026-12-17T11:07:39.434Z",
+      "deduplication": "与12月10日至16日简报对照，未刊同一新增动作。",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "id": "research-item-9",
+      "key": "20261217-9",
+      "event_key": "https://www.chinanews.com.cn/sh/2026/12-16/10749793.shtml",
+      "jurisdiction": "中国",
+      "agency": "广州市白云区",
+      "title": "广州白云区披露全流程智能执法辅助系统已上线",
+      "original_title": "全国首个全流程智能执法辅助系统在穗上线",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-16/10749793.shtml",
+      "source_name": "中国新闻网",
+      "event_date": "2026-12-16",
+      "date": "2026-12-16",
+      "published_date": "2026-12-16",
+      "legal_status": "地方应用进展",
+      "fact": "广州市白云区政府12月16日披露，当地已上线覆盖行政检查、处罚、强制和执法监督等环节的辅助系统。系统提供证据整理、裁量基准匹配和案卷评查功能，执法决定仍由执法人员作出。",
+      "checked_at": "2026-12-17T11:07:39.434Z",
       "deduplication": "与12月10日至16日简报对照，未刊同一新增动作。",
       "background": "",
       "outlook": ""
@@ -129,66 +189,6 @@
       "outlook": ""
     },
     {
-      "id": "research-item-7",
-      "key": "20261217-7",
-      "event_key": "https://www.bjnews.com.cn/detail/1797491774129441.html",
-      "jurisdiction": "中国",
-      "agency": "商务部",
-      "title": "商务部表示中美将落实吉隆坡经贸磋商联合安排进一步延期",
-      "original_title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期",
-      "source_url": "https://www.bjnews.com.cn/detail/1797491774129441.html",
-      "source_name": "新京报转载新华社",
-      "event_date": "2026-12-17",
-      "date": "2026-12-17",
-      "published_date": "2026-12-17",
-      "legal_status": "主管部门回应",
-      "fact": "商务部新闻发言人12月17日表示，中美经贸团队将继续沟通，落实吉隆坡经贸磋商联合安排进一步延期。发布会上未公布新的到期日或具体实施文件。",
-      "checked_at": "2026-12-17T11:07:39.434Z",
-      "deduplication": "与12月10日至16日简报对照，未刊同一新增动作。",
-      "background": "",
-      "outlook": ""
-    },
-    {
-      "id": "research-item-8",
-      "key": "20261217-8",
-      "event_key": "https://finance.eastmoney.com/a/202612163957141694.html",
-      "jurisdiction": "中国",
-      "agency": "北京市朝阳区",
-      "title": "北京朝阳披露数据商务区三年行动计划",
-      "original_title": "北京朝阳打造全球首个数据商务区 面向全域业态开放场景供给",
-      "source_url": "https://finance.eastmoney.com/a/202612163957141694.html",
-      "source_name": "东方财富转载中国新闻网",
-      "event_date": "2026-12-16",
-      "date": "2026-12-16",
-      "published_date": "2026-12-16",
-      "legal_status": "行动计划披露",
-      "fact": "北京市朝阳区12月16日在新闻发布会上介绍数据商务区建设进展。《朝阳区数据商务区（DBD）建设三年行动计划（2026—2028年）》已发布，将在机器人、视听、汽车流通和医疗等十个领域开放数据应用场景。",
-      "checked_at": "2026-12-17T11:07:39.434Z",
-      "deduplication": "与12月10日至16日简报对照，未刊同一新增动作。",
-      "background": "",
-      "outlook": ""
-    },
-    {
-      "id": "research-item-9",
-      "key": "20261217-9",
-      "event_key": "https://www.chinanews.com.cn/sh/2026/12-16/10749793.shtml",
-      "jurisdiction": "中国",
-      "agency": "广州市白云区",
-      "title": "广州白云区披露全流程智能执法辅助系统已上线",
-      "original_title": "全国首个全流程智能执法辅助系统在穗上线",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-16/10749793.shtml",
-      "source_name": "中国新闻网",
-      "event_date": "2026-12-16",
-      "date": "2026-12-16",
-      "published_date": "2026-12-16",
-      "legal_status": "地方应用进展",
-      "fact": "广州市白云区政府12月16日披露，当地已上线覆盖行政检查、处罚、强制和执法监督等环节的辅助系统。系统提供证据整理、裁量基准匹配和案卷评查功能，执法决定仍由执法人员作出。",
-      "checked_at": "2026-12-17T11:07:39.434Z",
-      "deduplication": "与12月10日至16日简报对照，未刊同一新增动作。",
-      "background": "",
-      "outlook": ""
-    },
-    {
       "id": "research-item-10",
       "key": "20261217-10",
       "event_key": "https://tulieuvankien.dangcongsan.vn/chu-chuong-chinh-sach-moi/huong-dan-trien-khai-quan-tri-va-su-dung-tri-tue-nhan-tao-trong-cac-co-quan-dang.html",
@@ -222,7 +222,7 @@
       "date": "2026-12-16",
       "published_date": "2026-12-16",
       "legal_status": "已起诉，临时请求尚非裁定",
-      "fact": "罗得岛州、肯塔基州、新墨西哥州和新罕布什尔州12月16日在罗得岛联邦地区法院起诉多家前沿人工智能企业。四州另请求对OpenAI、Anthropic、Google、SpaceX和Meta采取临时措施，限制利用人工智能推进高风险研发，直至能证明风险可控。临时限制是原告请求，并非法院已作出的裁定。",
+      "fact": "罗得岛州、肯塔基州、新墨西哥州和新罕布什尔州12月16日在罗得岛联邦地区法院起诉多家前沿人工智能企业。四州另请求对OpenAI、Anthropic、Google、SpaceX和Meta采取临时措施，限制利用人工智能推进高风险研发，除非能证明相关活动不会带来实质性风险。临时限制是原告请求，并非法院已作出的裁定。",
       "checked_at": "2026-12-17T11:07:39.434Z",
       "deduplication": "与12月10日至16日简报对照，未刊同一新增动作。",
       "background": "",
@@ -327,6 +327,26 @@
       "deduplication": "与12月10日至16日简报对照，未刊同一新增动作。",
       "background": "",
       "outlook": ""
+    },
+    {
+      "id": "research-item-17",
+      "key": "20261217-17",
+      "event_key": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+      "jurisdiction": "美国",
+      "agency": "Meta",
+      "title": "Meta在美国参与和解的州推出青少年使用时长提醒",
+      "original_title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+      "source_url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+      "source_name": "Meta",
+      "event_date": "2026-12-16",
+      "date": "2026-12-16",
+      "published_date": "2026-12-16",
+      "legal_status": "企业公布执行进展",
+      "fact": "Meta公布Instagram和Facebook青少年账号的新提醒措施。连续使用满15分钟后，账号会收到休息提示；单日累计达到60或90分钟后还会收到提醒。公司称，这些措施将在参与的美国各州于12月底前全面启用。",
+      "checked_at": "2026-12-17T11:08:34.205Z",
+      "deduplication": "近七期未刊同一落实进展。",
+      "background": "",
+      "outlook": ""
     }
   ],
   "coverage": {
@@ -335,23 +355,165 @@
         "source": "上海市商务委员会",
         "entry_url": "https://sww.sh.gov.cn/zwgkgfqtzcwj/20261217/87bd1e921e224c639f039798561f9627.html",
         "checked_at": "2026-12-17T11:06:17.975Z",
-        "notes": "原文已打开核对，入选"
+        "notes": "已核验，入选"
       },
       {
         "source": "最高人民法院",
         "entry_url": "https://www.court.gov.cn/zixun/xiangqing/520521.html",
         "checked_at": "2026-12-17T11:06:17.975Z",
-        "notes": "原文已打开核对，入选"
+        "notes": "已核验，入选"
+      },
+      {
+        "source": "新京报转载新华社",
+        "entry_url": "https://www.bjnews.com.cn/detail/1797491774129441.html",
+        "checked_at": "2026-12-17T11:07:39.434Z",
+        "notes": "已核验，入选"
+      },
+      {
+        "source": "东方财富转载中国新闻网",
+        "entry_url": "https://finance.eastmoney.com/a/202612163957141694.html",
+        "checked_at": "2026-12-17T11:07:39.434Z",
+        "notes": "已核验，入选"
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/sh/2026/12-16/10749793.shtml",
+        "checked_at": "2026-12-17T11:07:39.434Z",
+        "notes": "已核验，入选"
+      },
+      {
+        "source": "中央网信办发布入口",
+        "entry_url": "https://www.cac.gov.cn/wxzw/wxfb/A093702index_1.htm",
+        "notes": "按12月17日与AI、个人信息、数据主题定向检索，未核得可入选增量；未完成官网全量巡视"
+      },
+      {
+        "source": "中国信通院、市场监管总局",
+        "entry_url": "https://www.caict.ac.cn/kxyj/qwfb/ztbg/202612/P020261208387426129978.pdf",
+        "notes": "反查标准和数据集，检出旧发布，未作为当期新增"
+      },
+      {
+        "source": "国家数据局、工信部及地方政府",
+        "entry_url": "https://wap.miit.gov.cn/xwfb/index.html",
+        "notes": "按日期和政策关键词定向检索；未完成逐机构直连审核"
       }
-    ]
+    ],
+    "domestic_low_count_review": {
+      "completed": false,
+      "notes": "已专项反查主管部门新规、地方数据、司法及标准线索；完整逐来源审核未完成。已刊交通运输数据集、洋浦船舶登记智能体不重复。"
+    },
+    "international": {
+      "checked": [
+        {
+          "source": "美国联邦贸易委员会",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+        },
+        {
+          "source": "欧盟委员会",
+          "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act"
+        },
+        {
+          "source": "英国信息专员办公室",
+          "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/102-900-fine-issued-to-nhs-dumfries-and-galloway-following-major-cyber-attack/"
+        },
+        {
+          "source": "韩国政策简报网",
+          "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794070"
+        },
+        {
+          "source": "越共党内文件资料库",
+          "url": "https://tulieuvankien.dangcongsan.vn/chu-chuong-chinh-sach-moi/huong-dan-trien-khai-quan-tri-va-su-dung-tri-tue-nhan-tao-trong-cac-co-quan-dang.html"
+        },
+        {
+          "source": "罗得岛州总检察长办公室公布的起诉书",
+          "url": "https://riag.ri.gov/media/9586/download#page=1"
+        },
+        {
+          "source": "日本个人信息保护委员会",
+          "url": "https://www.ppc.go.jp/aboutus/minutes/2026/20261216/"
+        },
+        {
+          "source": "趋势科技日本",
+          "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
+        },
+        {
+          "source": "美国众议员杰弗里斯办公室",
+          "url": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/"
+        },
+        {
+          "source": "英国首相办公室",
+          "url": "https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy"
+        },
+        {
+          "source": "欧盟委员会",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/sns-ju-set-support-next-generation-6g-technologies-eur225-million-funding"
+        },
+        {
+          "source": "Meta",
+          "url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/"
+        }
+      ],
+      "limitations": "已对美欧英日韩、越南原文查证；新加坡定向检索获得的可溯原公告超出当期时效，其余扩展法域和来源未全面巡视。"
+    }
   },
   "next_actions": [
-    "补记来源覆盖，原子发布并完成 Pages 验收"
+    "跟踪正文对应的 Pages 部署及线上读者入口"
   ],
   "last_error": null,
   "publication": {
+    "status": "READY",
     "commit_sha": null,
     "pages_run_id": null,
     "online_verified": null
+  },
+  "mode": "fact_only",
+  "analysis_pending": true,
+  "checked_at": "2026-12-17T11:08:34.205Z",
+  "last_news_scan_at": "2026-12-17T11:08:34.205Z",
+  "distribution": {
+    "domestic": 5,
+    "foreign": 12
+  },
+  "checks": {
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "local_language_scan_korea_japan_vietnam": true,
+    "domestic_major_omission_review": false,
+    "domestic_under_six_special_search": true,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true,
+    "final_recent_rescan": true,
+    "prior_background_checked": false,
+    "background_outlook": false,
+    "all_sources_successfully_accessed": false
+  },
+  "freshness_72h_verified_ids": [
+    "research-item-1",
+    "research-item-2",
+    "research-item-7",
+    "research-item-8",
+    "research-item-9",
+    "research-item-3",
+    "research-item-4",
+    "research-item-5",
+    "research-item-6",
+    "research-item-10",
+    "research-item-11",
+    "research-item-12",
+    "research-item-13",
+    "research-item-14",
+    "research-item-15",
+    "research-item-16",
+    "research-item-17"
+  ],
+  "content_verified": true,
+  "publication_ready": true,
+  "final_html_summary": {
+    "sha256": "b5d3141dc370f28a0ea0a9918599b6523564b9615e235d2bcfeea63db3ae6368",
+    "brief_items": 17,
+    "foreign_original_titles": 12
   }
 }
