@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "base_main_sha": "508859ab18edda95a73524e6b684f32a51e8db01",
-  "phase": "deploying",
+  "phase": "published",
   "publication_ready": true,
   "items": [
     [
@@ -181,13 +181,14 @@
     "source_count": 16
   },
   "last_error": null,
-  "next_actions": [
-    "核验最新 Pages、公开三页及全部来源"
-  ],
+  "next_actions": [],
   "publication_attempt": {
-    "stage": "pages",
+    "stage": "verified",
     "commit": "fc1e800f2ad6f796eff1ab5f412fabf30a4402b4",
-    "original_response": "原链接直连出现401、403及EUR-Lex 202空壳，均替换为已直连核实的官方文件。",
-    "time": "2026-12-17T01:02:36.846Z"
+    "time": "2026-12-17T01:10:08.310Z",
+    "pages_run": "https://github.com/Cyberlawresearch/cyberlaw-research/actions/runs/49946988589",
+    "public_issue": "https://cyberlawresearch.github.io/cyberlaw-research/trade-watch/issues/2026-12-17.html",
+    "verified_sources": 16,
+    "public_pages_ok": true
   }
 }
