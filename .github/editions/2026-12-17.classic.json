@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-17",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-17-brandeis-other-peoples-money.html",
+  "target_path": "articles/2026-12-17-brandeis-other-peoples-money.html",
+  "checked_at": "2026-12-17T12:07:38.540Z",
+  "base_main_sha": "e96c81cdfec6ab5cfc4ad129718a5b5118c09597",
+  "selection": "Other People's Money and How the Bankers Use It",
+  "source_urls": [
+    "https://www.gutenberg.org/files/57819/57819-h/57819-h.htm",
+    "https://law.louisville.edu/lawlibrary/special-collections/louis-d-brandeis-collection/writings-louis-d-brandeis/other-peoples-money",
+    "https://www.cambridge.org/core/journals/business-history-review/article/abs/brandeis-and-lamont-on-finance-capitalism/53906F56C5BBABB8C54CF20895BACA82",
+    "https://www.govinfo.gov/content/pkg/STATUTE-38/pdf/STATUTE-38-Pg730.pdf"
+  ],
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "history_scope": "classics.html、历史续页及main递归文件名；核对原题与作者",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "book": {
+    "author": "Louis D. Brandeis",
+    "original_title": "Other People's Money and How the Bankers Use It",
+    "publisher": "Frederick A. Stokes Company",
+    "year": 1914,
+    "edition": "",
+    "title_zh": "他人的钱：银行家如何使用它",
+    "text_used": "1914年纽约版扉页及全书十章的古登堡转录；路易维尔大学逐章原文交叉核查。"
+  },
+  "original_verification": "核对扉页、十章目录和第一至十章的代表性论证；并查拉蒙特谈话记录、编者注与1914年法规文本。",
+  "critics": [
+    {
+      "name": "Thomas W. Lamont",
+      "work": "1913年谈话记录及对普乔委员会的回函（Abrahams编注）",
+      "url": "https://www.cambridge.org/core/journals/business-history-review/article/abs/brandeis-and-lamont-on-finance-capitalism/53906F56C5BBABB8C54CF20895BACA82"
+    }
+  ],
+  "sections": 23,
+  "prose_length": 4674
+}
