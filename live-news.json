@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T07:19:34.591Z",
+  "checked_at": "2026-12-17T08:22:06.913Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "d7c3c07179cd2963ff80",
+      "title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750340.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-17T15:18:53+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "7d09d2505ecbcffaaf80",
       "title": "最高人民法院发布7件依法惩处洗钱犯罪典型案例",
@@ -61,18 +71,6 @@
       "published_at": "2026-12-16T16:37:40-05:00",
       "date_kind": "published",
       "title_zh": "住宿预订平台Hostelworld通报数据泄露，住客预订和联系信息可能外泄",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "cd71043d7290133214f4",
-      "title": "Warner plans AI focus as Senate Intel Committee chair",
-      "url": "https://therecord.media/warner-senate-intelligence-ai",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16T21:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国参议员沃纳拟将人工智能列为参议院情报委员会工作重点",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -354,8 +352,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 23,
-    "translated": 23,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
   }
