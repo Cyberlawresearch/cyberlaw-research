@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T21:18:50.535Z",
+  "checked_at": "2026-12-17T22:17:59.131Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "6336f4b7be6d8b1f50ab",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-17T12:58:00-08:00",
+      "date_kind": "published",
+      "title_zh": "AI 数据标注公司 Mercor 确认安全事件后部分客户项目暂停，未披露是否有数据受影响",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "a4b671a4dff51c5c75ce",
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -98,6 +110,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "85f197eed85db05d9e98",
+      "title": "FTC, DOJ Issue Antitrust Policy Statement on ‘Reverse Acquihires’",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+      "source": "美国联邦贸易委员会",
+      "source_id": "ftc",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-17T07:00:00-05:00",
+      "date_kind": "published",
+      "title_zh": "美国 FTC 与司法部发布联合声明：技术许可加人才引进构成资产收购且达到门槛的，须在交易前申报",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "139a8a4cd4b75b3d6f8c",
       "title": "北京城市副中心将壮大数字经济产业 力促张家湾智算中心建成",
       "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750401.shtml",
@@ -125,6 +149,16 @@
       "source_id": "cns-finance",
       "category": "人工智能治理",
       "published_at": "2026-12-17T11:09:00+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "4d1360d42739a672da5f",
+      "title": "聚焦未成年人医美、人格权保护等 最高检发布典型案例",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750143.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "个人信息保护",
+      "published_at": "2026-12-17T10:11:52+08:00",
       "date_kind": "published"
     },
     {
@@ -197,42 +231,6 @@
       "published_at": "2026-12-17",
       "date_kind": "published",
       "title_zh": "美国众议院通过法案，拟将《外国情报监视法》第702条授权延长六个月",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "a054b7191c8600683eac",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-16T17:32:21-05:00",
-      "date_kind": "published",
-      "title_zh": "欧米茄通报网店客户数据泄露，称银行卡信息及密码未受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1e64354fdf3d7ace9931",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-16T16:37:40-05:00",
-      "date_kind": "published",
-      "title_zh": "住宿预订平台Hostelworld通报数据泄露，住客预订和联系信息可能外泄",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "d03961aee73e1cc716d3",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "平台监管",
-      "published_at": "2026-12-16T07:34:00-08:00",
-      "date_kind": "published",
-      "title_zh": "Meta落实美国多州和解，在Instagram和Facebook推出青少年使用时长提醒",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -348,8 +346,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 20,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
