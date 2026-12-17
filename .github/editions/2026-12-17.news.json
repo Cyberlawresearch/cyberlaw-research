@@ -3,10 +3,10 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-17-tech-law-brief.html",
-  "updated_at": "2026-12-17T11:16:18.479Z",
-  "base_main_sha": "fc1e800f2ad6f796eff1ab5f412fabf30a4402b4",
+  "updated_at": "2026-12-17T15:09:54.844Z",
+  "base_main_sha": "657368cc719ca0a2a555c2d056fc908b3d952677",
   "phase": "completed",
-  "news_count": 17,
+  "news_count": 19,
   "items": [
     {
       "id": "research-item-1",
@@ -105,6 +105,46 @@
       "fact": "广州市白云区政府12月16日披露，当地已上线覆盖行政检查、处罚、强制和执法监督等环节的辅助系统。系统提供证据整理、裁量基准匹配和案卷评查功能，执法决定仍由执法人员作出。",
       "checked_at": "2026-12-17T11:07:39.434Z",
       "deduplication": "与12月10日至16日简报对照，未刊同一新增动作。",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "id": "research-item-18",
+      "key": "20261217-18",
+      "event_key": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+      "jurisdiction": "欧盟",
+      "agency": "欧盟委员会",
+      "title": "欧委会依据《数字服务法》对TikTok罚款19.1亿欧元",
+      "original_title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+      "source_name": "欧盟委员会",
+      "event_date": "2026-12-17",
+      "date": "2026-12-17",
+      "published_date": "2026-12-17",
+      "legal_status": "欧委会作出处罚决定",
+      "fact": "欧盟委员会12月17日对TikTok处以19.1亿欧元罚款。委员会认定，其未充分评估和缓解无限滚动、自动播放和高度个性化推荐等设计对用户身心健康造成的风险，尤其涉及未成年人及易受影响的成年用户。委员会要求TikTok调整产品设计并设置有效的使用限制和保护措施。",
+      "checked_at": "2026-12-17T15:03:18.516Z",
+      "deduplication": "近七期未见同一事件的本次程序进展；此前初步认定或下级法院裁判与本条不同。",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "id": "research-item-19",
+      "key": "20261217-19",
+      "event_key": "https://www.onvista.de/news/2026/12-17-eugh-soll-urheberrechts-fragen-zu-ki-training-klaeren-0-10-26593636",
+      "jurisdiction": "德国",
+      "agency": "德国联邦最高法院",
+      "title": "德国联邦最高法院就AI训练数据集著作权争议提请欧盟法院解释",
+      "original_title": "EuGH soll Urheberrechts-Fragen zu KI-Training klären",
+      "source_url": "https://www.onvista.de/news/2026/12-17-eugh-soll-urheberrechts-fragen-zu-ki-training-klaeren-0-10-26593636",
+      "source_name": "德新社财经通讯",
+      "event_date": "2026-12-17",
+      "date": "2026-12-17",
+      "published_date": "2026-12-17",
+      "legal_status": "提出先决裁决请求，国内程序暂停",
+      "fact": "据德新社12月17日报道，德国联邦最高法院暂停摄影师罗伯特·克内施克诉LAION案（I ZR 281/25），并向欧盟法院提请先决裁决。争议源于LAION为制作训练数据集而下载照片、核对图片与文字描述。德国法院询问这种核对是否构成文本和数据挖掘，以及权利人拒绝其作品被用于挖掘的声明须满足什么条件。德国联邦最高法院尚未裁断该案是否构成侵权。",
+      "checked_at": "2026-12-17T15:03:18.516Z",
+      "deduplication": "近七期未见同一事件的本次程序进展；此前初步认定或下级法院裁判与本条不同。",
       "background": "",
       "outlook": ""
     },
@@ -459,22 +499,22 @@
   "last_error": null,
   "publication": {
     "status": "ONLINE_VERIFIED",
-    "commit_sha": "da0ef8b17a9da8ce0665448f1a9488b8599c68a0",
-    "pages_run_id": 50038881586,
+    "commit_sha": "9467e7856fc06ec444bdceaea89194781a180c26",
+    "pages_run_id": 50083279304,
     "online_verified": true,
     "pages_result": "success",
-    "verified_at": "2026-12-17T11:16:18.479Z",
-    "verified_by": "实际发布后的 Pages current-columns 和桌面、移动端 Chromium 阅读测试通过；云端直接 HTTP 探测超时不作为成功证据。",
+    "verified_at": "2026-12-17T15:09:54.844Z",
+    "verified_by": "Pages 部署后 current-columns 和桌面、移动端 contextual-reading 验收均通过；补刊两项，保留原条目锚点。",
     "article_url": "https://cyberlawresearch.github.io/cyberlaw-research/articles/2026-12-17-tech-law-brief.html",
-    "pages_run_url": "https://github.com/Cyberlawresearch/cyberlaw-research/actions/runs/50038881586"
+    "pages_run_url": "https://github.com/Cyberlawresearch/cyberlaw-research/actions/runs/50083279304"
   },
   "mode": "fact_only",
   "analysis_pending": true,
-  "checked_at": "2026-12-17T11:08:34.205Z",
-  "last_news_scan_at": "2026-12-17T11:08:34.205Z",
+  "checked_at": "2026-12-17T15:03:18.516Z",
+  "last_news_scan_at": "2026-12-17T15:03:18.516Z",
   "distribution": {
     "domestic": 5,
-    "foreign": 12
+    "foreign": 14
   },
   "checks": {
     "sources": true,
@@ -510,13 +550,37 @@
     "research-item-14",
     "research-item-15",
     "research-item-16",
-    "research-item-17"
+    "research-item-17",
+    "research-item-18",
+    "research-item-19"
   ],
   "content_verified": true,
   "publication_ready": true,
   "final_html_summary": {
-    "sha256": "b5d3141dc370f28a0ea0a9918599b6523564b9615e235d2bcfeea63db3ae6368",
-    "brief_items": 17,
-    "foreign_original_titles": 12
+    "sha256": "82f29ab6bd29a34a798e205753ced30eead097e183d0b56602a41332df4321fb",
+    "brief_items": 19,
+    "foreign_original_titles": 14
+  },
+  "supplement": {
+    "date": "2026-12-17",
+    "checked_at": "2026-12-17T15:03:18.516Z",
+    "reason": "23:00巡检发现两项尚未刊出的重要监管与司法进展。",
+    "items": [
+      {
+        "id": "research-item-18",
+        "original_issue": "2026-12-17",
+        "previous_published_item": null,
+        "published_date": "2026-12-17",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+      },
+      {
+        "id": "research-item-19",
+        "original_issue": "2026-12-17",
+        "previous_published_item": null,
+        "published_date": "2026-12-17",
+        "url": "https://www.onvista.de/news/2026/12-17-eugh-soll-urheberrechts-fragen-zu-ki-training-klaeren-0-10-26593636"
+      }
+    ],
+    "verification_notes": "欧委会官方公告；德国先决裁决提请据德新社原稿与案件既有资料核对，公开裁定全文仍待获取。欧韩数字贸易全会票数暂仅见第三方实时汇总，未纳入。"
   }
 }
