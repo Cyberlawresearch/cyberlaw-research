@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T15:22:33.217Z",
+  "checked_at": "2026-12-17T16:22:19.570Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "cedb1ec9171715fd2fe0",
+      "title": "欧盟对俄罗斯发起第22轮制裁",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "芯片与算力",
+      "published_at": "2026-12-18T00:03:34+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "068d50bdc6cfe5dbb84c",
       "title": "北京亦庄深入实施“人工智能+”行动 力争2030年智能经济产业规模突破4000亿元",
@@ -106,6 +116,30 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "e4867576fdd3be061418",
+      "title": "FTC Announces Claims Process for Companies Harmed by accessiBe’s Deceptive Promises About its Automated Web Accessibility Tool",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web",
+      "source": "美国联邦贸易委员会",
+      "source_id": "ftc",
+      "category": "人工智能治理",
+      "published_at": "2026-12-17",
+      "date_kind": "published",
+      "title_zh": "美国FTC启动自动化网页无障碍工具退款申领，符合条件的企业可在明年3月17日前申请",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f3c678c4ee36afd18fd8",
+      "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+      "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-17",
+      "date_kind": "published",
+      "title_zh": "美国众议院通过法案，拟将《外国情报监视法》第702条授权延长六个月",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "be112f803d70aa70bb8d",
       "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
       "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
@@ -154,18 +188,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "f01c21f5df2ef6042c26",
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-16T15:42:34-05:00",
-      "date_kind": "published",
-      "title_zh": "安全研究机构发现FortiWeb已修复的严重漏洞仍遭攻击者利用",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "066f79af961a404722a6",
       "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
@@ -197,16 +219,6 @@
       "source_id": "cns-scroll",
       "category": "个人信息与数据",
       "published_at": "2026-12-16T21:46:43+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "3f2d2b35ff1727f342b4",
-      "title": "SCNet科学智能体生态联盟成立 专家建言将AI能力送到末端",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749994.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16T21:09:39+08:00",
       "date_kind": "published"
     },
     {
@@ -262,18 +274,6 @@
       "category": "人工智能治理",
       "published_at": "2026-12-16T12:12:00+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "27aa52c2bc309783193d",
-      "title": "Report: Completed acquisition by British Telecommunications Limited of TalkTalk Telecommunications Limited and Platformx Communications Limited",
-      "url": "https://assets.publishing.service.gov.uk/media/6b2159b379d576f302ed269b/BT_TT_CMA_PIIIN_Report__PUBLICATION_VERSION_-2.pdf",
-      "source": "英国竞争与市场管理局",
-      "source_id": "cma",
-      "category": "平台监管",
-      "published_at": "2026-12-16",
-      "date_kind": "published",
-      "title_zh": "英国竞争与市场管理局关于英国电信收购TalkTalk和PlatformX的竞争评估报告公开",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "41c7e98d31e45cacc257",
