@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T08:22:06.913Z",
-  "sources_ok": 14,
+  "checked_at": "2026-12-17T09:37:24.642695+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 2,
   "items": [
     {
       "id": "d7c3c07179cd2963ff80",
@@ -36,6 +36,16 @@
       "date_kind": "published",
       "title_zh": "美国司法部确认旧版应急通信系统遭网络攻击，正展开调查",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "7fbfe78b4ab79ceb5b32",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-17T00:21:58+00:00",
+      "date_kind": "published"
     },
     {
       "id": "a054b7191c8600683eac",
@@ -72,6 +82,16 @@
       "date_kind": "published",
       "title_zh": "住宿预订平台Hostelworld通报数据泄露，住客预订和联系信息可能外泄",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "cd71043d7290133214f4",
+      "title": "Warner plans AI focus as Senate Intel Committee chair",
+      "url": "https://therecord.media/warner-senate-intelligence-ai",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T21:00:00+00:00",
+      "date_kind": "published"
     },
     {
       "id": "688d050c9b7d7e9c51c3",
@@ -122,6 +142,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "c0a2bc366fa1e4fb4196",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-16T19:13:34+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "066f79af961a404722a6",
       "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
@@ -132,6 +162,16 @@
       "date_kind": "published",
       "title_zh": "思科通报防火墙产品存在已遭利用的严重漏洞，敦促用户更新",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "7b1e4f4683ea56b3d403",
+      "title": "States sue AI giants to halt development of new models",
+      "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "人工智能治理",
+      "published_at": "2026-12-16T18:54:00+00:00",
+      "date_kind": "published"
     },
     {
       "id": "4d78e6cfa35c4916ffe5",
@@ -156,6 +196,16 @@
       "date_kind": "published",
       "title_zh": "网络攻击导致美国奥马哈市和道格拉斯县部分政府办公室关闭",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f087f77a4acf2cfc1a3c",
+      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-16T16:03:47+00:00",
+      "date_kind": "published"
     },
     {
       "id": "d03961aee73e1cc716d3",
@@ -256,6 +306,16 @@
       "date_kind": "published"
     },
     {
+      "id": "acb43ccfffaa77ffee40",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-16T03:29:14-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "be2c7fd9c62ae12dc5cb",
       "title": "Hackers target Israeli company with military ties in destructive cyberattack",
       "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
@@ -276,85 +336,13 @@
       "category": "人工智能治理",
       "published_at": "2026-12-16T12:12:00+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "559b11a7864c08811fde",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-15T19:42:00-08:00",
-      "date_kind": "published",
-      "title_zh": "Meta在印度推出Muse智能体，此前已将Instinct等竞争对手的智能体移出WhatsApp",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "27aa52c2bc309783193d",
-      "title": "Report: Completed acquisition by British Telecommunications Limited of TalkTalk Telecommunications Limited and Platformx Communications Limited",
-      "url": "https://assets.publishing.service.gov.uk/media/6b2159b379d576f302ed269b/BT_TT_CMA_PIIIN_Report__PUBLICATION_VERSION_-2.pdf",
-      "source": "英国竞争与市场管理局",
-      "source_id": "cma",
-      "category": "平台监管",
-      "published_at": "2026-12-16",
-      "date_kind": "published",
-      "title_zh": "英国竞争与市场管理局关于英国电信收购TalkTalk和PlatformX的竞争评估报告公开",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "41c7e98d31e45cacc257",
-      "title": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台监管",
-      "published_at": "2026-12-16",
-      "date_kind": "published",
-      "title_zh": "欧委会接受全球速卖通关于平台违法商品风险的整改计划",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "79821f7405938a973985",
-      "title": "Guidelines on trusted flaggers under the Digital Services Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台监管",
-      "published_at": "2026-12-16",
-      "date_kind": "published",
-      "title_zh": "欧委会发布《数字服务法》可信举报人指南，平台仍须自行判断内容是否违法",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "84c7488b5c0d9c7b5846",
-      "title": "Scottish health board warned twice before hackers stole two decades of patient data",
-      "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-16",
-      "date_kind": "published",
-      "title_zh": "英国数据保护监管机构就患者数据泄露对苏格兰一家公共卫生委员会罚款10.29万英镑",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "609105b068089f967c7b",
-      "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
-      "url": "https://therecord.media/trend-micro-nemesiis-breach",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-16",
-      "date_kind": "published",
-      "title_zh": "日本趋势科技通报合作伙伴门户数据泄露，已重置受影响账户密码",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 22,
-    "pending": 0,
+    "translated": 16,
+    "pending": 6,
     "error": null
   }
 }
