@@ -14,7 +14,7 @@
       "美国众议院议事记录显示，12月16日参议院修正后通过《2026年联网汽车安全法案》（H.R.8730），并通知众议院。法案涉及与特定外国对手有关的联网汽车、软件及连接系统硬件。众议院12月9日通过的是此前文本，两院仍需就同一版本达成一致。",
       "在第三国生产并不当然排除股权、控制关系或软硬件来源审查。车企和一级供应商宜整理股权结构及软件、硬件供应清单；在两院同意同一文本并完成签署前，继续依据现行规则安排报关和交付。",
       "美国众议院议事记录",
-      "https://clerk.house.gov/Home/ViewFloorActions?date=12%2F09%2F2026",
+      "https://clerk.house.gov/Home/ViewFloorActions?date=12%2F16%2F2026",
       [
         "美国国会：众议院先前通过的法案文本",
         "https://www.govinfo.gov/content/pkg/BILLS-119hr8730eh/xhtml/BILLS-119hr8730eh.html"
@@ -88,8 +88,8 @@
       "法国海关：C/2026/6570涉案进口通知",
       "https://www.douane.gouv.fr/sites/default/files/2026-12/16/2026-186%20Avis%20aux%20importateurs%20de%20certains%20m%C3%A2ts%20d%E2%80%99%C3%A9oliennes%20industrielles%20en%20acier%20originaires%20de%20la%20R%C3%A9publique%20populaire%20de%20Chine.pdf",
       [
-        "欧盟公报：原定到期日公告",
-        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AC_202601804"
+        "香港工业贸易署：原定到期日通告",
+        "https://www.tid.gov.hk/en/tradecircular/2026/ci2512026.html"
       ]
     ],
     [
@@ -123,7 +123,7 @@
       4,
       "欧盟统一再生塑料终止废物属性的认定条件",
       "欧盟委员会｜执行条例公布",
-      "12月16日，欧盟刊登执行条例（EU）2026/2737，自2027年7月1日起适用。条例规定了特定再生塑料脱离废物监管的输入、处理、成品和质量管理条件；成品异物低于干重1.9%是其中一项。生产商或进口商须按票货物签发电子符合性声明，传递给下一环节并至少保存五年。",
+      "12月16日，欧盟刊登执行条例（EU）2026/2737，自2027年7月1日起适用。条例规定了特定再生塑料脱离废物监管的输入、处理、成品和质量管理条件；成品异物低于干重1.9%是其中一项。生产商或进口商须为每票符合条件的货物签发电子符合性声明，传递给下一环节并至少保存五年。",
       "向欧盟供应再生塑料的企业应提前验证批次检测、可追溯记录及进口商所需的电子声明。未满足全部条件的货物不能只凭杂质检测作为非废物报运，仍需核对废物运输规则。",
       "欧盟公报：执行条例（EU）2026/2737",
       "https://publications.europa.eu/resource/cellar/4f39c9e2-f8f1-11f1-b38b-01aa75ed71a1.0006.01/DOC_1"
@@ -182,16 +182,12 @@
   },
   "last_error": null,
   "next_actions": [
-    "追踪最终 Pages 对应部署，验证三页及来源"
+    "核验最新 Pages、公开三页及全部来源"
   ],
   "publication_attempt": {
     "stage": "pages",
-    "commit": "dbe1bd1ffb698c56274ec0e7223f342875ce2746",
-    "original_response": "初次本机直连：欧洲理事会两条403、路透稿401；均换成可打开的一手来源，正文已回读。",
-    "time": "2026-12-17T01:01:42.767Z",
-    "not_yet_verified": [
-      "Pages",
-      "三公开页面"
-    ]
+    "commit": "fc1e800f2ad6f796eff1ab5f412fabf30a4402b4",
+    "original_response": "原链接直连出现401、403及EUR-Lex 202空壳，均替换为已直连核实的官方文件。",
+    "time": "2026-12-17T01:02:36.846Z"
   }
 }
