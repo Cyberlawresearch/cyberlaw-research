@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-17T17:23:51.382Z",
+  "checked_at": "2026-12-17T18:23:31.026Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -70,13 +70,13 @@
       "date_kind": "published"
     },
     {
-      "id": "7d09d2505ecbcffaaf80",
-      "title": "最高人民法院发布7件依法惩处洗钱犯罪典型案例",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750142.shtml",
+      "id": "ccb6646c2f5dc2efe8a7",
+      "title": "《机器人产品标识码》国家标准正式发布",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750193.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "平台监管",
-      "published_at": "2026-12-17T10:18:04+08:00",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-17T11:09:00+08:00",
       "date_kind": "published"
     },
     {
@@ -89,6 +89,18 @@
       "published_at": "2026-12-16T20:34:34-05:00",
       "date_kind": "published",
       "title_zh": "美国司法部确认旧版应急通信系统遭网络攻击，正展开调查",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "818c5768af1a0cb8c588",
+      "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+      "url": "https://therecord.media/canada-alberta-cyberattack-data",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-17",
+      "date_kind": "published",
+      "title_zh": "加拿大阿尔伯塔省确认网络攻击中有居民个人信息被访问，影响范围仍在调查",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -173,18 +185,6 @@
       "published_at": "2026-12-16T16:37:40-05:00",
       "date_kind": "published",
       "title_zh": "住宿预订平台Hostelworld通报数据泄露，住客预订和联系信息可能外泄",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "688d050c9b7d7e9c51c3",
-      "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
-      "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-16T20:52:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国CISA与安全研究机构警告：勒索软件团伙正利用微软IIS漏洞",
       "translation_model": "assistant-zh-v1"
     },
     {
