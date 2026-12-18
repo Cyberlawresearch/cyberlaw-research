@@ -3,9 +3,9 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-18-tech-law-brief.html",
-  "updated_at": "2026-12-18T11:08:44.970Z",
+  "updated_at": "2026-12-18T11:15:10.250Z",
   "base_main_sha": "c40a66c3065aed9d441bb4b37f1e7078a4fa4112",
-  "phase": "deployment_check",
+  "phase": "completed",
   "news_count": 19,
   "items": [
     {
@@ -565,14 +565,18 @@
       }
     ]
   },
-  "next_actions": [
-    "确认实际包含该期正文的 Pages 部署以及线上桌面、手机端检查"
-  ],
+  "next_actions": [],
   "last_error": null,
   "publication": {
     "commit_sha": "b8bf6e3ad2461e3b6722ddfe710aa195ba58874c",
-    "pages_run_id": null,
-    "online_verified": null
+    "pages_run_id": 50282694456,
+    "pages_status": "success",
+    "online_verified": true,
+    "current_columns": true,
+    "desktop_1440": true,
+    "mobile_390": true,
+    "verified_at": "2026-12-18T11:14:31.8283061Z",
+    "url": "https://cyberlawresearch.github.io/cyberlaw-research/articles/2026-12-18-tech-law-brief.html"
   },
   "distribution": {
     "domestic": 8,
