@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T17:25:42.115Z",
+  "checked_at": "2026-12-18T18:24:10.745Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "ec4302c87514b72d3f7e",
+      "title": "规范互联网财税软件企业涉税服务有关事项的公告正征求意见",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751277.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "平台治理",
+      "published_at": "2026-12-18T20:12:02+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "9081b49b64df400b36bd",
       "title": "Deloitte data breach exposed info of nearly 390,000 employees",
@@ -330,24 +340,12 @@
       "date_kind": "published",
       "title_zh": "欧盟人工智能科学专家组就研发自动化和递归自我改进发布意见",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "bcd2b6e5002fddf87108",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息保护",
-      "published_at": "2026-12-17",
-      "date_kind": "published",
-      "title_zh": "Booking.com 通知用户：第三方身份核验服务商发生数据泄露，部分个人信息可能被访问",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 18,
+    "translated": 18,
     "pending": 0,
     "error": null
   }
