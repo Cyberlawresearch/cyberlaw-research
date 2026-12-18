@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T19:40:25.515653+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-18T21:24:44.051Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 3,
   "items": [
     {
       "id": "4eddf3e0612cea9df03c",
@@ -137,6 +137,18 @@
       "published_at": "2026-12-18",
       "date_kind": "published",
       "title_zh": "波兰两家能源企业通报网络安全事件：奥伦部分服务中断，塔乌龙称客户资料可能外泄",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "dac1308081e24a48a6c3",
+      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息保护",
+      "published_at": "2026-12-18",
+      "date_kind": "published",
+      "title_zh": "英国税务部门约850万人个人数据泄露，因安全管理不当受到监管机构申诫",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -332,22 +344,12 @@
       "category": "芯片与算力",
       "published_at": "2026-12-17T15:18:53+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "ccb6646c2f5dc2efe8a7",
-      "title": "《机器人产品标识码》国家标准正式发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750193.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-17T11:09:00+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
