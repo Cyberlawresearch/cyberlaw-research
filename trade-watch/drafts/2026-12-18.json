@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "base_main_sha": "9467e7856fc06ec444bdceaea89194781a180c26",
-  "phase": "deployment_pending",
+  "phase": "source_repair_pending_verification",
   "publication_ready": true,
   "items": [
     [
@@ -13,8 +13,8 @@
       "欧盟理事会｜制裁方案获通过",
       "12月17日，欧盟理事会通过第22轮对俄制裁。修订《条例（EU）No 833/2014》的本轮措施将俄罗斯、土耳其、泰国、阿联酋、印度和塞尔维亚共19家实体增列附件IV，对向其出口双用途物项和先进技术实施更严格限制。理事会同时宣布将有关对俄行业制裁延长三年。",
       "向上述法域供货的企业应要求欧盟供应商、货代和客户复核新列名主体、最终用户及货物流向；不要把有关限制理解为对这些国家的全面禁运。发运前按适用条款分别核对目的地、货物和对手方。",
-      "欧盟理事会正式说明",
-      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/pdf/"
+      "欧盟委员会第22轮制裁公告",
+      "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/IP_26_2867/IP_26_2867_EN.pdf"
     ],
     [
       "uk-pet",
@@ -37,8 +37,8 @@
       "澳大利亚反倾销复审小组｜报告期限延长",
       "12月17日，澳大利亚反倾销复审小组公告，将针对桂林国际电线电缆有限公司出口的PVC扁平电缆的重审报告提交时间由12月18日延至2027年2月8日。重审依澳大利亚联邦法院发回决定进行，编号160B。",
       "延期并未改变当期适用税负，也不意味着退税或免税已经获准。出口方与澳方进口商可分开留存生产商、进口报关和税款记录，待部长决定公布后再确认适用范围和既往税款处理。",
-      "复审小组12月17日延期公告",
-      "https://www.industry.gov.au/sites/default/files/adrp/2026-12/2026_160b-notice-of-extension-17-december-2026_0.pdf"
+      "澳大利亚复审案卷（含12月17日延期公告）",
+      "https://www.industry.gov.au/trade/anti-dumping-review-panel/current-anti-dumping-review-panel-reviews/reconsideration-pvc-flat-electrical-cables-exported-peoples-republic-china"
     ],
     [
       "us-hearing",
@@ -52,12 +52,12 @@
       "美国参议院银行委员会听证",
       "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
       [
-        "英伟达10-Q",
-        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        "英伟达10-Q（公开副本）",
+        "https://www.stocktitan.net/sec-filings/NVDA/10-q-nvidia-corp-quarterly-earnings-report-bd6730316486.html"
       ],
       [
-        "路透：听证报道",
-        "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/"
+        "美联社：听证报道",
+        "https://apnews.com/article/204ca002d9b82c2fc883ebc90dd8acd8"
       ],
       [
         "听证实录",
@@ -80,8 +80,8 @@
         "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm"
       ],
       [
-        "路透：荷兰首相表态",
-        "https://www.reuters.com/world/china/dutch-pm-says-he-told-trump-match-act-is-bad-bad-bill-2026-12-16/"
+        "路透（Euronext转载）：荷兰首相表态",
+        "https://live.euronext.com/en/financial-news/dutch-pm-says-he-told-trump-match-act-bad-bad-bill"
       ]
     ],
     [
@@ -93,8 +93,8 @@
       "中国商务部｜例行发布会表态",
       "12月17日，中国商务部发言人表示，双方将落实吉隆坡经贸磋商联合安排进一步延期的共识，未公布具体新到期日或实施文件。美方BIS既有公告仍将关联方规则暂停节点列为2027年1月10日；不能用发言直接替代相应法律文书。",
       "跨越现有期限的采购与运输合同宜按税率、许可证与清单筛查分别约定复核或调价条件。进口商在报关时应查具体税目与报关日适用文件，不以经贸延期表态直接申报优惠。",
-      "路透：商务部12月17日发布会",
-      "https://www.reuters.com/world/china/china-us-will-work-extend-trade-truce-chinese-ministry-says-2026-12-17/",
+      "美联社：商务部12月17日发布会",
+      "https://apnews.com/article/china-us-trade-truce-4dc825c0b0ee818de07c81272f585936",
       [
         "美国《联邦公报》：关联方规则暂停公告",
         "https://public-inspection.federalregister.gov/2026-22793.pdf"
@@ -112,8 +112,8 @@
       "OpenRCV：欧洲议会记名表决汇编",
       "https://openrcv.eu/en/abstimmungen.html?cc=IT&p=L&v=%2F2026%2F12-dezember-strassburg%2F2026-12-17%2Fvote-993515.html&w=2026%2F12-dezember-strassburg",
       [
-        "欧盟理事会：协定状态",
-        "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2025030"
+        "欧洲议会研究服务：协定与审议程序",
+        "https://research.europarl.europa.eu/EPRS_ATA%282026%29799340"
       ]
     ],
     [
@@ -145,15 +145,25 @@
     "last_scan": "临近发布补查美国听证实录、出口管制、制裁、欧英贸易救济与中国商务部进展，排除重复及未证实提案",
     "analysis": "8条逐项注明法域、具体合规影响、阶段和时点，完成近7期去重。"
   },
-  "last_error": null,
+  "last_error": {
+    "kind": "external_source_access",
+    "run_id": 50199520192,
+    "source_links_failed": 7,
+    "errors": [
+      "Reuters 401",
+      "Consilium/SEC 403",
+      "Australian industry PDF read timeout"
+    ],
+    "public_pages_verified": true
+  },
   "next_actions": [
-    "继续核验最终 Pages 提交、三个线上入口及当期来源链接"
+    "等待来源替换部署，核验线上三页和新来源诊断"
   ],
   "updated_at": "2026-12-18T01:08:06.755Z",
   "publication_attempt": {
-    "stage": "main_readback_verified",
-    "commit_sha": "6954a08c2f51ac14a2dd034857efcf7567947fd2",
-    "pages_run_id": 50198601550,
-    "at": "2026-12-18T01:10:30.961Z"
+    "stage": "source_links_repaired_main_readback",
+    "commit_sha": "c40a66c3065aed9d441bb4b37f1e7078a4fa4112",
+    "pages_run_id": 50200334666,
+    "at": "2026-12-18T01:21:27.515Z"
   }
 }
