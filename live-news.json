@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T06:19:44.874Z",
+  "checked_at": "2026-12-18T07:16:09.745Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -278,6 +278,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "8901de2c16adeafca3bd",
+      "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+      "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-17",
+      "date_kind": "published",
+      "title_zh": "瑞士国家网络安全中心：12月前两周收到101起关键基础设施网络攻击报告，已超过11月全月",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "a054b7191c8600683eac",
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
       "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
@@ -330,22 +342,12 @@
       "category": "人工智能治理",
       "published_at": "2026-12-16T17:46:40+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "6c9fe180bd6459d4b008",
-      "title": "全国首个全流程智能执法辅助系统在穗上线",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749793.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16T16:46:03+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 18,
-    "translated": 18,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
