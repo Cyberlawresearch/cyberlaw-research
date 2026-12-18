@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T10:17:17.394Z",
+  "checked_at": "2026-12-18T11:17:27.519Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "031e681717b022a6c8e9",
+      "title": "最高人民法院发布未成年人保护民事公益诉讼典型案例",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751016.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "个人信息保护",
+      "published_at": "2026-12-18T16:44:12+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "e164c92de51000c36500",
       "title": "1Password links November security breach to fake job interview",
@@ -334,16 +344,6 @@
       "date_kind": "published",
       "title_zh": "欧米茄披露部分网店客户个人信息被未经授权访问，未涉及支付卡信息或密码",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "df1bf1631dea5a689637",
-      "title": "北京朝阳打造全球首个数据商务区 面向全域业态开放场景供给",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750038.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-16T21:46:43+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
