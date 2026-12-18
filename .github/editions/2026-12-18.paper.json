@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-18",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-18-kaminski-binary-governance.html",
+  "target_path": "articles/2026-12-18-kaminski-binary-governance.html",
+  "checked_at": "2026-12-18T12:08:44.955Z",
+  "base_main_sha": "a0c2d450b724f7517a3a67f53b8e77445ba87944",
+  "selection": "Binary Governance: Lessons from the GDPR’s Approach to Algorithmic Accountability",
+  "source_urls": [
+    "https://southerncalifornialawreview.com/wp-content/uploads/2019/12/92_6_Kaminski.pdf",
+    "https://scholar.law.colorado.edu/faculty-articles/1265/",
+    "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+    "https://scholarship.law.duke.edu/dltr/vol16/iss1/2/",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62022CJ0203"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "papers.html、papers-history-1.html、main完整递归名录；已有卡明斯基解释权论文，非本篇。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "bibliography": {
+    "type": "article",
+    "author": "Margot E. Kaminski",
+    "originalTitle": "Binary Governance: Lessons from the GDPR’s Approach to Algorithmic Accountability",
+    "journal": "Southern California Law Review",
+    "year": "2019",
+    "volume": "92",
+    "issue": "6",
+    "pages": "1529–1616",
+    "doi": "",
+    "url": "https://southerncalifornialawreview.com/wp-content/uploads/2019/12/92_6_Kaminski.pdf",
+    "cnTitle": "算法问责的双轨治理：《通用数据保护条例》的启示"
+  },
+  "versions": {
+    "full_text": "通查正式期刊88页PDF结构，系统核读导言、三部分及结论中的论证、例证和法律引文；引注以期刊PDF与科罗拉多大学记录为准，非SSRN工作稿。"
+  },
+  "sources": [
+    "https://southerncalifornialawreview.com/wp-content/uploads/2019/12/92_6_Kaminski.pdf",
+    "https://scholar.law.colorado.edu/faculty-articles/1265/",
+    "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+    "https://scholarship.law.duke.edu/dltr/vol16/iss1/2/",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62022CJ0203"
+  ],
+  "related_reading": [],
+  "timeline": null,
+  "body_length": 3092
+}
