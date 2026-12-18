@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T11:17:27.519Z",
+  "checked_at": "2026-12-18T12:25:07.038Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -57,6 +57,18 @@
       "published_at": "2026-12-18",
       "date_kind": "published",
       "title_zh": "Chainalysis：今年截至12月初全球加密货币被盗逾100亿美元，多数损失与疑似朝鲜关联团体有关",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2c99498adffc5182c031",
+      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-18",
+      "date_kind": "published",
+      "title_zh": "英国至少22家品牌在10天内发出网络事件通知，数据保护监管机构正评估多起报告",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -331,18 +343,6 @@
       "published_at": "2026-12-17",
       "date_kind": "published",
       "title_zh": "瑞士国家网络安全中心：12月前两周收到101起关键基础设施网络攻击报告，已超过11月全月",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "a054b7191c8600683eac",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息保护",
-      "published_at": "2026-12-16T22:32:21Z",
-      "date_kind": "published",
-      "title_zh": "欧米茄披露部分网店客户个人信息被未经授权访问，未涉及支付卡信息或密码",
       "translation_model": "assistant-zh-v1"
     }
   ],
