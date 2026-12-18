@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "base_main_sha": "9467e7856fc06ec444bdceaea89194781a180c26",
-  "phase": "initial_sources_checked",
+  "phase": "jurisdictions_and_dedup_checked",
   "publication_ready": false,
   "items": [
     [
@@ -26,7 +26,7 @@
       "12月17日，英国发布第2026/36号通知，拒绝贸易救济局对聚对苯二甲酸乙二醇酯（PET）树脂实施临时关税配额的建议。原建议对超过配额的进口征收65%从价税；英国国务大臣考虑下游成本后决定不采取临时措施。调查SG0094仍将继续。",
       "相关进口商品编码包括3907 6100、3907 6900，且须核对树脂黏度；进口商不应在当期报关中计入拟议65%保障税，可同步保留黏度检测、采购成本和用料证据，以备后续调查及最终措施。",
       "英国第2026/36号正式通知",
-      "https://www.gov.uk/government/publications/trade-remedies-notice-safeguard-investigation-on-imports-of-polyethylene-terephthalate/trade-remedies-notice-202636-rejection-of-the-tras-recommendation-to-apply-a-provisional-safeguard-measure-on-imports-of-polyethylene-terephthalate-pet"
+      "https://www.gov.uk/government/publications/trade-remedies-notice-safeguard-investigation-on-imports-of-polyethylene-terephthalate/trade-remedies-notice-202636-rejection-of-the-tras-recommendation-to-apply-a-provisional-safeguard-measure-on-imports-of-polyethylene-terephthalat"
     ],
     [
       "au-cable",
@@ -39,16 +39,108 @@
       "延期并未改变当期适用税负，也不意味着退税或免税已经获准。出口方与澳方进口商可分开留存生产商、进口报关和税款记录，待部长决定公布后再确认适用范围和既往税款处理。",
       "复审小组12月17日延期公告",
       "https://www.industry.gov.au/sites/default/files/adrp/2026-12/2026_160b-notice-of-extension-17-december-2026_0.pdf"
+    ],
+    [
+      "us-hearing",
+      "美国",
+      "芯片出口管制",
+      5,
+      "美国参议院审查H200出口许可执行，商务部长称正起草防转运规则",
+      "美国参议院银行委员会｜监督听证，未发布新规则",
+      "12月17日，商务部长卢特尼克在参议院听证中称，约12.7万枚H200在许可下售予中国买家，并称商务部掌握可核查的目的地地址。公开问答未给出逐批交付记录、已完成的现场核查次数或结果。英伟达10-Q另称，实际出运仅为获准数量的一部分，出运前须在美国接受检测。卢特尼克还表示正拟定针对受限芯片被违规转运的定位及停用规则。",
+      "供应商应分别留存许可范围、发货凭证及收货和最终用途核验材料。企业内部停供与BIS法定列名不是一回事，也不要把听证发言当成现行许可新条件；受限芯片交付仍按适用EAR条款和许可证执行。",
+      "美国参议院银行委员会听证",
+      "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+      [
+        "英伟达10-Q",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      ],
+      [
+        "路透：听证报道",
+        "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/"
+      ]
+    ],
+    [
+      "us-ndaa",
+      "美国、荷兰",
+      "半导体设备",
+      5,
+      "含芯片条款的美国国防授权案未通过快速程序，荷兰反对设备管制条款",
+      "美国众议院｜快速通过动议未获通过",
+      "12月16日，美国众议院对H.R.11244的快速通过动议以205票赞成、216票反对未获通过。法案第10321节涉及特定芯片许可的国会事前通报，第10323节涉及半导体制造设备管制协调。荷兰首相同日公开说已向美方表明反对MATCH Act相关安排。",
+      "表决针对整部法案的快速程序，既未单独否决芯片条款，也未改变现行许可。依赖荷兰设备或维修服务的企业，应以现行荷兰、欧盟与美国适用规则安排交付，并将条款若重新提出可能影响的设备与服务单列。",
+      "美国众议院书记官：第366号表决",
+      "https://clerk.house.gov/Votes/2026366",
+      [
+        "H.R.11244法案文本",
+        "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm"
+      ],
+      [
+        "路透：荷兰首相表态",
+        "https://www.reuters.com/world/china/dutch-pm-says-he-told-trump-match-act-is-bad-bad-bill-2026-12-16/"
+      ]
+    ],
+    [
+      "cn-us-truce",
+      "中国、美国",
+      "关税与出口管制",
+      5,
+      "中国商务部确认中美将推进经贸安排进一步延期，未公布新期限",
+      "中国商务部｜例行发布会表态",
+      "12月17日，中国商务部发言人表示，双方将落实吉隆坡经贸磋商联合安排进一步延期的共识，未公布具体新到期日或实施文件。美方BIS既有公告仍将关联方规则暂停节点列为2027年1月10日；不能用发言直接替代相应法律文书。",
+      "跨越现有期限的采购与运输合同宜按税率、许可证与清单筛查分别约定复核或调价条件。进口商在报关时应查具体税目与报关日适用文件，不以经贸延期表态直接申报优惠。",
+      "路透：商务部12月17日发布会",
+      "https://www.reuters.com/world/china/china-us-will-work-extend-trade-truce-chinese-ministry-says-2026-12-17/",
+      [
+        "美国《联邦公报》：关联方规则暂停公告",
+        "https://public-inspection.federalregister.gov/2026-22793.pdf"
+      ]
+    ],
+    [
+      "eu-korea",
+      "欧盟、韩国",
+      "数字贸易",
+      4,
+      "欧洲议会全会表决同意欧韩数字贸易协定",
+      "欧洲议会｜同意程序，尚未生效",
+      "12月17日公布的记名表决结果显示，欧洲议会同意缔结欧韩数字贸易协定。协定于6月10日签署，涉及电子合同、电子认证、跨境数据流动与消费者保护。全会同意不是理事会正式缔结，也不是协定生效。",
+      "在欧盟和韩国之间提供云服务或电商平台服务的企业可先复核合同签署、身份认证与数据传输安排。不能将协定签署或议会同意当作立即可以替代现有个人信息传输义务或获得关税减免。",
+      "欧洲议会记名表决汇编",
+      "https://epvotes.com/votes/201624",
+      [
+        "欧盟理事会：协定状态",
+        "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2025030"
+      ]
+    ],
+    [
+      "north-cooperation",
+      "加拿大、巴西、墨西哥",
+      "供应链与关键矿产",
+      3,
+      "加巴墨发布三边合作声明，磋商涉及关键矿产供应链",
+      "三国领导人｜共同声明",
+      "12月15日，加拿大、巴西和墨西哥领导人发布三边合作声明，提出扩大贸易投资、加强关键矿产价值链协作并推动农业合作。与此前报道的加巴双边贸易协定谈判不同，本次是包含墨西哥的三边合作方向，未公布统一税率或原产地规则。",
+      "汽车、电池和矿产业可把三地加工与采购项目作为供应链备选，但仍应按各交易对应的现行规则核对税率、原产地及证据，不能把三边合作声明当成可以累积原产资格的新协定。",
+      "加拿大总理办公室：三边联合声明",
+      "https://www.pm.gc.ca/en/news/statements/2026/12/15/statement-prime-minister-carney-president-lula-and-president-sheinbaum"
     ]
   ],
   "coverage": {
     "EU": "核对理事会制裁公告及配套法规目录",
     "UK": "核验TRA及PET正式通知",
-    "Australia": "核验160B延期原文"
+    "Australia": "160B复审延期",
+    "US": "参院听证、SEC、众院表决、Federal Register及贸易政策",
+    "China": "商务部12月17日发布会及路透互证",
+    "Netherlands": "首相表态及国会法案原文",
+    "Korea": "主管部门更新与欧韩表决及协定",
+    "Japan": "METI安全保障贸易管理、日文公告与设备贸易巡视，未选无新增措施报道",
+    "India": "DGTR听证和USTR/印度方面贸易材料；欧印签署已报，美印初始联合声明12月14日不重复",
+    "Canada": "CBSA电缆案与三边声明，区分前期加巴双边",
+    "dedup": "读取12月11日—17日7期完整正文逐事件去重"
   },
   "last_error": null,
   "next_actions": [
     "复核余下候选与临近发布新增公告"
   ],
-  "updated_at": "2026-12-18T01:06:17.598Z"
+  "updated_at": "2026-12-18T01:07:40.595Z"
 }
