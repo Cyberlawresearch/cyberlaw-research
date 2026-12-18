@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T09:20:26.094Z",
+  "checked_at": "2026-12-18T10:17:17.394Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -16,6 +16,16 @@
       "date_kind": "published",
       "title_zh": "1Password公布11月数据泄露调查：部分客户账户资料被复制，密码库未受影响",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "0f75f08f8b4a899720df",
+      "title": "事关能源计量审查 市场监管总局发布新规",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750944.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-18T14:06:11+08:00",
+      "date_kind": "published"
     },
     {
       "id": "e15a32bd58c60ca5c247",
@@ -334,24 +344,12 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-16T21:46:43+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "70397dbb36c5089c5d86",
-      "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
-      "source": "美国联邦贸易委员会",
-      "source_id": "ftc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-16T07:00:00-05:00",
-      "date_kind": "published",
-      "title_zh": "美国FTC指谷歌未取得家长同意即为儿童默认开启Gemini，拟以10亿美元和解，待法院批准",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
