@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T14:22:22.829Z",
+  "checked_at": "2026-12-18T14:54:45.553434+00:00",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
   "items": [
+    {
+      "id": "f9a8b23a89fb60bde628",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-18T06:24:48-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "9081b49b64df400b36bd",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-18T05:20:40-05:00",
+      "date_kind": "published"
+    },
     {
       "id": "031e681717b022a6c8e9",
       "title": "最高人民法院发布未成年人保护民事公益诉讼典型案例",
@@ -154,6 +174,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "3ca778241461d5be6eb7",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-17T12:32:37-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "cedb1ec9171715fd2fe0",
       "title": "欧盟对俄罗斯发起第22轮制裁",
       "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
@@ -161,6 +191,16 @@
       "source_id": "cns-world",
       "category": "芯片与算力",
       "published_at": "2026-12-18T00:03:34+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "fa2520f70da195395bdb",
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-17T10:29:51-05:00",
       "date_kind": "published"
     },
     {
@@ -174,6 +214,26 @@
       "date_kind": "published",
       "title_zh": "Transluce 发布报告：独立机构难以获得面向用户的 AI 聊天机器人测试权限",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ca265c59c926456fa022",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-17T10:01:11-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "c88985c255f744c878c7",
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-17T09:27:54-05:00",
+      "date_kind": "published"
     },
     {
       "id": "6ff1239756d736385cf7",
@@ -222,6 +282,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "00298a31d02f46a7d75f",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "美国CISA",
+      "source_id": "cisa-alerts",
+      "category": "网络安全",
+      "published_at": "2026-12-17T12:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "a5a50c9ccd19fe678064",
       "title": "涉“幽灵外卖” 快手平台被罚没4.17亿元",
       "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750504.shtml",
@@ -229,6 +299,16 @@
       "source_id": "cns-china",
       "category": "平台监管",
       "published_at": "2026-12-17T18:01:09+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "e49371dcb3dae8baca5b",
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-17T05:00:00-05:00",
       "date_kind": "published"
     },
     {
@@ -242,36 +322,6 @@
       "date_kind": "published"
     },
     {
-      "id": "d7c3c07179cd2963ff80",
-      "title": "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750340.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-17T15:18:53+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "ccb6646c2f5dc2efe8a7",
-      "title": "《机器人产品标识码》国家标准正式发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750193.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-17T11:09:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "4d1360d42739a672da5f",
-      "title": "聚焦未成年人医美、人格权保护等 最高检发布典型案例",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750143.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "个人信息保护",
-      "published_at": "2026-12-17T10:11:52+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "0c97edcc8d09c0d579f5",
       "title": "EU AI Scientific Panel publishes opinion on AI R&D Automation and Recursive Self-Improvement",
       "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
@@ -282,73 +332,13 @@
       "date_kind": "published",
       "title_zh": "欧盟人工智能科学专家组就研发自动化和递归自我改进发布意见",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "bcd2b6e5002fddf87108",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息保护",
-      "published_at": "2026-12-17",
-      "date_kind": "published",
-      "title_zh": "Booking.com 通知用户：第三方身份核验服务商发生数据泄露，部分个人信息可能被访问",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e4ecb6da9d95a11243b9",
-      "title": "Redis suffers security breach exposing customer database backups",
-      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-17",
-      "date_kind": "published",
-      "title_zh": "Redis 确认开发系统安全事件导致 26 个客户数据库的备份数据外泄",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "10cce1e3ee91f3fa553d",
-      "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台监管",
-      "published_at": "2026-12-17",
-      "date_kind": "published",
-      "title_zh": "欧委会认定TikTok未妥善应对成瘾性设计风险，依据《数字服务法》罚款19.1亿欧元",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e4867576fdd3be061418",
-      "title": "FTC Announces Claims Process for Companies Harmed by accessiBe’s Deceptive Promises About its Automated Web Accessibility Tool",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web",
-      "source": "美国联邦贸易委员会",
-      "source_id": "ftc",
-      "category": "人工智能治理",
-      "published_at": "2026-12-17",
-      "date_kind": "published",
-      "title_zh": "美国FTC启动自动化网页无障碍工具退款申领，符合条件的企业可在明年3月17日前申请",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f3c678c4ee36afd18fd8",
-      "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
-      "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-17",
-      "date_kind": "published",
-      "title_zh": "美国众议院通过法案，拟将《外国情报监视法》第702条授权延长六个月",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
-    "pending": 0,
+    "english": 22,
+    "translated": 14,
+    "pending": 8,
     "error": null
   }
 }
