@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "base_main_sha": "9467e7856fc06ec444bdceaea89194781a180c26",
-  "phase": "source_repair_pending_verification",
+  "phase": "published_source_diagnostics_incomplete",
   "publication_ready": true,
   "items": [
     [
@@ -147,23 +147,40 @@
   },
   "last_error": {
     "kind": "external_source_access",
-    "run_id": 50199520192,
-    "source_links_failed": 7,
-    "errors": [
-      "Reuters 401",
-      "Consilium/SEC 403",
-      "Australian industry PDF read timeout"
+    "run_id": 50201376218,
+    "source_links_verified": 11,
+    "failed": [
+      {
+        "url": "https://apnews.com/article/204ca002d9b82c2fc883ebc90dd8acd8",
+        "ok": false,
+        "error": "403 Client Error: Forbidden for url: https://apnews.com/article/204ca002d9b82c2fc883ebc90dd8acd8"
+      },
+      {
+        "url": "https://apnews.com/article/china-us-trade-truce-4dc825c0b0ee818de07c81272f585936",
+        "ok": false,
+        "error": "403 Client Error: Forbidden for url: https://apnews.com/article/china-us-trade-truce-4dc825c0b0ee818de07c81272f585936"
+      },
+      {
+        "url": "https://www.industry.gov.au/trade/anti-dumping-review-panel/current-anti-dumping-review-panel-reviews/reconsideration-pvc-flat-electrical-cables-exported-peoples-republic-china",
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='www.industry.gov.au', port=443): Read timed out. (read timeout=60)"
+      },
+      {
+        "url": "https://www.stocktitan.net/sec-filings/NVDA/10-q-nvidia-corp-quarterly-earnings-report-bd6730316486.html",
+        "ok": false,
+        "error": "403 Client Error: Forbidden for url: https://www.stocktitan.net/sec-filings/NVDA/10-q-nvidia-corp-quarterly-earnings-report-bd6730316486.html"
+      }
     ],
     "public_pages_verified": true
   },
   "next_actions": [
-    "等待来源替换部署，核验线上三页和新来源诊断"
+    "已到自动复试上限，保留具体外链诊断。日常发布与后续巡检正常，不改调度。"
   ],
   "updated_at": "2026-12-18T01:08:06.755Z",
   "publication_attempt": {
-    "stage": "source_links_repaired_main_readback",
+    "stage": "pages_public_verified",
     "commit_sha": "c40a66c3065aed9d441bb4b37f1e7078a4fa4112",
     "pages_run_id": 50200334666,
-    "at": "2026-12-18T01:21:27.515Z"
+    "at": "2026-12-18T01:32:18.889Z"
   }
 }
