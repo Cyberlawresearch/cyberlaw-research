@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "base_main_sha": "9467e7856fc06ec444bdceaea89194781a180c26",
-  "phase": "publication_ready",
+  "phase": "deployment_pending",
   "publication_ready": true,
   "items": [
     [
@@ -147,7 +147,13 @@
   },
   "last_error": null,
   "next_actions": [
-    "写入当期正文、首页和归档，校验部署与公开页面"
+    "继续核验最终 Pages 提交、三个线上入口及当期来源链接"
   ],
-  "updated_at": "2026-12-18T01:08:06.755Z"
+  "updated_at": "2026-12-18T01:08:06.755Z",
+  "publication_attempt": {
+    "stage": "main_readback_verified",
+    "commit_sha": "6954a08c2f51ac14a2dd034857efcf7567947fd2",
+    "pages_run_id": 50198601550,
+    "at": "2026-12-18T01:10:30.961Z"
+  }
 }
