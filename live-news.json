@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T05:17:06.343Z",
+  "checked_at": "2026-12-18T06:19:44.874Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -278,6 +278,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "a054b7191c8600683eac",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息保护",
+      "published_at": "2026-12-16T22:32:21Z",
+      "date_kind": "published",
+      "title_zh": "欧米茄披露部分网店客户个人信息遭窃，未涉及银行卡资料或密码",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "df1bf1631dea5a689637",
       "title": "北京朝阳打造全球首个数据商务区 面向全域业态开放场景供给",
       "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750038.shtml",
@@ -328,22 +340,12 @@
       "category": "人工智能治理",
       "published_at": "2026-12-16T16:46:03+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "7a4b9d8c32e22b46aa33",
-      "title": "韩国“全民人工智能”服务正式上线",
-      "url": "https://www.chinanews.com.cn/gj/shipin/2026/12-16/news1078052.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16T12:12:00+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 17,
-    "translated": 17,
+    "english": 18,
+    "translated": 18,
     "pending": 0,
     "error": null
   }
