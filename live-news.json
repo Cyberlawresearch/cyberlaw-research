@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T12:25:07.038Z",
+  "checked_at": "2026-12-18T14:22:22.829Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -35,6 +35,16 @@
       "source_id": "cns-finance",
       "category": "人工智能治理",
       "published_at": "2026-12-18T14:06:11+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "caf31414a3e520eae141",
+      "title": "福建推出互联网广告发布合规指引：应主动声明 AI 生成内容",
+      "url": "https://www.fj.chinanews.com.cn/news/2026/2026-12-18/595511.html",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "人工智能治理",
+      "published_at": "2026-12-18T09:55:59+08:00",
       "date_kind": "published"
     },
     {
@@ -332,24 +342,12 @@
       "date_kind": "published",
       "title_zh": "美国众议院通过法案，拟将《外国情报监视法》第702条授权延长六个月",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "8901de2c16adeafca3bd",
-      "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
-      "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-17",
-      "date_kind": "published",
-      "title_zh": "瑞士国家网络安全中心：12月前两周收到101起关键基础设施网络攻击报告，已超过11月全月",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 20,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
