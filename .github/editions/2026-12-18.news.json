@@ -1,11 +1,11 @@
 {
   "date": "2026-12-18",
   "column": "brief",
-  "state": "draft",
+  "state": "verified",
   "page": "articles/2026-12-18-tech-law-brief.html",
-  "updated_at": "2026-12-18T11:07:31.775Z",
+  "updated_at": "2026-12-18T11:08:44.970Z",
   "base_main_sha": "c40a66c3065aed9d441bb4b37f1e7078a4fa4112",
-  "phase": "final_review",
+  "phase": "deployment_check",
   "news_count": 19,
   "items": [
     {
@@ -470,22 +470,141 @@
         "candidate_titles": [
           "最高法发布未成年人保护公益诉讼典型案例，涉及交友软件和直播用工"
         ]
+      },
+      {
+        "group": "中央机关",
+        "source": "中央网信办",
+        "entry_url": "https://www.cac.gov.cn/wxzw/A0937index_1.htm",
+        "checked_at": "2026-12-18T11:08:26.708Z",
+        "status": "checked_with_candidates",
+        "notes": "第二十六批区块链信息服务备案为新增；人工智能+城市治理文件为12月4日旧闻。",
+        "candidate_titles": []
+      },
+      {
+        "group": "标准评测",
+        "source": "工信部科技司",
+        "entry_url": "https://www.miit.gov.cn/jgsj/kjs/index.html",
+        "checked_at": "2026-12-18T11:08:26.708Z",
+        "status": "checked_with_candidates",
+        "notes": "人形机器人标准体系建设指南已纳入。",
+        "candidate_titles": []
+      },
+      {
+        "group": "中央机关",
+        "source": "国家数据局",
+        "entry_url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/index.html",
+        "checked_at": "2026-12-18T11:08:26.708Z",
+        "status": "access_failed",
+        "notes": "公告列表未打开，反查到12月8日征求意见反馈，超出时限。",
+        "candidate_titles": []
+      },
+      {
+        "group": "重点地方",
+        "source": "深圳市政务服务和数据管理局",
+        "entry_url": "https://www.sz.gov.cn/szzsj/gkmlpt/content/13/13106/post_13106797.html",
+        "checked_at": "2026-12-18T11:08:26.708Z",
+        "status": "checked_no_qualifying_item",
+        "notes": "第二批应用场景通知日期在本期窗口前；未将其作为12月18日发布。",
+        "candidate_titles": []
+      },
+      {
+        "group": "财经媒体",
+        "source": "财经频道（中新网）",
+        "entry_url": "https://www.chinanews.com.cn/finance/",
+        "checked_at": "2026-12-18T11:08:26.708Z",
+        "status": "checked_with_candidates",
+        "notes": "核对重点用能单位审查及机器人标准；陕西—中亚活动不作监管措施收录。",
+        "candidate_titles": []
+      },
+      {
+        "group": "财经媒体",
+        "source": "财联社",
+        "entry_url": "https://m.cls.cn/telegraph?id=1244975",
+        "checked_at": "2026-12-18T11:08:26.708Z",
+        "status": "checked_with_candidates",
+        "notes": "与界面转载全文交叉核对87款移动应用通报和12月18日报道日。",
+        "candidate_titles": []
       }
     ],
-    "notes": "已复查中央网信办、工信部、税务总局及界面；日韩官方候选已核对。仍需终检、整理剩余候选。"
+    "notes": "核心来源和近1—2小时重要来源复扫完成，扩展覆盖未全完成。网信办区块链备案、税务总局征求意见、最高法案例和87款应用通报为本轮发现。其他中央或地方机构、各类媒体及欧美其他执法机构未完成逐项审计；不宣称全覆盖。",
+    "international": [
+      {
+        "jurisdiction": "欧盟",
+        "source": "欧盟数字战略网站",
+        "checked_at": "2026-12-18T11:08:26.708Z"
+      },
+      {
+        "jurisdiction": "英国",
+        "source": "Hansard",
+        "checked_at": "2026-12-18T11:08:26.708Z"
+      },
+      {
+        "jurisdiction": "美国",
+        "source": "FTC、参议院银行委员会与TechCrunch",
+        "checked_at": "2026-12-18T11:08:26.708Z"
+      },
+      {
+        "jurisdiction": "日本",
+        "source": "日文 JFTC、PPC与数字厅",
+        "checked_at": "2026-12-18T11:08:26.708Z"
+      },
+      {
+        "jurisdiction": "韩国",
+        "source": "韩文韩国政策简报",
+        "checked_at": "2026-12-18T11:08:26.708Z"
+      },
+      {
+        "jurisdiction": "越南",
+        "source": "越文政府门户；候选司法个案未入选",
+        "checked_at": "2026-12-18T11:08:26.708Z"
+      },
+      {
+        "jurisdiction": "瑞士",
+        "source": "NCSC",
+        "checked_at": "2026-12-18T11:08:26.708Z"
+      }
+    ]
   },
   "next_actions": [
-    "扩展国内遗漏复核并核验日韩越",
-    "生成正文和入口、正式部署验收"
+    "确认实际包含该期正文的 Pages 部署以及线上桌面、手机端检查"
   ],
   "last_error": null,
   "publication": {
-    "commit_sha": null,
+    "commit_sha": "b8bf6e3ad2461e3b6722ddfe710aa195ba58874c",
     "pages_run_id": null,
     "online_verified": null
   },
   "distribution": {
     "domestic": 8,
     "foreign": 11
+  },
+  "mode": "fact_only",
+  "analysis_pending": true,
+  "checked_at": "2026-12-18T11:08:26.708Z",
+  "last_news_scan_at": "2026-12-18T11:08:26.708Z",
+  "checks": {
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "local_language_scan_korea_japan_vietnam": true,
+    "domestic_major_omission_review": false,
+    "domestic_under_six_special_search": null,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true,
+    "final_recent_rescan": true,
+    "prior_background_checked": false,
+    "background_outlook": false,
+    "all_sources_successfully_accessed": false
+  },
+  "freshness_72h_verified_ids": [],
+  "content_verified": true,
+  "publication_ready": true,
+  "final_html_summary": {
+    "sha256": "c5157a7b95d46df20b72e16608ad81549bfa9ddcb9840718e0e9794c162abeb8",
+    "brief_items": 19,
+    "foreign_original_titles": 11
   }
 }
