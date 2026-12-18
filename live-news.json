@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T08:01:46.828794+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-18T09:20:26.094Z",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 3,
   "items": [
+    {
+      "id": "e164c92de51000c36500",
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息保护",
+      "published_at": "2026-12-18T03:13:00-05:00",
+      "date_kind": "published",
+      "title_zh": "1Password公布11月数据泄露调查：部分客户账户资料被复制，密码库未受影响",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "e15a32bd58c60ca5c247",
       "title": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
@@ -14,6 +26,18 @@
       "category": "人工智能治理",
       "published_at": "2026-12-18T09:45:03+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "1496a28f9cd5e7890e68",
+      "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+      "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-18",
+      "date_kind": "published",
+      "title_zh": "Chainalysis：今年截至12月初全球加密货币被盗逾100亿美元，多数损失与疑似朝鲜关联团体有关",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "92a3a67a6a2dcc051846",
@@ -322,32 +346,12 @@
       "date_kind": "published",
       "title_zh": "美国FTC指谷歌未取得家长同意即为儿童默认开启Gemini，拟以10亿美元和解，待法院批准",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "b0d48b7a02bf2ba75213",
-      "title": "15款被约谈、26款被通报，这些APP涉诈情况突出",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749887.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "网络安全",
-      "published_at": "2026-12-16T18:12:25+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "71c81d4293f1f9ffdd9e",
-      "title": "聚焦AI落地与风险防控 资管大模型应用指南在上海发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749845.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16T17:46:40+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
