@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
   "base_main_sha": "9467e7856fc06ec444bdceaea89194781a180c26",
-  "phase": "sources_and_end_scan_checked",
-  "publication_ready": false,
+  "phase": "publication_ready",
+  "publication_ready": true,
   "items": [
     [
       "eu-russia",
@@ -142,11 +142,12 @@
     "Canada": "CBSA电缆案与三边声明，区分前期加巴双边",
     "dedup": "读取12月11日—17日7期完整正文逐事件去重",
     "source_links": "逐项打开正式文件、法院以外官方记录、新闻及表决记录；复查链接查询参数",
-    "last_scan": "临近发布补查美国听证实录、出口管制、制裁、欧英贸易救济与中国商务部进展，排除重复及未证实提案"
+    "last_scan": "临近发布补查美国听证实录、出口管制、制裁、欧英贸易救济与中国商务部进展，排除重复及未证实提案",
+    "analysis": "8条逐项注明法域、具体合规影响、阶段和时点，完成近7期去重。"
   },
   "last_error": null,
   "next_actions": [
-    "复核余下候选与临近发布新增公告"
+    "写入当期正文、首页和归档，校验部署与公开页面"
   ],
-  "updated_at": "2026-12-18T01:08:04.454Z"
+  "updated_at": "2026-12-18T01:08:06.755Z"
 }
