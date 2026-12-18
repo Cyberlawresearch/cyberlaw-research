@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T14:54:45.553434+00:00",
+  "checked_at": "2026-12-18T16:23:57.278Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -91,6 +91,18 @@
       "published_at": "2026-12-18",
       "date_kind": "published",
       "title_zh": "英国至少22家品牌在10天内发出网络事件通知，数据保护监管机构正评估多起报告",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "3a331151caa3439c1bf6",
+      "title": "The Commission, Australia’s eSafety Commissioner, and UK’s Ofcom take stock of cooperation on child safety online",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-australias-esafety-commissioner-and-uks-ofcom-take-stock-cooperation-child-safety-online",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台治理",
+      "published_at": "2026-12-18",
+      "date_kind": "published",
+      "title_zh": "欧盟、澳大利亚和英国监管机构通报儿童网络安全合作进展，交流社交媒体年龄核验做法",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -329,18 +341,6 @@
       "published_at": "2026-12-17",
       "date_kind": "published",
       "title_zh": "Redis 确认开发系统安全事件导致 26 个客户数据库的备份数据外泄",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "10cce1e3ee91f3fa553d",
-      "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台监管",
-      "published_at": "2026-12-17",
-      "date_kind": "published",
-      "title_zh": "欧委会认定TikTok未妥善应对成瘾性设计风险，依据《数字服务法》罚款19.1亿欧元",
       "translation_model": "assistant-zh-v1"
     }
   ],
