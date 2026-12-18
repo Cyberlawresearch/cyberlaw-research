@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-18",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-18-maine-early-history-of-institutions.html",
+  "target_path": "articles/2026-12-18-maine-early-history-of-institutions.html",
+  "checked_at": "2026-12-18T12:06:50.730Z",
+  "base_main_sha": "b8bf6e3ad2461e3b6722ddfe710aa195ba58874c",
+  "selection": "Lectures on the Early History of Institutions",
+  "source_urls": [
+    "https://dev.oll.libertyfund.org/titles/maine-lectures-on-the-early-history-of-institutions/read",
+    "https://books.google.com/books?id=WsWeOQOujVgC",
+    "https://droitromain.univ-grenoble-alpes.fr/Varia/lec_maine1.gr.htm",
+    "https://droitromain.univ-grenoble-alpes.fr/Varia/lec_maine2.gr.htm",
+    "https://www.marxists.org/archive/marx/works/1881/ethnographical-notebooks/ch03.htm",
+    "https://repository.law.wisc.edu/s/uwlaw/item/30270"
+  ],
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "history_scope": "classics.html、classics-history.html、main完整递归名录；查原题、书名异译及作者已有两本不同著作。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "book": {
+    "author": "Henry Sumner Maine",
+    "original_title": "Lectures on the Early History of Institutions",
+    "publisher": "John Murray",
+    "year": 1914,
+    "edition": "7",
+    "title_zh": "早期制度史讲演录",
+    "text_used": "1914年第七版，核对原书扉页、序言、全书十三讲的典型论证；1875初版信息另核。"
+  },
+  "original_verification": "第1—13讲均核对原文代表性段落，以大学逐讲页面交叉核对章节编号；论证使用转述。",
+  "critics": [
+    {
+      "name": "Karl Marx",
+      "work": "The Ethnological Notebooks of Karl Marx, Part III, transcribed and edited by Lawrence Krader (1972)",
+      "url": "https://www.marxists.org/archive/marx/works/1881/ethnographical-notebooks/ch03.htm"
+    }
+  ],
+  "sections": 22,
+  "prose_length": 5220
+}
