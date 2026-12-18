@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "base_main_sha": "9467e7856fc06ec444bdceaea89194781a180c26",
-  "phase": "jurisdictions_and_dedup_checked",
+  "phase": "sources_and_end_scan_checked",
   "publication_ready": false,
   "items": [
     [
@@ -14,7 +14,7 @@
       "12月17日，欧盟理事会通过第22轮对俄制裁。修订《条例（EU）No 833/2014》的本轮措施将俄罗斯、土耳其、泰国、阿联酋、印度和塞尔维亚共19家实体增列附件IV，对向其出口双用途物项和先进技术实施更严格限制。理事会同时宣布将有关对俄行业制裁延长三年。",
       "向上述法域供货的企业应要求欧盟供应商、货代和客户复核新列名主体、最终用户及货物流向；不要把有关限制理解为对这些国家的全面禁运。发运前按适用条款分别核对目的地、货物和对手方。",
       "欧盟理事会正式说明",
-      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/pdf/"
     ],
     [
       "uk-pet",
@@ -47,7 +47,7 @@
       5,
       "美国参议院审查H200出口许可执行，商务部长称正起草防转运规则",
       "美国参议院银行委员会｜监督听证，未发布新规则",
-      "12月17日，商务部长卢特尼克在参议院听证中称，约12.7万枚H200在许可下售予中国买家，并称商务部掌握可核查的目的地地址。公开问答未给出逐批交付记录、已完成的现场核查次数或结果。英伟达10-Q另称，实际出运仅为获准数量的一部分，出运前须在美国接受检测。卢特尼克还表示正拟定针对受限芯片被违规转运的定位及停用规则。",
+      "12月17日，商务部长卢特尼克在参议院听证中称，约12.7万枚H200在许可下售予中国买家，并称商务部掌握可核查的目的地地址。公开问答未给出逐批交付记录、已完成的现场核查次数或结果。英伟达10-Q另称，实际出运仅为获准数量的一部分，出运前须在美国接受检测。卢特尼克还表示正拟定针对受限芯片被违规转运的定位及停用规则。 委员会主席斯科特在听证结束时表示将提出法案，把关联方规则写入法律并加强客户尽职调查，尚未见正式法案文本。",
       "供应商应分别留存许可范围、发货凭证及收货和最终用途核验材料。企业内部停供与BIS法定列名不是一回事，也不要把听证发言当成现行许可新条件；受限芯片交付仍按适用EAR条款和许可证执行。",
       "美国参议院银行委员会听证",
       "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
@@ -58,6 +58,10 @@
       [
         "路透：听证报道",
         "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/"
+      ],
+      [
+        "听证实录",
+        "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/"
       ]
     ],
     [
@@ -105,8 +109,8 @@
       "欧洲议会｜同意程序，尚未生效",
       "12月17日公布的记名表决结果显示，欧洲议会同意缔结欧韩数字贸易协定。协定于6月10日签署，涉及电子合同、电子认证、跨境数据流动与消费者保护。全会同意不是理事会正式缔结，也不是协定生效。",
       "在欧盟和韩国之间提供云服务或电商平台服务的企业可先复核合同签署、身份认证与数据传输安排。不能将协定签署或议会同意当作立即可以替代现有个人信息传输义务或获得关税减免。",
-      "欧洲议会记名表决汇编",
-      "https://epvotes.com/votes/201624",
+      "OpenRCV：欧洲议会记名表决汇编",
+      "https://openrcv.eu/en/abstimmungen.html?cc=IT&p=L&v=%2F2026%2F12-dezember-strassburg%2F2026-12-17%2Fvote-993515.html&w=2026%2F12-dezember-strassburg",
       [
         "欧盟理事会：协定状态",
         "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?docLanguage=en&id=2025030"
@@ -136,11 +140,13 @@
     "Japan": "METI安全保障贸易管理、日文公告与设备贸易巡视，未选无新增措施报道",
     "India": "DGTR听证和USTR/印度方面贸易材料；欧印签署已报，美印初始联合声明12月14日不重复",
     "Canada": "CBSA电缆案与三边声明，区分前期加巴双边",
-    "dedup": "读取12月11日—17日7期完整正文逐事件去重"
+    "dedup": "读取12月11日—17日7期完整正文逐事件去重",
+    "source_links": "逐项打开正式文件、法院以外官方记录、新闻及表决记录；复查链接查询参数",
+    "last_scan": "临近发布补查美国听证实录、出口管制、制裁、欧英贸易救济与中国商务部进展，排除重复及未证实提案"
   },
   "last_error": null,
   "next_actions": [
     "复核余下候选与临近发布新增公告"
   ],
-  "updated_at": "2026-12-18T01:07:40.595Z"
+  "updated_at": "2026-12-18T01:08:04.454Z"
 }
