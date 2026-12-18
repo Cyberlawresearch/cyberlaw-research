@@ -1,12 +1,54 @@
 {
   "date": "2026-12-18",
   "base_main_sha": "9467e7856fc06ec444bdceaea89194781a180c26",
-  "phase": "researching",
+  "phase": "initial_sources_checked",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    [
+      "eu-russia",
+      "欧盟",
+      "经济制裁与出口管制",
+      5,
+      "欧盟通过第22轮对俄制裁，19家实体新增双用途出口限制",
+      "欧盟理事会｜制裁方案获通过",
+      "12月17日，欧盟理事会通过第22轮对俄制裁。修订《条例（EU）No 833/2014》的本轮措施将俄罗斯、土耳其、泰国、阿联酋、印度和塞尔维亚共19家实体增列附件IV，对向其出口双用途物项和先进技术实施更严格限制。理事会同时宣布将有关对俄行业制裁延长三年。",
+      "向上述法域供货的企业应要求欧盟供应商、货代和客户复核新列名主体、最终用户及货物流向；不要把有关限制理解为对这些国家的全面禁运。发运前按适用条款分别核对目的地、货物和对手方。",
+      "欧盟理事会正式说明",
+      "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+    ],
+    [
+      "uk-pet",
+      "英国",
+      "贸易救济",
+      4,
+      "英国不对PET树脂实施临时保障措施，调查继续",
+      "英国商业贸易部｜拒绝临时建议",
+      "12月17日，英国发布第2026/36号通知，拒绝贸易救济局对聚对苯二甲酸乙二醇酯（PET）树脂实施临时关税配额的建议。原建议对超过配额的进口征收65%从价税；英国国务大臣考虑下游成本后决定不采取临时措施。调查SG0094仍将继续。",
+      "相关进口商品编码包括3907 6100、3907 6900，且须核对树脂黏度；进口商不应在当期报关中计入拟议65%保障税，可同步保留黏度检测、采购成本和用料证据，以备后续调查及最终措施。",
+      "英国第2026/36号正式通知",
+      "https://www.gov.uk/government/publications/trade-remedies-notice-safeguard-investigation-on-imports-of-polyethylene-terephthalate/trade-remedies-notice-202636-rejection-of-the-tras-recommendation-to-apply-a-provisional-safeguard-measure-on-imports-of-polyethylene-terephthalate-pet"
+    ],
+    [
+      "au-cable",
+      "澳大利亚",
+      "贸易救济",
+      4,
+      "澳大利亚延长桂林国际电线电缆公司所涉反倾销复审期限",
+      "澳大利亚反倾销复审小组｜报告期限延长",
+      "12月17日，澳大利亚反倾销复审小组公告，将针对桂林国际电线电缆有限公司出口的PVC扁平电缆的重审报告提交时间由12月18日延至2027年2月8日。重审依澳大利亚联邦法院发回决定进行，编号160B。",
+      "延期并未改变当期适用税负，也不意味着退税或免税已经获准。出口方与澳方进口商可分开留存生产商、进口报关和税款记录，待部长决定公布后再确认适用范围和既往税款处理。",
+      "复审小组12月17日延期公告",
+      "https://www.industry.gov.au/sites/default/files/adrp/2026-12/2026_160b-notice-of-extension-17-december-2026_0.pdf"
+    ]
+  ],
+  "coverage": {
+    "EU": "核对理事会制裁公告及配套法规目录",
+    "UK": "核验TRA及PET正式通知",
+    "Australia": "核验160B延期原文"
+  },
   "last_error": null,
   "next_actions": [
-    "核验重点法域、出口管制及贸易合规候选，完成近七期事件去重"
-  ]
+    "复核余下候选与临近发布新增公告"
+  ],
+  "updated_at": "2026-12-18T01:06:17.598Z"
 }
