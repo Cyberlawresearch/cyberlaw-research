@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-18T03:24:53.590Z",
+  "checked_at": "2026-12-18T05:17:06.343Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -206,6 +206,18 @@
       "date_kind": "published"
     },
     {
+      "id": "0c97edcc8d09c0d579f5",
+      "title": "EU AI Scientific Panel publishes opinion on AI R&D Automation and Recursive Self-Improvement",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "人工智能治理",
+      "published_at": "2026-12-17",
+      "date_kind": "published",
+      "title_zh": "欧盟人工智能科学专家组就研发自动化和递归自我改进发布意见",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "bcd2b6e5002fddf87108",
       "title": "Booking.com warns of third-party breach exposing ID verification data",
       "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
@@ -326,18 +338,6 @@
       "category": "人工智能治理",
       "published_at": "2026-12-16T12:12:00+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "7b1e4f4683ea56b3d403",
-      "title": "States sue AI giants to halt development of new models",
-      "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "人工智能治理",
-      "published_at": "2026-12-16",
-      "date_kind": "published",
-      "title_zh": "美国四州起诉多家人工智能企业，请求法院暂停高风险模型训练与发布并引入独立评估",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
