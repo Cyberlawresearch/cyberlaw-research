@@ -3,10 +3,47 @@
   "base_main_sha": "6210ff16811bbe5baff65bfff098095c698beef4",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    [
+      "us-entity",
+      "美国",
+      "5",
+      "美国实体清单新增47个实体，部分列名涉及境外远程算力",
+      "美国商务部工业与安全局（BIS）最终规则，预公开文本已公布",
+      "12月18日预公开；文本载明当日生效，排定12月22日正式刊登。新增47个实体、修改3个既有条目；对若干境外云服务商，BIS列名理由包括向受关注的远程最终用户提供大量算力。",
+      "涉及已列名交易方的受《出口管理条例》管辖物项，应按该条目核对许可范围和审查政策。服务器供应商及算力运营商应更新客户筛查，核对签约方、收货方和实际使用方；不能把个别列名理解为一律禁止向境外用户提供远程算力。",
+      "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "美国《联邦公报》预公开规则全文"
+    ],
+    [
+      "uk-ogel",
+      "英国",
+      "4",
+      "英国更新43项开放通用出口许可证，适用出口报关须填许可编号",
+      "英国出口管制联合单位（ECJU）更新现有许可证",
+      "12月18日重发43项许可证。适用的实物出口申报须填许可证编号；须注册的许可须在首次使用前完成注册。仍须提交2026年申报的出口商，应于2027年1月31日前通过SPIRE提交。开放个别出口许可证的报告要求不变。",
+      "从英国发运受控设备或返修件的集团，应让报关代理使用更新后的许可编号并保存申报记录，分别核对实物和技术转移适用条款。",
+      "https://www.gov.uk/government/publications/notice-to-exporters-202628-updates-to-43-open-general-export-licenses-ogels/nte-202628-updates-to-43-open-general-export-licenses-ogels",
+      "英国出口管制联合单位通告"
+    ],
+    [
+      "uk-rebar",
+      "英国",
+      "4",
+      "英国续征中国高疲劳性能钢筋反倾销税，税率18.4%至22.5%",
+      "英国商业与贸易部日落复审决定，公告已生效",
+      "12月17日公告，12月18日生效；调整后的措施自原到期日2026年7月30日起延续，至2031年7月30日停止适用。具名企业适用18.4%或22.5%，其他出口商22.5%。",
+      "出口商应向进口商提供生产商对应的附加代码，并核对自7月30日起的申报及报价；不能把具名企业税率用于其他生产商。",
+      "https://www.gov.uk/government/publications/trade-remedies-notices-anti-dumping-duty-on-steel-reinforcing-bars-and-rods-from-china/trade-remedies-notice-202639-anti-dumping-duty-on-high-fatigue-performance-steel-concrete-reinforcement-bar-rebar-originating-from-china",
+      "英国商业与贸易部公告2026/39"
+    ]
+  ],
+  "coverage": {
+    "US": "已核验BIS预公开最终规则、美国贸易代表办公室",
+    "UK": "已核验出口管制联合单位及商业与贸易部两项公告"
+  },
   "last_error": null,
   "next_actions": [
-    "核查各法域原始来源、近七期去重及发布"
+    "核验欧盟、日本、韩国、印度、加拿大及澳大利亚等候选具体文本；结束前终扫"
   ]
 }
