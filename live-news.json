@@ -6,46 +6,6 @@
   "sources_failed": 2,
   "items": [
     {
-      "id": "25becf849cd36dac2557",
-      "title": "Cybersecurity leaders are not alright",
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-19T02:45:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "d28fc1877bc1c49fc87a",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-18T23:43:27+00:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "5600f3c41c060f453b48",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-18T22:19:44+00:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "f7a0e2eee2b39cf8f707",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-18T20:48:26+00:00",
-      "date_kind": "published"
-    },
-    {
       "id": "4eddf3e0612cea9df03c",
       "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
       "url": "https://therecord.media/italy-social-media-ban-children",
@@ -70,16 +30,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "7ee42d518a191b45d042",
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "人工智能治理",
-      "published_at": "2026-12-18T10:00:10-05:00",
-      "date_kind": "published"
-    },
-    {
       "id": "5383e5b7014c2e282d58",
       "title": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
       "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751289.shtml",
@@ -97,26 +47,6 @@
       "source_id": "cns-finance",
       "category": "平台治理",
       "published_at": "2026-12-18T20:12:02+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "74d895ac5f3515e825d3",
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-18T12:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "f9a8b23a89fb60bde628",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-18T06:24:48-05:00",
       "date_kind": "published"
     },
     {
@@ -304,14 +234,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "3ca778241461d5be6eb7",
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-17T12:32:37-05:00",
-      "date_kind": "published"
+      "id": "aa3ea7c82288f40e2443",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-17T09:42:00-08:00",
+      "date_kind": "published",
+      "title_zh": "美国参议院两党议员要求英伟达董事长及三名董事就芯片涉嫌转运赴华公开作证",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "cedb1ec9171715fd2fe0",
@@ -334,13 +266,93 @@
       "date_kind": "published",
       "title_zh": "美国联邦贸易委员会公布拟议和解：谷歌涉儿童隐私案拟支付10亿美元",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "a12bc9dd0fdde736c93c",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-17T15:21:16+00:00",
+      "date_kind": "published",
+      "title_zh": "Transluce 发布报告：独立机构难以获得面向用户的 AI 聊天机器人测试权限",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "6ff1239756d736385cf7",
+      "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+      "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-17T14:15:00+00:00",
+      "date_kind": "published",
+      "title_zh": "意大利两家奢侈品牌调查疑似勒索软件事件，数据是否外泄尚待核实",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "068d50bdc6cfe5dbb84c",
+      "title": "北京亦庄深入实施“人工智能+”行动 力争2030年智能经济产业规模突破4000亿元",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750709.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-17T21:55:42+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "9a5c2056b4c56b768923",
+      "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+      "source": "欧盟数字战略",
+      "source_id": "eu-digital",
+      "category": "平台治理",
+      "published_at": "2026-12-17T14:36:00+01:00",
+      "date_kind": "updated",
+      "title_zh": "欧盟委员会认定TikTok未妥善应对成瘾性设计风险，处以19.1亿欧元罚款",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "a6bbe617fdb1af77433f",
+      "title": "Germany commandeers Android malware to alert victims to device infections",
+      "url": "https://therecord.media/germany-android-malware-infection",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-17T13:00:00+00:00",
+      "date_kind": "published",
+      "title_zh": "德国联邦信息安全局首次在受感染的安卓设备上直接向用户发出警告",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "85f197eed85db05d9e98",
+      "title": "FTC, DOJ Issue Antitrust Policy Statement on ‘Reverse Acquihires’",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+      "source": "美国联邦贸易委员会",
+      "source_id": "ftc",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-17T07:00:00-05:00",
+      "date_kind": "published",
+      "title_zh": "美国 FTC 与司法部发布联合声明：技术许可加人才引进构成资产收购且达到门槛的，须在交易前申报",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "a5a50c9ccd19fe678064",
+      "title": "涉“幽灵外卖” 快手平台被罚没4.17亿元",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750504.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "平台监管",
+      "published_at": "2026-12-17T18:01:09+08:00",
+      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 23,
-    "translated": 15,
-    "pending": 8,
+    "english": 21,
+    "translated": 21,
+    "pending": 0,
     "error": null
   }
 }
