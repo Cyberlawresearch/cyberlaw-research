@@ -3,8 +3,8 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-19-tech-law-brief.html",
-  "updated_at": "2026-12-19T11:02:56.046Z",
-  "base_main_sha": "e3684579fc57e56da7965c3e2ae0e3d4188d9884",
+  "updated_at": "2026-12-19T11:04:20.020Z",
+  "base_main_sha": "e7a5ac13c714704f00458317e1b928b287540e2c",
   "phase": "publishing",
   "news_count": 15,
   "items": [
@@ -374,7 +374,9 @@
     "main_commit": null,
     "pages_run_id": null,
     "pages_result": null,
-    "online_verified": null
+    "online_verified": null,
+    "previous_failed_run_id": 50479469446,
+    "previous_failed_step": "Prepare content structure: missing fact-only placeholders, restored without changing assertions or factual text"
   },
   "mode": "fact_only",
   "analysis_pending": true,
@@ -422,6 +424,6 @@
   "final_html_summary": {
     "brief_items": 15,
     "foreign_original_titles": 8,
-    "sha256": "66c17e79fe352fdb4a1fd6a0be8f8d4add01420a2753004a4556a075545b80d2"
+    "sha256": "4664322eeb3ba0bb70d87b18e609f6f8e07689ea6750fc540e6c8b959569df04"
   }
 }
