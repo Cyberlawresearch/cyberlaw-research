@@ -1,11 +1,11 @@
 {
   "date": "2026-12-19",
   "column": "brief",
-  "state": "draft",
+  "state": "verified",
   "page": "articles/2026-12-19-tech-law-brief.html",
-  "updated_at": "2026-12-19T11:02:22.326Z",
-  "base_main_sha": "e3684579fc57e56da7965c3e2ae0e3d4188d9884",
-  "phase": "research",
+  "updated_at": "2026-12-19T11:05:13.099Z",
+  "base_main_sha": "e7a5ac13c714704f00458317e1b928b287540e2c",
+  "phase": "deployment_check",
   "news_count": 15,
   "items": [
     {
@@ -24,7 +24,9 @@
       "outlook": "",
       "checked_at": "2026-12-19T11:00:20.282Z",
       "deduplication": "对照12月12日至18日简报，未刊本次动作。",
-      "event_key": "https://www.samr.gov.cn/fldes/tzgg/ftj/art/2026/art_754077fadfbb43b0aa7006174c99ade7.html"
+      "event_key": "https://www.samr.gov.cn/fldes/tzgg/ftj/art/2026/art_754077fadfbb43b0aa7006174c99ade7.html",
+      "id": "research-item-1",
+      "key": "20261219-1"
     },
     {
       "jurisdiction": "中国",
@@ -42,7 +44,9 @@
       "outlook": "",
       "checked_at": "2026-12-19T11:02:22.326Z",
       "deduplication": "对照12月12日至18日简报，未刊本次动作。",
-      "event_key": "https://m.cls.cn/telegraph?id=2493396#:~:text=世界人工智能合作组织进入实体化运行新阶段"
+      "event_key": "https://m.cls.cn/telegraph?id=2493396#:~:text=世界人工智能合作组织进入实体化运行新阶段",
+      "id": "research-item-2",
+      "key": "20261219-2"
     },
     {
       "jurisdiction": "中国",
@@ -60,7 +64,9 @@
       "outlook": "",
       "checked_at": "2026-12-19T11:00:20.282Z",
       "deduplication": "对照12月12日至18日简报，未刊本次动作。",
-      "event_key": "https://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml"
+      "event_key": "https://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml",
+      "id": "research-item-3",
+      "key": "20261219-3"
     },
     {
       "jurisdiction": "中国",
@@ -78,7 +84,9 @@
       "outlook": "",
       "checked_at": "2026-12-19T11:01:20.275Z",
       "deduplication": "对照12月12日至18日简报，未刊本次动作。",
-      "event_key": "https://m.cls.cn/telegraph?id=2493396"
+      "event_key": "https://m.cls.cn/telegraph?id=2493396",
+      "id": "research-item-4",
+      "key": "20261219-4"
     },
     {
       "jurisdiction": "中国",
@@ -96,7 +104,9 @@
       "outlook": "",
       "checked_at": "2026-12-19T11:01:20.275Z",
       "deduplication": "对照12月12日至18日简报，未刊本次动作。",
-      "event_key": "https://cqca.miit.gov.cn/xwdt/bsxx/art/2026/art_82b1e876b922402ab565d9263a7ef629.html"
+      "event_key": "https://cqca.miit.gov.cn/xwdt/bsxx/art/2026/art_82b1e876b922402ab565d9263a7ef629.html",
+      "id": "research-item-5",
+      "key": "20261219-5"
     },
     {
       "jurisdiction": "中国",
@@ -114,7 +124,9 @@
       "outlook": "",
       "checked_at": "2026-12-19T11:01:20.275Z",
       "deduplication": "对照12月12日至18日简报，未刊本次动作。",
-      "event_key": "https://www.news.cn/legal/20261217/9b8f340de9e940d19b4b0360f94f9dcb/c.html"
+      "event_key": "https://www.news.cn/legal/20261217/9b8f340de9e940d19b4b0360f94f9dcb/c.html",
+      "id": "research-item-6",
+      "key": "20261219-6"
     },
     {
       "jurisdiction": "中国",
@@ -132,7 +144,9 @@
       "outlook": "",
       "checked_at": "2026-12-19T11:02:22.326Z",
       "deduplication": "对照12月12日至18日简报，未刊本次动作。",
-      "event_key": "https://www.chinapeace.gov.cn/chinapeace/c100007/2026-12/17/content_12867163.shtml"
+      "event_key": "https://www.chinapeace.gov.cn/chinapeace/c100007/2026-12/17/content_12867163.shtml",
+      "id": "research-item-7",
+      "key": "20261219-7"
     },
     {
       "jurisdiction": "美国",
@@ -150,7 +164,9 @@
       "outlook": "",
       "checked_at": "2026-12-19T11:00:20.282Z",
       "deduplication": "对照12月12日至18日简报，未刊本次动作。",
-      "event_key": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+      "event_key": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "id": "research-item-8",
+      "key": "20261219-8"
     },
     {
       "jurisdiction": "美国",
@@ -168,7 +184,9 @@
       "outlook": "",
       "checked_at": "2026-12-19T11:02:22.326Z",
       "deduplication": "对照12月12日至18日简报，未刊本次动作。",
-      "event_key": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-critical-protections-children-and-consumers"
+      "event_key": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-critical-protections-children-and-consumers",
+      "id": "research-item-9",
+      "key": "20261219-9"
     },
     {
       "jurisdiction": "韩国",
@@ -186,7 +204,9 @@
       "outlook": "",
       "checked_at": "2026-12-19T11:01:20.275Z",
       "deduplication": "对照12月12日至18日简报，未刊本次动作。",
-      "event_key": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479"
+      "event_key": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794479",
+      "id": "research-item-10",
+      "key": "20261219-10"
     },
     {
       "jurisdiction": "意大利",
@@ -205,7 +225,9 @@
       "checked_at": "2026-12-19T11:00:20.282Z",
       "deduplication": "对照12月12日至18日简报，未刊本次动作。",
       "event_key": "https://therecord.media/italy-social-media-ban-children",
-      "secondary_url": "https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=60657"
+      "secondary_url": "https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=60657",
+      "id": "research-item-11",
+      "key": "20261219-11"
     },
     {
       "jurisdiction": "日本",
@@ -223,7 +245,9 @@
       "outlook": "",
       "checked_at": "2026-12-19T11:00:20.282Z",
       "deduplication": "对照12月12日至18日简报，未刊本次动作。",
-      "event_key": "https://www.cfa.go.jp/councils/internet-kaigi/0ba284bb"
+      "event_key": "https://www.cfa.go.jp/councils/internet-kaigi/0ba284bb",
+      "id": "research-item-12",
+      "key": "20261219-12"
     },
     {
       "jurisdiction": "英国",
@@ -242,7 +266,9 @@
       "checked_at": "2026-12-19T11:02:22.326Z",
       "deduplication": "对照12月12日至18日简报，未刊本次动作。",
       "event_key": "https://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/",
-      "secondary_url": "https://www.cityam.com/hmrc-reprimanded-by-data-watchdog-over-cyberattack-affecting-8-5m-people/"
+      "secondary_url": "https://www.cityam.com/hmrc-reprimanded-by-data-watchdog-over-cyberattack-affecting-8-5m-people/",
+      "id": "research-item-13",
+      "key": "20261219-13"
     },
     {
       "jurisdiction": "欧盟、澳大利亚、英国",
@@ -260,7 +286,9 @@
       "outlook": "",
       "checked_at": "2026-12-19T11:01:20.275Z",
       "deduplication": "对照12月12日至18日简报，未刊本次动作。",
-      "event_key": "https://digital-strategy.ec.europa.eu/en/news/commission-australias-esafety-commissioner-and-uks-ofcom-take-stock-cooperation-child-safety-online"
+      "event_key": "https://digital-strategy.ec.europa.eu/en/news/commission-australias-esafety-commissioner-and-uks-ofcom-take-stock-cooperation-child-safety-online",
+      "id": "research-item-14",
+      "key": "20261219-14"
     },
     {
       "jurisdiction": "加拿大",
@@ -278,7 +306,9 @@
       "outlook": "",
       "checked_at": "2026-12-19T11:01:20.275Z",
       "deduplication": "对照12月12日至18日简报，未刊本次动作。",
-      "event_key": "https://www.alberta.ca/cybersecurity-incident"
+      "event_key": "https://www.alberta.ca/cybersecurity-incident",
+      "id": "research-item-15",
+      "key": "20261219-15"
     }
   ],
   "coverage": {
@@ -337,8 +367,68 @@
     "notes": "逐条核验入选；未完成全部扩展来源巡视。未将未取得来源直页的候选写入。"
   },
   "next_actions": [
-    "核对国内外原文与近七日事件去重"
+    "合并正式正文与入口，验收实际Pages部署及线上桌面与手机阅读"
   ],
-  "last_error": null,
-  "publication": {}
+  "last_error": {
+    "run_id": 50479469446,
+    "step": "Prepare content structure",
+    "error": "AssertionError: fact-only placeholders missing",
+    "resolved_in": "415476d5f0677720b3f3043d06c68d6bbd82bf60"
+  },
+  "publication": {
+    "main_commit": "415476d5f0677720b3f3043d06c68d6bbd82bf60",
+    "pages_run_id": 50479589086,
+    "pages_result": null,
+    "online_verified": null,
+    "previous_failed_run_id": 50479469446,
+    "previous_failed_step": "Prepare content structure: missing fact-only placeholders, restored without changing assertions or factual text"
+  },
+  "mode": "fact_only",
+  "analysis_pending": true,
+  "distribution": {
+    "domestic": 7,
+    "foreign": 8
+  },
+  "last_news_scan_at": "2026-12-19T11:02:35.456Z",
+  "checked_at": "2026-12-19T11:02:56.046Z",
+  "checks": {
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "local_language_scan_korea_japan_vietnam": true,
+    "prior_background_checked": false,
+    "background_outlook": false,
+    "domestic_major_omission_review": false,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true,
+    "final_recent_rescan": true,
+    "all_sources_successfully_accessed": false
+  },
+  "freshness_72h_verified_ids": [
+    "research-item-1",
+    "research-item-2",
+    "research-item-3",
+    "research-item-4",
+    "research-item-5",
+    "research-item-6",
+    "research-item-7",
+    "research-item-8",
+    "research-item-9",
+    "research-item-10",
+    "research-item-11",
+    "research-item-12",
+    "research-item-13",
+    "research-item-14",
+    "research-item-15"
+  ],
+  "content_verified": true,
+  "publication_ready": true,
+  "final_html_summary": {
+    "brief_items": 15,
+    "foreign_original_titles": 8,
+    "sha256": "4664322eeb3ba0bb70d87b18e609f6f8e07689ea6750fc540e6c8b959569df04"
+  }
 }
