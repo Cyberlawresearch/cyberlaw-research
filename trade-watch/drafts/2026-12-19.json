@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "base_main_sha": "6210ff16811bbe5baff65bfff098095c698beef4",
-  "phase": "awaiting_pages",
+  "phase": "published_verified",
   "publication_ready": true,
   "items": [
     [
@@ -110,9 +110,7 @@
     "other": "荷兰设备管制无新增核实措施；巡视墨西哥、巴西与东盟"
   },
   "last_error": null,
-  "next_actions": [
-    "验收本次 Pages 部署、当期正文、首页入口、归档首项及来源链接"
-  ],
+  "next_actions": [],
   "deduplication": {
     "checked_editions": "2026-12-12—2026-12-18",
     "excluded": [
@@ -131,11 +129,14 @@
   },
   "publication_attempt": {
     "time": "2026-12-19T01:11:20.428Z",
-    "stage": "pages_in_progress",
+    "stage": "published_verified",
     "main_commit": "e3684579fc57e56da7965c3e2ae0e3d4188d9884",
     "issue_commit": "8838fb23993407f18905dec3b77348ff38550569",
     "home_commit": "734e716e31129a1647aeb28205df90c9670aa95f",
     "main_files_verified": true,
-    "pages_run_id": 50422984942
+    "pages_run_id": 50422984942,
+    "verified_at": "2026-12-19T01:13:23.161Z",
+    "pages_job_id": 155577767299,
+    "source_links_verified": 9
   }
 }
