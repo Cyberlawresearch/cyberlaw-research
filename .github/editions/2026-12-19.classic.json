@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-19",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-19-wollstonecraft-rights-of-men.html",
+  "target_path": "articles/2026-12-19-wollstonecraft-rights-of-men.html",
+  "checked_at": "2026-12-19T12:00:54.476744+00:00",
+  "base_main_sha": "415476d5f0677720b3f3043d06c68d6bbd82bf60",
+  "selection": "A Vindication of the Rights of Men, in a Letter to the Right Honourable Edmund Burke; Occasioned by His Reflections on the Revolution in France",
+  "source_urls": [
+    "https://www.gutenberg.org/cache/epub/62757/pg62757-images.html",
+    "https://wellcomecollection.org/works/yh4fs7qw",
+    "https://upload.wikimedia.org/wikipedia/commons/5/5c/Rights_of_men.pdf",
+    "https://academic.oup.com/princeton-scholarship-online/book/37813/chapter-abstract/332287777",
+    "https://www.psupress.org/books/titles/978-0-271-03201-6.html",
+    "https://academic.oup.com/edited-volume/44000/chapter-abstract/371660644",
+    "https://www.cambridge.org/core/books/wollstonecraft-a-vindication-of-the-rights-of-men-and-a-vindication-of-the-rights-of-woman-and-hints/0C59D444C53EC4C42008C4C77EADBE2E"
+  ],
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "history_scope": "查阅经典著作目录、旧目录、全部经典核验记录和 main 文件名；有同作者《为女权辩护》，是另一书。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "book": {
+    "author": "Mary Wollstonecraft",
+    "original_title": "A Vindication of the Rights of Men, in a Letter to the Right Honourable Edmund Burke; Occasioned by His Reflections on the Revolution in France",
+    "publisher": "Printed for J. Johnson",
+    "year": 1790,
+    "edition": "2",
+    "title_zh": "为人权辩护",
+    "text_used": "伦敦1790年第二版，古登堡计划完整文字本，馆藏与影印扉页交叉核对。"
+  },
+  "original_verification": "核对第二版扉页、卷首短序和未分章长信的前、中、后段：自由定义、《大宪章》、海员征募、猎物法、长子继承、感情批评、女性教养、教产与奴隶贸易、贫困及代表制结语。现代研究只按公开摘要或节选归纳。",
+  "critics": [
+    {
+      "name": "Ross Carroll",
+      "work": "Uncivil Mirth: Ridicule in Enlightenment Britain, Chapter 6 (2021)",
+      "url": "https://academic.oup.com/princeton-scholarship-online/book/37813/chapter-abstract/332287777"
+    }
+  ],
+  "sections": 19,
+  "prose_length": 4465,
+  "body_sha256": "25caf405a1248f1a7171dbc03372acafe8c88b249cdd3553a14781e8099fd51a"
+}
