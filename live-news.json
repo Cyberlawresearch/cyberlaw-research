@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T10:38:44.109393+00:00",
+  "checked_at": "2026-12-19T12:26:52.284616+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
   "items": [
+    {
+      "id": "1dfab775ac0e55705570",
+      "title": "广西部署“人工智能+交通运输”重点任务 推进面向东盟合作",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-19/10751659.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能",
+      "published_at": "2026-12-19T17:33:54+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "42bd8cdff205f40df9a3",
       "title": "世界人工智能合作组织进入实体化运行新阶段",
@@ -256,16 +266,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "cedb1ec9171715fd2fe0",
-      "title": "欧盟对俄罗斯发起第22轮制裁",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "芯片与算力",
-      "published_at": "2026-12-18T00:03:34+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "fa2520f70da195395bdb",
       "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
       "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
@@ -300,16 +300,6 @@
       "date_kind": "published",
       "title_zh": "意大利两家奢侈品牌调查疑似勒索软件事件，数据是否外泄尚待核实",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "068d50bdc6cfe5dbb84c",
-      "title": "北京亦庄深入实施“人工智能+”行动 力争2030年智能经济产业规模突破4000亿元",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750709.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-17T21:55:42+08:00",
-      "date_kind": "published"
     },
     {
       "id": "9a5c2056b4c56b768923",
