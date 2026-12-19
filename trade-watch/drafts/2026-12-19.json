@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "base_main_sha": "6210ff16811bbe5baff65bfff098095c698beef4",
-  "phase": "publication_ready",
+  "phase": "awaiting_pages",
   "publication_ready": true,
   "items": [
     [
@@ -111,7 +111,7 @@
   },
   "last_error": null,
   "next_actions": [
-    "发布正文，依次更新首页和归档，回读并验收 Pages"
+    "验收本次 Pages 部署、当期正文、首页入口、归档首项及来源链接"
   ],
   "deduplication": {
     "checked_editions": "2026-12-12—2026-12-18",
@@ -128,5 +128,14 @@
   "final_sweep": {
     "checked_at": "2026-12-19T01:06:48.243Z",
     "result": "结束前终扫未发现须加入的可核实新增事实；8条完成七期去重、正式来源及企业影响核验"
+  },
+  "publication_attempt": {
+    "time": "2026-12-19T01:11:20.428Z",
+    "stage": "pages_in_progress",
+    "main_commit": "e3684579fc57e56da7965c3e2ae0e3d4188d9884",
+    "issue_commit": "8838fb23993407f18905dec3b77348ff38550569",
+    "home_commit": "734e716e31129a1647aeb28205df90c9670aa95f",
+    "main_files_verified": true,
+    "pages_run_id": 50422984942
   }
 }
