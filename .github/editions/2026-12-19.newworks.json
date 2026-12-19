@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-19",
+  "column": "newworks",
+  "state": "verified",
+  "page": "articles/2026-12-19-new-works.html",
+  "page_blob_sha": "8a6e7fcad9cf92c3443f136d75243f0cf34b2b9b",
+  "newworks_count": 3,
+  "checked_at": "2026-12-19T12:34:12.248Z",
+  "checks": {
+    "publisher_original_source_verified": true,
+    "original_title_author_doi_verified": true,
+    "publication_versions_checked": true,
+    "bibliographic_fields_verified": true,
+    "historical_indexes_checked": true,
+    "exhaustive_historical_body_scan": true,
+    "natural_chinese_reviewed": true,
+    "items_count_verified": true,
+    "related_reading_scoped": true
+  },
+  "deduplication": {
+    "scope": "对照新作索引及历史索引、122份既有新作正文、历期核验记录；按原题、作者、可核DOI比对。",
+    "excluded": "剔除已刊的云主权、职场情绪识别、政务人工智能公众参与、交易者可追踪性、平台审计及算力电力负荷研究。"
+  },
+  "items": [
+    {
+      "cn_title": "生成内容侵害版权时，谁是直接侵权人",
+      "short": "生成内容的版权归责",
+      "author": "Michael P. Goodyear",
+      "original_title": "Artificial Infringement",
+      "journal": "UC Law Journal",
+      "publisher": "University of California College of the Law, San Francisco",
+      "date": "2026年8月刊",
+      "volume": "77",
+      "issue": "5",
+      "pages": "1153–1212",
+      "article_number": "",
+      "doi": "",
+      "publisher_page": "https://www.uclawjournal.org/artificial-infringement/",
+      "summary": "当模型生成的图片或文字实质性再现受保护的表达，使用者输入提示，开发者提供系统，谁应承担直接侵权责任？作者从美国判例中的行为归责出发，提出用法律拟制把决定输出表达的系统视为直接侵权主体，再按帮助、诱导或控制等条件分别评价使用者和开发者。论文讨论的是输出侵权，不是训练本身是否侵权；拟制系统承担直接责任也是作者的制度建议。",
+      "source_access": "期刊原页与60页正式刊本；卷首说明后出的Cox判决可能影响文章第四部分B.2的部分建议。",
+      "type": "article",
+      "year": 2026,
+      "version": "期刊正式版"
+    },
+    {
+      "cn_title": "跨境数据治理不能只看数据存在哪儿",
+      "short": "数据跨境与实际治理能力",
+      "author": "Jaime Bernal",
+      "original_title": "Advancing data agency: A conceptual framework to support data sovereignty",
+      "journal": "Data & Policy",
+      "publisher": "Cambridge University Press",
+      "date": "2026-09-14正式在线发表",
+      "volume": "8",
+      "issue": "",
+      "pages": "",
+      "article_number": "e44",
+      "doi": "10.1017/dap.2026.10089",
+      "publisher_page": "https://www.cambridge.org/core/journals/data-and-policy/article/advancing-data-agency-a-conceptual-framework-to-support-data-sovereignty/E8C20AF67C03496D01C6ABB96B5D5986",
+      "summary": "数据留在境内，使用者未必就能决定它怎样被利用。作者从欧美跨境数据争议出发，区分管辖或占有数据与运用数据作判断、采取行动的能力，并以可信数据空间说明，组织间协作不一定要求交出原始数据。他建议按损害能否逆转协调开放与限制：健康、生物识别等数据一旦被再识别或滥用难以挽回，应先实行最小化，再说明共享的必要性。",
+      "source_access": "Cambridge Core正式开放全文，核对第3.3–3.4节及卷次、文章编号。",
+      "type": "article",
+      "year": 2026,
+      "version": "期刊正式版"
+    },
+    {
+      "cn_title": "反人口贩运人工智能的采购与问责缺口",
+      "short": "执法人工智能的供应商问责",
+      "author": "Indira Boutier、Manos Managaris",
+      "original_title": "Surveillance for Sale: The Hidden Costs of Privatised AI in Anti-Trafficking",
+      "journal": "Business and Human Rights Journal",
+      "publisher": "Cambridge University Press",
+      "date": "2026-12-14正式在线发表",
+      "volume": "",
+      "issue": "",
+      "pages": "1–7",
+      "article_number": "",
+      "doi": "10.1017/bhj.2026.10075",
+      "publisher_page": "https://www.cambridge.org/core/journals/business-and-human-rights-journal/article/surveillance-for-sale-the-hidden-costs-of-privatised-ai-in-antitrafficking/2FF66303CBBD811DAC59B2EAA7268594",
+      "summary": "当政府购买私人供应商开发的系统用于反人口贩运，遭错误识别的人该向谁提出异议？作者比较不同法域的项目，发现设计、部署和救济常由不同主体负责，而采购时申明的执法目的并不总能防止用途扩张。文章对照企业人权准则、人工智能监管中的国家安全例外及民事责任路径，指出不能把供应商尽责等同于受影响者已有可行救济。",
+      "source_access": "Cambridge Core正式在线全文，核对第II–V节、Developments in the Field栏目及First View页码。",
+      "type": "article",
+      "year": 2026,
+      "version": "期刊正式版"
+    }
+  ],
+  "related_reading": [
+    "articles/2026-12-19-craig-ai-copyright-trap.html"
+  ],
+  "timeline": null
+}
