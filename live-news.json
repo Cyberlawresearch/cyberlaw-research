@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-19T01:20:30.351Z",
+  "checked_at": "2026-12-19T02:23:28.040Z",
   "sources_ok": 14,
   "sources_total": 17,
   "sources_failed": 3,
@@ -28,6 +28,16 @@
       "date_kind": "published",
       "title_zh": "美国商务部公开实体清单最终规则文本：新增47个实体，规则载明12月18日生效",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "5383e5b7014c2e282d58",
+      "title": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751289.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-18T20:19:02+08:00",
+      "date_kind": "published"
     },
     {
       "id": "ec4302c87514b72d3f7e",
@@ -335,16 +345,6 @@
       "source_id": "cns-china",
       "category": "平台监管",
       "published_at": "2026-12-17T18:01:09+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "139a8a4cd4b75b3d6f8c",
-      "title": "北京城市副中心将壮大数字经济产业 力促张家湾智算中心建成",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750401.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-17T16:50:38+08:00",
       "date_kind": "published"
     }
   ],
