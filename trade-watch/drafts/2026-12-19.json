@@ -1,8 +1,8 @@
 {
   "date": "2026-12-19",
   "base_main_sha": "6210ff16811bbe5baff65bfff098095c698beef4",
-  "phase": "sources_verified",
-  "publication_ready": false,
+  "phase": "publication_ready",
+  "publication_ready": true,
   "items": [
     [
       "us-entity",
@@ -111,7 +111,7 @@
   },
   "last_error": null,
   "next_actions": [
-    "回读后保存终扫并发布"
+    "发布正文，依次更新首页和归档，回读并验收 Pages"
   ],
   "deduplication": {
     "checked_editions": "2026-12-12—2026-12-18",
@@ -124,5 +124,9 @@
   "source_verification": {
     "checked_at": "2026-12-19T01:06:33.021Z",
     "status": "官方公告正文逐条打开，替换暂不稳定的加拿大命令链接为已核验海关通告"
+  },
+  "final_sweep": {
+    "checked_at": "2026-12-19T01:06:48.243Z",
+    "result": "结束前终扫未发现须加入的可核实新增事实；8条完成七期去重、正式来源及企业影响核验"
   }
 }
