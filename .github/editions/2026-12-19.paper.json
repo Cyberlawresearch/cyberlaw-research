@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-19",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-19-craig-ai-copyright-trap.html",
+  "target_path": "articles/2026-12-19-craig-ai-copyright-trap.html",
+  "checked_at": "2026-12-19T12:07:15.577684+00:00",
+  "base_main_sha": "b05de98260b16d1a22ab0eb386c74c875dc515e3",
+  "selection": "The AI-Copyright Trap",
+  "source_urls": [
+    "https://scholarship.kentlaw.iit.edu/cklawreview/vol100/iss1/8/",
+    "https://www.researchgate.net/publication/399996408_The_AI-Copyright_Trap",
+    "https://digitalcommons.osgoode.yorku.ca/all_papers/391/",
+    "https://pure.uva.nl/ws/files/246435993/Removing_Copyright_Obstacles_to_AI_Training_While_Ensuring_Author_Remuneration.pdf",
+    "https://eur-lex.europa.eu/eli/dir/2019/790/oj/eng"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "论文目录、历期论文索引及全部往期论文核验记录按原题与作者检索去重。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "bibliography": {
+    "type": "article",
+    "author": "Carys J. Craig",
+    "originalTitle": "The AI-Copyright Trap",
+    "journal": "Chicago-Kent Law Review",
+    "year": "2025",
+    "volume": "100",
+    "issue": "1",
+    "pages": "107–139",
+    "doi": "",
+    "url": "https://scholarship.kentlaw.iit.edu/cklawreview/vol100/iss1/8/",
+    "cnTitle": "生成式人工智能的版权陷阱"
+  },
+  "versions": {
+    "full_text": "核读刊本第107–139页正文（期刊页眉、页码和起止可辨），含导言、第一部分的政策及学界争论、第二部分三条路径、结论；以期刊引注为准，作者稿不作为本期版本。"
+  },
+  "sources": [
+    "https://scholarship.kentlaw.iit.edu/cklawreview/vol100/iss1/8/",
+    "https://www.researchgate.net/publication/399996408_The_AI-Copyright_Trap",
+    "https://digitalcommons.osgoode.yorku.ca/all_papers/391/",
+    "https://pure.uva.nl/ws/files/246435993/Removing_Copyright_Obstacles_to_AI_Training_While_Ensuring_Author_Remuneration.pdf",
+    "https://eur-lex.europa.eu/eli/dir/2019/790/oj/eng"
+  ],
+  "related_reading": [],
+  "timeline": null,
+  "body_length": 2517,
+  "body_sha256": "91baa901a1cf376fe6817704cedd7610f463714fe0c7d869f5e68ca826eb493e"
+}
