@@ -3,10 +3,10 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-18-tech-law-brief.html",
-  "updated_at": "2026-12-18T11:15:10.250Z",
-  "base_main_sha": "c40a66c3065aed9d441bb4b37f1e7078a4fa4112",
+  "updated_at": "2026-12-19T15:00:44.817Z",
+  "base_main_sha": "d8509670dc8d055269b85b0ba95d807c37cd5b23",
   "phase": "completed",
-  "news_count": 19,
+  "news_count": 21,
   "items": [
     {
       "id": "research-item-9",
@@ -165,6 +165,46 @@
       "fact": "市场监管总局12月18日公布《重点用能单位能源计量审查规范》发布消息。规范针对年综合能耗达1万吨标准煤以上的重点用能单位，引入计量能力分级，并将计量数据的可获取性、及时性、准确性和应用性纳入评判。",
       "checked_at": "2026-12-18T11:05:29.202Z",
       "deduplication": "已与12月11日至17日正文标题及相关事件核对，未见相同新增动作。",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "id": "research-item-20",
+      "key": "20261218-20",
+      "event_key": "https://www.fj.chinanews.com.cn/news/2026/2026-12-18/595511.html",
+      "jurisdiction": "中国",
+      "agency": "福建省市场监管局、福建省委网信办",
+      "title": "福建出台互联网广告合规指引，要求显著标识人工智能生成内容",
+      "original_title": "福建推出互联网广告发布合规指引：应主动声明 AI 生成内容",
+      "source_url": "https://www.fj.chinanews.com.cn/news/2026/2026-12-18/595511.html",
+      "source_name": "东南网（中新网福建转载）",
+      "event_date": "2026-12-17",
+      "date": "2026-12-17",
+      "published_date": "2026-12-18",
+      "legal_status": "地方合规指引",
+      "fact": "据东南网12月17日报道，福建省市场监管局与省委网信办近日联合制定《互联网广告发布合规指引》。指引要求，含有人工智能生成或深度合成内容的互联网广告应主动声明并显著标识；使用数字虚拟人的，应主动声明并与自然人的名义或形象明显区分。指引还提示，附有购物链接的体验分享、消费测评等营销内容，应显著标明广告。",
+      "checked_at": "2026-12-18T15:01:34Z",
+      "deduplication": "复核12月11日至18日正式正文及18日既有记录；未见同一事件。",
+      "background": "",
+      "outlook": ""
+    },
+    {
+      "id": "research-item-21",
+      "key": "20261218-21",
+      "event_key": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3886",
+      "jurisdiction": "美国",
+      "agency": "美国众议员洛丽·特拉汉",
+      "title": "美国众议员公布前沿人工智能监管讨论稿，拟授权商务部发出紧急暂停令",
+      "original_title": "Trahan Releases FRONTIER 2.0 Discussion Draft",
+      "source_url": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3886",
+      "source_name": "美国众议员洛丽·特拉汉办公室",
+      "event_date": "2026-12-16",
+      "date": "2026-12-16",
+      "published_date": "2026-12-16",
+      "legal_status": "立法讨论稿",
+      "fact": "美国众议员洛丽·特拉汉12月16日公布《前沿人工智能监管法》2.0讨论稿。草案拟在基础模型的开发、部署或内部使用出现紧迫风险时，授权商务部长采取暂停或限制措施。临时命令通常自送达起45天失效；正式命令须由哥伦比亚特区联邦地区法院事先授权，通常自签发起90天失效。草案还拟要求规模最大的前沿开发商接受独立核验。",
+      "checked_at": "2026-12-18T15:01:34Z",
+      "deduplication": "复核12月11日至18日正式正文及18日既有记录；未见同一事件。",
       "background": "",
       "outlook": ""
     },
@@ -565,22 +605,37 @@
       }
     ]
   },
-  "next_actions": [],
+  "next_actions": [
+    "按原记录保留待补分析及未完成的来源巡视，不影响当期已发布事实新闻。"
+  ],
   "last_error": null,
   "publication": {
-    "commit_sha": "b8bf6e3ad2461e3b6722ddfe710aa195ba58874c",
-    "pages_run_id": 50282694456,
-    "pages_status": "success",
+    "commit_sha": "6210ff16811bbe5baff65bfff098095c698beef4",
+    "pages_run_id": 50321764645,
     "online_verified": true,
+    "pages_deploy_job_id": 155226546720,
+    "pages_status": "success",
     "current_columns": true,
     "desktop_1440": true,
     "mobile_390": true,
-    "verified_at": "2026-12-18T11:14:31.8283061Z",
-    "url": "https://cyberlawresearch.github.io/cyberlaw-research/articles/2026-12-18-tech-law-brief.html"
+    "verified_at": "2026-12-18T15:08:30Z",
+    "rechecked_at": "2026-12-19T15:00:44.817Z",
+    "url": "https://cyberlawresearch.github.io/cyberlaw-research/articles/2026-12-18-tech-law-brief.html",
+    "previous_publication": {
+      "commit_sha": "b8bf6e3ad2461e3b6722ddfe710aa195ba58874c",
+      "pages_run_id": 50282694456,
+      "pages_status": "success",
+      "online_verified": true,
+      "current_columns": true,
+      "desktop_1440": true,
+      "mobile_390": true,
+      "verified_at": "2026-12-18T11:14:31.8283061Z",
+      "url": "https://cyberlawresearch.github.io/cyberlaw-research/articles/2026-12-18-tech-law-brief.html"
+    }
   },
   "distribution": {
-    "domestic": 8,
-    "foreign": 11
+    "domestic": 9,
+    "foreign": 12
   },
   "mode": "fact_only",
   "analysis_pending": true,
@@ -607,8 +662,24 @@
   "content_verified": true,
   "publication_ready": true,
   "final_html_summary": {
-    "sha256": "c5157a7b95d46df20b72e16608ad81549bfa9ddcb9840718e0e9794c162abeb8",
-    "brief_items": 19,
-    "foreign_original_titles": 11
-  }
+    "sha256": "d87243a7102c47bb7d280adfee07af95c0ce2da14ce5d70c8d71a0ff7c59f908",
+    "brief_items": 21,
+    "foreign_original_titles": 12
+  },
+  "supplemental_updates": [
+    {
+      "id": "research-item-20",
+      "original_coverage_date": "2026-12-17",
+      "supplement_date": "2026-12-18",
+      "reason": "原报道12月17日21:13（北京时间），当日简报后发布；18日晚复核补刊。指引具体制发日未确认，不写作17日发布。",
+      "historical_item": null
+    },
+    {
+      "id": "research-item-21",
+      "original_coverage_date": "2026-12-16",
+      "supplement_date": "2026-12-18",
+      "reason": "议员办公室12月16日（美国东部日期）公布讨论稿，16–18日正文未收录；即按美国东部当日零时亦在72小时内。",
+      "historical_item": null
+    }
+  ]
 }
