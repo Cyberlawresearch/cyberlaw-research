@@ -3,9 +3,9 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-19-tech-law-brief.html",
-  "updated_at": "2026-12-19T11:05:13.099Z",
+  "updated_at": "2026-12-19T11:11:28.002Z",
   "base_main_sha": "e7a5ac13c714704f00458317e1b928b287540e2c",
-  "phase": "deployment_check",
+  "phase": "completed",
   "news_count": 15,
   "items": [
     {
@@ -366,9 +366,7 @@
     },
     "notes": "逐条核验入选；未完成全部扩展来源巡视。未将未取得来源直页的候选写入。"
   },
-  "next_actions": [
-    "合并正式正文与入口，验收实际Pages部署及线上桌面与手机阅读"
-  ],
+  "next_actions": [],
   "last_error": {
     "run_id": 50479469446,
     "step": "Prepare content structure",
@@ -378,10 +376,13 @@
   "publication": {
     "main_commit": "415476d5f0677720b3f3043d06c68d6bbd82bf60",
     "pages_run_id": 50479589086,
-    "pages_result": null,
-    "online_verified": null,
+    "pages_result": "success",
+    "online_verified": true,
     "previous_failed_run_id": 50479469446,
-    "previous_failed_step": "Prepare content structure: missing fact-only placeholders, restored without changing assertions or factual text"
+    "previous_failed_step": "Prepare content structure: missing fact-only placeholders, restored without changing assertions or factual text",
+    "pages_deploy_job_id": 155758664520,
+    "online_verified_at": "2026-12-19T11:10:31.3000738Z",
+    "desktop_mobile": "passed via live Pages contextual reading test"
   },
   "mode": "fact_only",
   "analysis_pending": true,
