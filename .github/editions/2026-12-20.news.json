@@ -4,10 +4,10 @@
   "state": "verified",
   "phase": "publishing",
   "page": "articles/2026-12-20-tech-law-brief.html",
-  "news_count": 12,
+  "news_count": 14,
   "distribution": {
-    "domestic": 6,
-    "foreign": 6
+    "domestic": 7,
+    "foreign": 7
   },
   "mode": "fact_only",
   "analysis_pending": true,
@@ -126,6 +126,18 @@
       "fact": "据界面新闻12月20日报道，国家数据局综合司就《国家数据基础设施建设行动计划（公开征求意见稿）》向社会征求意见。草案分别提出2028年和2030年建设目标：先推进试点、完善技术标准并扩大重点行业覆盖，再推动不同数据基础设施更广覆盖和按需互联。"
     },
     {
+      "id": "research-item-13",
+      "domestic": true,
+      "date": "2026-12-18",
+      "jurisdiction": "中国",
+      "agency": "市场监管总局",
+      "title": "市场监管总局就直播电商广告监管系列指南征求意见",
+      "original_title": "市场监管总局关于公开征求直播电商领域广告监督管理系列指南（征求意见稿）意见的公告",
+      "source_name": "市场监管总局",
+      "url": "https://www.samr.gov.cn/hd/zjdc/art/2026/art_73aa0b837b3f4461b7a56588d865c391.html",
+      "fact": "市场监管总局12月18日发布公告，就三份《直播电商领域广告监督管理指南》征求意见稿向社会公开征求意见，反馈截止2027年1月17日。系列指南拟细化直播电商领域的广告监管执法要求，目前尚处于征求意见阶段。"
+    },
+    {
       "id": "research-item-2",
       "domestic": true,
       "date": "2026-12-20",
@@ -198,6 +210,18 @@
       "fact": "Anthropic宣布，拟在下一版Opus中限制模型协助开展可能显著提升前沿模型能力的部分训练研究任务。公司称，当普通训练调整仍不足以降低高风险时，会使用额外限制措施；相关限制按任务性质区分，不是对所有人工智能研究的统一禁用。"
     },
     {
+      "id": "research-item-14",
+      "domestic": false,
+      "date": "2026-12-18",
+      "jurisdiction": "英国",
+      "agency": "英国金融行为监管局",
+      "title": "英国金融行为监管局因消费者信用数据管理失当处罚Equifax",
+      "original_title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
+      "source_name": "英国金融行为监管局",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
+      "fact": "英国金融行为监管局12月18日公布对Equifax Limited处以78.1万英镑罚款。该局认定，Equifax未采取充分措施防止一家未受监管的境外技术公司访问消费者信用记录，原本应获准访问的受监管索赔管理公司并不知情。该技术公司共进行了61,386次查询，查询次数并非涉及人数。"
+    },
+    {
       "id": "research-item-8",
       "domestic": false,
       "date": "2026-12-18",
@@ -268,6 +292,29 @@
     "briefs_updated": true,
     "archive_updated": true,
     "current_edition_updated": true,
-    "pages_status": "awaiting_deployment"
+    "pages_status": "awaiting_deployment",
+    "supplement_checked_at": "2026-12-20T23:01:12.044231+08:00"
+  },
+  "deduplication": {
+    "carryover_exceptions": [
+      {
+        "original_issue": "2026-12-19",
+        "actual_event_date": "2026-12-18",
+        "supplement_issue": "2026-12-20",
+        "recorded_at": "2026-12-20T23:01:12.044231+08:00",
+        "previous_history_entry": null,
+        "reason": "核对12月14日至20日各期，未见事件级重复；12月20日23时巡检查实并补刊。",
+        "url": "https://www.samr.gov.cn/hd/zjdc/art/2026/art_73aa0b837b3f4461b7a56588d865c391.html"
+      },
+      {
+        "original_issue": "2026-12-19",
+        "actual_event_date": "2026-12-18",
+        "supplement_issue": "2026-12-20",
+        "recorded_at": "2026-12-20T23:01:12.044231+08:00",
+        "previous_history_entry": null,
+        "reason": "核对12月14日至20日各期，未见事件级重复；12月20日23时巡检查实并补刊。",
+        "url": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data"
+      }
+    ]
   }
 }
