@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-20",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-20-citron-surveilled-student.html",
+  "target_path": "articles/2026-12-20-citron-surveilled-student.html",
+  "checked_at": "2026-12-20T12:03:13.261049+00:00",
+  "base_main_sha": "0cac6ee4d31f39ef1d9946a60fbe94d6d5c90804",
+  "selection": "The Surveilled Student",
+  "source_urls": [
+    "https://review.law.stanford.edu/wp-content/uploads/sites/3/2024/10/Citron-76-Stan.-L.-Rev.-1439.pdf",
+    "https://app.www.gov.cn/govdata/gov/202310/24/508651/article.html"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "全部往期精读目录、核验记录及正文，以作者、英文原题和中译题检索确认未收录。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "bibliography": {
+    "type": "article",
+    "author": "Danielle Keats Citron",
+    "originalTitle": "The Surveilled Student",
+    "journal": "Stanford Law Review",
+    "year": "2024",
+    "volume": "76",
+    "issue": "",
+    "pages": "1439–1472",
+    "doi": "",
+    "url": "https://review.law.stanford.edu/wp-content/uploads/sites/3/2024/10/Citron-76-Stan.-L.-Rev.-1439.pdf",
+    "cnTitle": "学校的安全监测为何不能延伸到学生的全部生活"
+  },
+  "versions": {
+    "full_text": "出版社刊本34页，第1439—1472页，通读导言、三部分正文及结论；未独立确认期号与DOI，均留空。"
+  },
+  "sources": [
+    "https://review.law.stanford.edu/wp-content/uploads/sites/3/2024/10/Citron-76-Stan.-L.-Rev.-1439.pdf",
+    "https://app.www.gov.cn/govdata/gov/202310/24/508651/article.html"
+  ],
+  "related_reading": [],
+  "timeline": null,
+  "body_length": 1645,
+  "body_sha256": "b21d1caefa9d2cefdfe89256a4934ca445a1dcd76e01430616a8bea0ffcede09"
+}
