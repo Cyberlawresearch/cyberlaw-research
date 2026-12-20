@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-20",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-20-cardozo-growth-of-law.html",
+  "target_path": "articles/2026-12-20-cardozo-growth-of-law.html",
+  "checked_at": "2026-12-20T12:09:56.436773+00:00",
+  "base_main_sha": "c44d0f6c6954b1a6993008f4c32d42dad5a3119d",
+  "selection": "The Growth of the Law",
+  "source_urls": [
+    "https://archive.org/details/growthlaw00card",
+    "https://archive.org/download/growthlaw00card/growthlaw00card_djvu.txt",
+    "https://yalebooks.yale.edu/book/9780300094824/the-growth-of-the-law/",
+    "https://academic.oup.com/psq/article-abstract/40/3/479/7266052",
+    "https://www.enotes.com/topics/benjamin-nathan-cardozo/criticism/criticism/james-hart-essay-date-1925",
+    "https://www.neochart.com/catalog/cases/ny/volume_235/0338_01/index.html",
+    "https://www.neochart.com/catalog/cases/ny/volume_231/0229_01/index.html"
+  ],
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "history_scope": "经典目录、经典核验记录及历史文章按原题、中译和作者检索，只有作者另一书《司法过程的性质》，不是同书。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "book": {
+    "author": "Benjamin N. Cardozo",
+    "original_title": "The Growth of the Law",
+    "publisher": "Yale University Press",
+    "year": 1924,
+    "edition": "Second printing, November 1924",
+    "title_zh": "法律的成长",
+    "text_used": "1924年第二次印本的馆藏影印与全文识别文本"
+  },
+  "original_verification": "系统核对题名页、印次、序言、目录、五讲的章节及关键论证和第145页结尾。交叉核对本书所议两起实际判决。",
+  "critics": [
+    {
+      "name": "James Hart",
+      "work": "Review of The Growth of the Law, Political Science Quarterly 40(3), 479–480 (1925)",
+      "url": "https://academic.oup.com/psq/article-abstract/40/3/479/7266052"
+    },
+    {
+      "name": "Frederick E. Crane",
+      "work": "Dissent, Sun Printing & Publishing Ass’n v. Remington Paper & Power Co., 235 N.Y. 338 (1923), 对书中案例结论的直接异议",
+      "url": "https://www.neochart.com/catalog/cases/ny/volume_235/0338_01/index.html"
+    }
+  ],
+  "sections": 20,
+  "prose_length": 4563,
+  "body_sha256": "b2a3e6cdbd88b2a810accf490139cfcddf0f76c7c8dcd6125336cd13a0e65989"
+}
