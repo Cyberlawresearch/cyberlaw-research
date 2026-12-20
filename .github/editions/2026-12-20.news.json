@@ -3,10 +3,10 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-20-tech-law-brief.html",
-  "phase": "final_review",
+  "phase": "deployment_check",
   "publication_ready": true,
   "base_main_sha": "0674874136e063597a00a8259f9414b400422a9e",
-  "updated_at": "2026-12-20T10:59:55.226Z",
+  "updated_at": "2026-12-20T11:00:46.850Z",
   "items": [
     {
       "date": "2026-12-20",
@@ -275,7 +275,12 @@
     "原子提交新闻栏并验收Pages、线上正文及归档"
   ],
   "last_error": null,
-  "publication": null,
+  "publication": {
+    "state": "COMMITTED",
+    "main_sha": "0cac6ee4d31f39ef1d9946a60fbe94d6d5c90804",
+    "deployed": false,
+    "online_verified": false
+  },
   "checks": {
     "sources": true,
     "legal_status": true,
