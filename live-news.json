@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T06:21:15.630953+00:00",
-  "sources_ok": 14,
+  "checked_at": "2026-12-20T07:21:16.252640+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "8e785c7469bca6f27232",
+      "title": "新版《上海市出租汽车条例》正式实施 出租车、网约车一体化监管",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751949.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "平台治理",
+      "published_at": "2026-12-20T14:38:20+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "e5ea43fd56ad38d3a3b7",
       "title": "地球系统数据国际交换中心（澳门）完成首批数据跨境交换",
@@ -133,16 +143,6 @@
       "source_id": "cns-finance",
       "category": "人工智能治理",
       "published_at": "2026-12-18T14:06:11+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "caf31414a3e520eae141",
-      "title": "福建推出互联网广告发布合规指引：应主动声明 AI 生成内容",
-      "url": "https://www.fj.chinanews.com.cn/news/2026/2026-12-18/595511.html",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "人工智能治理",
-      "published_at": "2026-12-18T09:55:59+08:00",
       "date_kind": "published"
     },
     {
