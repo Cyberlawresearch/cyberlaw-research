@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T17:22:23.119375+00:00",
+  "checked_at": "2026-12-20T18:24:12.471447+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
@@ -276,36 +276,12 @@
       "date_kind": "published",
       "title_zh": "美国商务部长称正起草规则，拟要求受出口管制芯片被违规转运至中国后停用",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "818c5768af1a0cb8c588",
-      "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
-      "url": "https://therecord.media/canada-alberta-cyberattack-data",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-17T17:45:00+00:00",
-      "date_kind": "published",
-      "title_zh": "加拿大阿尔伯塔省确认网络攻击中有居民个人信息被访问，影响范围仍在调查",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "aa3ea7c82288f40e2443",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-17T09:42:00-08:00",
-      "date_kind": "published",
-      "title_zh": "美国参议院两党议员要求英伟达董事长及三名董事就芯片涉嫌转运赴华公开作证",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 18,
-    "translated": 18,
+    "english": 16,
+    "translated": 16,
     "pending": 0,
     "error": null
   }
