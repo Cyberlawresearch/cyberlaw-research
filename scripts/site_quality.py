@@ -31,7 +31,7 @@ def sync_archive_media(root: Path):
     if not match:return
     label=f"最新：{date.get_text(strip=True)} · {issue.get_text(strip=True)}（{match.group(1)}篇）"
     text=archive.read_text(encoding='utf-8')
-    pattern=r'(<a\b[^>]*href=["\']media-ai\.html["\'][^>]*>\s*<h2>权威媒体AI摘编</h2>\s*<p>)[^<]*(</p>)'
+    pattern=r'(<a\b[^>]*href=["\']media-ai\.html["\'][^>]*>\s*<h2>(?:权威媒体AI摘编|中央权威媒体摘编)</h2>\s*<p>)[^<]*(</p>)'
     updated,n=re.subn(pattern,lambda m:m.group(1)+label+m.group(2),text,count=1)
     if n and updated!=text:archive.write_text(updated,encoding='utf-8')
     print('Media archive caption:',label)
