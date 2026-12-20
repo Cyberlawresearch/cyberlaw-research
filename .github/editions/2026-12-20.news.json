@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-20",
+  "column": "brief",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-20-tech-law-brief.html",
+  "news_count": 12,
+  "distribution": {
+    "domestic": 6,
+    "foreign": 6
+  },
+  "mode": "fact_only",
+  "analysis_pending": true,
+  "published_as_backfill": false,
+  "actual_release_at": "2026-12-20T19:00:08.788697+08:00",
+  "checked_at": "2026-12-20T10:59:55.226Z",
+  "last_news_scan_at": "2026-12-20T10:59:55.226Z",
+  "checks": {
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "domestic_major_omission_review": true,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true,
+    "domestic_full_coverage": false,
+    "local_language_scan_korea_japan_vietnam": false,
+    "prior_background_checked": false,
+    "background_outlook": false
+  },
+  "domestic_source_coverage": [
+    {
+      "source_group": "中央数据政策",
+      "source_name": "国家数据局通知栏目",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/index.html",
+      "status": "inaccessible",
+      "notes": "通知入口未读到现行公告；界面直接报道曾完整读到，36氪公开栏目同题交叉确认。附件和截止日期待查。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "中央司法",
+      "source_name": "最高人民法院",
+      "url": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "status": "no_new",
+      "notes": "检索新司法文件并打开原文；人工智能司法意见实际发布于9月7日，排除。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "中央网信",
+      "source_name": "中央网信办",
+      "url": "https://www.cac.gov.cn/wxzw/wxfb/A093702index_1.htm",
+      "status": "no_new",
+      "notes": "网信发布栏目与备案方向；第二十六批区块链备案已刊。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "标准评测",
+      "source_name": "全国网安标委",
+      "url": "https://www.tc260.org.cn/",
+      "status": "no_new",
+      "notes": "查阅首页通知公告和标准征求意见栏目，相关近期候选未见新动作。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "上海市交通委员会",
+      "url": "https://www.shanghai.gov.cn/gwk/search/content/1f3cf12c897b42f388ed78e493ca13f5",
+      "status": "checked",
+      "notes": "12月20日施行；与中新网今天执法现场合读，只编一条。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "权威媒体",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/scroll-news/2026/1220/news.shtml",
+      "status": "checked",
+      "notes": "打开上海执法、横琴数据、广西会议正文；参观照片无政策新增。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "财经媒体",
+      "source_name": "界面新闻",
+      "url": "https://www.jiemian.com/article/15467347.html",
+      "status": "checked",
+      "notes": "已读取原稿正文并和36氪同题核对，后续访问间歇性403。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "综合媒体",
+      "source_name": "澎湃快讯",
+      "url": "https://m.thepaper.cn/expressNews?contId=34537052&startTime=1797587434600",
+      "status": "no_new",
+      "notes": "所见相关产业线索没有足够科技法增量。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "科技政策",
+      "source_name": "数字中国建设峰会",
+      "url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261218_5405212.htm",
+      "status": "no_new",
+      "notes": "厦门人工智能产业园疑为转载旧稿，与投资厦门2025年1月8日内容比对后排除。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "国际",
+      "source_name": "PIPC及日韩越本地语主题搜索",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12663",
+      "status": "no_new",
+      "notes": "韩国个人信息特例细则的征求意见起始日期为11月23日；近期韩国网安刑期方案已刊；日韩越扩展未全部巡视。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    }
+  ],
+  "items": [
+    {
+      "id": "research-item-1",
+      "domestic": true,
+      "date": "2026-12-20",
+      "jurisdiction": "中国",
+      "agency": "国家数据局综合司",
+      "title": "国家数据局就数据基础设施建设行动计划公开征求意见",
+      "original_title": "国家数据局：到2030年推动数据基础设施实现更广覆盖和按需互联",
+      "source_name": "界面新闻",
+      "url": "https://www.jiemian.com/article/15467347.html",
+      "fact": "据界面新闻12月20日报道，国家数据局综合司就《国家数据基础设施建设行动计划（公开征求意见稿）》向社会征求意见。草案分别提出2028年和2030年建设目标：先推进试点、完善技术标准并扩大重点行业覆盖，再推动不同数据基础设施更广覆盖和按需互联。"
+    },
+    {
+      "id": "research-item-2",
+      "domestic": true,
+      "date": "2026-12-20",
+      "jurisdiction": "中国",
+      "agency": "上海市交通管理部门、公安交管部门",
+      "title": "上海出租汽车新条例施行，首日两起平台派单相关案件立案",
+      "original_title": "上海新版出租汽车条例施行 首日普法执法同步展开",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751999.shtml",
+      "fact": "新修订的《上海市出租汽车条例》12月20日起施行，上海将巡游出租车和网约车纳入一体化管理，明确平台对资质审核、派单和数据报送的责任。施行首日，上海交通管理部门联合公安交管部门展开整治，一处检查点发现两起涉嫌违规派单的案件，均已立案。"
+    },
+    {
+      "id": "research-item-3",
+      "domestic": true,
+      "date": "2026-12-20",
+      "jurisdiction": "中国",
+      "agency": "中国气象局、澳门特区政府、横琴粤澳深度合作区",
+      "title": "横琴首批实时气象数据在澳门政府网站和应用上线",
+      "original_title": "地球系统数据国际交换中心（澳门）完成首批数据跨境交换",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751862.shtml",
+      "fact": "12月20日，横琴实时气象数据在澳门特区政府地球物理气象局官网和“澳门天气”应用上线。首批交换的数据包括横琴七个气象监测站的观测及遥感数据，以及中国气象局中尺度天气数值预报系统产生的预报数据。交换依托中国气象局、澳门和横琴三方共建的地球系统数据国际交换中心（澳门）。"
+    },
+    {
+      "id": "research-item-4",
+      "domestic": true,
+      "date": "2026-12-19",
+      "jurisdiction": "中国",
+      "agency": "广西壮族自治区交通运输厅",
+      "title": "广西部署交通领域人工智能应用，安排建设算力和行业模型底座",
+      "original_title": "广西部署“人工智能+交通运输”重点任务 推进面向东盟合作",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-19/10751659.shtml",
+      "fact": "广西交通运输主管部门在南宁召开的交通运输科技创新大会上，部署数据算力底座、行业模型、智能体应用和面向东盟的交通科技合作等任务，提出2028年和2030年两个阶段目标。会议还为四个自治区级交通领域垂类大模型数据训练基地授牌。"
+    },
+    {
+      "id": "research-item-5",
+      "domestic": true,
+      "date": "2026-12-20",
+      "jurisdiction": "中国台湾",
+      "agency": "台湾地区经济主管部门",
+      "title": "台湾地区拟核查被美国列入清单企业的出口记录",
+      "original_title": "Taiwan vows to fight illegal chip transshipments",
+      "source_name": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869774",
+      "fact": "针对美国近日将部分台湾企业和个人列入实体清单，台湾地区经济主管部门表示，将主动核查涉嫌违规企业的出口记录，并加强对从业企业的合规宣导。该部门称，部分被列名主体已因相关案件被当地检方起诉，主管部门会继续提供调查所需资料。"
+    },
+    {
+      "id": "research-item-6",
+      "domestic": true,
+      "date": "2026-12-19",
+      "jurisdiction": "中国",
+      "agency": "外交部",
+      "title": "中方公布支持世界人工智能合作组织的六项举措",
+      "original_title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
+      "source_name": "外交部",
+      "url": "https://www.mfa.gov.cn/web/wjdt_674879/wjbxw_674885/202612/t20261219_12082983.shtml",
+      "fact": "外交部公布中国作为东道国支持世界人工智能合作组织发展的六项举措。其中包括支持成员国部署和训练主权大模型、共建高质量语料库和开源生态，并在投融资、能力培训、气象预警和风险应对等方面提供支持。"
+    },
+    {
+      "id": "research-item-7",
+      "domestic": false,
+      "date": "2026-12-18",
+      "jurisdiction": "美国",
+      "agency": "Anthropic",
+      "title": "Anthropic公布下一版Opus对高风险训练研究的使用限制",
+      "original_title": "Expanding our safeguards on AI research",
+      "source_name": "Anthropic",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "fact": "Anthropic宣布，拟在下一版Opus中限制模型协助开展可能显著提升前沿模型能力的部分训练研究任务。公司称，当普通训练调整仍不足以降低高风险时，会使用额外限制措施；相关限制按任务性质区分，不是对所有人工智能研究的统一禁用。"
+    },
+    {
+      "id": "research-item-8",
+      "domestic": false,
+      "date": "2026-12-18",
+      "jurisdiction": "英国",
+      "agency": "英国信息专员办公室、相关企业",
+      "title": "英国多家零售商和服务商披露数据安全事件",
+      "original_title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+      "source_name": "The Record",
+      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "fact": "英国多家零售商及其服务商相继披露网络安全事件。零售商Sainsbury’s称，部分订购用户的姓名、联系方式和家庭住址可能被获取；支付服务商Apexx事件涉及多家航空公司的旅客数据，监管部门正在调查。英国信息专员办公室未披露当月收到的数据泄露报告总数。"
+    },
+    {
+      "id": "research-item-9",
+      "domestic": false,
+      "date": "2026-12-18",
+      "jurisdiction": "波兰",
+      "agency": "Orlen、Tauron、波兰数字事务部",
+      "title": "波兰两家能源企业分别披露网络事件，部分加油站支付受影响",
+      "original_title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+      "source_name": "The Record",
+      "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+      "fact": "波兰能源企业Orlen披露网络事件，部分国家加油站的刷卡支付和燃料供应业务受到影响，炼油与发电未中断。另一家能源企业Tauron称，其两家零售子公司的系统可能泄露客户个人信息，尚未披露受影响人数；波兰政府称没有信息表明两起事件有关联。"
+    },
+    {
+      "id": "research-item-10",
+      "domestic": false,
+      "date": "2026-12-18",
+      "jurisdiction": "美国",
+      "agency": "德勤美国",
+      "title": "德勤向员工发出数据泄露通知，披露约39万人受影响",
+      "original_title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "fact": "德勤披露，其美国业务9月发现未获授权的第三方访问部分内部薪酬记录，并于12月18日向受影响员工发出通知。向得克萨斯州总检察长办公室提交的材料列明受影响者为389450人。德勤称事件不涉及客户或客户系统。"
+    },
+    {
+      "id": "research-item-11",
+      "domestic": false,
+      "date": "2026-12-18",
+      "jurisdiction": "美国",
+      "agency": "电子前哨基金会",
+      "title": "电子前哨基金会推出搜索摘要关闭工具，呼吁谷歌向公众提供选项",
+      "original_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "source_name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "fact": "美国电子前哨基金会推出浏览器扩展，用于在谷歌和必应的搜索结果中隐藏人工智能摘要。该组织同时呼吁谷歌提供独立的关闭选项，让普通用户无需安装扩展或退出搜索服务即可关闭人工智能功能。"
+    },
+    {
+      "id": "research-item-12",
+      "domestic": false,
+      "date": "2026-12-18",
+      "jurisdiction": "美国",
+      "agency": "Mercor",
+      "title": "人工智能数据服务商Mercor确认安全事件后暂停部分客户项目",
+      "original_title": "Mercor acknowledges customers paused projects after security incident",
+      "source_name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "fact": "人工智能数据服务商Mercor负责人确认，安全事件涉及公司部分基础设施，少数客户的部分项目在安全审查期间暂停。公司称发现未授权活动后已联系客户，事件在24小时内得到控制，但没有对外说明是否有客户数据遭泄露。"
+    }
+  ],
+  "analysis": {
+    "status": "pending",
+    "task": "网信法新闻分析补充"
+  },
+  "publication": {
+    "article_written": true,
+    "index_updated": true,
+    "briefs_updated": true,
+    "archive_updated": true,
+    "current_edition_updated": true,
+    "pages_status": "awaiting_deployment"
+  }
+}
