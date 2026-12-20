@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
   "base_main_sha": "f1c8c8b4720cce947969015acd24ddaf85c76a40",
-  "phase": "verified_partial",
-  "publication_ready": false,
+  "phase": "final_review",
+  "publication_ready": true,
   "items": [
     [
       "tw-entity-inquiry",
@@ -24,7 +24,7 @@
       "美国初步认定泰国加工的部分耐腐蚀钢规避对韩双反措施",
       "12月18日刊登｜美国商务部反规避初步肯定认定｜通知适用日载12月17日",
       "美方初步认定，在泰国使用韩国生产的冷轧钢加工的部分耐腐蚀钢，规避了美国对韩国同类产品的反倾销及反补贴令。公告规定证明程序，不能提供适用证明的进口商面临暂停结关及缴纳保证金。",
-      "泰国加工商和美国进口商应逐批核验基材生产国、保存钢厂证明及商业发票，并核对证明适用资格。公告正文与附录的补证年份不一致，不宜按某个日期自行排期。",
+      "泰国加工商和美国进口商应逐批核验基材生产国、保存钢厂证明及商业发票，并核对证明适用资格。公告要求书面意见在刊登后14日内提交；补证条款正文与附件的年份不一致，须另向主管机关核实。",
       "https://www.federalregister.gov/documents/2026/12/18/2026-25746/certain-corrosion-resistant-steel-products-from-the-republic-of-korea-preliminary-affirmative",
       "美国商务部反规避初裁"
     ],
@@ -86,6 +86,19 @@
       "通用许可证II全文"
     ],
     [
+      "uk-biodiesel",
+      "英国／美国／加拿大",
+      "4",
+      "英国续征美国生物柴油双反税，并保留特定自加拿大发运货物的适用安排",
+      "12月17日发布｜英国商业与贸易部期终复审决定｜12月18日生效",
+      "英国延续对美国原产及公告界定的从加拿大发运生物柴油产品的反倾销及反补贴措施，两项通知自12月18日起生效，维持原有税率并延长至2031年1月30日，适用范围及豁免按具体通知。",
+      "英国进口商应核对燃料配方、货物原产地、发运地和企业附加代码。经加拿大发运不能直接视为免税，应将两项税额分别计入到岸成本。",
+      "https://www.gov.uk/government/publications/trade-remedies-notices-anti-dumping-duty-on-biodiesel-from-canada-and-usa/trade-remedies-notice-202637-anti-dumping-duty-on-imports-of-biodiesel-products-originating-from-the-united-states-of-america-including-biodiesel-c",
+      "英国反倾销通知2026/37",
+      "https://www.gov.uk/government/publications/trade-remedies-notices-countervailing-duty-on-biodiesel-from-canada-and-usa/trade-remedies-notice-202638-countervailing-duty-on-imports-of-biodiesel-products-originating-from-the-united-states-of-america-including-biodiesel",
+      "英国反补贴通知2026/38"
+    ],
+    [
       "us-jp-noes",
       "美国／日本",
       "3",
@@ -109,19 +122,46 @@
     ]
   ],
   "coverage": {
-    "US": "已核对12月18日《联邦公报》贸易救济和OFAC更新",
-    "CN": "商务部第69号经过正文核验",
-    "JP": "美国终裁涉及日本制铁；继续查日本财务省和经产省",
-    "KR": "美国对韩国基材经泰国加工初裁；继续查韩方",
-    "UK": "R39及LLDPE为前期；筛查生物柴油公告实际发布日",
-    "CA": "检查边境服务局案件索引，待确认新增",
-    "AU": "已查反倾销案件总页；待复核",
-    "IN": "已查DGTR听证索引；继续查正式结论",
-    "EU": "已查公告线索，配额、焊丝与对俄制裁为前期已刊",
-    "CHIPS": "美国BIS与荷兰/日本/韩国监管线索已查；纳入台湾调查和路透HBM供应链报道；Novagate/BIS原列名不重复。"
+    "US": "BIS新闻与联邦公报、OFAC名单和许可证、USITC公告已读",
+    "EU": "巡视欧委会贸易新闻和欧盟公报；配额、焊丝终裁与第22轮对俄制裁已刊，未重复",
+    "UK": "商业与贸易部正式通知37、38已核验正文及同步生效",
+    "JP": "查经产省贸易管理栏，美国对日本制铁终裁；日方首页403，替代核对经产省官方英文栏目和美国两条公告",
+    "KR": "查产业通商部新闻和美国针对韩国产基材反规避初裁，日韩LNG备忘录已刊",
+    "IN": "DGTR听证、新案索引和卤化丁基橡胶案日期；后者12月2日不入选",
+    "CA": "CBSA案件索引与钢制货架终裁；加拿大终裁12月1日不是新进展，加国发运适用英国生物柴油通知",
+    "AU": "澳大利亚贸易救济委员会在审案件和复核组电缆案；已刊桂林复审延期不重复",
+    "CN": "商务部第69号期终复审原文",
+    "other": "荷兰设备管制索引、泰国转加工、台湾当地调查回应；目标未刊误导性评论"
   },
   "last_error": null,
   "next_actions": [
-    "锁定规定法域的最终巡视、来源与法律状态；核对近期去重与终扫"
-  ]
+    "顺序发布正文、首页和往期归档并复核最终Pages"
+  ],
+  "deduplication": {
+    "checked_period": "2026-12-13—2026-12-19",
+    "basis": "读取连续7期正文小标题及同一事件；台方后续核查与BIS原列名不同，未重复；特朗普协调讲话无新许可或规则不另收"
+  },
+  "final_sweep": {
+    "checked_at": "2026-12-20T01:11:47.392Z",
+    "result": "19—20日BIS、Reuters、英国和欧盟关键线索终扫；最后补入第37、38号公告，无可独立核实更新的管制动作"
+  },
+  "source_verification": {
+    "ok": true,
+    "links": [
+      "https://uk.marketscreener.com/news/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist-ce7850d2dc81f027",
+      "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+      "https://www.federalregister.gov/documents/2026/12/18/2026-25746/certain-corrosion-resistant-steel-products-from-the-republic-of-korea-preliminary-affirmative",
+      "https://www.federalregister.gov/documents/2026/12/18/2026-25749/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-preliminary-results-and",
+      "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_b5970796634446bfae47dabca3c466dd.html",
+      "https://www.marketscreener.com/news/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say-ce7850ddde8bf724",
+      "https://www.federalregister.gov/documents/2026/12/18/2026-25779/certain-handheld-three-dimensional-3d-drawing-devices-notice-of-institution-of-investigation",
+      "https://ofac.treasury.gov/recent-actions/20261218",
+      "https://ofac.treasury.gov/system/files/100/iran_gl_ii.pdf",
+      "https://www.gov.uk/government/publications/trade-remedies-notices-anti-dumping-duty-on-biodiesel-from-canada-and-usa/trade-remedies-notice-202637-anti-dumping-duty-on-imports-of-biodiesel-products-originating-from-the-united-states-of-america-including-biodiesel-c",
+      "https://www.gov.uk/government/publications/trade-remedies-notices-countervailing-duty-on-biodiesel-from-canada-and-usa/trade-remedies-notice-202638-countervailing-duty-on-imports-of-biodiesel-products-originating-from-the-united-states-of-america-including-biodiesel",
+      "https://www.federalregister.gov/documents/2026/12/18/2026-25748/non-oriented-electrical-steel-from-japan-final-results-and-rescission-of-antidumping-duty",
+      "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf"
+    ],
+    "note": "联邦公报、商务部、OFAC、英国官方通知全文内容接口和两篇路透授权转载逐条核对；美国泰国钢反规避附录年份矛盾已说明"
+  }
 }
