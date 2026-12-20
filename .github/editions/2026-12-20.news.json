@@ -1,15 +1,30 @@
 {
   "date": "2026-12-20",
   "column": "brief",
-  "state": "draft",
+  "state": "verified",
   "page": "articles/2026-12-20-tech-law-brief.html",
-  "phase": "writing",
-  "publication_ready": false,
+  "phase": "final_review",
+  "publication_ready": true,
   "base_main_sha": "0674874136e063597a00a8259f9414b400422a9e",
-  "updated_at": "2026-12-20T10:58:52.308Z",
+  "updated_at": "2026-12-20T10:59:55.226Z",
   "items": [
     {
-      "id": "research-item-1",
+      "date": "2026-12-20",
+      "jurisdiction": "中国",
+      "agency": "国家数据局综合司",
+      "title": "国家数据局就数据基础设施建设行动计划公开征求意见",
+      "original_title": "国家数据局：到2030年推动数据基础设施实现更广覆盖和按需互联",
+      "source_name": "界面新闻",
+      "url": "https://www.jiemian.com/article/15467347.html",
+      "fact": "据界面新闻12月20日报道，国家数据局综合司就《国家数据基础设施建设行动计划（公开征求意见稿）》向社会征求意见。草案分别提出2028年和2030年建设目标：先推进试点、完善技术标准并扩大重点行业覆盖，再推动不同数据基础设施更广覆盖和按需互联。",
+      "legal_status": "公开征求意见",
+      "deduplication": "近7日无同一征求意见动作；不同于此前已报道的物流行业平台上线。",
+      "domestic": true,
+      "status": "verified",
+      "id": "research-item-1"
+    },
+    {
+      "id": "research-item-2",
       "date": "2026-12-20",
       "jurisdiction": "中国",
       "agency": "上海市交通管理部门、公安交管部门",
@@ -24,7 +39,7 @@
       "deduplication": "与12月13日至19日已刊标题及相关条目比较，不重复。"
     },
     {
-      "id": "research-item-2",
+      "id": "research-item-3",
       "date": "2026-12-20",
       "jurisdiction": "中国",
       "agency": "中国气象局、澳门特区政府、横琴粤澳深度合作区",
@@ -39,7 +54,7 @@
       "deduplication": "与12月13日至19日已刊标题及相关条目比较，不重复。"
     },
     {
-      "id": "research-item-3",
+      "id": "research-item-4",
       "date": "2026-12-19",
       "jurisdiction": "中国",
       "agency": "广西壮族自治区交通运输厅",
@@ -54,12 +69,42 @@
       "deduplication": "与12月13日至19日已刊标题及相关条目比较，不重复。"
     },
     {
-      "id": "research-item-4",
+      "id": "research-item-5",
+      "date": "2026-12-20",
+      "jurisdiction": "中国台湾",
+      "agency": "台湾地区经济主管部门",
+      "title": "台湾地区拟核查被美国列入清单企业的出口记录",
+      "original_title": "Taiwan vows to fight illegal chip transshipments",
+      "source_name": "Taipei Times",
+      "fact": "针对美国近日将部分台湾企业和个人列入实体清单，台湾地区经济主管部门表示，将主动核查涉嫌违规企业的出口记录，并加强对从业企业的合规宣导。该部门称，部分被列名主体已因相关案件被当地检方起诉，主管部门会继续提供调查所需资料。",
+      "legal_status": "调查安排",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869774",
+      "status": "verified",
+      "domestic": true,
+      "deduplication": "12月19日已刊美国实体清单；本条是台湾地区新增的独立出口核查和既有办案披露。"
+    },
+    {
+      "date": "2026-12-19",
+      "jurisdiction": "中国",
+      "agency": "外交部",
+      "title": "中方公布支持世界人工智能合作组织的六项举措",
+      "original_title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
+      "source_name": "外交部",
+      "url": "https://www.mfa.gov.cn/web/wjdt_674879/wjbxw_674885/202612/t20261219_12082983.shtml",
+      "fact": "外交部公布中国作为东道国支持世界人工智能合作组织发展的六项举措。其中包括支持成员国部署和训练主权大模型、共建高质量语料库和开源生态，并在投融资、能力培训、气象预警和风险应对等方面提供支持。",
+      "legal_status": "政府公布支持举措",
+      "deduplication": "12月19日简报记录组织通过规则及任命秘书长，未刊东道国另行宣布的六项措施。本条仅补刊后者。",
+      "domestic": true,
+      "status": "verified",
+      "id": "research-item-6"
+    },
+    {
+      "id": "research-item-7",
       "date": "2026-12-18",
       "jurisdiction": "美国",
       "agency": "Anthropic",
       "title": "Anthropic公布下一版Opus对高风险训练研究的使用限制",
-      "original_title": "Expanding safeguards for AI research",
+      "original_title": "Expanding our safeguards on AI research",
       "source_name": "Anthropic",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "fact": "Anthropic宣布，拟在下一版Opus中限制模型协助开展可能显著提升前沿模型能力的部分训练研究任务。公司称，当普通训练调整仍不足以降低高风险时，会使用额外限制措施；相关限制按任务性质区分，不是对所有人工智能研究的统一禁用。",
@@ -69,7 +114,7 @@
       "deduplication": "与12月13日至19日已刊标题及相关条目比较，不重复。"
     },
     {
-      "id": "research-item-5",
+      "id": "research-item-8",
       "date": "2026-12-18",
       "jurisdiction": "英国",
       "agency": "英国信息专员办公室、相关企业",
@@ -84,7 +129,7 @@
       "deduplication": "与12月13日至19日已刊标题及相关条目比较，不重复。"
     },
     {
-      "id": "research-item-6",
+      "id": "research-item-9",
       "date": "2026-12-18",
       "jurisdiction": "波兰",
       "agency": "Orlen、Tauron、波兰数字事务部",
@@ -99,22 +144,7 @@
       "deduplication": "与12月13日至19日已刊标题及相关条目比较，不重复。"
     },
     {
-      "id": "research-item-7",
-      "date": "2026-12-20",
-      "jurisdiction": "中国台湾",
-      "agency": "台湾地区经济主管部门",
-      "title": "台湾地区拟核查被美国列入清单企业的出口记录",
-      "original_title": "Taiwan vows to fight illegal chip transshipments",
-      "source_name": "Taipei Times",
-      "fact": "针对美国近日将部分台湾企业和个人列入实体清单，台湾地区经济主管部门表示，将主动核查涉嫌违规企业的出口记录，并加强对从业企业的合规宣导。该部门称，部分被列名主体已因相关案件被当地检方起诉，主管部门会继续提供调查所需资料。",
-      "legal_status": "调查安排",
-      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869774",
-      "status": "verified",
-      "domestic": false,
-      "deduplication": "12月19日已刊美国实体清单；本条是台湾地区新增的独立出口核查和既有办案披露。"
-    },
-    {
-      "id": "research-item-8",
+      "id": "research-item-10",
       "date": "2026-12-18",
       "jurisdiction": "美国",
       "agency": "德勤美国",
@@ -129,22 +159,7 @@
       "deduplication": "近7日无同一新增事实；搜索选项倡议不是重复报道政府和解。"
     },
     {
-      "id": "research-item-9",
-      "date": "2026-12-18",
-      "jurisdiction": "美国",
-      "agency": "Barracuda Networks",
-      "title": "梭子鱼发布邮件安全网关补丁，确认相关漏洞已被利用",
-      "original_title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "source_name": "BleepingComputer",
-      "fact": "网络安全厂商梭子鱼通报其邮件安全网关存在已被利用的漏洞，已为相关受支持版本提供补丁。厂商同时提醒，安装补丁不能移除先前入侵造成的文件或配置变更，怀疑设备已受影响的用户应联系技术支持。",
-      "legal_status": "安全通报",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "status": "verified",
-      "domestic": false,
-      "deduplication": "近7日无同一新增事实；搜索选项倡议不是重复报道政府和解。"
-    },
-    {
-      "id": "research-item-10",
+      "id": "research-item-11",
       "date": "2026-12-18",
       "jurisdiction": "美国",
       "agency": "电子前哨基金会",
@@ -159,7 +174,7 @@
       "deduplication": "近7日无同一新增事实；搜索选项倡议不是重复报道政府和解。"
     },
     {
-      "id": "research-item-11",
+      "id": "research-item-12",
       "date": "2026-12-18",
       "jurisdiction": "美国",
       "agency": "Mercor",
@@ -174,12 +189,118 @@
       "deduplication": "近7日无同一新增事实；搜索选项倡议不是重复报道政府和解。"
     }
   ],
-  "coverage": [],
+  "coverage": [
+    {
+      "source_group": "中央数据政策",
+      "source_name": "国家数据局通知栏目",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/index.html",
+      "status": "inaccessible",
+      "notes": "通知入口未读到现行公告；界面直接报道曾完整读到，36氪公开栏目同题交叉确认。附件和截止日期待查。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "中央司法",
+      "source_name": "最高人民法院",
+      "url": "https://www.court.gov.cn/zixun/xiangqing/511101.html",
+      "status": "no_new",
+      "notes": "检索新司法文件并打开原文；人工智能司法意见实际发布于9月7日，排除。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "中央网信",
+      "source_name": "中央网信办",
+      "url": "https://www.cac.gov.cn/wxzw/wxfb/A093702index_1.htm",
+      "status": "no_new",
+      "notes": "网信发布栏目与备案方向；第二十六批区块链备案已刊。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "标准评测",
+      "source_name": "全国网安标委",
+      "url": "https://www.tc260.org.cn/",
+      "status": "no_new",
+      "notes": "查阅首页通知公告和标准征求意见栏目，相关近期候选未见新动作。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "上海市交通委员会",
+      "url": "https://www.shanghai.gov.cn/gwk/search/content/1f3cf12c897b42f388ed78e493ca13f5",
+      "status": "checked",
+      "notes": "12月20日施行；与中新网今天执法现场合读，只编一条。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "权威媒体",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/scroll-news/2026/1220/news.shtml",
+      "status": "checked",
+      "notes": "打开上海执法、横琴数据、广西会议正文；参观照片无政策新增。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "财经媒体",
+      "source_name": "界面新闻",
+      "url": "https://www.jiemian.com/article/15467347.html",
+      "status": "checked",
+      "notes": "已读取原稿正文并和36氪同题核对，后续访问间歇性403。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "综合媒体",
+      "source_name": "澎湃快讯",
+      "url": "https://m.thepaper.cn/expressNews?contId=34537052&startTime=1797587434600",
+      "status": "no_new",
+      "notes": "所见相关产业线索没有足够科技法增量。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "科技政策",
+      "source_name": "数字中国建设峰会",
+      "url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261218_5405212.htm",
+      "status": "no_new",
+      "notes": "厦门人工智能产业园疑为转载旧稿，与投资厦门2025年1月8日内容比对后排除。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    },
+    {
+      "source_group": "国际",
+      "source_name": "PIPC及日韩越本地语主题搜索",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12663",
+      "status": "no_new",
+      "notes": "韩国个人信息特例细则的征求意见起始日期为11月23日；近期韩国网安刑期方案已刊；日韩越扩展未全部巡视。",
+      "checked_at": "2026-12-20T10:59:55.226Z"
+    }
+  ],
   "next_actions": [
-    "扩充中外新闻，实查遗漏并核对发布门槛"
+    "原子提交新闻栏并验收Pages、线上正文及归档"
   ],
   "last_error": null,
   "publication": null,
-  "checks": {},
-  "news_count": 11
+  "checks": {
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "domestic_major_omission_review": true,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true,
+    "domestic_full_coverage": false,
+    "local_language_scan_korea_japan_vietnam": false,
+    "prior_background_checked": false,
+    "background_outlook": false
+  },
+  "news_count": 12,
+  "coverage_gaps": [
+    "工信部政策列表空白；地方与行业机构扩展未逐一打开。",
+    "未全面核查日本、韩国、越南主管部门目录。",
+    "国家数据局征求意见附件及反馈期限尚未找到；未刊相关细节。"
+  ],
+  "distribution": {
+    "domestic": 6,
+    "foreign": 6
+  },
+  "checked_at": "2026-12-20T10:59:55.226Z",
+  "last_news_scan_at": "2026-12-20T10:59:55.226Z"
 }
