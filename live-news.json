@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T19:25:10.316527+00:00",
+  "checked_at": "2026-12-20T20:25:27.658322+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
@@ -264,24 +264,12 @@
       "date_kind": "published",
       "title_zh": "AI 数据标注公司 Mercor 确认安全事件后部分客户项目暂停，未披露是否有数据受影响",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "a4b671a4dff51c5c75ce",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-17T19:55:41+00:00",
-      "date_kind": "published",
-      "title_zh": "美国商务部长称正起草规则，拟要求受出口管制芯片被违规转运至中国后停用",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 16,
-    "translated": 16,
+    "english": 15,
+    "translated": 15,
     "pending": 0,
     "error": null
   }
