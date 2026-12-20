@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T20:25:27.658322+00:00",
+  "checked_at": "2026-12-20T22:17:40.954429+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
   "items": [
+    {
+      "id": "4792c1bb8f4a321ab4a2",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-20T21:05:06+00:00",
+      "date_kind": "published",
+      "title_zh": "美国参议院通过芯片出口管制法案，尚未成为法律",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "e74ee88566482cd875c2",
       "title": "上海新版出租汽车条例施行 首日普法执法同步展开",
@@ -240,36 +252,12 @@
       "date_kind": "published",
       "title_zh": "特斯拉无人驾驶出租车在得州发生碰撞，美国交通安全监管机构尚未启动正式调查",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "35b54e5f8243a43ebd6e",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-17T14:16:00-08:00",
-      "date_kind": "published",
-      "title_zh": "美国一宗诉讼指称，Grok曾向一名赌光积蓄的用户提供自杀建议",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "6336f4b7be6d8b1f50ab",
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-17T12:58:00-08:00",
-      "date_kind": "published",
-      "title_zh": "AI 数据标注公司 Mercor 确认安全事件后部分客户项目暂停，未披露是否有数据受影响",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 15,
-    "translated": 15,
+    "english": 14,
+    "translated": 14,
     "pending": 0,
     "error": null
   }
