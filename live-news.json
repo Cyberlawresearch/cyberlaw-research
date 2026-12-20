@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T22:17:40.954429+00:00",
+  "checked_at": "2026-12-20T23:16:05.944101+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
@@ -240,24 +240,12 @@
       "date_kind": "published",
       "title_zh": "英国税务部门约850万人个人数据泄露，因安全管理不当受到监管机构申诫",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "92a3a67a6a2dcc051846",
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-17T14:55:00-08:00",
-      "date_kind": "published",
-      "title_zh": "特斯拉无人驾驶出租车在得州发生碰撞，美国交通安全监管机构尚未启动正式调查",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 14,
-    "translated": 14,
+    "english": 13,
+    "translated": 13,
     "pending": 0,
     "error": null
   }
