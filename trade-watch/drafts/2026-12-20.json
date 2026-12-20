@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "base_main_sha": "f1c8c8b4720cce947969015acd24ddaf85c76a40",
-  "phase": "final_review",
+  "phase": "deployment_check",
   "publication_ready": true,
   "items": [
     [
@@ -135,7 +135,7 @@
   },
   "last_error": null,
   "next_actions": [
-    "顺序发布正文、首页和往期归档并复核最终Pages"
+    "等待最终 Pages 部署完成，核对公开三页和13个来源链接"
   ],
   "deduplication": {
     "checked_period": "2026-12-13—2026-12-19",
@@ -163,5 +163,15 @@
       "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf"
     ],
     "note": "联邦公报、商务部、OFAC、英国官方通知全文内容接口和两篇路透授权转载逐条核对；美国泰国钢反规避附录年份矛盾已说明"
+  },
+  "publication_attempt": {
+    "time": "2026-12-20T01:13:08.749Z",
+    "stage": "committed",
+    "main_commit": "e9f6d328310664e1603b3f0dab656b27b0b8d890",
+    "issue_commit": "42a264be771cf71ae503b923a051f551967b75ed",
+    "home_commit": "dcc57a77ae3de80881d644f1771c81a4e7a3884a",
+    "main_files_verified": true,
+    "pages_run_id": 50563603392,
+    "source_links_verified": 13
   }
 }
