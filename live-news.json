@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T15:22:13.725860+00:00",
+  "checked_at": "2026-12-20T16:19:41.450023+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
@@ -300,24 +300,12 @@
       "date_kind": "published",
       "title_zh": "美国参议院两党议员要求英伟达董事长及三名董事就芯片涉嫌转运赴华公开作证",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "fa2520f70da195395bdb",
-      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-17T10:29:51-05:00",
-      "date_kind": "published",
-      "title_zh": "美国联邦贸易委员会公布拟议和解：谷歌涉儿童隐私案拟支付10亿美元",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 18,
+    "translated": 18,
     "pending": 0,
     "error": null
   }
