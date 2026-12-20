@@ -12,8 +12,8 @@
       "12月19日回应｜主管部门核查｜不等于新增台湾禁令",
       "继美国公布实体清单调整后，台湾经济主管部门称将分析相关企业出口数据并走访企业，判断有无违反当地贸易规定；部分涉列名主体的相关案件此前已由地检机关起诉。新增的是当地核查，不是美方再次列名。",
       "芯片及服务器供应商应保留客户身份、最终用户声明、订单与发运记录。不要把一地的实体清单与另一地的调查或刑事裁判合并认定。",
-      "https://uk.marketscreener.com/news/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist-ce7850d2dc81f027",
-      "路透报道（转载全文）",
+      "https://www.cna.com.tw/news/afe/202612190106.aspx",
+      "中央社引述台湾经济主管部门",
       "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
       "美国列名预公开文件"
     ],
@@ -58,8 +58,8 @@
       "12月18日报道｜供应链消息｜非企业公开承诺或监管变化",
       "路透引述知情人士称，华为给供应商的规划目标为2027年出货超过200万颗人工智能芯片；高带宽存储（HBM）供给和先进芯片制造能力可能限制兑现。报道将内部规划与实际交付预测区分。",
       "采购方应分开核对芯片、HBM和封装的可交付数量与批次，不把规划数写进已有配额；合同可对分批交付、替代料审批和退改设明确条件。",
-      "https://www.marketscreener.com/news/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say-ce7850ddde8bf724",
-      "路透报道（转载全文）"
+      "https://www.straitstimes.com/business/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say",
+      "《海峡时报》转载路透"
     ],
     [
       "us-3d-337",
@@ -135,7 +135,7 @@
   },
   "last_error": null,
   "next_actions": [
-    "等待最终 Pages 部署完成，核对公开三页和13个来源链接"
+    "核对来源链接修复对应的最终Pages部署、公开正文和保留的入口"
   ],
   "deduplication": {
     "checked_period": "2026-12-13—2026-12-19",
@@ -148,12 +148,12 @@
   "source_verification": {
     "ok": true,
     "links": [
-      "https://uk.marketscreener.com/news/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist-ce7850d2dc81f027",
+      "https://www.cna.com.tw/news/afe/202612190106.aspx",
       "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
       "https://www.federalregister.gov/documents/2026/12/18/2026-25746/certain-corrosion-resistant-steel-products-from-the-republic-of-korea-preliminary-affirmative",
       "https://www.federalregister.gov/documents/2026/12/18/2026-25749/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-preliminary-results-and",
       "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_b5970796634446bfae47dabca3c466dd.html",
-      "https://www.marketscreener.com/news/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say-ce7850ddde8bf724",
+      "https://www.straitstimes.com/business/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say",
       "https://www.federalregister.gov/documents/2026/12/18/2026-25779/certain-handheld-three-dimensional-3d-drawing-devices-notice-of-institution-of-investigation",
       "https://ofac.treasury.gov/recent-actions/20261218",
       "https://ofac.treasury.gov/system/files/100/iran_gl_ii.pdf",
@@ -162,16 +162,18 @@
       "https://www.federalregister.gov/documents/2026/12/18/2026-25748/non-oriented-electrical-steel-from-japan-final-results-and-rescission-of-antidumping-duty",
       "https://ofac.treasury.gov/system/files/100/russia_gl131m.pdf"
     ],
-    "note": "联邦公报、商务部、OFAC、英国官方通知全文内容接口和两篇路透授权转载逐条核对；美国泰国钢反规避附录年份矛盾已说明"
+    "note": "联邦公报、商务部、OFAC、英国官方通知全文内容接口和两篇路透授权转载逐条核对；美国泰国钢反规避附录年份矛盾已说明；两篇转载URL对独立HTTP核验返回403，换为正文一致、直接200的中央社及《海峡时报》链接。"
   },
   "publication_attempt": {
     "time": "2026-12-20T01:13:08.749Z",
-    "stage": "committed",
-    "main_commit": "e9f6d328310664e1603b3f0dab656b27b0b8d890",
+    "stage": "link_repair_deployment_check",
+    "main_commit": "f7394d28820746ef4c6405599562df951f71ed9e",
     "issue_commit": "42a264be771cf71ae503b923a051f551967b75ed",
     "home_commit": "dcc57a77ae3de80881d644f1771c81a4e7a3884a",
-    "main_files_verified": true,
-    "pages_run_id": 50563603392,
-    "source_links_verified": 13
+    "main_files_verified": false,
+    "pages_run_id": null,
+    "source_links_verified": 13,
+    "first_pages_run_id": 50563603392,
+    "first_pages_deploy_job_id": 156019634650
   }
 }
