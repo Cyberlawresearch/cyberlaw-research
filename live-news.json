@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T07:21:16.252640+00:00",
+  "checked_at": "2026-12-20T07:55:23.262992+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
   "items": [
+    {
+      "id": "13739afaa9e1a18553cb",
+      "title": "世界人工智能合作组织理事会全体会议与会嘉宾参观上海AI创新场景",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-20/10751956.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-20T15:20:30+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "8e785c7469bca6f27232",
       "title": "新版《上海市出租汽车条例》正式实施 出租车、网约车一体化监管",
@@ -20,7 +30,7 @@
       "title": "地球系统数据国际交换中心（澳门）完成首批数据跨境交换",
       "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751862.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-scroll",
+      "source_id": "cns-china",
       "category": "个人信息与数据",
       "published_at": "2026-12-20T10:36:54+08:00",
       "date_kind": "published"
@@ -38,6 +48,26 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "69409391dcca332bda76",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-19T10:26:32-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "7b6c4b1cd95f4379870a",
+      "title": "中外专家共议具身智能落地“最后一公里”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-19T22:21:06+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "78ab98453be332a49e57",
       "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
       "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
@@ -48,6 +78,16 @@
       "date_kind": "published"
     },
     {
+      "id": "7d0a0ada170a1010c698",
+      "title": "人工智能产业科协在杭州成立",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751747.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-19T20:30:09+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "1dfab775ac0e55705570",
       "title": "广西部署“人工智能+交通运输”重点任务 推进面向东盟合作",
       "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-19/10751659.shtml",
@@ -55,6 +95,46 @@
       "source_id": "cns-scroll",
       "category": "人工智能",
       "published_at": "2026-12-19T17:33:54+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "25becf849cd36dac2557",
+      "title": "Cybersecurity leaders are not alright",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-19T02:45:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "d28fc1877bc1c49fc87a",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-18T23:43:27+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "5600f3c41c060f453b48",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-18T22:19:44+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "f7a0e2eee2b39cf8f707",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-18T20:48:26+00:00",
       "date_kind": "published"
     },
     {
@@ -82,6 +162,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "7ee42d518a191b45d042",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "人工智能治理",
+      "published_at": "2026-12-18T10:00:10-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "5383e5b7014c2e282d58",
       "title": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
       "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751289.shtml",
@@ -92,13 +182,23 @@
       "date_kind": "published"
     },
     {
-      "id": "ec4302c87514b72d3f7e",
-      "title": "规范互联网财税软件企业涉税服务有关事项的公告正征求意见",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751277.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "平台治理",
-      "published_at": "2026-12-18T20:12:02+08:00",
+      "id": "74d895ac5f3515e825d3",
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "source": "美国CISA",
+      "source_id": "cisa-alerts",
+      "category": "网络安全",
+      "published_at": "2026-12-18T12:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "f9a8b23a89fb60bde628",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-18T06:24:48-05:00",
       "date_kind": "published"
     },
     {
@@ -114,16 +214,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "031e681717b022a6c8e9",
-      "title": "最高人民法院发布未成年人保护民事公益诉讼典型案例",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751016.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "个人信息保护",
-      "published_at": "2026-12-18T16:44:12+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "e164c92de51000c36500",
       "title": "1Password links November security breach to fake job interview",
       "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
@@ -134,16 +224,6 @@
       "date_kind": "published",
       "title_zh": "1Password公布11月数据泄露调查：部分客户账户资料被复制，密码库未受影响",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "0f75f08f8b4a899720df",
-      "title": "事关能源计量审查 市场监管总局发布新规",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750944.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-18T14:06:11+08:00",
-      "date_kind": "published"
     },
     {
       "id": "1496a28f9cd5e7890e68",
@@ -242,18 +322,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "a4b671a4dff51c5c75ce",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-17T19:55:41+00:00",
-      "date_kind": "published",
-      "title_zh": "美国商务部长称正起草规则，拟要求受出口管制芯片被违规转运至中国后停用",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "818c5768af1a0cb8c588",
       "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
       "url": "https://therecord.media/canada-alberta-cyberattack-data",
@@ -264,97 +332,13 @@
       "date_kind": "published",
       "title_zh": "加拿大阿尔伯塔省确认网络攻击中有居民个人信息被访问，影响范围仍在调查",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "aa3ea7c82288f40e2443",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-17T09:42:00-08:00",
-      "date_kind": "published",
-      "title_zh": "美国参议院两党议员要求英伟达董事长及三名董事就芯片涉嫌转运赴华公开作证",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "fa2520f70da195395bdb",
-      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-17T10:29:51-05:00",
-      "date_kind": "published",
-      "title_zh": "美国联邦贸易委员会公布拟议和解：谷歌涉儿童隐私案拟支付10亿美元",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "a12bc9dd0fdde736c93c",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-17T15:21:16+00:00",
-      "date_kind": "published",
-      "title_zh": "Transluce 发布报告：独立机构难以获得面向用户的 AI 聊天机器人测试权限",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "6ff1239756d736385cf7",
-      "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
-      "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-17T14:15:00+00:00",
-      "date_kind": "published",
-      "title_zh": "意大利两家奢侈品牌调查疑似勒索软件事件，数据是否外泄尚待核实",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "9a5c2056b4c56b768923",
-      "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台治理",
-      "published_at": "2026-12-17T14:36:00+01:00",
-      "date_kind": "updated",
-      "title_zh": "欧盟委员会认定TikTok未妥善应对成瘾性设计风险，处以19.1亿欧元罚款",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "a6bbe617fdb1af77433f",
-      "title": "Germany commandeers Android malware to alert victims to device infections",
-      "url": "https://therecord.media/germany-android-malware-infection",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-17T13:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "德国联邦信息安全局首次在受感染的安卓设备上直接向用户发出警告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "85f197eed85db05d9e98",
-      "title": "FTC, DOJ Issue Antitrust Policy Statement on ‘Reverse Acquihires’",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
-      "source": "美国联邦贸易委员会",
-      "source_id": "ftc",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-17T07:00:00-05:00",
-      "date_kind": "published",
-      "title_zh": "美国 FTC 与司法部发布联合声明：技术许可加人才引进构成资产收购且达到门槛的，须在交易前申报",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 22,
-    "pending": 0,
+    "translated": 14,
+    "pending": 8,
     "error": null
   }
 }
