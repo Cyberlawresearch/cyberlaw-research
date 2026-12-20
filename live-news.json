@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-20T13:18:02.368311+00:00",
+  "checked_at": "2026-12-20T14:19:16.514204+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
@@ -324,36 +324,12 @@
       "date_kind": "published",
       "title_zh": "Transluce 发布报告：独立机构难以获得面向用户的 AI 聊天机器人测试权限",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "6ff1239756d736385cf7",
-      "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
-      "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-17T14:15:00+00:00",
-      "date_kind": "published",
-      "title_zh": "意大利两家奢侈品牌调查疑似勒索软件事件，数据是否外泄尚待核实",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "9a5c2056b4c56b768923",
-      "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
-      "source": "欧盟数字战略",
-      "source_id": "eu-digital",
-      "category": "平台治理",
-      "published_at": "2026-12-17T14:36:00+01:00",
-      "date_kind": "updated",
-      "title_zh": "欧盟委员会认定TikTok未妥善应对成瘾性设计风险，处以19.1亿欧元罚款",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
