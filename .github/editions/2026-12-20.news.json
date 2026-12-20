@@ -3,10 +3,10 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-20-tech-law-brief.html",
-  "phase": "completed",
+  "phase": "publishing",
   "publication_ready": true,
   "base_main_sha": "0674874136e063597a00a8259f9414b400422a9e",
-  "updated_at": "2026-12-20T11:05:47.949Z",
+  "updated_at": "2026-12-20T23:11:42.762443+08:00",
   "items": [
     {
       "date": "2026-12-20",
@@ -22,6 +22,21 @@
       "domestic": true,
       "status": "verified",
       "id": "research-item-1"
+    },
+    {
+      "id": "research-item-13",
+      "domestic": true,
+      "date": "2026-12-18",
+      "jurisdiction": "中国",
+      "agency": "市场监管总局",
+      "title": "市场监管总局就直播电商广告监管系列指南征求意见",
+      "original_title": "市场监管总局关于公开征求直播电商领域广告监督管理系列指南（征求意见稿）意见的公告",
+      "source_name": "市场监管总局",
+      "url": "https://www.samr.gov.cn/hd/zjdc/art/2026/art_73aa0b837b3f4461b7a56588d865c391.html",
+      "fact": "市场监管总局12月18日发布公告，就三份《直播电商领域广告监督管理指南》征求意见稿向社会公开征求意见，反馈截止2027年1月17日。系列指南拟细化直播电商领域的广告监管执法要求，目前尚处于征求意见阶段。",
+      "status": "verified",
+      "legal_status": "征求意见稿，未生效",
+      "deduplication": "核对12月14日至20日历史，未重复"
     },
     {
       "id": "research-item-2",
@@ -112,6 +127,21 @@
       "domestic": false,
       "status": "verified",
       "deduplication": "与12月13日至19日已刊标题及相关条目比较，不重复。"
+    },
+    {
+      "id": "research-item-14",
+      "domestic": false,
+      "date": "2026-12-18",
+      "jurisdiction": "英国",
+      "agency": "英国金融行为监管局",
+      "title": "英国金融行为监管局因消费者信用数据管理失当处罚Equifax",
+      "original_title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
+      "source_name": "英国金融行为监管局",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
+      "fact": "英国金融行为监管局12月18日公布对Equifax Limited处以78.1万英镑罚款。该局认定，Equifax未采取充分措施防止一家未受监管的境外技术公司访问消费者信用记录，原本应获准访问的受监管索赔管理公司并不知情。该技术公司共进行了61,386次查询，查询次数并非涉及人数。",
+      "status": "verified",
+      "legal_status": "金融监管机构公布最终处罚",
+      "deduplication": "核对12月14日至20日历史，未重复"
     },
     {
       "id": "research-item-8",
@@ -276,12 +306,22 @@
   ],
   "last_error": null,
   "publication": {
-    "state": "ONLINE_VERIFIED",
-    "main_sha": "0cac6ee4d31f39ef1d9946a60fbe94d6d5c90804",
-    "deployed": true,
-    "online_verified": true,
-    "pages_run_id": 50616506370,
-    "url": "https://cyberlawresearch.github.io/cyberlaw-research/articles/2026-12-20-tech-law-brief.html"
+    "state": "COMMITTED",
+    "main_sha": "99d53281e09e817d76799c86f4b1a992cfba2ac4",
+    "pages_run_id": 50641497014,
+    "deployed": false,
+    "online_verified": false,
+    "url": "https://cyberlawresearch.github.io/cyberlaw-research/articles/2026-12-20-tech-law-brief.html",
+    "checked_at": "2026-12-20T23:11:42.762443+08:00",
+    "original_delivery": {
+      "state": "ONLINE_VERIFIED",
+      "main_sha": "0cac6ee4d31f39ef1d9946a60fbe94d6d5c90804",
+      "deployed": true,
+      "online_verified": true,
+      "pages_run_id": 50616506370,
+      "url": "https://cyberlawresearch.github.io/cyberlaw-research/articles/2026-12-20-tech-law-brief.html"
+    },
+    "article_sha256": "762b90402b40b56bcb6ebf20becd71cbc1050fea00d40abeae2307cc7075f4c6"
   },
   "checks": {
     "sources": true,
@@ -298,16 +338,38 @@
     "prior_background_checked": false,
     "background_outlook": false
   },
-  "news_count": 12,
+  "news_count": 14,
   "coverage_gaps": [
     "工信部政策列表空白；地方与行业机构扩展未逐一打开。",
     "未全面核查日本、韩国、越南主管部门目录。",
     "国家数据局征求意见附件及反馈期限尚未找到；未刊相关细节。"
   ],
   "distribution": {
-    "domestic": 6,
-    "foreign": 6
+    "domestic": 7,
+    "foreign": 7
   },
   "checked_at": "2026-12-20T10:59:55.226Z",
-  "last_news_scan_at": "2026-12-20T10:59:55.226Z"
+  "last_news_scan_at": "2026-12-20T10:59:55.226Z",
+  "deduplication": {
+    "carryover_exceptions": [
+      {
+        "original_issue": "2026-12-19",
+        "actual_event_date": "2026-12-18",
+        "supplement_issue": "2026-12-20",
+        "recorded_at": "2026-12-20T23:01:12.044231+08:00",
+        "previous_history_entry": null,
+        "reason": "核对12月14日至20日各期，未见事件级重复；12月20日23时巡检查实并补刊。",
+        "url": "https://www.samr.gov.cn/hd/zjdc/art/2026/art_73aa0b837b3f4461b7a56588d865c391.html"
+      },
+      {
+        "original_issue": "2026-12-19",
+        "actual_event_date": "2026-12-18",
+        "supplement_issue": "2026-12-20",
+        "recorded_at": "2026-12-20T23:01:12.044231+08:00",
+        "previous_history_entry": null,
+        "reason": "核对12月14日至20日各期，未见事件级重复；12月20日23时巡检查实并补刊。",
+        "url": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data"
+      }
+    ]
+  }
 }
