@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "base_main_sha": "f1c8c8b4720cce947969015acd24ddaf85c76a40",
-  "phase": "deployment_check",
+  "phase": "published_verified",
   "publication_ready": true,
   "items": [
     [
@@ -134,9 +134,7 @@
     "other": "荷兰设备管制索引、泰国转加工、台湾当地调查回应；目标未刊误导性评论"
   },
   "last_error": null,
-  "next_actions": [
-    "核对来源链接修复对应的最终Pages部署、公开正文和保留的入口"
-  ],
+  "next_actions": [],
   "deduplication": {
     "checked_period": "2026-12-13—2026-12-19",
     "basis": "读取连续7期正文小标题及同一事件；台方后续核查与BIS原列名不同，未重复；特朗普协调讲话无新许可或规则不另收"
@@ -166,14 +164,16 @@
   },
   "publication_attempt": {
     "time": "2026-12-20T01:13:08.749Z",
-    "stage": "link_repair_deployment_check",
+    "stage": "published_verified",
     "main_commit": "f7394d28820746ef4c6405599562df951f71ed9e",
     "issue_commit": "42a264be771cf71ae503b923a051f551967b75ed",
     "home_commit": "dcc57a77ae3de80881d644f1771c81a4e7a3884a",
-    "main_files_verified": false,
-    "pages_run_id": null,
+    "main_files_verified": true,
+    "pages_run_id": 50564315311,
     "source_links_verified": 13,
     "first_pages_run_id": 50563603392,
-    "first_pages_deploy_job_id": 156019634650
+    "first_pages_deploy_job_id": 156019634650,
+    "pages_job_id": 156021876175,
+    "verified_at": "2026-12-20T01:27:01.359Z"
   }
 }
