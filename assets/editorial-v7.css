@@ -311,3 +311,9 @@ body.editorial-live a { text-decoration-color:currentColor; }
   .portal-classic .portal-copy h3 { color:#1e2226!important; font-weight:650!important; }
   .brief-lead-summary { font-size:12.7px; }
 }
+
+/* Let full column names wrap on tablets without pushing search off-screen. */
+@media (min-width:761px) and (max-width:980px) {
+  body.editorial-live .navbar .nav-links { flex:1 1 0%; min-width:0; flex-wrap:wrap; row-gap:0; }
+  body.editorial-live .navbar .search-trigger { flex:0 0 auto; white-space:nowrap; }
+}
