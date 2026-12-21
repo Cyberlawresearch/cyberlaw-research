@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-21T17:20:00.985173+00:00",
+  "checked_at": "2026-12-21T18:20:00.498336+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
@@ -138,24 +138,12 @@
       "date_kind": "published",
       "title_zh": "意大利议会通过社交媒体年龄限制法案，13至14岁用户须关联家长账户",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "6ac76795ce1a757349fb",
-      "title": "Additions and Revisions to the Entity List",
-      "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
-      "source": "美国《联邦公报》",
-      "source_id": "federal-register-bis",
-      "category": "出口管制",
-      "published_at": "2026-12-18T12:30:00-05:00",
-      "date_kind": "published",
-      "title_zh": "美国商务部公开实体清单最终规则文本：新增47个实体，规则载明12月18日生效",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 8,
-    "translated": 8,
+    "english": 7,
+    "translated": 7,
     "pending": 0,
     "error": null
   }
