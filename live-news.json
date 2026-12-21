@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-21T21:25:13.860394+00:00",
+  "checked_at": "2026-12-21T22:23:29.528784+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
@@ -126,24 +126,12 @@
       "category": "人工智能",
       "published_at": "2026-12-19T17:33:54+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "5600f3c41c060f453b48",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-18T22:19:44+00:00",
-      "date_kind": "published",
-      "title_zh": "电子前哨基金会呼吁谷歌允许所有用户关闭搜索人工智能功能，并推出屏蔽摘要的扩展",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 7,
-    "translated": 7,
+    "english": 6,
+    "translated": 6,
     "pending": 0,
     "error": null
   }
