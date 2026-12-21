@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-21T09:22:47.385604+00:00",
+  "checked_at": "2026-12-21T10:19:36.837817+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
@@ -25,6 +25,18 @@
       "published_at": "2026-12-20T21:05:06+00:00",
       "date_kind": "published",
       "title_zh": "美国参议院通过芯片出口管制法案，尚未成为法律",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "3886ac6ee9803454204d",
+      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+      "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-20T16:23:06.230000+00:00",
+      "date_kind": "published",
+      "title_zh": "美国参议院撤回结束辩论动议，国家网络事务主任提名尚未获确认",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -174,8 +186,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 8,
-    "translated": 8,
+    "english": 9,
+    "translated": 9,
     "pending": 0,
     "error": null
   }
