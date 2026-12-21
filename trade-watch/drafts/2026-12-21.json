@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "base_main_sha": "99d53281e09e817d76799c86f4b1a992cfba2ac4",
-  "phase": "ready_for_publication",
+  "phase": "repository_written",
   "publication_ready": true,
   "items": [
     {
@@ -120,7 +120,7 @@
   },
   "last_error": null,
   "next_actions": [
-    "写入正文、首页及归档；回读 main 和 Pages 及来源诊断"
+    "等待对应 Pages 部署，再核验公开三页及来源诊断"
   ],
   "dedup_checked": [
     "2026-12-14",
@@ -139,5 +139,11 @@
   "final_sweep": {
     "checked_at": "2026-12-21T01:05:00Z",
     "result": "复核最新官方及媒体消息，无新增合格条目；S.6088仍是参院通过，未生效。"
+  },
+  "publication_attempt": {
+    "stage": "pages_deploy",
+    "commit_sha": "2cf1c8f8f1cb16e12950ea65a103b8c949648606",
+    "pages_run_id": 50705121451,
+    "repo_readback": true
   }
 }
