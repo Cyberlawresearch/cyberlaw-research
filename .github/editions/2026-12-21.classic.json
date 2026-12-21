@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-21",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-21-wilson-congressional-government.html",
+  "target_path": "articles/2026-12-21-wilson-congressional-government.html",
+  "checked_at": "2026-12-21T12:08:52.203033+00:00",
+  "base_main_sha": "f54ec7b01226496412f01f4caaace8375c525606",
+  "selection": "Congressional Government: A Study in American Politics",
+  "source_urls": [
+    "https://www.gutenberg.org/files/35861/35861-h/35861-h.htm",
+    "https://books.google.com/books?id=Xx5EAQAAIAAJ",
+    "https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/5/444/files/2013/04/mayhew_theorizingaboutcongress.pdf",
+    "https://www.senate.gov/about/origins-foundations/idea-of-the-senate/1888Bryce.htm"
+  ],
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "history_scope": "比对全站经典目录、往期正文和核验记录，未见本书。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "book": {
+    "author": "Woodrow Wilson",
+    "original_title": "Congressional Government: A Study in American Politics",
+    "publisher": "Houghton, Mifflin",
+    "year": 1885,
+    "edition": "",
+    "title_zh": "国会政府：美国政治研究",
+    "text_used": "古登堡计划底本，书名页 Houghton Mifflin Company、版权年1885，含署年1900的第十五版序；未将底本等同于初版。"
+  },
+  "original_verification": "核对1885年书目和完整电子本题名页、两个序与六章目录；逐章检视关键段落和结论。",
+  "critics": [
+    {
+      "name": "David R. Mayhew",
+      "work": "Theorizing about Congress",
+      "url": "https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/5/444/files/2013/04/mayhew_theorizingaboutcongress.pdf"
+    },
+    {
+      "name": "James Bryce",
+      "work": "The American Commonwealth, vol. 1 (1888), comparison of the Senate",
+      "url": "https://www.senate.gov/about/origins-foundations/idea-of-the-senate/1888Bryce.htm"
+    }
+  ],
+  "sections": 18,
+  "prose_length": 4601,
+  "body_sha256": "2c63628b813d2b724c626cee324ca73dbc975788d63ff53380c97cc43513afb8"
+}
