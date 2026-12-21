@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-21T10:19:36.837817+00:00",
+  "checked_at": "2026-12-21T11:24:02.250152+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
@@ -170,24 +170,12 @@
       "date_kind": "published",
       "title_zh": "梭子鱼修补邮件安全网关中已遭利用的零日漏洞",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "9081b49b64df400b36bd",
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-18T05:20:40-05:00",
-      "date_kind": "published",
-      "title_zh": "德勤美国员工薪资资料泄露，申报涉及近39万人；公司称客户系统未受影响",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 9,
-    "translated": 9,
+    "english": 8,
+    "translated": 8,
     "pending": 0,
     "error": null
   }
