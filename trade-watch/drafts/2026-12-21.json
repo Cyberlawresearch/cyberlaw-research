@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
   "base_main_sha": "99d53281e09e817d76799c86f4b1a992cfba2ac4",
-  "phase": "source_links_verified",
-  "publication_ready": false,
+  "phase": "ready_for_publication",
+  "publication_ready": true,
   "items": [
     {
       "id": "us-s6088",
@@ -120,7 +120,7 @@
   },
   "last_error": null,
   "next_actions": [
-    "逐项完成链路回读和终扫；按顺序发布"
+    "写入正文、首页及归档；回读 main 和 Pages 及来源诊断"
   ],
   "dedup_checked": [
     "2026-12-14",
@@ -135,5 +135,9 @@
     "status": "verified",
     "count": 9,
     "all_http_200": true
+  },
+  "final_sweep": {
+    "checked_at": "2026-12-21T01:05:00Z",
+    "result": "复核最新官方及媒体消息，无新增合格条目；S.6088仍是参院通过，未生效。"
   }
 }
