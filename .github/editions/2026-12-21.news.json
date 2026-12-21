@@ -3,9 +3,9 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-21-tech-law-brief.html",
-  "updated_at": "2026-12-21T11:04:16.996Z",
+  "updated_at": "2026-12-21T11:13:41.778Z",
   "base_main_sha": "2cf1c8f8f1cb16e12950ea65a103b8c949648606",
-  "phase": "final_review",
+  "phase": "completed",
   "news_count": 11,
   "items": [
     {
@@ -282,12 +282,29 @@
     "prior_background_checked": false,
     "background_outlook": false
   },
-  "next_actions": [
-    "按最新 main 生成及校验六文件，提交并验收 Pages"
-  ],
+  "next_actions": [],
   "last_error": null,
   "publication": {
-    "pages_status": null
+    "status": "ONLINE_VERIFIED",
+    "commit_sha": "ba6f1f8060e3c533dbe0626ce551459ee2cc9fac",
+    "pages_run_id": 50786596973,
+    "pages_conclusion": "success",
+    "deployed_at": "2026-12-21T11:12:09Z",
+    "online_verified_at": "2026-12-21T11:13:41.778Z",
+    "links": {
+      "article": "https://cyberlawresearch.github.io/cyberlaw-research/articles/2026-12-21-tech-law-brief.html",
+      "run": "https://github.com/Cyberlawresearch/cyberlaw-research/actions/runs/50786596973"
+    },
+    "checks": {
+      "main_file_group": true,
+      "homepage": true,
+      "briefs": true,
+      "archive": true,
+      "current_edition": true,
+      "body_and_links": true,
+      "workflow_current_columns": true,
+      "workflow_desktop_and_mobile": true
+    }
   },
   "publication_ready": true,
   "coverage_gaps": [
