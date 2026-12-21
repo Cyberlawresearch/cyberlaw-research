@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-21T11:24:02.250152+00:00",
+  "checked_at": "2026-12-21T12:19:03.678490+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
   "items": [
+    {
+      "id": "bc5697cd3cf6469ea80d",
+      "title": "European railway operator Eurostar discloses data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-21T06:38:02-05:00",
+      "date_kind": "published",
+      "title_zh": "欧洲之星披露供应商应用发生数据泄露，称已通知受影响客户",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "443750051aa8021ad57c",
       "title": "从“卖算力”到“产词元” 四川雅安探索绿色算力产业发展新路径",
@@ -137,38 +149,6 @@
       "published_at": "2026-12-18T12:30:00-05:00",
       "date_kind": "published",
       "title_zh": "美国商务部公开实体清单最终规则文本：新增47个实体，规则载明12月18日生效",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "5383e5b7014c2e282d58",
-      "title": "证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751289.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-18T20:19:02+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "ec4302c87514b72d3f7e",
-      "title": "规范互联网财税软件企业涉税服务有关事项的公告正征求意见",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751277.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "平台治理",
-      "published_at": "2026-12-18T20:12:02+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "f9a8b23a89fb60bde628",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-18T06:24:48-05:00",
-      "date_kind": "published",
-      "title_zh": "梭子鱼修补邮件安全网关中已遭利用的零日漏洞",
       "translation_model": "assistant-zh-v1"
     }
   ],
