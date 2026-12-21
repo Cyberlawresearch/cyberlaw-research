@@ -1,24 +1,109 @@
 {
   "date": "2026-12-21",
   "base_main_sha": "99d53281e09e817d76799c86f4b1a992cfba2ac4",
-  "phase": "researching",
+  "phase": "deduplication_complete",
   "publication_ready": false,
   "items": [
     {
       "id": "us-s6088",
-      "source": "https://www.democrats.senate.gov/2026/12/20/wrap-up-for-saturday-december-19-2026"
+      "jurisdiction": "美国",
+      "date": "2026-12-19",
+      "stage": "参议院通过｜尚未成为法律",
+      "importance": 5,
+      "title": "美国参议院通过芯片出口管制法案，众议院本周另拟审议三案",
+      "facts": "美国参议院议事总结将《出口管制现代化法案》（S.6088）列为已通过。参议院银行委员会少数党方面12月20日说明，该组合涉及限制对受关注国家出口先进人工智能芯片、加强交付后防转移核查、协调盟友的半导体设备管制。众议院公布的12月21日当周议程另列三项修订后的独立法案，均是可能审议，不等于众议院已经通过参议院文本。",
+      "scope": "先进计算芯片、数据中心算力、半导体设备及服务。",
+      "impact": "交付仍按现行《出口管理条例》和许可证执行。对跨年订单，应分开列示目前适用的许可与法案可能触发的后续审批条件，不按参议院表决直接停单或改变境外算力服务权限。",
+      "sources": [
+        [
+          "参议院党团议事总结",
+          "https://www.democrats.senate.gov/2026/12/20/wrap-up-for-saturday-december-19-2026"
+        ],
+        [
+          "参议院银行委员会公布的条款方向",
+          "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
+        ],
+        [
+          "众议院当周拟审议清单",
+          "https://docs.house.gov/floor/Default.aspx?date=2026-12-21"
+        ]
+      ]
     },
     {
-      "id": "ca-cn-cables",
-      "source": "https://cbsa-asfc.gc.ca/sima-lmsi/i-e/lvpc2026/lvpc2026-in-eng.html"
+      "id": "jp-export-list",
+      "jurisdiction": "日本",
+      "date": "2026-12-18",
+      "stage": "官报公布政令及省令｜主体条款待施行",
+      "importance": 5,
+      "title": "日本公布出口管制清单修订，主体条款拟于明年2月18日施行",
+      "facts": "日本12月18日公布修订《外汇令》和《出口贸易管理令》的第389号政令，以及配套货物、技术省令第94号。主体修订安排于2027年2月18日施行，部分条款另有生效日期。配套省令更新多类货物和技术的列管判断条件，涉及演算用集成电路等，不是针对中国货物的普遍禁令。",
+      "scope": "经日本出口的相关货物及从日本提供的相关技术。",
+      "impact": "采购方可先向日本供应商索取按修订后标准出具的列管判断，并把出货、技术交付和许可证核发分别排期。不要仅凭货物贸易名称或旧版判定书判断跨期交付。",
+      "sources": [
+        [
+          "日本官报第273号：政令和配套省令目录",
+          "https://www.kanpo.go.jp/20261218/20261218g00273/20261218g002730000f.html"
+        ],
+        [
+          "修订与施行安排",
+          "https://timewell.jp/zh-tw/trafeed/media/weekly/2026-W51"
+        ]
+      ]
     },
     {
-      "id": "us-kr-sap",
-      "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25837.htm"
+      "id": "ca-cn-lvpc",
+      "jurisdiction": "加拿大／中国",
+      "date": "2026-12-18",
+      "stage": "加拿大边境服务局公布立案理由｜尚未初裁",
+      "importance": 5,
+      "title": "加拿大公开中国低压铜铝电力电缆双反立案理由",
+      "facts": "加拿大边境服务局12月18日公布书面理由。调查于12月4日启动，涉及原产或出口自中国的特定低压铝、铜电力电缆及其导体。范围涉及额定电压超过300伏、不超过1000伏的绝缘导体，但仍须结合导体规格、构造和具体排除项判断。",
+      "scope": "面向加拿大销售的部分低压铜铝电缆、导体及关联进口交易。",
+      "impact": "被询问的出口商等应在美东时间2027年1月11日17:00前提交答卷；加拿大边境服务局预定3月4日公布初裁或终止调查。出口商应逐产品核对技术规格、报关编码及排除条件，备齐出口价格和成本证明，不能把立案当成已经加税。",
+      "sources": [
+        [
+          "加拿大边境服务局立案理由",
+          "https://www.cbsa-asfc.gc.ca/sima-lmsi/i-e/lvpc2026/lvpc2026-in-eng.html"
+        ],
+        [
+          "调查日程",
+          "https://www.cbsa-asfc.gc.ca/sima-lmsi/i-e/lvpc2026/lvpc2026-se-eng.html"
+        ]
+      ]
     },
     {
-      "id": "jp-export",
-      "source": "https://www.kanpo.go.jp/20261218/20261218g00273/20261218g002730051f.html"
+      "id": "wto-us-tpr",
+      "jurisdiction": "世界贸易组织／美国",
+      "date": "2026-12-18",
+      "stage": "贸易政策审议结束｜非争端裁决",
+      "importance": 4,
+      "title": "世贸组织结束美国贸易政策审议，多方要求提高附加关税透明度",
+      "facts": "世贸组织12月18日结束对美国的第16次贸易政策审议。主席总结指出，多方对适用税率高于约束税率以及税率、覆盖范围和豁免频繁变化表示关切，并要求提高双边互惠安排、经济安全措施及关税实施的透明度。审议不产生关税调整，也不认定具体措施违法。",
+      "scope": "对美出口的进口税率、优惠适用和原产地核对。",
+      "impact": "报价宜把基础关税、额外税项与适用排除分别列示，按出货时有效的美国规则复核；不能把成员关切或主席总结当成减免凭证。",
+      "sources": [
+        [
+          "世贸组织审议主席总结",
+          "https://www.wto.org/english/news_e/news_docs/US_Concluding_Remarks.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "us-kr-polymer",
+      "jurisdiction": "美国／韩国",
+      "date": "2026-12-18",
+      "stage": "美国商务部反倾销行政复审初裁",
+      "importance": 3,
+      "title": "美国初裁LG化学高吸水性聚合物本轮倾销幅度为零",
+      "facts": "美国商务部公布对韩国高吸水性聚合物2024—2025年反倾销行政复审初步结果，认定LG化学本轮加权平均倾销幅度为0.00%。这不是终裁，也不撤销对韩反倾销令。",
+      "scope": "LG化学输美涉案高吸水性聚合物，涉及卫生用品等供应链。",
+      "impact": "进口商不宜据初裁自行调整保证金；复审终裁将决定涉案进口如何结算和后续保证金。除非延期，美方拟在初裁刊登后120日内发布终裁。",
+      "sources": [
+        [
+          "美国联邦公报复审初裁",
+          "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25837.htm"
+        ]
+      ]
     }
   ],
   "coverage": {
@@ -35,6 +120,15 @@
   },
   "last_error": null,
   "next_actions": [
-    "核验正式文件条款和期限；近7期逐项去重；最后巡视与正式上线"
+    "逐项完成链路回读和终扫；按顺序发布"
+  ],
+  "dedup_checked": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
   ]
 }
