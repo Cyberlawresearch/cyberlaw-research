@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-21T14:24:12.743779+00:00",
+  "checked_at": "2026-12-21T14:55:23.169200+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
   "items": [
+    {
+      "id": "dd92aac9d89f0160bc1b",
+      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+      "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "b2bcd6346d2677357b26",
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-21T07:56:24-05:00",
+      "date_kind": "published"
+    },
     {
       "id": "bc5697cd3cf6469ea80d",
       "title": "European railway operator Eurostar discloses data breach",
@@ -25,6 +45,16 @@
       "source_id": "cns-finance",
       "category": "芯片与算力",
       "published_at": "2026-12-21T16:19:35+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "7f62d7073a8fa8732aa0",
+      "title": "AI成网络攻击“利器”，全球打响网络安全防御战",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752170.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "网络安全",
+      "published_at": "2026-12-21T08:23:39+08:00",
       "date_kind": "published"
     },
     {
@@ -96,6 +126,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "69409391dcca332bda76",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-19T10:26:32-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "78ab98453be332a49e57",
       "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
       "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
@@ -116,6 +156,26 @@
       "date_kind": "published"
     },
     {
+      "id": "25becf849cd36dac2557",
+      "title": "Cybersecurity leaders are not alright",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-19T02:45:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "d28fc1877bc1c49fc87a",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-18T23:43:27+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "5600f3c41c060f453b48",
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
@@ -126,6 +186,16 @@
       "date_kind": "published",
       "title_zh": "电子前哨基金会呼吁谷歌允许所有用户关闭搜索人工智能功能，并推出屏蔽摘要的扩展",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "f7a0e2eee2b39cf8f707",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-18T20:48:26+00:00",
+      "date_kind": "published"
     },
     {
       "id": "4eddf3e0612cea9df03c",
@@ -150,13 +220,23 @@
       "date_kind": "published",
       "title_zh": "美国商务部公开实体清单最终规则文本：新增47个实体，规则载明12月18日生效",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "7ee42d518a191b45d042",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "人工智能治理",
+      "published_at": "2026-12-18T10:00:10-05:00",
+      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 8,
+    "english": 15,
     "translated": 8,
-    "pending": 0,
+    "pending": 7,
     "error": null
   }
 }
