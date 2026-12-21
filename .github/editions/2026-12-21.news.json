@@ -4,7 +4,7 @@
   "state": "verified",
   "phase": "publishing",
   "page": "articles/2026-12-21-tech-law-brief.html",
-  "news_count": 11,
+  "news_count": 13,
   "distribution": {
     "domestic": 5,
     "foreign": 6
@@ -13,8 +13,8 @@
   "analysis_pending": true,
   "published_as_backfill": false,
   "actual_release_at": "2026-12-21T19:04:51.718910+08:00",
-  "checked_at": "2026-12-21T11:04:16.996Z",
-  "last_news_scan_at": "2026-12-21T11:04:16.996Z",
+  "checked_at": "2026-12-21T15:03:23.304149+00:00",
+  "last_news_scan_at": "2026-12-21T15:03:23.304149+00:00",
   "checks": {
     "sources": true,
     "legal_status": true,
@@ -174,6 +174,18 @@
       "fact": "天阳科技披露，12月18日与云粒智慧签署含税总额6.94亿元的算力云服务协议。公告称，各采购订单的服务期限为60个月，费用按月结算；未能按期完成设备筹备和落地准备的，公司可能承担协议及订单服务总价款20%的违约金。合同披露不等于已经完成交付或确认收入。"
     },
     {
+      "domestic": true,
+      "date": "2026-12-21",
+      "jurisdiction": "中国",
+      "agency": "中国证监会西藏监管局",
+      "title": "天阳科技因芯片采购披露涉嫌误导投资者，西藏证监局拟罚200万元",
+      "original_title": "关于收到《行政处罚事先告知书》的公告",
+      "source_name": "巨潮资讯网·天阳科技公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737465.PDF",
+      "fact": "天阳科技披露，12月21日收到中国证监会西藏监管局的行政处罚事先告知书。监管局认为，公司此前通过微信公众号发布的芯片采购合同属实，但未说明风险、产品用途及对经营的影响，对投资者决策产生误导。监管局拟向公司发出警告并罚款200万元，两名相关负责人各拟罚款100万元。正式处罚决定尚未作出。",
+      "id": "research-item-12"
+    },
+    {
       "id": "research-item-6",
       "domestic": false,
       "date": "2026-12-20",
@@ -244,6 +256,18 @@
       "source_name": "三星英国",
       "url": "https://www.samsung.com/uk/support/newsalert/130018/",
       "fact": "三星英国公告显示，三星新闻服务自12月21日停止，主屏幕新闻组件不再更新。三星称，与该服务相关的个人信息将于服务关闭后删除；适用法律法规要求保留的资料，则在法定留存期结束后删除。"
+    },
+    {
+      "domestic": false,
+      "date": "2026-12-20",
+      "jurisdiction": "欧洲",
+      "agency": "欧洲之星",
+      "title": "欧洲之星披露供应商数据安全事件，称已通知受影响客户",
+      "original_title": "Eurostar reports data security incident involving supplier app",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/technology/eurostar-reports-data-security-incident-involving-supplier-app-2026-12-20/",
+      "fact": "欧洲之星12月20日向路透社证实，12月17日一家供应商使用的应用发生数据安全事件。公司称已着手调查并通知所有受影响的客户，客户的付款信息、护照信息和密码未受到影响。公司未公布受影响人数。",
+      "id": "research-item-13"
     }
   ],
   "analysis": {
@@ -263,5 +287,21 @@
     "另行以日语、韩语、越语及新加坡、英国、欧盟公开渠道检索；日本12月17日数据中心计划和新加坡12月14日数据中心备忘录超窗，越南及欧盟未核到合格的新条目，扩展巡视不作全面完成认定。",
     "国内5条时专项反查央地政策、立法裁判、网信标准、公开披露与媒体滚动：87款应用和福建广告指引已刊；香港私隐修例讨论预告暂未核到会议结果；旧闻和无实质报道不计。"
   ],
-  "article_sha256": "f2448053ff3cd0c8cfbd757f1947a493c24184c4e179b1829635ace6bb0080c8"
+  "article_sha256": "429f80e5851c38d8c379c54a55af7691727d6a87f91b8fd60e5bf4549a55f1ea",
+  "supplement": {
+    "added": [
+      "research-item-12",
+      "research-item-13"
+    ],
+    "checked_at": "2026-12-21T15:03:23.304149+00:00",
+    "type": "same_issue_follow_up",
+    "reason": "21日19时初版后补入：天阳科技拟处罚为发布后披露；欧洲之星为当期遗漏的企业披露。",
+    "original_issue": "2026-12-21",
+    "earlier_history_entries": [],
+    "verified_sources": [
+      "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737465.PDF",
+      "https://www.reuters.com/technology/eurostar-reports-data-security-incident-involving-supplier-app-2026-12-20/",
+      "https://www.lse.co.uk/news/eurostar-reports-data-security-incident-involving-supplier-app-b2nniffsp6mvtbl.html"
+    ]
+  }
 }
