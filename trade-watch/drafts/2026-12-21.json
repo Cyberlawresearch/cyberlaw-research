@@ -3,10 +3,38 @@
   "base_main_sha": "99d53281e09e817d76799c86f4b1a992cfba2ac4",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "us-s6088",
+      "source": "https://www.democrats.senate.gov/2026/12/20/wrap-up-for-saturday-december-19-2026"
+    },
+    {
+      "id": "ca-cn-cables",
+      "source": "https://cbsa-asfc.gc.ca/sima-lmsi/i-e/lvpc2026/lvpc2026-in-eng.html"
+    },
+    {
+      "id": "us-kr-sap",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/html/2026-25837.htm"
+    },
+    {
+      "id": "jp-export",
+      "source": "https://www.kanpo.go.jp/20261218/20261218g00273/20261218g002730051f.html"
+    }
+  ],
+  "coverage": {
+    "US": "参议院官方议事与金融委员会声明、联邦公报",
+    "EU": "委员会与 EUR-Lex，排除已收钢铁配额、焊丝和第22轮制裁",
+    "UK": "TRA与出口许可公告，已有新闻去重",
+    "JP": "12月18日官报及经产省，查经产省令和具体施行",
+    "KR": "产业通商部和关税厅",
+    "IN": "DGTR、DGFT",
+    "CA": "CBSA及财政部",
+    "AU": "贸易救济委员会案件公示",
+    "CN": "商务部及海关总署",
+    "other": "WTO与相关国际贸易动态"
+  },
   "last_error": null,
   "next_actions": [
-    "核验指定法域、近7期去重、逐条链接和终扫"
+    "核验正式文件条款和期限；近7期逐项去重；最后巡视与正式上线"
   ]
 }
