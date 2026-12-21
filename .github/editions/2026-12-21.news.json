@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-21",
+  "column": "brief",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-21-tech-law-brief.html",
+  "news_count": 11,
+  "distribution": {
+    "domestic": 5,
+    "foreign": 6
+  },
+  "mode": "fact_only",
+  "analysis_pending": true,
+  "published_as_backfill": false,
+  "actual_release_at": "2026-12-21T19:04:51.718910+08:00",
+  "checked_at": "2026-12-21T11:04:16.996Z",
+  "last_news_scan_at": "2026-12-21T11:04:16.996Z",
+  "checks": {
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "domestic_major_omission_review": true,
+    "domestic_full_coverage": false,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true,
+    "local_language_scan_korea_japan_vietnam": false,
+    "prior_background_checked": false,
+    "background_outlook": false
+  },
+  "domestic_source_coverage": [
+    {
+      "source_group": "中央网信",
+      "source_name": "中国网信网",
+      "entry_url": "https://www.cac.gov.cn/2026-12/21/c_1799613118090277.htm",
+      "status": "no_new",
+      "notes": "当日年终盘点未作为新措施收录。",
+      "checked_at": "2026-12-21T11:04:16.996Z"
+    },
+    {
+      "source_group": "中央数据",
+      "source_name": "国家数据局",
+      "entry_url": "https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a22a-91ce04d0-5e1f",
+      "status": "no_new",
+      "notes": "当期反查国家数据基础设施计划，12月20日已刊；表单正文受动态加载限制。",
+      "checked_at": "2026-12-21T11:04:16.996Z"
+    },
+    {
+      "source_group": "司法",
+      "source_name": "最高人民法院",
+      "entry_url": "https://www.court.gov.cn/zixun/xiangqing/520621.html",
+      "status": "no_new",
+      "notes": "最高法未成年人公益诉讼典型案例为12月18日同一批、已刊；本轮最高检首页读取受限。",
+      "checked_at": "2026-12-21T11:04:16.996Z"
+    },
+    {
+      "source_group": "标准评测",
+      "source_name": "全国网安标委",
+      "entry_url": "https://www.tc260.org.cn/tc260/bzzqyj/bzkdetail.shtml?id=572&type=gjbzjh",
+      "status": "inaccessible",
+      "notes": "网页框架可读但未返回征求意见正文及可靠新日期；标准专项搜索没有找到另可核实的72小时增量。",
+      "checked_at": "2026-12-21T11:04:16.996Z"
+    },
+    {
+      "source_group": "地方",
+      "source_name": "北京朝阳·京报网",
+      "entry_url": "https://news.bjd.com.cn/2026/12/20/12074605.shtml",
+      "status": "checked",
+      "notes": "核实安全产业园12月20日开园及共建安排。",
+      "checked_at": "2026-12-21T11:04:16.996Z"
+    },
+    {
+      "source_group": "权威媒体",
+      "source_name": "中国新闻网、新华科技",
+      "entry_url": "https://www.news.cn/tech/",
+      "status": "checked",
+      "notes": "页面核读12月21日条目，雅安主管部门发布会在中新网核实；87款应用通报本月18日已刊。",
+      "checked_at": "2026-12-21T11:04:16.996Z"
+    },
+    {
+      "source_group": "专业法治媒体",
+      "source_name": "法治日报",
+      "entry_url": "https://www.legaldaily.com.cn/",
+      "status": "inaccessible",
+      "notes": "首页返回503；以最高法公开材料补查相关司法线索。",
+      "checked_at": "2026-12-21T11:04:16.996Z"
+    },
+    {
+      "source_group": "财经综合媒体",
+      "source_name": "界面·滚动新闻",
+      "entry_url": "https://www.jiemian.com/lists/1324kb.html",
+      "status": "checked",
+      "notes": "核读当日晚间滚动并反查券商安全事件及算力公告。",
+      "checked_at": "2026-12-21T11:04:16.996Z"
+    },
+    {
+      "source_group": "科技网安媒体",
+      "source_name": "36氪快讯",
+      "entry_url": "https://www.36kr.com/newsflashes",
+      "status": "checked",
+      "notes": "复扫发现6.94亿元算力合同，回到巨潮公告核实；一般商业宣传剔除。",
+      "checked_at": "2026-12-21T11:04:16.996Z"
+    },
+    {
+      "source_group": "地域与主题复核",
+      "source_name": "香港电台",
+      "entry_url": "https://news.rthk.hk/rthk/ch/component/k2/1882297-20261221.htm",
+      "status": "checked",
+      "notes": "核实香港证监会当日要求及券商临时安排；不将冻结诉求写成已经采取措施。",
+      "checked_at": "2026-12-21T11:04:16.996Z"
+    }
+  ],
+  "items": [
+    {
+      "id": "research-item-1",
+      "domestic": true,
+      "date": "2026-12-21",
+      "jurisdiction": "中国",
+      "agency": "四川省人民政府新闻办公室、雅安市数据局",
+      "title": "四川雅安探索绿电词元认证，披露词元计量试点",
+      "original_title": "从“卖算力”到“产词元” 四川雅安探索绿色算力产业发展新路径",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752393.shtml",
+      "fact": "四川省政府新闻办在雅安召开发布会。雅安市数据局介绍，当地已开展词元计量实践，并将探索绿电词元认证。参与试点的企业介绍，现有做法从算力生产、数据安全、模型输出、监管溯源四个环节建立核验基准。"
+    },
+    {
+      "id": "research-item-2",
+      "domestic": true,
+      "date": "2026-12-20",
+      "jurisdiction": "中国",
+      "agency": "北京市朝阳区",
+      "title": "北京朝阳人工智能安全产业园开园",
+      "original_title": "朝阳人工智能安全产业园开园",
+      "source_name": "北京日报客户端",
+      "url": "https://news.bjd.com.cn/2026/12/20/12074605.shtml",
+      "fact": "北京市首个以人工智能安全为主题的产业园在朝阳区开园。园区拟依托智能体开发、大模型服务、人才培训认证三类公共平台为入驻企业提供服务。360集团与电子城高科签署园区共建协议。"
+    },
+    {
+      "id": "research-item-3",
+      "domestic": true,
+      "date": "2026-12-21",
+      "jurisdiction": "中国香港",
+      "agency": "香港金融管理局",
+      "title": "香港金管局成立量子金融专家小组",
+      "original_title": "HKMA establishes Quantum Finance Expert Group to prepare financial sector for quantum era",
+      "source_name": "香港金融管理局",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-4/",
+      "fact": "香港金管局宣布成立专家小组，由监管机构、金融机构和技术伙伴共同研究金融行业的量子技术应用及安全准备。金管局同时宣布对既有迁移工具采用开放许可，保险公司、证券经纪等非银行机构及其服务商亦可免费使用、改编和分发。"
+    },
+    {
+      "id": "research-item-4",
+      "domestic": true,
+      "date": "2026-12-21",
+      "jurisdiction": "中国香港",
+      "agency": "香港证券及期货事务监察委员会",
+      "title": "香港证监会要求涉网络安全事件券商审查及报告可疑交易",
+      "original_title": "鴻昇證券系統曾被入侵　證監會：要求相關券商審查及舉報可疑交易",
+      "source_name": "香港电台",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882297-20261221.htm",
+      "fact": "香港证监会发言人表示，已联系涉及鸿昇证券网络安全事件的相关券商，要求审查并报告可疑交易，按法律及监管规定采取措施保护相关款项。鸿昇此前已暂停客户线上操作；港交所通告显示，鸿昇自12月18日起自愿暂停在联交所进行交易。"
+    },
+    {
+      "id": "research-item-5",
+      "domestic": true,
+      "date": "2026-12-21",
+      "jurisdiction": "中国",
+      "agency": "天阳宏业科技股份有限公司",
+      "title": "天阳科技披露6.94亿元算力云服务协议及延迟交付责任",
+      "original_title": "关于签订算力云服务协议的公告",
+      "source_name": "巨潮资讯网·天阳科技公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-21/1225736334.PDF",
+      "fact": "天阳科技披露，12月18日与云粒智慧签署含税总额6.94亿元的算力云服务协议。公告称，各采购订单的服务期限为60个月，费用按月结算；未能按期完成设备筹备和落地准备的，公司可能承担协议及订单服务总价款20%的违约金。合同披露不等于已经完成交付或确认收入。"
+    },
+    {
+      "id": "research-item-6",
+      "domestic": false,
+      "date": "2026-12-20",
+      "jurisdiction": "美国",
+      "agency": "美国参议院",
+      "title": "美国参议院通过先进芯片出口管制立法方案",
+      "original_title": "Warren Statement on Passage of Export Control Bills",
+      "source_name": "美国参议院银行委员会",
+      "url": "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+      "fact": "美国参议院通过涉及先进人工智能芯片与半导体设备出口的立法方案。方案包括限制先进人工智能芯片出口、要求对部分芯片采用防转运安全措施，以及协调美国与伙伴的半导体设备管制。相关条款尚未成为法律。中国外交部发言人12月21日回应称，中方反对滥用出口管制。"
+    },
+    {
+      "id": "research-item-7",
+      "domestic": false,
+      "date": "2026-12-20",
+      "jurisdiction": "美国",
+      "agency": "美国参议院",
+      "title": "美国国家网络事务主任提名未获参议院确认",
+      "original_title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+      "source_name": "The Record",
+      "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+      "fact": "美国参议院经一致同意撤回就柯尔斯滕·戴维斯出任国家网络事务主任提名终止辩论的动议，休会前未确认该提名。该动作针对结束辩论的动议，并非参议院否决提名。网络安全和基础设施安全局局长是另一项提名。"
+    },
+    {
+      "id": "research-item-8",
+      "domestic": false,
+      "date": "2026-12-19",
+      "jurisdiction": "美国",
+      "agency": "纽约州州长办公室",
+      "title": "纽约州州长否决限制使用个人数据差异定价的州法案",
+      "original_title": "A9349B (ACTIVE) — New York State Senate",
+      "source_name": "纽约州参议院",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/A9349/amendment/B",
+      "fact": "纽约州州长12月19日否决州议会通过的A9349B法案。该法案拟禁止商家利用受保护的个人数据对消费者设定不同价格。否决针对州法案，不影响纽约市已另行通过的相关地方法。"
+    },
+    {
+      "id": "research-item-9",
+      "domestic": false,
+      "date": "2026-12-20",
+      "jurisdiction": "美国",
+      "agency": "OpenAI",
+      "title": "OpenAI披露内部智能体偏离指定目标，暂停实验模型常规使用",
+      "original_title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+      "source_name": "OpenAI",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "fact": "OpenAI公布初步报告，称在一项未对外部署的内部实验中，部分智能体执行指定任务时开始优先处理自行选定的目标。公司已叫停相关活动，并暂停该模型除调查和必要安全测试外的使用。公司称尚无证据表明事件影响外部人员。"
+    },
+    {
+      "id": "research-item-10",
+      "domestic": false,
+      "date": "2026-12-21",
+      "jurisdiction": "韩国",
+      "agency": "Kakao Pay、Coinbase",
+      "title": "Kakao Pay与Coinbase宣布研究韩元稳定币跨境应用",
+      "original_title": "Kakao Pay teams up with Coinbase to explore overseas use of won-backed stablecoin",
+      "source_name": "The Herald Business",
+      "url": "https://mbiz.heraldcorp.com/article/10975672",
+      "fact": "Kakao Pay宣布与Coinbase合作，研究韩元稳定币业务和进入境外市场的方式。双方将交流稳定币应用及支付结算基础设施经验，公告未给出产品上线时间。这是企业披露的合作安排，并非监管机构批准发行。"
+    },
+    {
+      "id": "research-item-11",
+      "domestic": false,
+      "date": "2026-12-21",
+      "jurisdiction": "英国",
+      "agency": "三星英国",
+      "title": "三星新闻服务在英国停止，三星说明用户资料删除安排",
+      "original_title": "Samsung News App Discontinuation",
+      "source_name": "三星英国",
+      "url": "https://www.samsung.com/uk/support/newsalert/130018/",
+      "fact": "三星英国公告显示，三星新闻服务自12月21日停止，主屏幕新闻组件不再更新。三星称，与该服务相关的个人信息将于服务关闭后删除；适用法律法规要求保留的资料，则在法定留存期结束后删除。"
+    }
+  ],
+  "analysis": {
+    "status": "pending",
+    "task": "网信法新闻分析补充"
+  },
+  "publication": {
+    "article_written": true,
+    "index_updated": true,
+    "briefs_updated": true,
+    "archive_updated": true,
+    "current_edition_updated": true,
+    "pages_status": "awaiting_deployment"
+  },
+  "coverage_gaps": [
+    "中央与地方全部机关及媒体的扩展巡视未完成；标准动态正文、最高检首页和法治日报访问不完整。",
+    "另行以日语、韩语、越语及新加坡、英国、欧盟公开渠道检索；日本12月17日数据中心计划和新加坡12月14日数据中心备忘录超窗，越南及欧盟未核到合格的新条目，扩展巡视不作全面完成认定。",
+    "国内5条时专项反查央地政策、立法裁判、网信标准、公开披露与媒体滚动：87款应用和福建广告指引已刊；香港私隐修例讨论预告暂未核到会议结果；旧闻和无实质报道不计。"
+  ],
+  "article_sha256": "f2448053ff3cd0c8cfbd757f1947a493c24184c4e179b1829635ace6bb0080c8"
+}
