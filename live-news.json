@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-21T18:20:00.498336+00:00",
+  "checked_at": "2026-12-21T19:20:00.301912+00:00",
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
@@ -126,24 +126,12 @@
       "date_kind": "published",
       "title_zh": "电子前哨基金会呼吁谷歌允许所有用户关闭搜索人工智能功能，并推出屏蔽摘要的扩展",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "4eddf3e0612cea9df03c",
-      "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
-      "url": "https://therecord.media/italy-social-media-ban-children",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-18T18:32:00+00:00",
-      "date_kind": "published",
-      "title_zh": "意大利议会通过社交媒体年龄限制法案，13至14岁用户须关联家长账户",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 7,
-    "translated": 7,
+    "english": 6,
+    "translated": 6,
     "pending": 0,
     "error": null
   }
