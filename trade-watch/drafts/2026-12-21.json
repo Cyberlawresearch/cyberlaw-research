@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "base_main_sha": "99d53281e09e817d76799c86f4b1a992cfba2ac4",
-  "phase": "repository_written",
+  "phase": "published_verified",
   "publication_ready": true,
   "items": [
     {
@@ -119,9 +119,7 @@
     "other": "WTO与相关国际贸易动态"
   },
   "last_error": null,
-  "next_actions": [
-    "等待对应 Pages 部署，再核验公开三页及来源诊断"
-  ],
+  "next_actions": [],
   "dedup_checked": [
     "2026-12-14",
     "2026-12-15",
@@ -141,9 +139,14 @@
     "result": "复核最新官方及媒体消息，无新增合格条目；S.6088仍是参院通过，未生效。"
   },
   "publication_attempt": {
-    "stage": "pages_deploy",
+    "stage": "complete",
     "commit_sha": "2cf1c8f8f1cb16e12950ea65a103b8c949648606",
     "pages_run_id": 50705121451,
-    "repo_readback": true
+    "repo_readback": true,
+    "pages_deploy_job": 156462933302,
+    "source_check_run": 50705828666,
+    "release_guard_run": 50705828701,
+    "public_pages_verified": true,
+    "public_source_http200": 9
   }
 }
