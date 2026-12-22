@@ -3,10 +3,37 @@
   "base_main_sha": "542732e4fc4096f129c1af152ff6eba5bc88e3b2",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "title": "S.6088 众议院通过",
+      "status": "primary_source_identified"
+    },
+    {
+      "title": "欧盟就乳品终裁请求WTO磋商",
+      "status": "primary_source_identified"
+    },
+    {
+      "title": "美国对马泰加工纸质文件夹立案",
+      "status": "primary_source_identified"
+    },
+    {
+      "title": "中国活性炭复审终裁",
+      "status": "primary_source_identified"
+    }
+  ],
+  "coverage": {
+    "US": "众议院表决和联邦公报",
+    "EU": "委员会乳制品公告",
+    "CN": "商务部反补贴终裁说明",
+    "JP": "经产省贸易与出口控制检索",
+    "KR": "产业主管部门半导体贸易检索",
+    "UK": "贸易救济初筛",
+    "CA": "边境局初筛",
+    "AU": "贸易救济初筛",
+    "IN": "贸易救济初筛"
+  },
   "last_error": null,
   "next_actions": [
-    "核验重点法域、最近7期与终扫"
+    "核对官方文本细节、候选与近7期去重，结束前终扫"
   ]
 }
