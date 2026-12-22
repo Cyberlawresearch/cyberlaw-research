@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "base_main_sha": "542732e4fc4096f129c1af152ff6eba5bc88e3b2",
-  "phase": "publication_ready",
+  "phase": "awaiting_pages",
   "publication_ready": true,
   "items": [
     {
@@ -145,11 +145,18 @@
   },
   "last_error": null,
   "next_actions": [
-    "写正文、首页、归档并核对公开部署"
+    "等待Pages完成，回读公开正文、首页、归档及9个来源链接"
   ],
   "dedup": "2026-12-15—21逐期对照；S.6088新增众议院通过，其余为不同文件或程序进展。印度R-134a页存在日期冲突，未纳入。",
   "terminal_sweep": {
     "checked_at": "2026-12-22T01:01:41.653Z",
     "results": "白宫无烟煤公告纳入；S.6088总统签署尚未核实；所用链接均取得可读原文。"
+  },
+  "publication_attempt": {
+    "time": "2026-12-22T01:07:18.899Z",
+    "stage": "Pages构建",
+    "main_sha": "8067397e03519382260300cca1223175b18da1ce",
+    "main_verified": true,
+    "run_id": 50940729135
   }
 }
