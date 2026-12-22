@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T22:17:42.302549+00:00",
+  "checked_at": "2026-12-22T23:23:36.831809+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -216,6 +216,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "f1d00e11ad0e21758142",
+      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+      "url": "https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "人工智能治理",
+      "published_at": "2026-12-21T18:21:46+00:00",
+      "date_kind": "published",
+      "title_zh": "Anthropic公布智能体安全规则并披露首轮14天人工智能能力研发等待期试验结果",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "db124ab0283f044b8d52",
       "title": "RBI seeks details from BoM on cyberattack; stock tanks",
       "url": "https://www.financialexpress.com/business/banking-finance-rbi-seeks-details-from-bom-on-cyberattack-stock-tanks-4416381/",
@@ -249,18 +261,6 @@
       "published_at": "2026-12-21T16:54:49+00:00",
       "date_kind": "published",
       "title_zh": "希腊间谍软件案上诉审提交新文件，辩方称涉及国家情报部门",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "921fbfcab48a53c9a277",
-      "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
-      "url": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-21T14:48:32+00:00",
-      "date_kind": "published",
-      "title_zh": "亚马逊向第三方智能体Instinct开放商品推荐接口，交易结算仍在亚马逊完成",
       "translation_model": "assistant-zh-v1"
     },
     {
