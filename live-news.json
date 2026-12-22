@@ -4,6 +4,13 @@
   "sources_ok": 15,
   "sources_total": 17,
   "sources_failed": 2,
+  "translation": {
+    "model": "assistant-zh-v1",
+    "english": 19,
+    "translated": 19,
+    "pending": 0,
+    "error": null
+  },
   "items": [
     {
       "id": "93602a7abf7a5d91c946",
@@ -13,7 +20,21 @@
       "source_id": "bc",
       "category": "人工智能治理",
       "published_at": "2026-12-22T13:50:58-05:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "德国警方调查一名涉嫌利用人工智能建立非法毒品交易平台的未成年人",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ee67c083614d50b5cd5d",
+      "title": "Trump bets old laws can contain new AI threats",
+      "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
+      "source": "Axios",
+      "source_id": "axios",
+      "category": "人工智能治理",
+      "published_at": "2026-12-22T17:12:23+00:00",
+      "date_kind": "published",
+      "title_zh": "白宫网站公布人工智能工作组备忘录，主张协调执行现行联邦法律，保留新增规则的可能",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e20c2abcfe640c782902",
@@ -21,21 +42,11 @@
       "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
       "source": "The Record",
       "source_id": "record",
-      "category": "人工智能治理",
+      "category": "网络安全",
       "published_at": "2026-12-22T16:20:00+00:00",
       "date_kind": "published",
       "title_zh": "英国首相在人工智能内阁委员会会议上要求加快应对人工智能相关网络安全风险",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "2b58a55869d5c2f8abc9",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-22T10:36:47-05:00",
-      "date_kind": "published"
     },
     {
       "id": "270bce885997760a564f",
@@ -62,24 +73,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "7eda93aba362135e8ee7",
-      "title": "深圳持续推动人工智能产业全链条发展（“十五五”开好局起好步）",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753173.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-22T21:51:54+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "fd11a2c641581e401db4",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-22T13:33:18+00:00",
-      "date_kind": "published"
+      "id": "0d65e7d824b2f9f2beab",
+      "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "source": "美国联邦贸易委员会",
+      "source_id": "ftc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-22T07:00:00-05:00",
+      "date_kind": "published",
+      "title_zh": "美国联邦贸易委员会联合两州起诉Roblox及其首席执行官，指控其儿童安全措施存在误导并侵犯儿童隐私",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "97eea15811601cbf02ef",
@@ -94,66 +97,94 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "0d65e7d824b2f9f2beab",
-      "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
-      "source": "美国联邦贸易委员会",
-      "source_id": "ftc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-22T07:00:00-05:00",
+      "id": "509ef4c2397c204c57e7",
+      "title": "EU ready to act in response to US Match Act, Commission says",
+      "url": "https://www.reuters.com/world/china/eu-ready-act-response-us-match-act-commission-says-2026-12-22/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "芯片与算力",
+      "published_at": "2026-12-22T11:43:56+00:00",
       "date_kind": "published",
-      "title_zh": "美国联邦贸易委员会联合两州起诉Roblox及其首席执行官，指控其儿童安全措施存在误导并侵犯儿童隐私",
+      "title_zh": "欧盟委员会：准备就美国国会通过的芯片出口管制法案采取必要措施",
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "628b89e666b4204a75a1",
-      "title": "Justice Department Files Statement of Interest Explaining that Seed Patents Do Not Shield Anticompetitive Conduct from Antitrust Scrutiny",
-      "url": "https://www.justice.gov/opa/pr/justice-department-files-statement-interest-explaining-seed-patents-do-not-shield",
-      "source": "美国司法部反垄断局",
-      "source_id": "doj-atr",
+      "id": "36c2456d23912b4ce8ca",
+      "title": "Japan plans curbs on overseas access to data centre computing power",
+      "url": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "芯片与算力",
+      "published_at": "2026-12-22T10:49:42+00:00",
+      "date_kind": "published",
+      "title_zh": "日本拟修订外汇及外贸法，限制境外用户远程利用境内数据中心先进算力",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ac460db57dc6ef897107",
+      "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+      "url": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
+      "source": "路透社",
+      "source_id": "reuters",
       "category": "平台与数字竞争",
-      "published_at": "2026-12-22T12:00:00+00:00",
+      "published_at": "2026-12-22T08:40:26+00:00",
+      "date_kind": "published",
+      "title_zh": "路透社：WhatsApp限制竞争对手智能体接入，印度竞争监管机构将审查投诉",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "72d0b62ffe286dadc6ab",
+      "title": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
+      "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html",
+      "source": "商务部",
+      "source_id": "mofcom",
+      "category": "芯片与算力",
+      "published_at": "2026-12-22T13:10:00+08:00",
       "date_kind": "published"
     },
     {
-      "id": "a975261c6ae60f38284c",
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
+      "id": "88b9137c349fd61e9db5",
+      "title": "网信部门从严整治短视频虚假人设乱象",
+      "url": "https://www.jswx.gov.cn/yw/202612/t20261222_1380848.shtml",
+      "source": "江苏网信网（中国网信网转载）",
+      "source_id": "jswx",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-22T10:12:00+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "6ecf0ab61142af60fd54",
+      "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+      "url": "https://www.reuters.com/world/asia-pacific/australias-albanese-vows-protect-supply-chains-amid-wave-cyberattacks-2026-12-22/",
+      "source": "路透社",
+      "source_id": "reuters",
       "category": "网络安全",
-      "published_at": "2026-12-22T06:11:31-05:00",
+      "published_at": "2026-12-22T01:53:01+00:00",
+      "date_kind": "published",
+      "title_zh": "澳大利亚总理召开全国内阁会议，应对近期网络攻击并保障供应链",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "c31951fd7c21a102c9d4",
+      "title": "北京市西城区数据局关于印发《“十五五”时期数智西城发展规划》的通知",
+      "url": "https://www.bjxch.gov.cn/file/20261222/1797909562852068362.pdf",
+      "source": "北京市西城区数据局",
+      "source_id": "beijing-xicheng",
+      "category": "人工智能治理",
+      "published_at": "2026-12-22",
       "date_kind": "published"
     },
     {
-      "id": "6b533242ffa4fe266e46",
-      "title": "印度银行遭网络攻击 涉案金额超9亿卢比",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752880.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "网络安全",
-      "published_at": "2026-12-22T14:23:50+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "c5e761caf55380e212b8",
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-21T18:00:16-05:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "66b63f25964e89ff2227",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-21T21:35:40+00:00",
-      "date_kind": "published"
+      "id": "2438b85a46ee049857a2",
+      "title": "Roll Call 382 | Bill Number: S. 6088",
+      "url": "https://clerk.house.gov/Votes/2026382",
+      "source": "美国众议院书记官办公室",
+      "source_id": "us-house-clerk",
+      "category": "芯片与出口管制",
+      "published_at": "2026-12-21T16:33:00-05:00",
+      "date_kind": "published",
+      "title_zh": "美国众议院通过芯片出口管制法案，两院已表决通过、尚未证实总统签署",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "8beb6d76e9cfa41a0f6d",
@@ -168,34 +199,52 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "d750636f42c297e10119",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-21T18:13:37+00:00",
-      "date_kind": "published"
+      "id": "db124ab0283f044b8d52",
+      "title": "RBI seeks details from BoM on cyberattack; stock tanks",
+      "url": "https://www.financialexpress.com/business/banking-finance-rbi-seeks-details-from-bom-on-cyberattack-stock-tanks-4416381/",
+      "source": "印度《金融快报》",
+      "source_id": "financialexpress",
+      "category": "网络安全",
+      "published_at": "2026-12-21T22:54:32+05:30",
+      "date_kind": "published",
+      "title_zh": "印度媒体称央行要求马哈拉施特拉银行说明网络攻击情况，银行股价下跌",
+      "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "caa805b824a98fa821f8",
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-21T10:26:55-05:00",
-      "date_kind": "published"
+      "id": "e9861f3513c507483f89",
+      "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+      "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "平台竞争与消费者保护",
+      "published_at": "2026-12-21T17:21:22+00:00",
+      "date_kind": "published",
+      "title_zh": "意大利竞争监管机构调查谷歌和微软单方面变更数字订阅服务",
+      "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "b2bcd6346d2677357b26",
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
+      "id": "5af510a7b7cf80b22e39",
+      "title": "Greek court sees evidence linking intelligence agency to Predator spyware since 2019",
+      "url": "https://www.reuters.com/legal/government/greek-court-sees-evidence-linking-intelligence-agency-predator-spyware-since-2026-12-21/",
+      "source": "路透社",
+      "source_id": "reuters",
       "category": "个人信息与数据",
-      "published_at": "2026-12-21T07:56:24-05:00",
-      "date_kind": "published"
+      "published_at": "2026-12-21T16:54:49+00:00",
+      "date_kind": "published",
+      "title_zh": "希腊间谍软件案上诉审提交新文件，辩方称涉及国家情报部门",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "921fbfcab48a53c9a277",
+      "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+      "url": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-21T14:48:32+00:00",
+      "date_kind": "published",
+      "title_zh": "亚马逊向第三方智能体Instinct开放商品推荐接口，交易结算仍在亚马逊完成",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "bc5697cd3cf6469ea80d",
@@ -210,6 +259,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "771498d6daaf7359b001",
+      "title": "人工智能法草案即将提请审议",
+      "url": "https://china.caixin.com/2026-12-21/102517558.html",
+      "source": "财新网",
+      "source_id": "caixin",
+      "category": "人工智能立法",
+      "published_at": "2026-12-21T17:59:38+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "443750051aa8021ad57c",
       "title": "从“卖算力”到“产词元” 四川雅安探索绿色算力产业发展新路径",
       "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752393.shtml",
@@ -217,6 +276,46 @@
       "source_id": "cns-finance",
       "category": "芯片与算力",
       "published_at": "2026-12-21T16:19:35+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "07d1e36267adbbc7d18b",
+      "title": "政制及內地事務局局長在立法會政制事務委員會會議就修訂《個人資料（私隱）條例》以應對個人資料私隱和安全挑戰開場發言（只有中文）",
+      "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100489.htm",
+      "source": "香港特区政府新闻公报",
+      "source_id": "hk-info",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-21T16:00:00+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "41212af132dadc1c93dc",
+      "title": "国家级零碳工厂、零碳算力设施建设名单（第一批）公示",
+      "url": "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_69195759a60344949c5d60b3375daa72.html",
+      "source": "工业和信息化部",
+      "source_id": "miit",
+      "category": "芯片与算力",
+      "published_at": "2026-12-21T08:15:00+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "f99ee42d1022d88bca07",
+      "title": "北京市经济和信息化局关于发布2026年第四批人工智能高质量数据集需求清单 公开征集建设单位的通知",
+      "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261221_5007185.html",
+      "source": "北京市人民政府门户网站",
+      "source_id": "beijing-gov",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-21",
+      "date_kind": "published"
+    },
+    {
+      "id": "398c650851e412057651",
+      "title": "證監會發出全面指引 加強金融業網絡安全韌性",
+      "url": "https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=TC&refNo=26PR217",
+      "source": "香港证券及期货事务监察委员会",
+      "source_id": "sfc-hk",
+      "category": "网络安全",
+      "published_at": "2026-12-21",
       "date_kind": "published"
     },
     {
@@ -250,25 +349,6 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-20T10:36:54+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "65fe5a468b57983eb6a5",
-      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-19T21:26:00+00:00",
-      "date_kind": "published",
-      "title_zh": "纽约州州长否决利用个人数据实施差异定价的禁令法案，纽约市同类禁令不受影响",
-      "translation_model": "assistant-zh-v1"
     }
-  ],
-  "translation": {
-    "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 9,
-    "pending": 10,
-    "error": null
-  }
+  ]
 }
