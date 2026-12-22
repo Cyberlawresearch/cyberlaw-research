@@ -1,10 +1,34 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T11:22:19.012262+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-22T13:24:25.648671+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "509ef4c2397c204c57e7",
+      "title": "EU ready to act in response to US Match Act, Commission says",
+      "url": "https://www.reuters.com/world/china/eu-ready-act-response-us-match-act-commission-says-2026-12-22/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "芯片与算力",
+      "published_at": "2026-12-22T11:43:56+00:00",
+      "date_kind": "published",
+      "title_zh": "欧盟委员会：准备就美国国会通过的芯片出口管制法案采取必要措施",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "36c2456d23912b4ce8ca",
+      "title": "Japan plans curbs on overseas access to data centre computing power",
+      "url": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "芯片与算力",
+      "published_at": "2026-12-22T10:49:42+00:00",
+      "date_kind": "published",
+      "title_zh": "日本拟修订外汇及外贸法，限制境外用户远程利用境内数据中心先进算力",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "ac460db57dc6ef897107",
       "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
@@ -242,8 +266,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 12,
-    "translated": 12,
+    "english": 14,
+    "translated": 14,
     "pending": 0,
     "error": null
   }
