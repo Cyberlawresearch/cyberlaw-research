@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "base_main_sha": "542732e4fc4096f129c1af152ff6eba5bc88e3b2",
-  "phase": "awaiting_pages",
+  "phase": "published",
   "publication_ready": true,
   "items": [
     {
@@ -144,9 +144,7 @@
     "IN": "贸易救济初筛"
   },
   "last_error": null,
-  "next_actions": [
-    "等待Pages完成，回读公开正文、首页、归档及9个来源链接"
-  ],
+  "next_actions": [],
   "dedup": "2026-12-15—21逐期对照；S.6088新增众议院通过，其余为不同文件或程序进展。印度R-134a页存在日期冲突，未纳入。",
   "terminal_sweep": {
     "checked_at": "2026-12-22T01:01:41.653Z",
@@ -154,9 +152,11 @@
   },
   "publication_attempt": {
     "time": "2026-12-22T01:07:18.899Z",
-    "stage": "Pages构建",
+    "stage": "public_verified",
     "main_sha": "8067397e03519382260300cca1223175b18da1ce",
     "main_verified": true,
-    "run_id": 50940729135
+    "run_id": 50940729135,
+    "verified_at": "2026-12-22T01:10:44.261Z",
+    "source_links_checked": 9
   }
 }
