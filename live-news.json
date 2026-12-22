@@ -1,10 +1,34 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T13:24:25.648671+00:00",
+  "checked_at": "2026-12-22T14:21:45.669788+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "619ec7d6dfe5324b29c3",
+      "title": "White House AI task force says US will enforce existing laws to protect Americans - report",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates?page=with%3Ablock-6b2a835d8f08e8d30066abc0",
+      "source": "英国《卫报》（转述美联社）",
+      "source_id": "guardian",
+      "category": "人工智能治理",
+      "published_at": "2026-12-22T15:11:00+01:00",
+      "date_kind": "published",
+      "title_zh": "美媒：白宫人工智能工作组备忘录提出依现行法律加强执法，未排除新增监管权限",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "0d65e7d824b2f9f2beab",
+      "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "source": "美国联邦贸易委员会",
+      "source_id": "ftc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-22T07:00:00-05:00",
+      "date_kind": "published",
+      "title_zh": "美国联邦贸易委员会联合两州起诉Roblox及其首席执行官，指控其儿童安全措施存在误导并侵犯儿童隐私",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "509ef4c2397c204c57e7",
       "title": "EU ready to act in response to US Match Act, Commission says",
@@ -252,22 +276,12 @@
       "date_kind": "published",
       "title_zh": "Anthropic宣布下一版 Opus 将限制预训练研究，引发安全与竞争争议",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "78ab98453be332a49e57",
-      "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-19T21:34:01+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 14,
-    "translated": 14,
+    "english": 16,
+    "translated": 16,
     "pending": 0,
     "error": null
   }
