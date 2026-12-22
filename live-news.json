@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T21:21:32.728753+00:00",
+  "checked_at": "2026-12-22T22:17:42.302549+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "f3f81b378d71d086fc07",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-22T16:25:12-05:00",
+      "date_kind": "published",
+      "title_zh": "澳大利亚技术分销商Dicker Data披露微软云服务合作伙伴管理环境遭入侵",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "93602a7abf7a5d91c946",
       "title": "German police investigate teen behind AI-built Prime Market drug platform",
@@ -168,6 +180,18 @@
       "date_kind": "published"
     },
     {
+      "id": "dcb93d74dbd427231c2a",
+      "title": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
+      "url": "https://www.reuters.com/legal/litigation/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-2026-12-21/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-21T21:51:02+00:00",
+      "date_kind": "published",
+      "title_zh": "美国四名参议员敦促司法部严格审查英伟达收购人工智能开放模型平台Hugging Face的交易",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "2438b85a46ee049857a2",
       "title": "Roll Call 382 | Bill Number: S. 6088",
       "url": "https://clerk.house.gov/Votes/2026382",
@@ -320,34 +344,12 @@
       "category": "网络安全",
       "published_at": "2026-12-21",
       "date_kind": "published"
-    },
-    {
-      "id": "3886ac6ee9803454204d",
-      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-      "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-20T16:23:06.230000+00:00",
-      "date_kind": "published",
-      "title_zh": "美国参议院撤回结束辩论动议，国家网络事务主任提名尚未获确认",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e74ee88566482cd875c2",
-      "title": "上海新版出租汽车条例施行 首日普法执法同步展开",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751999.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "平台治理",
-      "published_at": "2026-12-20T16:43:34+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
