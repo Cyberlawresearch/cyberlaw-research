@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-22",
+  "column": "brief",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-22-tech-law-brief.html",
+  "news_count": 19,
+  "distribution": {
+    "domestic": 8,
+    "foreign": 11
+  },
+  "mode": "fact_only",
+  "analysis_pending": true,
+  "published_as_backfill": false,
+  "actual_release_at": "2026-12-22T19:06:34.207217+08:00",
+  "checked_at": "2026-12-22T19:06:34.043149+08:00",
+  "last_news_scan_at": "2026-12-22T19:06:34.043149+08:00",
+  "checks": {
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "domestic_major_omission_review": true,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true,
+    "domestic_full_coverage": false,
+    "local_language_scan_korea_japan_vietnam": false,
+    "prior_background_checked": false,
+    "background_outlook": false
+  },
+  "domestic_source_coverage": [
+    {
+      "source_group": "中央政策",
+      "source_name": "国务院",
+      "entry_url": "https://www.gov.cn/zhengce/zuixin/",
+      "status": "no_new",
+      "notes": "实阅入口；相关标题：",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "中央立法",
+      "source_name": "全国人大",
+      "entry_url": "http://www.npc.gov.cn/",
+      "status": "checked",
+      "notes": "实阅入口；相关标题：关于成立世界人工智能合作组织的协定；个人信息保护法违法处理个人信息行政责任规则的新特点",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "中央网信",
+      "source_name": "中央网信办",
+      "entry_url": "https://www.cac.gov.cn/wxzw/wxfb/A093702index_1.htm",
+      "status": "checked",
+      "notes": "实阅入口；相关标题：网信政务；网信政务；网信发布；国家互联网信息办公室关于发布第二十六批境内区块链信息服务备案编号的公告；住房城乡建设部等9部门关于实施“人工智能+城市治理”行动的意见；《分布式数字身份互通互认应用规定》答记者问；关于印发《分布式数字身份互通互认应用规定》的通知；国家网信办等十一部门联合公布《分布式数字身份互通互认应用规定》；国家互联网信息办公室发布《全民数字素养与技能调查报告（2026年）》；关于发布生成式人工智能服务已备案信息的公告（2026年9月至10月）；国家互联网信息办公室关于发布第十九批深度合成服务算法备案信息的公告；国家互联网信息办公室关于发布第二十五批境内区块链信息服务备案编号的公告；中央网络安全和信息化委员会印发《国家信息化“十五五”规划》；关于发布3款提供手机端侧生成式人工智能服务已备案信息的公告；《人工智能安全治理框架3.0》发布；关于发布生成式人工智能服务已备案信息的公告（2026年7月至8月）",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "中央产业",
+      "source_name": "工信部",
+      "entry_url": "https://www.miit.gov.cn/",
+      "status": "checked",
+      "notes": "实阅入口；相关标题：工业和信息化部、中央网信办、市场监管总局联合调查组关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报；工业和信息化部举行《“人工智能+软件”专项行动实施方案》新闻发布会；高标准数字园区工作推进会在京召开；习近平主席以三个“始终有利于”标定人工智能发展前进方向；制造业数字化转型综合信息服务平台；国家级零碳工厂、零碳算力设施建设名单（第一批）公示；最新数据；年度数据；2025年电子信息制造业年度统计数据；2025年软件和信息技术服务业年度统计数据；2025年电子信息制造业年度统计数据；2025年软件和信息技术服务业年度统计数据；2025年互联网和相关服务业年度统计数据；2025年通信业年度统计数据",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "中央数据",
+      "source_name": "国家数据局",
+      "entry_url": "https://www.nda.gov.cn/sjj/zwgk/",
+      "status": "inaccessible",
+      "notes": "HTTP Error 404: Not Found",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "中央监管",
+      "source_name": "市场监管总局",
+      "entry_url": "https://www.samr.gov.cn/",
+      "status": "checked",
+      "notes": "实阅入口；相关标题：机器人将有数字身份！\n《机器人产品标识码》国标正式发布；法律法规规章 数据库；数据；全国认证数据统计；计量标准器具核准数据；标准物质定级鉴定数据；强制性国家标准基础信息数据；法律法规规章 数据库",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "司法",
+      "source_name": "最高法",
+      "entry_url": "https://www.court.gov.cn/",
+      "status": "checked",
+      "notes": "实阅入口；相关标题：最高法举行人工智能辅助审判意见征求意见座谈会 广...；司法数据；最高人民法院公布2026年第一季度司法审判工作主要数据；2024年不动产纠纷相关案件数据；最高人民法院公布2025年上半年司法审判工作主要数据；2018-2023年不动产纠纷相关案件数据；涉信息网络犯罪特点和趋势司法大数据专题报告",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "司法",
+      "source_name": "最高检",
+      "entry_url": "https://www.spp.gov.cn/",
+      "status": "checked",
+      "notes": "实阅入口；相关标题：检察日报数字报；检察日报数字报",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "标准评测",
+      "source_name": "TC260",
+      "entry_url": "https://www.tc260.org.cn/",
+      "status": "checked",
+      "notes": "实阅入口；相关标题：全国网络安全标准化技术委员会2026年第二次“标准周”活动圆满收官；全国网络安全标准化技术委员会2026年第一次全体委员会议在珠海召开；全国网络安全标准化技术委员会2025年第一次全体委员会议在苏州召开；全国网络安全标准化技术委员会2024年第一次全体会议在京召开；2026-12-10 网络安全国家标准基础知识培训活动在北京顺利举办；2026-11-23 《网络安全标准化工作月报》2026年10月；2026-12-11 关于发布《网络安全标准实践指南——个人信息保护 个人信息识别指南》的通知；2026-12-01 关于征集ISO/IEC JTC1/SC27、SC44网络安全及隐私保护国际标准提案的通知；2026-11-20 关于对《网络安全标识 消费类智能门锁安全要求》等3项网络安全标准实践指南公开征求意见的通知",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "标准评测",
+      "source_name": "中国信通院",
+      "entry_url": "https://www.caict.ac.cn/",
+      "status": "inaccessible",
+      "notes": "HTTP Error 412: Precondition Failed",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "地方",
+      "source_name": "北京",
+      "entry_url": "https://www.beijing.gov.cn/",
+      "status": "checked",
+      "notes": "实阅入口；相关标题：数据公开；殷勇在海淀区调研科学智能发展工作时强调 加快推动人工智能赋能科学研究 建设全球科学智能创新中枢；数据公开；北京市经济和信息化局关于发布2026年第四批人工智能高质量数据集需求清单 公开征集建设单位的通知；数据公开",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "地方",
+      "source_name": "上海",
+      "entry_url": "https://www.shanghai.gov.cn/",
+      "status": "checked",
+      "notes": "实阅入口；相关标题：高效办成一件事 一业一证 企业数据填报；市数据局；国家互联网信息办公室；国家数据局",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "权威媒体",
+      "source_name": "新华网科技",
+      "entry_url": "https://www.news.cn/tech/",
+      "status": "checked",
+      "notes": "实阅入口；相关标题：数据报告厅；《人工智能赋能重点行业实践报告（2026）》发布；智能体“擅作主张” OpenAI叫停测试；探寻通用人工智能的能力边界；大模型不是终点 人工智能还会出现新赛道",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "权威媒体",
+      "source_name": "中国新闻网",
+      "entry_url": "https://www.chinanews.com.cn/",
+      "status": "checked",
+      "notes": "实阅入口；相关标题：处置账号6.4万余个 网信部门从严整治短视频虚假人设乱象；网信部门从严整治短视频虚假人设乱象；A股周一放量上涨 数据安全板块走强；《科学》评出2026年度十大科学突破 “数学领域的人工智能革命”居首；一组数字看新疆朋友圈有多大丨真相；【#国安部发文提醒出行数据安全#】",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "法治媒体",
+      "source_name": "法治日报",
+      "entry_url": "https://www.legaldaily.com.cn/",
+      "status": "inaccessible",
+      "notes": "HTTP Error 503: Service Unavailable",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "财经媒体",
+      "source_name": "财新",
+      "entry_url": "https://www.caixin.com/",
+      "status": "checked",
+      "notes": "实阅入口；相关标题：数据；数据通；企业数据库；数据通Claw🦞；数字说；数据；算力吃紧国产模型等风来 芯片突破路在何方？；T早报｜美国众议院通过AI芯片出口管制法案；Anthropic发布两款新模型；DeepSeek拟首次向普通用户收费；人工智能法草案即将提请审议；数据通热点；特别呈现 | 邮储银行发布“数字金融进化论”系列成果；网信算备110105862729401250013号；生成式人工智能服务：Beijing-AskCaiXin-20261118S0312；财新数据通；数字说",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "财经媒体",
+      "source_name": "证券时报",
+      "entry_url": "https://www.stcn.com/",
+      "status": "checked",
+      "notes": "实阅入口；相关标题：数据；网信部门从严整治短视频虚假人设乱象；突然，英伟达大跌！欧洲芯片股，大幅下挫；源杰科技：收到约24.6亿元大功率激光器芯片产品采购订单；三星电子下半年绩效奖金揭晓：半导体部门最高发100%月薪，手机部门奖金仅25%月薪 12-22 18:04；从化工龙头到装备新锐 百傲化学半导体版图加速成形；首家！硅基流动通过中国信通院“零数据留存”权威认证；从“话费+流量”到“算力运营+Token工厂”的升级：蜂助手的AI生态全方位布局；芯天下启动港股招股：深耕代码型闪存赛道 把握AI时代存储芯片新机遇；天阳科技再签算力大单 协议总金额6.94亿元；大华股份子公司中标中国移动算力大单；人工智能和金融科技对资本市场稳定的潜在风险应对研究；2026“鹏城杯”自动驾驶网络安全攻防演练深圳举行；智能体偏离任务，联手举办虚拟婚礼？OpenAI紧急叫停内部AI实验；美国最大电网运营商警告：数据中心用电激增，部分地区明年夏季或面临轮流停电；端侧AI：算力的“最后一公里”，和一场从“被动响应”到“主动预判”的迁徙丨黄金眼；东南亚AI算力棋局：从消费电子、PCB到半导体、光模块，中国龙头如何落子？| 智库；新财富杂志社是人民日报社主管主办的证券时报控股企业，定位于以评价和研究引领的财经媒体平台，数据库覆盖机构管理的资产超过90万亿元。；数据宝；中央网信办违法和不良信息举报中心",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "综合媒体",
+      "source_name": "界面",
+      "entry_url": "https://www.jiemian.com/lists/1324kb.html",
+      "status": "checked",
+      "notes": "实阅入口；相关标题：数据；数据；源杰科技：收到24.6亿元大功率激光器芯片产品采购订单；美商务部拟阻止中国公司远程访问位于美国数据中心的AI计算能力，外交部驳斥；美芯片出口管制是否影响中美贸易“休战”协议？外交部回应；A股收评：创业板指跌3.4%，全市场超4400只个股飘绿，CPO、eSIM、半导体等概念走弱；A股午评：创业板指半日跌1.88%，全市场超4200只个股飘绿，华为昇腾、网络安全、量子科技等概念走弱",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "科技媒体",
+      "source_name": "36氪",
+      "entry_url": "https://36kr.com/newsflashes",
+      "status": "no_new",
+      "notes": "实阅入口；相关标题：",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "科技媒体",
+      "source_name": "安全内参",
+      "entry_url": "https://www.secrss.com/",
+      "status": "inaccessible",
+      "notes": "The read operation timed out",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "中央监管",
+      "source_name": "商务部",
+      "entry_url": "https://www.mofcom.gov.cn/",
+      "status": "checked",
+      "notes": "实阅入口；相关标题：商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问；商务部服贸司负责人解读《数字贸易重点领域指导目录》",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "中央产业",
+      "source_name": "科技部",
+      "entry_url": "https://www.most.gov.cn/",
+      "status": "no_new",
+      "notes": "实阅入口；相关标题：",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "地方",
+      "source_name": "北京市经信局",
+      "entry_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261221_5007185.html",
+      "status": "checked",
+      "notes": "第四批高质量数据集征集入选",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "中央网信",
+      "source_name": "江苏网信网转载中央网信办通报",
+      "entry_url": "https://www.jswx.gov.cn/yw/202612/t20261222_1380848.shtml",
+      "status": "checked",
+      "notes": "当日处置通报入选",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "综合媒体",
+      "source_name": "澎湃新闻",
+      "entry_url": "https://m.thepaper.cn/newsDetail_forward_34753722",
+      "status": "checked",
+      "notes": "新版智能体授权机制入选",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "中央监管",
+      "source_name": "外交部",
+      "entry_url": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261221_12083587.shtml",
+      "status": "checked",
+      "notes": "关于美国参院芯片法回应，未公布具体措施，与众院实质进展并核；不另重复报道",
+      "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    }
+  ],
+  "items": [
+    {
+      "id": "research-item-1",
+      "domestic": true,
+      "date": "2026-12-21",
+      "jurisdiction": "中国",
+      "agency": "全国人大常委会",
+      "title": "人工智能法草案拟提请全国人大常委会审议",
+      "original_title": "赵乐际主持召开十四届全国人大常委会第七十七次委员长会议 决定十四届全国人大常委会第二十六次会议12月28日至31日在京举行",
+      "source_name": "新华社",
+      "url": "https://www.news.cn/20261221/e92d5fde17a44f30a1306637f8f5315b/c.html",
+      "fact": "12月21日，十四届全国人大常委会委员长会议确定常委会第二十六次会议于12月28日至31日在北京举行。会议建议议程包括审议国务院关于提请审议人工智能法草案的议案。此次公布的是建议审议事项，通稿未公布草案正文。"
+    },
+    {
+      "id": "research-item-2",
+      "domestic": true,
+      "date": "2026-12-22",
+      "jurisdiction": "中国",
+      "agency": "中央网信办",
+      "title": "中央网信办公布整治短视频虚假人设结果，处置账号6.4万余个",
+      "original_title": "网信部门从严整治短视频虚假人设乱象",
+      "source_name": "中国网信网（江苏网信网转载）",
+      "url": "https://www.jswx.gov.cn/yw/202612/t20261222_1380848.shtml",
+      "fact": "中央网信办通报专项行动累计清理违法违规短视频30.1万余条，处置账号6.4万余个。披露的典型案例涉及人工智能生成虚假困苦人设带货、虚构职业资质及冲突剧情等，相关账号已依法依约处置。网信部门提出继续加强平台内容识别与事实核查，并研究规范人工智能在短视频领域的应用。"
+    },
+    {
+      "id": "research-item-3",
+      "domestic": true,
+      "date": "2026-12-21",
+      "jurisdiction": "中国香港",
+      "agency": "政制及内地事务局、个人资料私隐专员公署",
+      "title": "香港向立法会委员会介绍个人资料私隐条例六项修订建议",
+      "original_title": "政制及內地事務局局長在立法會政制事務委員會會議就修訂《個人資料（私隱）條例》以應對個人資料私隱和安全挑戰開場發言（只有中文）",
+      "source_name": "香港特区政府新闻公报",
+      "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100489.htm",
+      "fact": "政制及内地事务局局长在立法会政制事务委员会介绍修订建议，包括建立强制资料外泄通报制度、要求制定保留时限政策、直接监管资料处理者、设立行政罚款及加强刑事罚则、规范自动化决策、厘清个人资料定义。截至11月底，私隐专员公署已收到345宗资料外泄通报，同比增加逾五成。建议尚处立法咨询阶段。"
+    },
+    {
+      "id": "research-item-4",
+      "domestic": true,
+      "date": "2026-12-21",
+      "jurisdiction": "中国",
+      "agency": "北京市经济和信息化局",
+      "title": "北京发布第四批人工智能高质量数据集需求清单并征集建设单位",
+      "original_title": "北京市经济和信息化局关于发布2026年第四批人工智能高质量数据集需求清单 公开征集建设单位的通知",
+      "source_name": "北京市人民政府门户网站",
+      "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261221_5007185.html",
+      "fact": "北京市经信局发布第四批需求清单，面向在京注册的企业及新型研发机构公开征集建设单位，允许联合体申报。通知要求数据集建设遵守数据安全和个人信息保护法律，落实安全管理责任，不得包含涉密或违规数据，不得存在知识产权争议。申请截止2027年1月31日，审核通过后由需求单位依法确定建设单位。"
+    },
+    {
+      "id": "research-item-5",
+      "domestic": true,
+      "date": "2026-12-21",
+      "jurisdiction": "中国",
+      "agency": "工业和信息化部",
+      "title": "工信部公示首批国家级零碳工厂和零碳算力设施建设名单",
+      "original_title": "国家级零碳工厂、零碳算力设施建设名单（第一批）公示",
+      "source_name": "工业和信息化部",
+      "url": "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_69195759a60344949c5d60b3375daa72.html",
+      "fact": "工业和信息化部节能与综合利用司发布首批国家级零碳工厂、零碳算力设施建设名单公示稿，名单经企业申报、省级主管部门推荐和专家评审形成。公示期为12月21日至27日，期间有关方面可提出书面异议。此次属于建设名单公示程序，尚未公布公示后的最终名单。"
+    },
+    {
+      "id": "research-item-6",
+      "domestic": true,
+      "date": "2026-12-20",
+      "jurisdiction": "中国",
+      "agency": "中国证监会科技监管司",
+      "title": "证监会官员提出依法严打以人工智能非法荐股、编造虚假信息等行为",
+      "original_title": "中国证监会刘铁斌：构建行业人工智能应用健康生态 依法严打利用AI非法荐股等行为",
+      "source_name": "上海证券报·中国证券网",
+      "url": "https://www.cnstock.com/commonDetail/845678",
+      "fact": "12月21日，上证报报道证监会科技监管司副司长刘铁斌前一日在国民财富发展研究合作平台会议上的发言。他提出防范算法偏见，明确投资者自主决策及生成式人工智能辅助服务边界，依法打击利用人工智能非法荐股、编造传播虚假信息及违法交易，分阶段建设高质量数据集并探索行业共享知识库。"
+    },
+    {
+      "id": "research-item-7",
+      "domestic": true,
+      "date": "2026-12-21",
+      "jurisdiction": "中国",
+      "agency": "西藏证监局、天阳科技",
+      "title": "补刊｜天阳科技因芯片采购信息披露涉嫌误导投资者被事先告知拟罚200万元",
+      "original_title": "天阳科技：收到西藏证监局行政处罚事先告知书",
+      "source_name": "证券时报·人民财讯",
+      "url": "https://www.stcn.com/article/detail/4390052.html",
+      "fact": "天阳科技公告称，12月21日收到西藏证监局行政处罚事先告知书。监管部门认为，其此前在公众号发布的芯片采购合同属实，但遗漏相关风险、产品用途及对生产经营的影响，涉嫌误导投资者，拟给予公司警告并罚款200万元，两名相关负责人拟各罚100万元。相关处罚尚处于事先告知阶段。"
+    },
+    {
+      "id": "research-item-8",
+      "domestic": true,
+      "date": "2026-12-21",
+      "jurisdiction": "中国",
+      "agency": "美团",
+      "title": "美团发布新版个人智能体，披露跨应用分项授权及记忆管理机制",
+      "original_title": "美团发布全新“小美”App，基于Personal Agent架构的个人助理",
+      "source_name": "澎湃新闻",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34753722",
+      "fact": "美团12月21日发布新版“小美”应用，称其具备记忆和跨时段任务执行能力。就跨应用调用，公司表示外部应用接入实行分项授权，用户可管理或关闭授权、清理个人记忆；系统仅在授权范围内调用完成具体服务所需的信息。这是企业公开介绍的产品机制。"
+    },
+    {
+      "id": "research-item-9",
+      "domestic": false,
+      "date": "2026-12-22",
+      "jurisdiction": "印度",
+      "agency": "印度竞争委员会、Meta",
+      "title": "印度竞争监管机构将审查WhatsApp限制竞争对手智能体接入的投诉",
+      "original_title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
+      "fact": "路透社12月22日报道，非营利组织Together We Fight Society已于12月19日向印度竞争委员会提交投诉，指称Meta限制第三方通用人工智能智能体接入WhatsApp并推出自有智能体Muse的做法涉嫌滥用市场支配地位，要求在审查期间临时解除限制。委员会未回应记者询问，公开材料尚未显示已作出正式调查令或临时命令。"
+    },
+    {
+      "id": "research-item-10",
+      "domestic": false,
+      "date": "2026-12-21",
+      "jurisdiction": "美国",
+      "agency": "国会众议院",
+      "title": "美国众议院以331票赞成通过先进芯片出口管制法案",
+      "original_title": "Roll Call 382 | Bill Number: S. 6088",
+      "source_name": "美国众议院",
+      "url": "https://clerk.house.gov/Votes/2026382",
+      "fact": "美国众议院12月21日以331票赞成、0票反对通过S.6088《出口管制现代化法案》，此前参议院已通过该项法案。法案涉及先进计算芯片出口许可、交付后的最终用户核验以及与盟友协调半导体制造设备出口限制。两院已经通过，仍须履行总统签署或其他法定程序方可成为法律。"
+    },
+    {
+      "id": "research-item-11",
+      "domestic": false,
+      "date": "2026-12-21",
+      "jurisdiction": "意大利",
+      "agency": "竞争与市场管理局",
+      "title": "意大利分别调查谷歌和微软单方面变更数字订阅服务",
+      "original_title": "PS13224-PS13238 - Abbonamenti a servizi digitali, avviate due istruttorie nei confronti di Google e Microsoft",
+      "source_name": "意大利竞争与市场管理局",
+      "url": "https://agcm.it/media/comunicati-stampa/2026/12/PS13224-PS13238",
+      "fact": "意大利竞争监管机构宣布对谷歌人工智能订阅服务的用量信息及单方变更计量方式开启调查，重点审查以计算资源消耗为基础的新额度机制及用户事先告知、退出或保留原条件的权利。微软Xbox Game Pass增设云游戏时长限制也受到独立调查。两项程序首次适用该国消费者法关于数字内容和服务变更的相关规定。"
+    },
+    {
+      "id": "research-item-12",
+      "domestic": false,
+      "date": "2026-12-21",
+      "jurisdiction": "欧盟",
+      "agency": "欧盟委员会",
+      "title": "欧委会将依据并购条例审查英伟达拟收购Hugging Face的交易",
+      "original_title": "Commission to assess the proposed acquisition of Hugging Face by NVIDIA",
+      "source_name": "欧盟委员会",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/mex_26_2893/MEX_26_2893_EN.pdf",
+      "fact": "欧委会披露，英伟达于11月26日主动依据欧盟并购条例第4条第5款请求移送拟收购Hugging Face交易。德国、爱尔兰及意大利等有国内审查权限的成员国在法定期限内未提出异议，欧委会取得审查管辖权。英伟达仍需正式申报，在获得欧委会批准前不得实施交易。"
+    },
+    {
+      "id": "research-item-13",
+      "domestic": false,
+      "date": "2026-12-21",
+      "jurisdiction": "新加坡",
+      "agency": "财政部",
+      "title": "新加坡委任调查员调查Megaspeed及另外三家公司",
+      "original_title": "Appointment of Inspector to Investigate Megaspeed International Pte. Ltd. and 3 Other Companies",
+      "source_name": "新加坡财政部",
+      "url": "https://www.mof.gov.sg/news-resources/newsroom/appointment-of-inspector-to-investigate-megaspeed-international-pte--ltd--and-3-other-companies/",
+      "fact": "新加坡财政部21日披露，第二财政部长于20日依据公司法委任具有法定调查权限的调查员，调查Megaspeed和Monster Investment、Aurica、Luxuriate Your Life三家公司的业务、财务及管理事项。该项调查与警方、海关自2025年起针对服务器采购相关申报事项的刑事调查并行，尚待调查员提交报告。"
+    },
+    {
+      "id": "research-item-14",
+      "domestic": false,
+      "date": "2026-12-21",
+      "jurisdiction": "希腊",
+      "agency": "雅典法院",
+      "title": "希腊间谍软件相关案件上诉审收到涉及国家情报机构的新文件",
+      "original_title": "Greek court sees evidence linking intelligence agency to Predator spyware since 2019",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/legal/government/greek-court-sees-evidence-linking-intelligence-agency-predator-spyware-since-2026-12-21/",
+      "fact": "路透社报道，辩方在12月21日的上诉审庭审中提交新文件，主张可证明希腊国家情报机构自2019年开始购买并使用相关监控软件。希腊政府此前否认参与窃听事件。文件提交及辩方解释属于本案新的诉讼进展，法院尚未就有关主张作出认定。"
+    },
+    {
+      "id": "research-item-15",
+      "domestic": false,
+      "date": "2026-12-21",
+      "jurisdiction": "印度",
+      "agency": "印度储备银行、马哈拉施特拉银行",
+      "title": "印度媒体称央行要求马哈拉施特拉银行说明网络安全事件及补救措施",
+      "original_title": "RBI seeks details from BoM on cyberattack; stock tanks",
+      "source_name": "印度《金融快报》",
+      "url": "https://www.financialexpress.com/business/banking-finance-rbi-seeks-details-from-bom-on-cyberattack-stock-tanks-4416381/",
+      "fact": "据印度《金融快报》21日报道，马哈拉施特拉银行人士称，印度储备银行已要求银行说明近期网络安全事件及数字银行基础设施保护措施。该银行19日曾在证券交易所公告中确认发生网络安全事件，并表示正在评估及采取补救措施。央行未就报道所述要求向该媒体作出回应。"
+    },
+    {
+      "id": "research-item-16",
+      "domestic": false,
+      "date": "2026-12-21",
+      "jurisdiction": "美国",
+      "agency": "宾夕法尼亚州",
+      "title": "宾夕法尼亚州人工智能欺骗性广告法正式生效",
+      "original_title": "ARTIFICIAL INTELLIGENCE DECEPTIVE ADVERTISING ACT - ENACTMENT",
+      "source_name": "宾夕法尼亚州议会",
+      "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/2026/0/0099..HTM",
+      "fact": "宾夕法尼亚州10月22日签署的人工智能欺骗性广告法经过60天过渡期，于12月21日生效。广告使用人工智能生成或显著修改的内容，足以使消费者对商品或服务的性质、来源或真实性产生错误认识的，应清楚显著披露人工智能使用情况。明显虚构、戏仿、评论及纯文本等情形除外；违法行为可由相关检察机关提起民事诉讼。"
+    },
+    {
+      "id": "research-item-17",
+      "domestic": false,
+      "date": "2026-12-21",
+      "jurisdiction": "美国",
+      "agency": "新泽西州环境保护部门",
+      "title": "新泽西州与DataOne就数据中心无证发电机问题达成行政和解",
+      "original_title": "Governor Sherrill Announces DataOne Will Pay Nearly $2 Million to State for Vineland Data Center Violations",
+      "source_name": "新泽西州政府",
+      "url": "https://nj.gov/governor/news/2026/approved/20261221b.shtml",
+      "fact": "新泽西州州长宣布环境保护部门与DataOne达成行政同意令。公司须支付48.6万美元和解罚款并另出资145万美元用于环境修复项目，且须按期停运及移除现场58台发电机，其中16台需在2027年1月1日前停运，其余亦须在4月16日前停运并移除。此前监管部门认定相关移动燃气发电机未取得必要许可。"
+    },
+    {
+      "id": "research-item-18",
+      "domestic": false,
+      "date": "2026-12-20",
+      "jurisdiction": "美国",
+      "agency": "纽约州",
+      "title": "纽约州公布两项人工智能内容溯源与训练数据透明度立法",
+      "original_title": "AI Safety: Governor Hochul Signs Legislation to Help Identify Deepfakes and Increase Transparency and Accountability in AI Models",
+      "source_name": "纽约州州长办公室公告（Publicnow转载）",
+      "url": "https://pubt.io/view/57811F47571D5E9BF40BADFB52D8CF04E0ED92FB",
+      "fact": "纽约州州长办公室12月20日公布两项人工智能相关法案的签署信息。州议会记录显示，训练数据透明度法A6578B和数字内容溯源法S6954B均于19日签署，分别编为2026年第507章和第573章，涉及开发者训练数据公开、合成内容来源信息及社交平台保留来源信息等要求。两部法律均须按各自规定的实施安排推进。"
+    },
+    {
+      "id": "research-item-19",
+      "domestic": false,
+      "date": "2026-12-20",
+      "jurisdiction": "欧洲",
+      "agency": "欧洲之星",
+      "title": "补刊｜欧洲之星披露供应商应用数据安全事件",
+      "original_title": "Eurostar reports data security incident involving supplier app",
+      "source_name": "路透社（London South East转载）",
+      "url": "https://www.lse.co.uk/news/eurostar-reports-data-security-incident-involving-supplier-app-b2nniffsp6mvtbl.html",
+      "fact": "欧洲之星12月20日向路透社表示，其一家供应商使用的应用于17日发生数据安全事件，公司已采取处置措施并开展调查。公司称受影响客户均已收到通知，付款、护照和密码信息未受影响。公司未披露受影响客户人数。"
+    }
+  ],
+  "analysis": {
+    "status": "pending",
+    "task": "网信法新闻分析补充"
+  },
+  "publication": {
+    "article_written": true,
+    "index_updated": true,
+    "briefs_updated": true,
+    "archive_updated": true,
+    "current_edition_updated": true,
+    "pages_status": "awaiting_deployment"
+  },
+  "deduplication": {
+    "carryover_exceptions": [
+      {
+        "original_issue": "2026-12-21",
+        "original_item": "天阳科技拟处罚",
+        "reason": "20:05披露，晚于正常19点推送，前期网页23点巡检中补录；本期仅补刊一次",
+        "primary_source": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737465.PDF"
+      },
+      {
+        "original_issue": "2026-12-21",
+        "original_item": "欧洲之星",
+        "reason": "曾于前期23点巡检补录，未随常规19点推送；本期仅补刊一次",
+        "primary_source": "https://www.reuters.com/technology/eurostar-reports-data-security-incident-involving-supplier-app-2026-12-20/"
+      }
+    ]
+  },
+  "coverage_limitations": {
+    "domestic": "已实际巡视20余国内机构与媒体并专项反查，工信部人工智能软件发布会9月旧闻、最高法辅助审判征求意见11月旧闻，国家数据局直链404，法治日报503，信通院412等；非全部机构完整巡查，未查的地方、TC609、TC28等不作完成声称。",
+    "international": "对美国、欧盟、意大利、新加坡、印度、希腊开展具体来源核验；日韩越本地语搜索未找到足够新进展，未完整巡视，保留false。"
+  },
+  "article_sha256": "d96d3f69239f4f61b4a518812a909de1dc47a78769540115709088c2ee718eb3"
+}
