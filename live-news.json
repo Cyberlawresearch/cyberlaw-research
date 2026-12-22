@@ -1,10 +1,34 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T16:21:04.525383+00:00",
+  "checked_at": "2026-12-22T17:23:02.038243+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "ee67c083614d50b5cd5d",
+      "title": "Trump bets old laws can contain new AI threats",
+      "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
+      "source": "Axios",
+      "source_id": "axios",
+      "category": "人工智能治理",
+      "published_at": "2026-12-22T17:12:23+00:00",
+      "date_kind": "published",
+      "title_zh": "白宫网站公布人工智能工作组备忘录，主张协调执行现行联邦法律，保留新增规则的可能",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "e20c2abcfe640c782902",
+      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+      "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-22T16:20:00+00:00",
+      "date_kind": "published",
+      "title_zh": "英国首相在人工智能内阁委员会会议上要求加快应对人工智能相关网络安全风险",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "270bce885997760a564f",
       "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
@@ -27,18 +51,6 @@
       "published_at": "2026-12-22T14:15:00+00:00",
       "date_kind": "published",
       "title_zh": "俄罗斯多家大型连锁药房因疑似网络攻击暂停部分业务",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "9745850e72c674641f6f",
-      "title": "White House AI task force says US already has laws to protect Americans",
-      "url": "https://www.reuters.com/legal/litigation/white-house-ai-task-force-says-us-already-has-laws-protect-americans-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "人工智能治理",
-      "published_at": "2026-12-22T13:59:10+00:00",
-      "date_kind": "published",
-      "title_zh": "白宫人工智能工作组强调现行法律保护公众，建议各机构研究规则更新及新增权限的必要性",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -132,6 +144,16 @@
       "date_kind": "published",
       "title_zh": "澳大利亚总理召开全国内阁会议，应对近期网络攻击并保障供应链",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "c31951fd7c21a102c9d4",
+      "title": "北京市西城区数据局关于印发《“十五五”时期数智西城发展规划》的通知",
+      "url": "https://www.bjxch.gov.cn/file/20261222/1797909562852068362.pdf",
+      "source": "北京市西城区数据局",
+      "source_id": "beijing-xicheng",
+      "category": "人工智能治理",
+      "published_at": "2026-12-22",
+      "date_kind": "published"
     },
     {
       "id": "2438b85a46ee049857a2",
@@ -319,18 +341,6 @@
       "published_at": "2026-12-19T21:26:00+00:00",
       "date_kind": "published",
       "title_zh": "纽约州州长否决利用个人数据实施差异定价的禁令法案，纽约市同类禁令不受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "dee0a60b25195ed253e2",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-19T20:05:57+00:00",
-      "date_kind": "published",
-      "title_zh": "Anthropic宣布下一版 Opus 将限制预训练研究，引发安全与竞争争议",
       "translation_model": "assistant-zh-v1"
     }
   ],
