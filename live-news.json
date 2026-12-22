@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T15:24:38.199857+00:00",
+  "checked_at": "2026-12-22T16:21:04.525383+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "270bce885997760a564f",
+      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+      "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-22T15:30:00+00:00",
+      "date_kind": "published",
+      "title_zh": "美国邮政称已遏制一起网络攻击，正在调查和处置",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "6f67fac03669ff07737c",
       "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
@@ -39,6 +51,18 @@
       "published_at": "2026-12-22T07:00:00-05:00",
       "date_kind": "published",
       "title_zh": "美国联邦贸易委员会联合两州起诉Roblox及其首席执行官，指控其儿童安全措施存在误导并侵犯儿童隐私",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "97eea15811601cbf02ef",
+      "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+      "source": "美国联邦贸易委员会",
+      "source_id": "ftc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-22T07:00:00-05:00",
+      "date_kind": "published",
+      "title_zh": "美国联邦贸易委员会向四家应用和网站运营商发函，警示其数据收集使用可能违反儿童隐私保护规定",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -170,6 +194,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "921fbfcab48a53c9a277",
+      "title": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+      "url": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-21T14:48:32+00:00",
+      "date_kind": "published",
+      "title_zh": "亚马逊向第三方智能体Instinct开放商品推荐接口，交易结算仍在亚马逊完成",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "bc5697cd3cf6469ea80d",
       "title": "European railway operator Eurostar discloses data breach",
       "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
@@ -179,18 +215,6 @@
       "published_at": "2026-12-21T06:38:02-05:00",
       "date_kind": "published",
       "title_zh": "欧洲之星披露供应商应用发生数据泄露，称已通知受影响客户",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "9e453834d03fe1d0e956",
-      "title": "European Commission to assess proposed acquisition of Hugging Face by Nvidia -statement",
-      "url": "https://www.devdiscourse.com/article/international/4023987-european-commission-to-assess-proposed-acquisition-of-hugging-face-by-nvidia--statement",
-      "source": "路透社",
-      "source_id": "reuters-devdiscourse",
-      "category": "平台竞争",
-      "published_at": "2026-12-21T16:22:38+05:30",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会将审查英伟达拟收购人工智能平台 Hugging Face 的交易",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -240,6 +264,16 @@
       "source": "北京市人民政府门户网站",
       "source_id": "beijing-gov",
       "category": "个人信息与数据",
+      "published_at": "2026-12-21",
+      "date_kind": "published"
+    },
+    {
+      "id": "398c650851e412057651",
+      "title": "證監會發出全面指引 加強金融業網絡安全韌性",
+      "url": "https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=TC&refNo=26PR217",
+      "source": "香港证券及期货事务监察委员会",
+      "source_id": "sfc-hk",
+      "category": "网络安全",
       "published_at": "2026-12-21",
       "date_kind": "published"
     },
@@ -302,8 +336,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 17,
-    "translated": 17,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
