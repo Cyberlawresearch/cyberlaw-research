@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T03:50:17.049398+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-22T05:21:52.805405+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
     {
       "id": "2438b85a46ee049857a2",
@@ -86,6 +86,18 @@
       "date_kind": "published"
     },
     {
+      "id": "ec964422ab47fe52ed0e",
+      "title": "Singapore widens Megaspeed probe to three more companies",
+      "url": "https://www.reuters.com/legal/litigation/singapore-has-legal-basis-action-against-megaspeed-minister-says-2026-12-21/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "芯片与出口管制",
+      "published_at": "2026-12-21T05:43:46+00:00",
+      "date_kind": "published",
+      "title_zh": "新加坡委任调查员调查芯片相关企业 Megaspeed 及另外三家公司",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "3886ac6ee9803454204d",
       "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
       "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
@@ -164,8 +176,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 8,
-    "translated": 8,
+    "english": 9,
+    "translated": 9,
     "pending": 0,
     "error": null
   }
