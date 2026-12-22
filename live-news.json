@@ -1,16 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T19:10:25.535216+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-22T20:20:13.556636+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
-  "translation": {
-    "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
-    "pending": 0,
-    "error": null
-  },
+  "sources_failed": 4,
   "items": [
     {
       "id": "93602a7abf7a5d91c946",
@@ -350,5 +343,12 @@
       "published_at": "2026-12-20T10:36:54+08:00",
       "date_kind": "published"
     }
-  ]
+  ],
+  "translation": {
+    "model": "assistant-zh-v1",
+    "english": 19,
+    "translated": 19,
+    "pending": 0,
+    "error": null
+  }
 }
