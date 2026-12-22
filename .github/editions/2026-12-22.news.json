@@ -4,17 +4,17 @@
   "state": "verified",
   "phase": "publishing",
   "page": "articles/2026-12-22-tech-law-brief.html",
-  "news_count": 19,
+  "news_count": 24,
   "distribution": {
-    "domestic": 8,
-    "foreign": 11
+    "domestic": 9,
+    "foreign": 15
   },
   "mode": "fact_only",
   "analysis_pending": true,
   "published_as_backfill": false,
   "actual_release_at": "2026-12-22T19:06:34.207217+08:00",
-  "checked_at": "2026-12-22T19:06:34.043149+08:00",
-  "last_news_scan_at": "2026-12-22T19:06:34.043149+08:00",
+  "checked_at": "2026-12-22T23:01:48.940707+08:00",
+  "last_news_scan_at": "2026-12-22T23:01:48.940707+08:00",
   "checks": {
     "sources": true,
     "legal_status": true,
@@ -238,6 +238,14 @@
       "status": "checked",
       "notes": "关于美国参院芯片法回应，未公布具体措施，与众院实质进展并核；不另重复报道",
       "checked_at": "2026-12-22T19:06:34.043149+08:00"
+    },
+    {
+      "source_group": "中央贸易监管",
+      "source_name": "商务部",
+      "entry_url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html",
+      "status": "checked",
+      "notes": "23时专项反向检索并打开13:10原文，补录中方对美国国会通过出口管制现代化法案的正式回应。",
+      "checked_at": "2026-12-22T23:01:48.940707+08:00"
     }
   ],
   "items": [
@@ -336,6 +344,18 @@
       "source_name": "澎湃新闻",
       "url": "https://m.thepaper.cn/newsDetail_forward_34753722",
       "fact": "美团12月21日发布新版“小美”应用，称其具备记忆和跨时段任务执行能力。就跨应用调用，公司表示外部应用接入实行分项授权，用户可管理或关闭授权、清理个人记忆；系统仅在授权范围内调用完成具体服务所需的信息。这是企业公开介绍的产品机制。"
+    },
+    {
+      "domestic": true,
+      "date": "2026-12-22",
+      "jurisdiction": "中国",
+      "agency": "商务部",
+      "title": "补刊｜商务部回应美国国会通过出口管制现代化法案",
+      "original_title": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
+      "source_name": "商务部",
+      "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html",
+      "fact": "12月22日，商务部新闻发言人就美国国会通过《2026年出口管制现代化法案》作出回应，指出以国内立法扩大域外出口管制将扰乱全球芯片、算力及人工智能研发的产业分工。中方敦促美方停止有关做法，并表示如美方继续推进，中方将采取反制措施。此次答记者问未公布具体反制措施。",
+      "id": "research-item-20"
     },
     {
       "id": "research-item-9",
@@ -468,6 +488,54 @@
       "source_name": "路透社（London South East转载）",
       "url": "https://www.lse.co.uk/news/eurostar-reports-data-security-incident-involving-supplier-app-b2nniffsp6mvtbl.html",
       "fact": "欧洲之星12月20日向路透社表示，其一家供应商使用的应用于17日发生数据安全事件，公司已采取处置措施并开展调查。公司称受影响客户均已收到通知，付款、护照和密码信息未受影响。公司未披露受影响客户人数。"
+    },
+    {
+      "domestic": false,
+      "date": "2026-12-22",
+      "jurisdiction": "日本",
+      "agency": "经济产业省",
+      "title": "补刊｜日本拟修订外汇及外国贸易法，将境外用户获取境内算力纳入监管",
+      "original_title": "Japan plans curbs on overseas access to data centre computing power",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/",
+      "fact": "路透社22日报道，日本政府计划于2027年修订《外汇及外国贸易法》，将日本境内数据中心向境外用户提供先进算力的服务纳入出口管制范围。经济产业省有关人员在说明中提及防范军事用途风险，普通电子商务等商业活动不在拟议监管范围内。目前尚未公布修法文本及具体适用条件。",
+      "id": "research-item-21"
+    },
+    {
+      "domestic": false,
+      "date": "2026-12-21",
+      "jurisdiction": "欧盟",
+      "agency": "欧洲理事会",
+      "title": "补刊｜欧盟反对美国出口管制法案的域外适用，强调成员国监管自主权",
+      "original_title": "Statement by President Costa on the adoption by the US Congress of the MATCH Act",
+      "source_name": "欧洲理事会",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/",
+      "fact": "欧洲理事会主席科斯塔21日晚发表声明，对美国国会通过硬件技术控制多边协同法案表示遗憾，指出欧盟两用物项监管制度由各成员国依法实施，各国应自主作出出口管制和国家安全决定。欧方呼吁在法案生效前与美国继续磋商。22日，欧盟委员会发言人表示欧盟准备维护自身利益，尚未宣布具体反制措施。",
+      "id": "research-item-22"
+    },
+    {
+      "domestic": false,
+      "date": "2026-12-22",
+      "jurisdiction": "美国",
+      "agency": "联邦贸易委员会、宾夕法尼亚州、犹他州",
+      "title": "补刊｜美国联邦贸易委员会等起诉Roblox及其首席执行官，涉及儿童隐私和平台安全",
+      "original_title": "Roblox Corporation",
+      "source_name": "美国联邦贸易委员会案件页面",
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2523015-roblox-corporation",
+      "fact": "12月22日，美国联邦贸易委员会公开与宾夕法尼亚州、犹他州联合起诉Roblox及其首席执行官的案件材料。原告指控平台有关儿童安全及家长控制功能的宣传误导用户，并涉嫌违反儿童在线隐私保护规则和州消费者保护法律，向犹他州联邦地区法院请求禁令、民事处罚等救济。案件编号为2:26-cv-01275，仍处审理阶段。",
+      "id": "research-item-23"
+    },
+    {
+      "domestic": false,
+      "date": "2026-12-22",
+      "jurisdiction": "美国",
+      "agency": "白宫人工智能工作组",
+      "title": "补刊｜媒体披露白宫人工智能工作组拟强调运用现有法律监管人工智能风险",
+      "original_title": "White House AI task force says US will enforce existing laws to protect Americans - report",
+      "source_name": "英国《卫报》（转述美联社报道）",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates?page=with%3Ablock-6b2a835d8f08e8d30066abc0",
+      "fact": "12月22日，《卫报》转述美联社取得的白宫人工智能工作组内部法律备忘录。据报道，该文件由联邦贸易委员会主席安德鲁·弗格森组织拟订，梳理现行联邦法律可用于应对儿童与家庭保护、欺诈及金融犯罪、网络安全与关键基础设施、国家安全等人工智能风险的监管权限，同时保留未来增设监管权限的可能性。备忘录尚未正式公布，不属于新颁布的法律。",
+      "id": "research-item-24"
     }
   ],
   "analysis": {
@@ -496,11 +564,49 @@
         "reason": "曾于前期23点巡检补录，未随常规19点推送；本期仅补刊一次",
         "primary_source": "https://www.reuters.com/technology/eurostar-reports-data-security-incident-involving-supplier-app-2026-12-20/"
       }
+    ],
+    "current_issue_supplement": [
+      {
+        "id": "research-item-20",
+        "original_issue": "2026-12-22",
+        "event_date": "2026-12-22",
+        "reason": "23时巡检补录当期正常19时推送未收录的重要进展，近7日同一动作未刊；与已刊美国国会通过法案的消息是不同法域或后续监管进展。",
+        "source": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html"
+      },
+      {
+        "id": "research-item-21",
+        "original_issue": "2026-12-22",
+        "event_date": "2026-12-22",
+        "reason": "23时巡检补录当期正常19时推送未收录的重要进展，近7日同一动作未刊；与已刊美国国会通过法案的消息是不同法域或后续监管进展。",
+        "source": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/"
+      },
+      {
+        "id": "research-item-22",
+        "original_issue": "2026-12-22",
+        "event_date": "2026-12-21",
+        "reason": "23时巡检补录当期正常19时推送未收录的重要进展，近7日同一动作未刊；与已刊美国国会通过法案的消息是不同法域或后续监管进展。",
+        "source": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/"
+      },
+      {
+        "id": "research-item-23",
+        "original_issue": "2026-12-22",
+        "event_date": "2026-12-22",
+        "reason": "23时巡检补录当期正常19时推送未收录的重要进展，近7日同一动作未刊；与已刊美国国会通过法案的消息是不同法域或后续监管进展。",
+        "source": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2523015-roblox-corporation"
+      },
+      {
+        "id": "research-item-24",
+        "original_issue": "2026-12-22",
+        "event_date": "2026-12-22",
+        "reason": "23时巡检补录当期正常19时推送未收录的重要进展，近7日同一动作未刊；与已刊美国国会通过法案的消息是不同法域或后续监管进展。",
+        "source": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates?page=with%3Ablock-6b2a835d8f08e8d30066abc0"
+      }
     ]
   },
   "coverage_limitations": {
     "domestic": "已实际巡视20余国内机构与媒体并专项反查，工信部人工智能软件发布会9月旧闻、最高法辅助审判征求意见11月旧闻，国家数据局直链404，法治日报503，信通院412等；非全部机构完整巡查，未查的地方、TC609、TC28等不作完成声称。",
-    "international": "对美国、欧盟、意大利、新加坡、印度、希腊开展具体来源核验；日韩越本地语搜索未找到足够新进展，未完整巡视，保留false。"
+    "international": "对美国、欧盟、意大利、新加坡、印度、希腊开展具体来源核验；日韩越本地语搜索未找到足够新进展，未完整巡视，保留false。；23时补查日本拟议算力监管、欧盟正式声明、FTC公开案卷和白宫工作组媒体报道；日本未查到修法原文，白宫内部备忘录未公布。"
   },
-  "article_sha256": "d96d3f69239f4f61b4a518812a909de1dc47a78769540115709088c2ee718eb3"
+  "article_sha256": "ee78fc38f29df70c0fbcc423403579381a102e200a930ac6281dd10f07d807c5",
+  "supplement_at": "2026-12-22T23:01:48.940707+08:00"
 }
