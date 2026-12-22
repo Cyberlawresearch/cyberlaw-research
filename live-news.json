@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T05:21:52.805405+00:00",
+  "checked_at": "2026-12-22T06:23:59.626345+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -39,6 +39,18 @@
       "published_at": "2026-12-21T17:21:22+00:00",
       "date_kind": "published",
       "title_zh": "意大利竞争监管机构调查谷歌和微软单方面变更数字订阅服务",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "5af510a7b7cf80b22e39",
+      "title": "Greek court sees evidence linking intelligence agency to Predator spyware since 2019",
+      "url": "https://www.reuters.com/legal/government/greek-court-sees-evidence-linking-intelligence-agency-predator-spyware-since-2026-12-21/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-21T16:54:49+00:00",
+      "date_kind": "published",
+      "title_zh": "希腊间谍软件案上诉审提交新文件，辩方称涉及国家情报部门",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -176,8 +188,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 9,
-    "translated": 9,
+    "english": 10,
+    "translated": 10,
     "pending": 0,
     "error": null
   }
