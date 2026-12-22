@@ -1,21 +1,29 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T03:20:00.726728+00:00",
-  "sources_ok": 14,
+  "checked_at": "2026-12-22T03:50:17.049398+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 2,
   "items": [
     {
-      "id": "2438b85a46ee049857a2",
-      "title": "Roll Call 382 | Bill Number: S. 6088",
-      "url": "https://clerk.house.gov/Votes/2026382",
-      "source": "美国众议院书记官办公室",
-      "source_id": "us-house-clerk",
-      "category": "芯片与出口管制",
-      "published_at": "2026-12-21T16:33:00-05:00",
-      "date_kind": "published",
-      "title_zh": "美国众议院通过芯片出口管制法案，两院已表决通过、尚未证实总统签署",
-      "translation_model": "assistant-zh-v1"
+      "id": "c5e761caf55380e212b8",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-21T18:00:16-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "66b63f25964e89ff2227",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-21T21:35:40+00:00",
+      "date_kind": "published"
     },
     {
       "id": "8beb6d76e9cfa41a0f6d",
@@ -30,16 +38,64 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "e9861f3513c507483f89",
-      "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
-      "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "平台竞争与消费者保护",
-      "published_at": "2026-12-21T17:21:22+00:00",
-      "date_kind": "published",
-      "title_zh": "意大利竞争监管机构调查谷歌和微软单方面变更数字订阅服务",
-      "translation_model": "assistant-zh-v1"
+      "id": "d750636f42c297e10119",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-21T18:13:37+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "736612ecf12ed00d11d7",
+      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+      "url": "https://therecord.media/quest-cyberattack-data-sec",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-21T16:15:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "caa805b824a98fa821f8",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-21T10:26:55-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "9715a084e8b2db606b94",
+      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+      "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "dd92aac9d89f0160bc1b",
+      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+      "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "b2bcd6346d2677357b26",
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-21T07:56:24-05:00",
+      "date_kind": "published"
     },
     {
       "id": "bc5697cd3cf6469ea80d",
@@ -54,16 +110,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "771498d6daaf7359b001",
-      "title": "人工智能法草案即将提请审议",
-      "url": "https://china.caixin.com/2026-12-21/102517558.html",
-      "source": "财新网",
-      "source_id": "caixin",
-      "category": "人工智能立法",
-      "published_at": "2026-12-21T17:59:38+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "443750051aa8021ad57c",
       "title": "从“卖算力”到“产词元” 四川雅安探索绿色算力产业发展新路径",
       "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752393.shtml",
@@ -71,6 +117,16 @@
       "source_id": "cns-finance",
       "category": "芯片与算力",
       "published_at": "2026-12-21T16:19:35+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "4792c1bb8f4a321ab4a2",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-20T21:05:06+00:00",
       "date_kind": "published"
     },
     {
@@ -130,6 +186,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "69409391dcca332bda76",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-19T10:26:32-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "78ab98453be332a49e57",
       "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
       "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
@@ -152,9 +218,9 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 7,
-    "translated": 7,
-    "pending": 0,
+    "english": 15,
+    "translated": 5,
+    "pending": 10,
     "error": null
   }
 }
