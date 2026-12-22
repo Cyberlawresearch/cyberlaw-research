@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-22",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-22-laski-problem-of-sovereignty.html",
+  "target_path": "articles/2026-12-22-laski-problem-of-sovereignty.html",
+  "checked_at": "2026-12-22T12:03:54.410721+00:00",
+  "base_main_sha": "d134f8463d66f0dceafe47dc5339bc7b12ec1e77",
+  "selection": "Studies in the Problem of Sovereignty",
+  "source_urls": [
+    "https://archive.org/details/studiesinproblem00laskuoft",
+    "https://archive.org/download/studiesinproblem00laskuoft/studiesinproblem00laskuoft_djvu.txt",
+    "https://books.google.com/books?id=r1kBAAAAYAAJ",
+    "https://www.uvic.ca/victoria-colloquium/assets/docs/Muniz-Fraticelli%20-%20Problem%20of%20pluralist%20authority.pdf"
+  ],
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "history_scope": "逐条核对经典目录、历史核验记录及文件名；12月5日所选为同作者1919年另一著作，未见本书。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "book": {
+    "author": "Harold J. Laski",
+    "original_title": "Studies in the Problem of Sovereignty",
+    "publisher": "Yale University Press",
+    "year": 1917,
+    "edition": "初版",
+    "title_zh": "主权问题研究",
+    "text_used": "多伦多大学圣迈克尔学院藏1917年初版识别稿，核对题名、版权页、1916年序、目录、五章、附录A/B及索引。"
+  },
+  "original_verification": "核对整本识别文本（517904字节）的五章结构、代表段落及结论、两附录与索引；原书标明1917年3月首次出版。",
+  "critics": [
+    {
+      "name": "Víctor M. Muñiz-Fraticelli",
+      "work": "The Problem of Pluralist Authority (Political Studies 62(3), 2014)",
+      "url": "https://www.uvic.ca/victoria-colloquium/assets/docs/Muniz-Fraticelli%20-%20Problem%20of%20pluralist%20authority.pdf"
+    }
+  ],
+  "sections": 18,
+  "prose_length": 4569,
+  "body_sha256": "2e767e9922d598e348199741d5d1c4fada49f057ac7a4644871ad84d77df3289"
+}
