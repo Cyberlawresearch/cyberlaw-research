@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T06:23:59.626345+00:00",
+  "checked_at": "2026-12-22T08:36:16.565103+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -27,6 +27,18 @@
       "published_at": "2026-12-21T20:14:47+00:00",
       "date_kind": "published",
       "title_zh": "谷歌撤下讨论人工智能搜索与网站点击量的博文，称内容不代表搜索业务指引",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "db124ab0283f044b8d52",
+      "title": "RBI seeks details from BoM on cyberattack; stock tanks",
+      "url": "https://www.financialexpress.com/business/banking-finance-rbi-seeks-details-from-bom-on-cyberattack-stock-tanks-4416381/",
+      "source": "印度《金融快报》",
+      "source_id": "financialexpress",
+      "category": "网络安全",
+      "published_at": "2026-12-21T22:54:32+05:30",
+      "date_kind": "published",
+      "title_zh": "印度媒体称央行要求马哈拉施特拉银行说明网络攻击情况，银行股价下跌",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -188,8 +200,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 10,
-    "translated": 10,
+    "english": 11,
+    "translated": 11,
     "pending": 0,
     "error": null
   }
