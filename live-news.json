@@ -1,21 +1,49 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T08:36:16.565103+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-22T11:22:19.012262+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 2,
   "items": [
     {
-      "id": "2438b85a46ee049857a2",
-      "title": "Roll Call 382 | Bill Number: S. 6088",
-      "url": "https://clerk.house.gov/Votes/2026382",
-      "source": "美国众议院书记官办公室",
-      "source_id": "us-house-clerk",
-      "category": "芯片与出口管制",
-      "published_at": "2026-12-21T16:33:00-05:00",
-      "date_kind": "published",
-      "title_zh": "美国众议院通过芯片出口管制法案，两院已表决通过、尚未证实总统签署",
-      "translation_model": "assistant-zh-v1"
+      "id": "a975261c6ae60f38284c",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-22T06:11:31-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "6b533242ffa4fe266e46",
+      "title": "印度银行遭网络攻击 涉案金额超9亿卢比",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752880.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "网络安全",
+      "published_at": "2026-12-22T14:23:50+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "c5e761caf55380e212b8",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-21T18:00:16-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "66b63f25964e89ff2227",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-21T21:35:40+00:00",
+      "date_kind": "published"
     },
     {
       "id": "8beb6d76e9cfa41a0f6d",
@@ -30,40 +58,64 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "db124ab0283f044b8d52",
-      "title": "RBI seeks details from BoM on cyberattack; stock tanks",
-      "url": "https://www.financialexpress.com/business/banking-finance-rbi-seeks-details-from-bom-on-cyberattack-stock-tanks-4416381/",
-      "source": "印度《金融快报》",
-      "source_id": "financialexpress",
+      "id": "d750636f42c297e10119",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-21T18:13:37+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "736612ecf12ed00d11d7",
+      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+      "url": "https://therecord.media/quest-cyberattack-data-sec",
+      "source": "The Record",
+      "source_id": "record",
       "category": "网络安全",
-      "published_at": "2026-12-21T22:54:32+05:30",
-      "date_kind": "published",
-      "title_zh": "印度媒体称央行要求马哈拉施特拉银行说明网络攻击情况，银行股价下跌",
-      "translation_model": "assistant-zh-v1"
+      "published_at": "2026-12-21T16:15:00+00:00",
+      "date_kind": "published"
     },
     {
-      "id": "e9861f3513c507483f89",
-      "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
-      "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "平台竞争与消费者保护",
-      "published_at": "2026-12-21T17:21:22+00:00",
-      "date_kind": "published",
-      "title_zh": "意大利竞争监管机构调查谷歌和微软单方面变更数字订阅服务",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "5af510a7b7cf80b22e39",
-      "title": "Greek court sees evidence linking intelligence agency to Predator spyware since 2019",
-      "url": "https://www.reuters.com/legal/government/greek-court-sees-evidence-linking-intelligence-agency-predator-spyware-since-2026-12-21/",
-      "source": "路透社",
-      "source_id": "reuters",
+      "id": "caa805b824a98fa821f8",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
       "category": "个人信息与数据",
-      "published_at": "2026-12-21T16:54:49+00:00",
-      "date_kind": "published",
-      "title_zh": "希腊间谍软件案上诉审提交新文件，辩方称涉及国家情报部门",
-      "translation_model": "assistant-zh-v1"
+      "published_at": "2026-12-21T10:26:55-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "9715a084e8b2db606b94",
+      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+      "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "dd92aac9d89f0160bc1b",
+      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+      "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-21T13:15:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "b2bcd6346d2677357b26",
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-21T07:56:24-05:00",
+      "date_kind": "published"
     },
     {
       "id": "bc5697cd3cf6469ea80d",
@@ -78,28 +130,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "9e453834d03fe1d0e956",
-      "title": "European Commission to assess proposed acquisition of Hugging Face by Nvidia -statement",
-      "url": "https://www.devdiscourse.com/article/international/4023987-european-commission-to-assess-proposed-acquisition-of-hugging-face-by-nvidia--statement",
-      "source": "路透社",
-      "source_id": "reuters-devdiscourse",
-      "category": "平台竞争",
-      "published_at": "2026-12-21T16:22:38+05:30",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会将审查英伟达拟收购人工智能平台 Hugging Face 的交易",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "771498d6daaf7359b001",
-      "title": "人工智能法草案即将提请审议",
-      "url": "https://china.caixin.com/2026-12-21/102517558.html",
-      "source": "财新网",
-      "source_id": "caixin",
-      "category": "人工智能立法",
-      "published_at": "2026-12-21T17:59:38+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "443750051aa8021ad57c",
       "title": "从“卖算力”到“产词元” 四川雅安探索绿色算力产业发展新路径",
       "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752393.shtml",
@@ -110,16 +140,14 @@
       "date_kind": "published"
     },
     {
-      "id": "ec964422ab47fe52ed0e",
-      "title": "Singapore widens Megaspeed probe to three more companies",
-      "url": "https://www.reuters.com/legal/litigation/singapore-has-legal-basis-action-against-megaspeed-minister-says-2026-12-21/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "芯片与出口管制",
-      "published_at": "2026-12-21T05:43:46+00:00",
-      "date_kind": "published",
-      "title_zh": "新加坡委任调查员调查芯片相关企业 Megaspeed 及另外三家公司",
-      "translation_model": "assistant-zh-v1"
+      "id": "4792c1bb8f4a321ab4a2",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-20T21:05:06+00:00",
+      "date_kind": "published"
     },
     {
       "id": "3886ac6ee9803454204d",
@@ -178,6 +206,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "69409391dcca332bda76",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-19T10:26:32-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "78ab98453be332a49e57",
       "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
       "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
@@ -186,23 +224,13 @@
       "category": "人工智能治理",
       "published_at": "2026-12-19T21:34:01+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "1dfab775ac0e55705570",
-      "title": "广西部署“人工智能+交通运输”重点任务 推进面向东盟合作",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-19/10751659.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能",
-      "published_at": "2026-12-19T17:33:54+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 11,
-    "translated": 11,
-    "pending": 0,
+    "english": 16,
+    "translated": 5,
+    "pending": 11,
     "error": null
   }
 }
