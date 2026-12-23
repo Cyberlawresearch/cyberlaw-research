@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T12:19:05.373015+00:00",
+  "checked_at": "2026-12-23T13:23:59.801203+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -13,6 +13,16 @@
       "source_id": "cns-scroll",
       "category": "平台与数字竞争",
       "published_at": "2026-12-23T19:22:04+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "6ddfaef874afba1f6b01",
+      "title": "上海市交通部门回应近期网约车运营情况 运力已呈现逐步回升态势",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753657.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-23T19:03:51+08:00",
       "date_kind": "published"
     },
     {
@@ -278,16 +288,6 @@
       "date_kind": "published",
       "title_zh": "路透社：WhatsApp限制竞争对手智能体接入，印度竞争监管机构将审查投诉",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "b385528d31568b2e07f9",
-      "title": "四部门联合发布打击跨境电商走私犯罪典型案例",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752892.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-22T15:06:15+08:00",
-      "date_kind": "published"
     },
     {
       "id": "72d0b62ffe286dadc6ab",
