@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T05:21:00.989131+00:00",
+  "checked_at": "2026-12-23T06:20:13.158754+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "bd73f5428c7f2cb9cc9f",
+      "title": "两部门：开展数据赋能服务业扩能提质行动",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753423.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-23T13:49:15+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "6fcb167835b4d6ab4940",
       "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
@@ -112,6 +122,16 @@
       "date_kind": "published",
       "title_zh": "美国邮政称已遏制一起网络攻击，正在调查和处置",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "be774a313a3483c2c43b",
+      "title": "宁夏公布城市全域数字化转型标杆培育清单 15个场景入选",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753188.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-22T22:22:28+08:00",
+      "date_kind": "published"
     },
     {
       "id": "6f67fac03669ff07737c",
@@ -327,26 +347,6 @@
       "source_id": "jswx",
       "category": "人工智能治理",
       "published_at": "2026-12-21T17:59:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "443750051aa8021ad57c",
-      "title": "从“卖算力”到“产词元” 四川雅安探索绿色算力产业发展新路径",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752393.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-21T16:19:35+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "07d1e36267adbbc7d18b",
-      "title": "政制及內地事務局局長在立法會政制事務委員會會議就修訂《個人資料（私隱）條例》以應對個人資料私隱和安全挑戰開場發言（只有中文）",
-      "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100489.htm",
-      "source": "香港特区政府新闻公报",
-      "source_id": "hk-info",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-21T16:00:00+08:00",
       "date_kind": "published"
     }
   ],
