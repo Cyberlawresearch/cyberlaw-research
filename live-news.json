@@ -1,10 +1,34 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T16:18:43.716766+00:00",
+  "checked_at": "2026-12-23T17:21:47.713111+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "97f29dd5695c59fe0b20",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-23T16:43:29+00:00",
+      "date_kind": "published",
+      "title_zh": "Cloudflare披露其事件响应团队自12月1日起收到的求助数量增长3000%，人工智能相关网络攻击增加",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "48310d2a9a64b7539739",
+      "title": "Fidelity becomes latest UK investment platform to report data breach",
+      "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-23T16:30:00+00:00",
+      "date_kind": "published",
+      "title_zh": "富达国际披露英国个人投资业务部分客户个人信息泄露，称客户资金和投资未受影响",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "07f5519c41b491748ab3",
       "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
@@ -322,32 +346,12 @@
       "category": "芯片与算力",
       "published_at": "2026-12-22T13:10:00+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "88b9137c349fd61e9db5",
-      "title": "网信部门从严整治短视频虚假人设乱象",
-      "url": "https://www.jswx.gov.cn/yw/202612/t20261222_1380848.shtml",
-      "source": "江苏网信网（中国网信网转载）",
-      "source_id": "jswx",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-22T10:12:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "c31951fd7c21a102c9d4",
-      "title": "北京市西城区数据局关于印发《“十五五”时期数智西城发展规划》的通知",
-      "url": "https://www.bjxch.gov.cn/file/20261222/1797909562852068362.pdf",
-      "source": "北京市西城区数据局",
-      "source_id": "beijing-xicheng",
-      "category": "人工智能治理",
-      "published_at": "2026-12-22",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
