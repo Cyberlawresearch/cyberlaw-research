@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "base_main_sha": "80d6b2d978e9912aa539c8b3f54edf84058c7b51",
-  "phase": "publication_ready",
+  "phase": "published",
   "publication_ready": true,
   "items": [
     {
@@ -197,10 +197,7 @@
     "Netherlands": "欧盟理事会主席声明及ASML 12月22日企业声明路透转述"
   },
   "last_error": null,
-  "next_actions": [
-    "写入正文、首页及归档",
-    "对应Pages部署及公开验收"
-  ],
+  "next_actions": [],
   "dedup": {
     "issues": "2026-12-16至2026-12-22",
     "result": "9条均为新事件或实质进展；S.6088两院通过已报道，不重新列项；商务部与欧方回应及韩国产业对话均为独立新动作，日方拟修法不同于21日已公布清单修订。印度为范围和答卷新通知；余为独立案件/新进展。"
@@ -209,5 +206,13 @@
     "result": "11个具体来源逐一打开，澳政府2份公告、欧洲理事会、路透转载通过网页全文阅读核实；直接HTTP对部分来源有限制；印度www地址实际200，125957字节；其余直接核验。",
     "checked_at": "2026-12-23T01:07:00Z"
   },
-  "final_sweep": "2026-12-23 09:07北京时间；检索晚间及当天新增，未确认新的美国总统签署、BIS正式规则或加拿大CITT最终裁定；保留9条。"
+  "final_sweep": "2026-12-23 09:07北京时间；检索晚间及当天新增，未确认新的美国总统签署、BIS正式规则或加拿大CITT最终裁定；保留9条。",
+  "publication_attempt": {
+    "time": "2026-12-23T01:20:49Z",
+    "status": "success",
+    "main_commit": "af431151395d242fcf519fb4e34e8ce9a657d65f",
+    "pages_commit": "eaabd593ad35852e4f8b3c384ef649e62c031eb0",
+    "pages_run": 51216106004,
+    "verified": "正文9条、首页最新入口、归档首项、11个DOM来源地址与主分支完全一致，公开页面三份HTTP200。"
+  }
 }
