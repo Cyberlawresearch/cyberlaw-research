@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T07:06:04.049898+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-23T08:26:30.775197+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "ed217881b6db912ab038",
+      "title": "中国商务部对两家在华日资企业作出行政处罚",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753552.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "出口管制与科技竞争",
+      "published_at": "2026-12-23T16:09:02+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "c579ff44ca1e834f878b",
+      "title": "哈萨克斯坦拟加强境外电商平台监管 破解跨境网购维权难题",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753478.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-23T15:09:30+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "fa1e62d8365c4467549e",
       "title": "截至10月 我国已有1245款生成式人工智能服务完成备案",
@@ -23,6 +43,16 @@
       "source_id": "cns-finance",
       "category": "个人信息与数据",
       "published_at": "2026-12-23T13:49:15+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "db06f0b68e053a7b0812",
+      "title": "6项智能化医疗器械国家标准发布",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753392.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "人工智能治理",
+      "published_at": "2026-12-23T11:42:33+08:00",
       "date_kind": "published"
     },
     {
@@ -314,46 +344,12 @@
       "date_kind": "published",
       "title_zh": "谷歌撤下讨论人工智能搜索与网站点击量的博文，称内容不代表搜索业务指引",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "db124ab0283f044b8d52",
-      "title": "RBI seeks details from BoM on cyberattack; stock tanks",
-      "url": "https://www.financialexpress.com/business/banking-finance-rbi-seeks-details-from-bom-on-cyberattack-stock-tanks-4416381/",
-      "source": "印度《金融快报》",
-      "source_id": "financialexpress",
-      "category": "网络安全",
-      "published_at": "2026-12-21T22:54:32+05:30",
-      "date_kind": "published",
-      "title_zh": "印度媒体称央行要求马哈拉施特拉银行说明网络攻击情况，银行股价下跌",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "bc5697cd3cf6469ea80d",
-      "title": "European railway operator Eurostar discloses data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-21T06:38:02-05:00",
-      "date_kind": "published",
-      "title_zh": "欧洲之星披露供应商应用发生数据泄露，称已通知受影响客户",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "771498d6daaf7359b001",
-      "title": "人工智能法草案即将提请审议",
-      "url": "https://china.caixin.com/2026-12-21/102517558.html",
-      "source": "财新网",
-      "source_id": "caixin",
-      "category": "人工智能立法",
-      "published_at": "2026-12-21T17:59:38+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
