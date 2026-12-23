@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T02:19:37.511820+00:00",
+  "checked_at": "2026-12-23T03:22:59.286827+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -51,6 +51,18 @@
       "published_at": "2026-12-22T13:50:58-05:00",
       "date_kind": "published",
       "title_zh": "德国警方调查一名涉嫌利用人工智能建立非法毒品交易平台的未成年人",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "a9486fa21102262b1528",
+      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+      "url": "https://therecord.media/uk-labor-party-data-breach",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-22T17:44:19.079000+00:00",
+      "date_kind": "published",
+      "title_zh": "英国工党确认部分党员及支持者个人信息在网络安全事件中遭访问，已向监管部门报告",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -334,22 +346,12 @@
       "category": "芯片与算力",
       "published_at": "2026-12-21T08:15:00+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "f99ee42d1022d88bca07",
-      "title": "北京市经济和信息化局关于发布2026年第四批人工智能高质量数据集需求清单 公开征集建设单位的通知",
-      "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261221_5007185.html",
-      "source": "北京市人民政府门户网站",
-      "source_id": "beijing-gov",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-21",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 20,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
