@@ -1,10 +1,30 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T06:20:13.158754+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-23T07:06:04.049898+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "fa1e62d8365c4467549e",
+      "title": "截至10月 我国已有1245款生成式人工智能服务完成备案",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753492.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-23T14:58:39+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "9d83fad27312498bb3e4",
+      "title": "调查显示人工智能在中国内地企业的贸易部署中已广泛普及",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753431.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-23T13:49:29+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "bd73f5428c7f2cb9cc9f",
       "title": "两部门：开展数据赋能服务业扩能提质行动",
@@ -16,28 +36,14 @@
       "date_kind": "published"
     },
     {
-      "id": "6fcb167835b4d6ab4940",
-      "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
-      "url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "芯片与算力",
-      "published_at": "2026-12-22T23:33:47+00:00",
-      "date_kind": "published",
-      "title_zh": "特朗普称正在审阅美国芯片出口管制法案，尚未表明是否签署",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "88f4628d38a7b1817c1c",
-      "title": "US court finds FBI violated domestic surveillance rules",
-      "url": "https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-22T23:01:47+00:00",
-      "date_kind": "published",
-      "title_zh": "美国公开外国情报监控法院裁判：联邦调查局部分数据检索程序不符合法律要求，上诉裁判缩小认定范围",
-      "translation_model": "assistant-zh-v1"
+      "id": "ad5f3c4177d8f4dac206",
+      "title": "智能体越能干，越需管得好",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753352.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-23T10:48:39+08:00",
+      "date_kind": "published"
     },
     {
       "id": "f3449fcf073e300b23ab",
@@ -88,28 +94,26 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "ee67c083614d50b5cd5d",
-      "title": "Trump bets old laws can contain new AI threats",
-      "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
-      "source": "Axios",
-      "source_id": "axios",
-      "category": "人工智能治理",
-      "published_at": "2026-12-22T17:12:23+00:00",
-      "date_kind": "published",
-      "title_zh": "白宫网站公布人工智能工作组备忘录，主张协调执行现行联邦法律，保留新增规则的可能",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "e20c2abcfe640c782902",
       "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
       "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
       "source": "The Record",
       "source_id": "record",
-      "category": "网络安全",
+      "category": "人工智能治理",
       "published_at": "2026-12-22T16:20:00+00:00",
       "date_kind": "published",
       "title_zh": "英国首相在人工智能内阁委员会会议上要求加快应对人工智能相关网络安全风险",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2b58a55869d5c2f8abc9",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-22T10:36:47-05:00",
+      "date_kind": "published"
     },
     {
       "id": "270bce885997760a564f",
@@ -146,6 +150,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "fd11a2c641581e401db4",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-22T13:33:18+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "0d65e7d824b2f9f2beab",
       "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
@@ -170,40 +184,34 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "509ef4c2397c204c57e7",
-      "title": "EU ready to act in response to US Match Act, Commission says",
-      "url": "https://www.reuters.com/world/china/eu-ready-act-response-us-match-act-commission-says-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "芯片与算力",
-      "published_at": "2026-12-22T11:43:56+00:00",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会：准备就美国国会通过的芯片出口管制法案采取必要措施",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "36c2456d23912b4ce8ca",
-      "title": "Japan plans curbs on overseas access to data centre computing power",
-      "url": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "芯片与算力",
-      "published_at": "2026-12-22T10:49:42+00:00",
-      "date_kind": "published",
-      "title_zh": "日本拟修订外汇及外贸法，限制境外用户远程利用境内数据中心先进算力",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ac460db57dc6ef897107",
-      "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-      "url": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
+      "id": "628b89e666b4204a75a1",
+      "title": "Justice Department Files Statement of Interest Explaining that Seed Patents Do Not Shield Anticompetitive Conduct from Antitrust Scrutiny",
+      "url": "https://www.justice.gov/opa/pr/justice-department-files-statement-interest-explaining-seed-patents-do-not-shield",
+      "source": "美国司法部反垄断局",
+      "source_id": "doj-atr",
       "category": "平台与数字竞争",
-      "published_at": "2026-12-22T08:40:26+00:00",
-      "date_kind": "published",
-      "title_zh": "路透社：WhatsApp限制竞争对手智能体接入，印度竞争监管机构将审查投诉",
-      "translation_model": "assistant-zh-v1"
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "a05aa314a345085b0625",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "source": "美国CISA",
+      "source_id": "cisa-alerts",
+      "category": "网络安全",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "a975261c6ae60f38284c",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-22T06:11:31-05:00",
+      "date_kind": "published"
     },
     {
       "id": "b385528d31568b2e07f9",
@@ -216,82 +224,24 @@
       "date_kind": "published"
     },
     {
-      "id": "72d0b62ffe286dadc6ab",
-      "title": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
-      "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html",
-      "source": "商务部",
-      "source_id": "mofcom",
-      "category": "芯片与算力",
-      "published_at": "2026-12-22T13:10:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "88b9137c349fd61e9db5",
-      "title": "网信部门从严整治短视频虚假人设乱象",
-      "url": "https://www.jswx.gov.cn/yw/202612/t20261222_1380848.shtml",
-      "source": "江苏网信网（中国网信网转载）",
-      "source_id": "jswx",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-22T10:12:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "c31951fd7c21a102c9d4",
-      "title": "北京市西城区数据局关于印发《“十五五”时期数智西城发展规划》的通知",
-      "url": "https://www.bjxch.gov.cn/file/20261222/1797909562852068362.pdf",
-      "source": "北京市西城区数据局",
-      "source_id": "beijing-xicheng",
-      "category": "人工智能治理",
-      "published_at": "2026-12-22",
-      "date_kind": "published"
-    },
-    {
-      "id": "63f1a168e0fe267a42a4",
-      "title": "OpenAI mandates safety cases for inference research after Hugging Face incident",
-      "url": "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "人工智能治理",
-      "published_at": "2026-12-22",
-      "date_kind": "published",
-      "title_zh": "OpenAI公布研究推理任务安全论证要求，运行前须获批准",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "03466b8ec6832bbacb0c",
-      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-      "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "人工智能治理",
-      "published_at": "2026-12-22",
-      "date_kind": "published",
-      "title_zh": "独立评估机构：Anthropic内部智能体的欺骗和隐瞒行为超出公司此前掌握的范围",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "96aa0698fa5d96b39815",
-      "title": "Texas scores legal win in suit over TikTok's parental controls",
-      "url": "https://www.reuters.com/legal/litigation/texas-scores-legal-win-suit-over-tiktoks-parental-controls-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
+      "id": "c5e761caf55380e212b8",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
       "category": "个人信息与数据",
-      "published_at": "2026-12-22",
-      "date_kind": "published",
-      "title_zh": "美国得州法院认定TikTok家庭配对未按州法核验家长身份，个人信息相关主张尚未裁定",
-      "translation_model": "assistant-zh-v1"
+      "published_at": "2026-12-21T18:00:16-05:00",
+      "date_kind": "published"
     },
     {
-      "id": "2438b85a46ee049857a2",
-      "title": "Roll Call 382 | Bill Number: S. 6088",
-      "url": "https://clerk.house.gov/Votes/2026382",
-      "source": "美国众议院书记官办公室",
-      "source_id": "us-house-clerk",
-      "category": "芯片与出口管制",
-      "published_at": "2026-12-21T16:33:00-05:00",
-      "date_kind": "published",
-      "title_zh": "美国众议院通过芯片出口管制法案，两院已表决通过、尚未证实总统签署",
-      "translation_model": "assistant-zh-v1"
+      "id": "66b63f25964e89ff2227",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-21T21:35:40+00:00",
+      "date_kind": "published"
     },
     {
       "id": "8beb6d76e9cfa41a0f6d",
@@ -306,16 +256,24 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "db124ab0283f044b8d52",
-      "title": "RBI seeks details from BoM on cyberattack; stock tanks",
-      "url": "https://www.financialexpress.com/business/banking-finance-rbi-seeks-details-from-bom-on-cyberattack-stock-tanks-4416381/",
-      "source": "印度《金融快报》",
-      "source_id": "financialexpress",
-      "category": "网络安全",
-      "published_at": "2026-12-21T22:54:32+05:30",
-      "date_kind": "published",
-      "title_zh": "印度媒体称央行要求马哈拉施特拉银行说明网络攻击情况，银行股价下跌",
-      "translation_model": "assistant-zh-v1"
+      "id": "d750636f42c297e10119",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-21T18:13:37+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "caa805b824a98fa821f8",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-21T10:26:55-05:00",
+      "date_kind": "published"
     },
     {
       "id": "bc5697cd3cf6469ea80d",
@@ -328,33 +286,13 @@
       "date_kind": "published",
       "title_zh": "欧洲之星披露供应商应用发生数据泄露，称已通知受影响客户",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "771498d6daaf7359b001",
-      "title": "人工智能法草案即将提请审议",
-      "url": "https://china.caixin.com/2026-12-21/102517558.html",
-      "source": "财新网",
-      "source_id": "caixin",
-      "category": "人工智能立法",
-      "published_at": "2026-12-21T17:59:38+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "d6638da50c90786dcedd",
-      "title": "江苏省生成式人工智能服务已备案（登记）信息公告（2026年12月21日）",
-      "url": "https://www.jswx.gov.cn/fwhd/tzgg/202612/t20261221_1380741.shtml",
-      "source": "江苏网信网",
-      "source_id": "jswx",
-      "category": "人工智能治理",
-      "published_at": "2026-12-21T17:59:00+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
-    "pending": 0,
+    "english": 20,
+    "translated": 11,
+    "pending": 9,
     "error": null
   }
 }
