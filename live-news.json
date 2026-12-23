@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T20:35:01.707282+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-23T22:21:54.781794+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "31a63791d215f8791db1",
+      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-23T21:25:00+00:00",
+      "date_kind": "published",
+      "title_zh": "汇款服务商MoneyGram就2024年网络攻击与纽约州金融服务局达成500万美元和解",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "fbf40d3e5166d55d4ef4",
       "title": "Australian agencies pause online services over holidays to thwart hackers",
@@ -335,18 +347,6 @@
       "published_at": "2026-12-22T07:00:00-05:00",
       "date_kind": "published",
       "title_zh": "美国联邦贸易委员会向四家应用和网站运营商发函，警示其数据收集使用可能违反儿童隐私保护规定",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "509ef4c2397c204c57e7",
-      "title": "EU ready to act in response to US Match Act, Commission says",
-      "url": "https://www.reuters.com/world/china/eu-ready-act-response-us-match-act-commission-says-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "芯片与算力",
-      "published_at": "2026-12-22T11:43:56+00:00",
-      "date_kind": "published",
-      "title_zh": "欧盟委员会：准备就美国国会通过的芯片出口管制法案采取必要措施",
       "translation_model": "assistant-zh-v1"
     }
   ],
