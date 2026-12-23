@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T14:49:46.451122+00:00",
-  "sources_ok": 14,
+  "checked_at": "2026-12-23T16:18:43.716766+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 3,
+  "sources_failed": 4,
   "items": [
     {
       "id": "07f5519c41b491748ab3",
@@ -16,6 +16,26 @@
       "date_kind": "published",
       "title_zh": "法国会计软件商Cegid遭网络攻击，暂停两项银行连接服务，部分客户账户出现异常交易尝试",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "c029ecff6f064802fe57",
+      "title": "（粤港澳大湾区）深港和粤澳跨境数据验证平台首批跨平台应用场景落地",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753816.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-23T22:08:38+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "413ac43528608b3ba4ee",
+      "title": "重庆市首批数据产业园集中授牌",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753762.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-23T22:07:32+08:00",
+      "date_kind": "published"
     },
     {
       "id": "f6ee6d354cef5bed5973",
@@ -99,16 +119,6 @@
       "source_id": "cns-finance",
       "category": "个人信息与数据",
       "published_at": "2026-12-23T13:49:15+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "db06f0b68e053a7b0812",
-      "title": "6项智能化医疗器械国家标准发布",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753392.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "人工智能治理",
-      "published_at": "2026-12-23T11:42:33+08:00",
       "date_kind": "published"
     },
     {
@@ -218,16 +228,6 @@
       "date_kind": "published",
       "title_zh": "美国邮政称已遏制一起网络攻击，正在调查和处置",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "be774a313a3483c2c43b",
-      "title": "宁夏公布城市全域数字化转型标杆培育清单 15个场景入选",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753188.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-22T22:22:28+08:00",
-      "date_kind": "published"
     },
     {
       "id": "6f67fac03669ff07737c",
