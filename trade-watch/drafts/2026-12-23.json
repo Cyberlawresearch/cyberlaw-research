@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
   "base_main_sha": "80d6b2d978e9912aa539c8b3f54edf84058c7b51",
-  "phase": "verified_sources",
-  "publication_ready": false,
+  "phase": "publication_ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "cn-us-bill",
@@ -198,7 +198,8 @@
   },
   "last_error": null,
   "next_actions": [
-    "终扫已完成，确认最终草稿并发布"
+    "写入正文、首页及归档",
+    "对应Pages部署及公开验收"
   ],
   "dedup": {
     "issues": "2026-12-16至2026-12-22",
@@ -207,5 +208,6 @@
   "source_verification": {
     "result": "11个具体来源逐一打开，澳政府2份公告、欧洲理事会、路透转载通过网页全文阅读核实；直接HTTP对部分来源有限制；印度www地址实际200，125957字节；其余直接核验。",
     "checked_at": "2026-12-23T01:07:00Z"
-  }
+  },
+  "final_sweep": "2026-12-23 09:07北京时间；检索晚间及当天新增，未确认新的美国总统签署、BIS正式规则或加拿大CITT最终裁定；保留9条。"
 }
