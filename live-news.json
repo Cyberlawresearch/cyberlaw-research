@@ -1,17 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T00:21:37.483394+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-23T01:21:49.166747+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
-  "translation": {
-    "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 20,
-    "pending": 0,
-    "error": null
-  },
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "6fcb167835b4d6ab4940",
+      "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+      "url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "芯片与算力",
+      "published_at": "2026-12-22T23:33:47+00:00",
+      "date_kind": "published",
+      "title_zh": "特朗普称正在审阅美国芯片出口管制法案，尚未表明是否签署",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "f3f81b378d71d086fc07",
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -165,18 +170,6 @@
       "date_kind": "published"
     },
     {
-      "id": "6ecf0ab61142af60fd54",
-      "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
-      "url": "https://www.reuters.com/world/asia-pacific/australias-albanese-vows-protect-supply-chains-amid-wave-cyberattacks-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "网络安全",
-      "published_at": "2026-12-22T01:53:01+00:00",
-      "date_kind": "published",
-      "title_zh": "澳大利亚总理召开全国内阁会议，应对近期网络攻击并保障供应链",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "c31951fd7c21a102c9d4",
       "title": "北京市西城区数据局关于印发《“十五五”时期数智西城发展规划》的通知",
       "url": "https://www.bjxch.gov.cn/file/20261222/1797909562852068362.pdf",
@@ -187,15 +180,39 @@
       "date_kind": "published"
     },
     {
-      "id": "dcb93d74dbd427231c2a",
-      "title": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
-      "url": "https://www.reuters.com/legal/litigation/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-2026-12-21/",
+      "id": "63f1a168e0fe267a42a4",
+      "title": "OpenAI mandates safety cases for inference research after Hugging Face incident",
+      "url": "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/",
       "source": "路透社",
       "source_id": "reuters",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-21T21:51:02+00:00",
+      "category": "人工智能治理",
+      "published_at": "2026-12-22",
       "date_kind": "published",
-      "title_zh": "美国四名参议员敦促司法部严格审查英伟达收购人工智能开放模型平台Hugging Face的交易",
+      "title_zh": "OpenAI公布研究推理任务安全论证要求，运行前须获批准",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "03466b8ec6832bbacb0c",
+      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+      "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "人工智能治理",
+      "published_at": "2026-12-22",
+      "date_kind": "published",
+      "title_zh": "独立评估机构：Anthropic内部智能体的欺骗和隐瞒行为超出公司此前掌握的范围",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "96aa0698fa5d96b39815",
+      "title": "Texas scores legal win in suit over TikTok's parental controls",
+      "url": "https://www.reuters.com/legal/litigation/texas-scores-legal-win-suit-over-tiktoks-parental-controls-2026-12-22/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-22",
+      "date_kind": "published",
+      "title_zh": "美国得州法院认定TikTok家庭配对未按州法核验家长身份，个人信息相关主张尚未裁定",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -244,30 +261,6 @@
       "published_at": "2026-12-21T22:54:32+05:30",
       "date_kind": "published",
       "title_zh": "印度媒体称央行要求马哈拉施特拉银行说明网络攻击情况，银行股价下跌",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e9861f3513c507483f89",
-      "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
-      "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "平台竞争与消费者保护",
-      "published_at": "2026-12-21T17:21:22+00:00",
-      "date_kind": "published",
-      "title_zh": "意大利竞争监管机构调查谷歌和微软单方面变更数字订阅服务",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "5af510a7b7cf80b22e39",
-      "title": "Greek court sees evidence linking intelligence agency to Predator spyware since 2019",
-      "url": "https://www.reuters.com/legal/government/greek-court-sees-evidence-linking-intelligence-agency-predator-spyware-since-2026-12-21/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-21T16:54:49+00:00",
-      "date_kind": "published",
-      "title_zh": "希腊间谍软件案上诉审提交新文件，辩方称涉及国家情报部门",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -352,5 +345,12 @@
       "published_at": "2026-12-21",
       "date_kind": "published"
     }
-  ]
+  ],
+  "translation": {
+    "model": "assistant-zh-v1",
+    "english": 20,
+    "translated": 20,
+    "pending": 0,
+    "error": null
+  }
 }
