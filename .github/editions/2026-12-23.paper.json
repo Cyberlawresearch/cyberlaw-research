@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-23",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-23-lemley-terms-of-use.html",
+  "target_path": "articles/2026-12-23-lemley-terms-of-use.html",
+  "checked_at": "2026-12-23T12:06:09.245489+00:00",
+  "base_main_sha": "a97858d1de7ee4d8e19dcd2031145fe4e99ea266",
+  "selection": "Terms of Use",
+  "source_urls": [
+    "https://scholarship.law.umn.edu/mlr/624/",
+    "https://www.researchgate.net/profile/Mark-Lemley/publication/228172995_Terms_of_Use/links/0deec537f8d4ae52d9000000/Terms-of-Use.pdf",
+    "https://www.researchgate.net/publication/228172995_Terms_of_Use",
+    "https://cdn.ca9.uscourts.gov/datastore/opinions/2020/10/21/19-55204.pdf",
+    "https://www.cac.gov.cn/2018-09/01/c_1123362506_2.htm"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "核对 papers.html、papers-history-1.html 全部120条目录、历史核验记录及书目，未见本篇。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "bibliography": {
+    "type": "article",
+    "author": "Mark A. Lemley",
+    "originalTitle": "Terms of Use",
+    "journal": "Minnesota Law Review",
+    "year": "2006",
+    "volume": "91",
+    "issue": "2",
+    "pages": "459–483",
+    "doi": "10.24926/265535.1524",
+    "url": "https://scholarship.law.umn.edu/mlr/624/",
+    "cnTitle": "使用条款：网络访问为何不能当然构成同意"
+  },
+  "versions": {
+    "full_text": "作者在ResearchGate公开上传的2006年Minnesota Law Review期刊正式刊本PDF，25页，459–483，核对导言、第I—IV部分及结论、页码和印制日期，校刊官网标注91(2)和档案DOI。未以SSRN工作稿替代。"
+  },
+  "sources": [
+    "https://scholarship.law.umn.edu/mlr/624/",
+    "https://www.researchgate.net/profile/Mark-Lemley/publication/228172995_Terms_of_Use/links/0deec537f8d4ae52d9000000/Terms-of-Use.pdf",
+    "https://www.researchgate.net/publication/228172995_Terms_of_Use",
+    "https://cdn.ca9.uscourts.gov/datastore/opinions/2020/10/21/19-55204.pdf",
+    "https://www.cac.gov.cn/2018-09/01/c_1123362506_2.htm"
+  ],
+  "related_reading": [],
+  "timeline": null,
+  "body_length": 2525,
+  "body_sha256": "54cc5f70c78bc5da29dc82fef5aa0e8947f5b41b8e80a0752956436421765e35"
+}
