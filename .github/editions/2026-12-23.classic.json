@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-23",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-23-hobhouse-metaphysical-theory-state.html",
+  "target_path": "articles/2026-12-23-hobhouse-metaphysical-theory-state.html",
+  "checked_at": "2026-12-23T12:02:58.559868+00:00",
+  "base_main_sha": "682cb8d898c20e939c6b66267306dd8a31dab71a",
+  "selection": "The Metaphysical Theory of the State: A Criticism",
+  "source_urls": [
+    "https://archive.org/details/metaphysicaltheo00hobhuoft",
+    "https://archive.org/download/metaphysicaltheo00hobhuoft/metaphysicaltheo00hobhuoft_djvu.txt",
+    "https://archive.org/details/cu31924014749539",
+    "https://openlibrary.org/works/OL1772410W/The_metaphysical_theory_of_the_state",
+    "https://journals.sagepub.com/doi/10.1111/j.1467-856X.2005.00165.x"
+  ],
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "history_scope": "经典目录及历史目录、全部经典栏核验记录检索；12月3日同作者《自由主义》是不同著作。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "book": {
+    "author": "L. T. Hobhouse",
+    "original_title": "The Metaphysical Theory of the State: A Criticism",
+    "publisher": "George Allen & Unwin Ltd.; The Macmillan Company",
+    "year": 1918,
+    "edition": "初版",
+    "title_zh": "国家的形而上学理论：一种批判",
+    "text_used": "多伦多大学藏1918年版文字识别稿（399612字节），与康奈尔大学藏1951年第五次印刷本（386881字节）核对。"
+  },
+  "original_verification": "检查原书题名、扉页伦敦及纽约出版信息、版权页、献辞、1917年伦敦政经学院讲演说明、五讲全部结构和代表性段落、结论、两附录及索引；1951本仅作文本和版次交叉核对。全书页码以1918年版原目录为准。",
+  "critics": [
+    {
+      "name": "Stamatoula Panagakou",
+      "work": "Defending Bosanquet’s Philosophical Theory of the State: A Reassessment of the ‘Bosanquet-Hobhouse Controversy’, British Journal of Politics and International Relations 7(1), 2005, pp.29–47",
+      "url": "https://journals.sagepub.com/doi/10.1111/j.1467-856X.2005.00165.x",
+      "scope": "公开出版方摘要与题录，明确反驳霍布豪斯对鲍桑葵理论的阐释，不将未读全文的主张延伸。"
+    }
+  ],
+  "sections": 19,
+  "prose_length": 5349,
+  "body_sha256": "7c179831ce3f847696248682b64a2bac00a9cfabecbbce53bbdd61752f8d97f3"
+}
