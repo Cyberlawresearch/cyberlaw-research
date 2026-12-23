@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "base_main_sha": "80d6b2d978e9912aa539c8b3f54edf84058c7b51",
-  "phase": "source_verification",
+  "phase": "verified_sources",
   "publication_ready": false,
   "items": [
     {
@@ -141,7 +141,7 @@
       "sources": [
         [
           "印度贸易救济总局：产品范围及答卷通知",
-          "https://dgtr.gov.in/sites/default/files/2026-12/Notification_PUC_PCN_Clavulanic_Acid.pdf"
+          "https://www.dgtr.gov.in/sites/default/files/2026-12/Notification_PUC_PCN_Clavulanic_Acid.pdf"
         ]
       ]
     },
@@ -198,12 +198,14 @@
   },
   "last_error": null,
   "next_actions": [
-    "逐一打开最终源链接",
-    "结束前终扫",
-    "设置publication_ready并回读"
+    "终扫已完成，确认最终草稿并发布"
   ],
   "dedup": {
     "issues": "2026-12-16至2026-12-22",
     "result": "9条均为新事件或实质进展；S.6088两院通过已报道，不重新列项；商务部与欧方回应及韩国产业对话均为独立新动作，日方拟修法不同于21日已公布清单修订。印度为范围和答卷新通知；余为独立案件/新进展。"
+  },
+  "source_verification": {
+    "result": "11个具体来源逐一打开，澳政府2份公告、欧洲理事会、路透转载通过网页全文阅读核实；直接HTTP对部分来源有限制；印度www地址实际200，125957字节；其余直接核验。",
+    "checked_at": "2026-12-23T01:07:00Z"
   }
 }
