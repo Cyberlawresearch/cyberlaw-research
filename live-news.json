@@ -1,10 +1,34 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T19:24:51.389494+00:00",
+  "checked_at": "2026-12-23T20:22:24.507385+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "fbf40d3e5166d55d4ef4",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-23T15:19:22-05:00",
+      "date_kind": "published",
+      "title_zh": "澳大利亚多个政府部门为防范网络攻击，假日期间暂停部分在线服务",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2acac6b73ab1058dc936",
+      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-23T20:00:00+00:00",
+      "date_kind": "published",
+      "title_zh": "美国奥马哈市和道格拉斯县确认遭勒索软件攻击并发生数据失窃，多州因网络攻击宣布紧急状态",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "fd56b5cbea44658e9b09",
       "title": "W3C resets all account passwords after hackers breach its systems",
@@ -323,30 +347,6 @@
       "published_at": "2026-12-22T11:43:56+00:00",
       "date_kind": "published",
       "title_zh": "欧盟委员会：准备就美国国会通过的芯片出口管制法案采取必要措施",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "a975261c6ae60f38284c",
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-22T06:11:31-05:00",
-      "date_kind": "published",
-      "title_zh": "Ivanti称遭人工智能相关网络攻击，暂停全部IT服务管理云环境",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "36c2456d23912b4ce8ca",
-      "title": "Japan plans curbs on overseas access to data centre computing power",
-      "url": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "芯片与算力",
-      "published_at": "2026-12-22T10:49:42+00:00",
-      "date_kind": "published",
-      "title_zh": "日本拟修订外汇及外贸法，限制境外用户远程利用境内数据中心先进算力",
       "translation_model": "assistant-zh-v1"
     }
   ],
