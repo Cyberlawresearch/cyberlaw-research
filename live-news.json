@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T01:21:49.166747+00:00",
+  "checked_at": "2026-12-23T02:19:37.511820+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -15,6 +15,18 @@
       "published_at": "2026-12-22T23:33:47+00:00",
       "date_kind": "published",
       "title_zh": "特朗普称正在审阅美国芯片出口管制法案，尚未表明是否签署",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "88f4628d38a7b1817c1c",
+      "title": "US court finds FBI violated domestic surveillance rules",
+      "url": "https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-22T23:01:47+00:00",
+      "date_kind": "published",
+      "title_zh": "美国公开外国情报监控法院裁判：联邦调查局部分数据检索程序不符合法律要求，上诉裁判缩小认定范围",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -150,6 +162,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "b385528d31568b2e07f9",
+      "title": "四部门联合发布打击跨境电商走私犯罪典型案例",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752892.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-22T15:06:15+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "72d0b62ffe286dadc6ab",
       "title": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
       "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html",
@@ -240,18 +262,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "f1d00e11ad0e21758142",
-      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
-      "url": "https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "人工智能治理",
-      "published_at": "2026-12-21T18:21:46+00:00",
-      "date_kind": "published",
-      "title_zh": "Anthropic公布智能体安全规则并披露首轮14天人工智能能力研发等待期试验结果",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "db124ab0283f044b8d52",
       "title": "RBI seeks details from BoM on cyberattack; stock tanks",
       "url": "https://www.financialexpress.com/business/banking-finance-rbi-seeks-details-from-bom-on-cyberattack-stock-tanks-4416381/",
@@ -332,16 +342,6 @@
       "source": "北京市人民政府门户网站",
       "source_id": "beijing-gov",
       "category": "个人信息与数据",
-      "published_at": "2026-12-21",
-      "date_kind": "published"
-    },
-    {
-      "id": "398c650851e412057651",
-      "title": "證監會發出全面指引 加強金融業網絡安全韌性",
-      "url": "https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=TC&refNo=26PR217",
-      "source": "香港证券及期货事务监察委员会",
-      "source_id": "sfc-hk",
-      "category": "网络安全",
       "published_at": "2026-12-21",
       "date_kind": "published"
     }
