@@ -1,10 +1,34 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T08:26:30.775197+00:00",
+  "checked_at": "2026-12-23T10:26:09.848776+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "328de0533d0b7923fee0",
+      "title": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
+      "url": "https://www.reuters.com/legal/litigation/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-2026-12-23/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "网络安全",
+      "published_at": "2026-12-23T09:06:08+00:00",
+      "date_kind": "published",
+      "title_zh": "葡萄牙启动网络危机协调机构警戒模式，应对人工智能相关网络攻击激增",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "6a0fa64e5fdcde6fff36",
+      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "出口管制与科技竞争",
+      "published_at": "2026-12-23T08:40:18+00:00",
+      "date_kind": "published",
+      "title_zh": "路透社援引知情人士：中国考虑扩大稀土出口管制回应美国芯片法案，尚无正式决定",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "ed217881b6db912ab038",
       "title": "中国商务部对两家在华日资企业作出行政处罚",
@@ -295,30 +319,6 @@
       "published_at": "2026-12-22",
       "date_kind": "published",
       "title_zh": "OpenAI公布研究推理任务安全论证要求，运行前须获批准",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "03466b8ec6832bbacb0c",
-      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-      "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "人工智能治理",
-      "published_at": "2026-12-22",
-      "date_kind": "published",
-      "title_zh": "独立评估机构：Anthropic内部智能体的欺骗和隐瞒行为超出公司此前掌握的范围",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "96aa0698fa5d96b39815",
-      "title": "Texas scores legal win in suit over TikTok's parental controls",
-      "url": "https://www.reuters.com/legal/litigation/texas-scores-legal-win-suit-over-tiktoks-parental-controls-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-22",
-      "date_kind": "published",
-      "title_zh": "美国得州法院认定TikTok家庭配对未按州法核验家长身份，个人信息相关主张尚未裁定",
       "translation_model": "assistant-zh-v1"
     },
     {
