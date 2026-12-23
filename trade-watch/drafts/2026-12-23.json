@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "base_main_sha": "80d6b2d978e9912aa539c8b3f54edf84058c7b51",
-  "phase": "researching",
+  "phase": "deduplicating",
   "publication_ready": false,
   "items": [
     {
@@ -19,6 +19,26 @@
     {
       "title": "澳玻璃棉双反延期",
       "source": "https://www.industry.gov.au/sites/default/files/atrc/public-record/2026-12/723-22-notice-trn-2026-179-extenstion-of-time-to-publish-statement-of-essenstial-facts-and-final-report.pdf"
+    },
+    {
+      "title": "中国商务部回应美国出口管制法案",
+      "source": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html"
+    },
+    {
+      "title": "欧盟反对MATCH法案域外适用、ASML评估影响",
+      "source": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/"
+    },
+    {
+      "title": "日本拟将境外远程算力纳入出口管制",
+      "source": "https://www.gaitameonline.com/reuters/outdir/20261222nRTROPT20261222102857KBN3XR12L.html"
+    },
+    {
+      "title": "韩国政府企业第三次产业安保对话",
+      "source": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172578/view?mno=&pageIndex=1"
+    },
+    {
+      "title": "USITC公布中马越空压机终裁阶段时间表",
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26060.pdf"
     }
   ],
   "coverage": {
@@ -26,13 +46,17 @@
     "UK": "英欧临时原产地正式决定及海关指引",
     "India": "DGTR 12月21日克拉维酸范围、1月5日答卷",
     "Australia": "12月21–22日澳贸易救济公告，焊接钢网终裁及玻璃棉延期",
-    "Canada": "CBSA和CITT巡视，胶合板预定22日产业损害裁定，未找到当日正式结论；不预判"
+    "Canada": "CBSA和CITT巡视，胶合板预定22日产业损害裁定，未找到当日正式结论；不预判",
+    "US": "FR Dec22全文，BIS新闻页、OFAC更新和S.6088 enrolled，未确认总统签署；USITC空压机终裁程序公告",
+    "China": "商务部12月22日回应原文、外交部12月22日发布会",
+    "Japan": "经产省12月22日方案路透日文转载（经产省链接403）；未有生效文本",
+    "SouthKorea": "产业通商部12月22日第三次产业安保对话",
+    "Netherlands": "欧盟理事会主席声明及ASML 12月22日企业声明路透转述"
   },
   "last_error": null,
   "next_actions": [
-    "按法域检索并核验重要贸易监管发展",
-    "近7期去重",
-    "考察法律阶段与实际影响",
-    "最终来源核验和发布"
+    "近7期事件级去重完成后保存",
+    "最终事实与来源链接检查",
+    "终扫并发布"
   ]
 }
