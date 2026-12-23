@@ -3,8 +3,31 @@
   "base_main_sha": "80d6b2d978e9912aa539c8b3f54edf84058c7b51",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "title": "英欧电动车和电池原产地临时安排正式决定",
+      "source": "https://www.gov.uk/government/publications/trade-and-cooperation-agreement-partnership-council-decision-number-2-for-2026-rules-of-origin-for-electric-vehicles-and-batteries/trade-and-cooperation-agreement-partnership-council-decision-number-2-for-2026-rules-of-origin-for-electric-vehicles-and-batteries-html"
+    },
+    {
+      "title": "印度克拉维酸反倾销明确范围及答卷期限",
+      "source": "https://dgtr.gov.in/sites/default/files/2026-12/Notification_PUC_PCN_Clavulanic_Acid.pdf"
+    },
+    {
+      "title": "澳焊接钢网反倾销终裁",
+      "source": "https://www.industry.gov.au/sites/default/files/atrc/public-record/2026-12/692-85-notice-trn-2026-173-findings-of-an-investigation-692.pdf"
+    },
+    {
+      "title": "澳玻璃棉双反延期",
+      "source": "https://www.industry.gov.au/sites/default/files/atrc/public-record/2026-12/723-22-notice-trn-2026-179-extenstion-of-time-to-publish-statement-of-essenstial-facts-and-final-report.pdf"
+    }
+  ],
+  "coverage": {
+    "EU": "英欧新决定、MATCH法案欧方回应",
+    "UK": "英欧临时原产地正式决定及海关指引",
+    "India": "DGTR 12月21日克拉维酸范围、1月5日答卷",
+    "Australia": "12月21–22日澳贸易救济公告，焊接钢网终裁及玻璃棉延期",
+    "Canada": "CBSA和CITT巡视，胶合板预定22日产业损害裁定，未找到当日正式结论；不预判"
+  },
   "last_error": null,
   "next_actions": [
     "按法域检索并核验重要贸易监管发展",
