@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T18:19:17.549971+00:00",
+  "checked_at": "2026-12-23T19:24:51.389494+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "fd56b5cbea44658e9b09",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-23T13:33:14-05:00",
+      "date_kind": "published",
+      "title_zh": "万维网联盟（W3C）21日披露内部系统遭入侵，已重置全部账号密码",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "1cc0345fc45a9f5e190f",
       "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
@@ -335,18 +347,6 @@
       "published_at": "2026-12-22T10:49:42+00:00",
       "date_kind": "published",
       "title_zh": "日本拟修订外汇及外贸法，限制境外用户远程利用境内数据中心先进算力",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ac460db57dc6ef897107",
-      "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-      "url": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-22T08:40:26+00:00",
-      "date_kind": "published",
-      "title_zh": "路透社：WhatsApp限制竞争对手智能体接入，印度竞争监管机构将审查投诉",
       "translation_model": "assistant-zh-v1"
     }
   ],
