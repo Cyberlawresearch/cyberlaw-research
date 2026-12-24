@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-24",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-24-vattel-law-of-nations.html",
+  "target_path": "articles/2026-12-24-vattel-law-of-nations.html",
+  "checked_at": "2026-12-24T20:07:12.734611+08:00",
+  "base_main_sha": "2fc85815a546448c19192eaf621a304140fcb707",
+  "selection": "Le droit des gens, ou Principes de la loi naturelle, appliqués à la conduite et aux affaires des Nations et des Souverains",
+  "source_urls": [
+    "https://dev.oll.libertyfund.org/titles/whatmore-the-law-of-nations-lf-ed/read",
+    "https://dev.oll.libertyfund.org/titles/vattel-le-droit-des-gens-ou-principes-de-la-loi-naturelle-2-vols",
+    "https://tile.loc.gov/storage-services/service/ll/llmlp/DeVattel_LawOfNations/DeVattel_LawOfNations.pdf",
+    "https://www.gutenberg.org/files/50922/50922-h/50922-h.htm",
+    "https://www.un.org/about-us/un-charter/chapter-1",
+    "https://legal.un.org/repertory/art33.shtml"
+  ],
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "history_scope": "classics.html与classics-history.html全历史目录及全部classic记录检索，未见本书，格劳秀斯《海洋自由论》为不同作者不同著作。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "book": {
+    "author": "Emer de Vattel",
+    "original_title": "Le droit des gens, ou Principes de la loi naturelle, appliqués à la conduite et aux affaires des Nations et des Souverains",
+    "publisher": "G. G. and J. Robinson（1797年英译修订版）",
+    "year": 1758,
+    "edition": "据1797年英译修订本；Liberty Fund 2008年校订重印",
+    "title_zh": "万国法",
+    "text_used": "Liberty Fund 2008年版完整HTML（2.7 MB），1797年刊本再版所载原书四卷，核对原刊扉页、译者说明、导论第1—28节、四卷共68章及主要代表性条文。美国国会图书馆后版PDF及1758年目录核对书目，不合并编者注释。"
+  },
+  "original_verification": "完整原书4卷，逐章核对目录和代表性内容，导论完整核对重要条文；第一卷23章，第二卷18章，第三卷18章，第四卷9章。使用卷章节编号而非混用新版页码；战争章节仅作高层法律思想史分析。",
+  "critics": [
+    {
+      "name": "Immanuel Kant",
+      "work": "Perpetual Peace (1795), Second Definitive Article, Campbell Smith translation pp.131–132",
+      "url": "https://www.gutenberg.org/files/50922/50922-h/50922-h.htm",
+      "scope": "原文点名Grotius、Pufendorf与Vattel，质疑缺乏共同外部权威时法学论说不能阻止战争，提出自由国家联盟。"
+    }
+  ],
+  "sections": 20,
+  "prose_length": 5744,
+  "body_sha256": "17528f9a4cfb410355427d5d0c9879602d67f91f812aafcb43689509787dfaaf"
+}
