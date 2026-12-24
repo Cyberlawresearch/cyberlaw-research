@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24T19:17:37.109955+00:00",
+  "checked_at": "2026-12-24T20:18:07.776409+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -338,15 +338,15 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "f3449fcf073e300b23ab",
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "id": "789d5377403fddd6ccbd",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
       "source": "BleepingComputer",
       "source_id": "bc",
       "category": "个人信息与数据",
-      "published_at": "2026-12-22T17:32:06-05:00",
+      "published_at": "2026-12-23",
       "date_kind": "published",
-      "title_zh": "日本损保公司Sompo Japan披露外部服务商数据事件，最多约2757万条记录可能泄露",
+      "title_zh": "DigiCert与Barnes & Noble网站遭第三方服务供应链攻击，DigiCert支付卡信息被窃",
       "translation_model": "assistant-zh-v1"
     }
   ],
