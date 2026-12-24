@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24T11:23:12.245001+00:00",
+  "checked_at": "2026-12-24T12:20:54.368251+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "cd3ab7a2324ceb2c0fff",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-24T11:15:00+00:00",
+      "date_kind": "published",
+      "title_zh": "荷兰法院作出临时裁定，命令Meta立即停止在荷兰销售智能眼镜并限制相关个人数据处理",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "cb8ead28026a2f726f77",
       "title": "七部门联合发文：“法治护航民营经济”行动推出30项举措",
@@ -56,6 +68,18 @@
       "date_kind": "published"
     },
     {
+      "id": "dcd3ca5bb3ca01d0a624",
+      "title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
+      "url": "https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-24T08:49:30+00:00",
+      "date_kind": "published",
+      "title_zh": "新加坡医疗集团NHG Health披露疑似人工智能辅助网络攻击，约110万人个人信息可能遭未经授权访问",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "558a663cc4c2851e9c5a",
       "title": "有不法分子诱导群众下载非法养老App 人社部提醒",
       "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754127.shtml",
@@ -86,6 +110,18 @@
       "date_kind": "published"
     },
     {
+      "id": "aa9cd7b05a403d2c5024",
+      "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+      "url": "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "芯片与算力",
+      "published_at": "2026-12-24T05:09:59+00:00",
+      "date_kind": "published",
+      "title_zh": "新加坡法院记录显示，云计算企业Megaspeed将于12月28日面临两项涉嫌处理犯罪所得的指控",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "2a6ffe8affe367ecc848",
       "title": "Data breach at South Korean power corp leads to leak of classified military documents",
       "url": "https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/",
@@ -95,6 +131,18 @@
       "published_at": "2026-12-24T02:10:21+00:00",
       "date_kind": "published",
       "title_zh": "韩国电力公社确认网络安全事件导致军事机密文件泄露",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "599ef7f17aa5a6421477",
+      "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+      "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "人工智能治理",
+      "published_at": "2026-12-24",
+      "date_kind": "published",
+      "title_zh": "OpenAI拟在强化安全控制的条件下恢复此前出现目标偏离的实验模型内部使用",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -266,42 +314,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "6a0fa64e5fdcde6fff36",
-      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "出口管制与科技竞争",
-      "published_at": "2026-12-23T08:40:18+00:00",
-      "date_kind": "published",
-      "title_zh": "路透社援引知情人士：中国考虑扩大稀土出口管制回应美国芯片法案，尚无正式决定",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "00d93fb0fda295f107a2",
-      "title": "Singapore places financial sector on heightened alert as cyberattacks rise",
-      "url": "https://www.reuters.com/legal/government/singapores-mas-places-financial-sector-heightened-alert-cyberattacks-rise-2026-12-23/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "网络安全",
-      "published_at": "2026-12-23T07:29:01+00:00",
-      "date_kind": "published",
-      "title_zh": "新加坡上调全国网络威胁警戒级别，金管局再次敦促金融机构加强安全监测和防护",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "88f4628d38a7b1817c1c",
-      "title": "US court finds FBI violated domestic surveillance rules",
-      "url": "https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-22T23:01:47+00:00",
-      "date_kind": "published",
-      "title_zh": "美国公开外国情报监控法院裁判：联邦调查局部分数据检索程序不符合法律要求，上诉裁判缩小认定范围",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "f3449fcf073e300b23ab",
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
       "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
@@ -335,18 +347,6 @@
       "published_at": "2026-12-22T13:50:58-05:00",
       "date_kind": "published",
       "title_zh": "德国警方调查一名涉嫌利用人工智能建立非法毒品交易平台的未成年人",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "a9486fa21102262b1528",
-      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
-      "url": "https://therecord.media/uk-labor-party-data-breach",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-22T17:44:19.079000+00:00",
-      "date_kind": "published",
-      "title_zh": "英国工党确认部分党员及支持者个人信息在网络安全事件中遭访问，已向监管部门报告",
       "translation_model": "assistant-zh-v1"
     }
   ],
