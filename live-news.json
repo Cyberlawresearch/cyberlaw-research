@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24T13:17:23.423025+00:00",
+  "checked_at": "2026-12-24T14:16:43.742309+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "a71864a518900ff6a13f",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-24T09:00:43-05:00",
+      "date_kind": "published",
+      "title_zh": "日本肯德基称第三方云服务遭入侵，最多约1745万名会员信息可能泄露（调查范围）",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "cd3ab7a2324ceb2c0fff",
       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
@@ -314,6 +326,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "8d6fb431b6771e507464",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-23",
+      "date_kind": "published",
+      "title_zh": "卡西欧称外部服务商Yotpo遭入侵，约135万条客户信息可能泄露",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "f3449fcf073e300b23ab",
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
       "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
@@ -323,30 +347,6 @@
       "published_at": "2026-12-22T17:32:06-05:00",
       "date_kind": "published",
       "title_zh": "日本损保公司Sompo Japan披露外部服务商数据事件，最多约2757万条记录可能泄露",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f3f81b378d71d086fc07",
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-22T16:25:12-05:00",
-      "date_kind": "published",
-      "title_zh": "澳大利亚技术分销商Dicker Data披露微软云服务合作伙伴管理环境遭入侵",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "93602a7abf7a5d91c946",
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "人工智能治理",
-      "published_at": "2026-12-22T13:50:58-05:00",
-      "date_kind": "published",
-      "title_zh": "德国警方调查一名涉嫌利用人工智能建立非法毒品交易平台的未成年人",
       "translation_model": "assistant-zh-v1"
     }
   ],
