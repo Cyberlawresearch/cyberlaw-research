@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "base_main_sha": "0fd6e3e8019c2a5533c365989e789710d5a15a8d",
-  "phase": "verified",
+  "phase": "publishing",
   "publication_ready": true,
   "items": [
     {
@@ -269,12 +269,18 @@
   },
   "last_error": null,
   "next_actions": [
-    "写入正文、首页、归档；对应部署及公开回读"
+    "等待当前提交Pages并回读正文、首页、归档及来源"
   ],
   "updated_at": "2026-12-24T01:01:13.397Z",
   "deduplication": "逐期对照12月17—23日全部七期正文；美中延期由12月18日仅原则延期变为有具体日期，S.6088新增总统审议及决策日期，其他均为独立新事项。",
   "source_verification": "所有原始/权威新闻来源实际打开；澳洲两份官方公告网页工具完整核验，云环境直连403或超时，保留正式公告链接及后续公开诊断。Reuters原站直连401，改用已实读的授权转载，非改事实；来源均具体对应。",
   "issue": 107,
   "news_count": 11,
-  "final_sweep_at": "2026-12-24T01:01:13.397Z"
+  "final_sweep_at": "2026-12-24T01:01:13.397Z",
+  "publication_attempt": {
+    "time": "2026-12-24T01:01:51.799Z",
+    "phase": "main_written_waiting_pages",
+    "commit": "c5c93becc24bd3f64f269fc0af813043bbf0fb1e",
+    "files_written": 3
+  }
 }
