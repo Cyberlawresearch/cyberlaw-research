@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24T17:19:23.231820+00:00",
+  "checked_at": "2026-12-24T18:21:53.834095+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "8ad9ea81aecbffe15a03",
+      "title": "Trump to sign chip export controls into law 'soon,' NBC News reports",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "芯片与算力",
+      "published_at": "2026-12-24T17:56:42+00:00",
+      "date_kind": "published",
+      "title_zh": "特朗普接受NBC采访称将很快签署芯片出口管制法案",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "1caf1debdf4e98cc28bc",
       "title": "广西财政统筹逾26亿元支持人工智能及新一代信息技术产业发展",
@@ -239,18 +251,6 @@
       "published_at": "2026-12-23T18:12:10+00:00",
       "date_kind": "published",
       "title_zh": "帕洛阿尔托网络公司拟收购Terra Security，扩展人工智能安全业务",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ea3c99941afff53bdecf",
-      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-      "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "芯片与算力",
-      "published_at": "2026-12-23T17:47:15+00:00",
-      "date_kind": "published",
-      "title_zh": "路透社：美国芯片出口管制法案已呈交总统，决策期限据报为2027年1月1日",
       "translation_model": "assistant-zh-v1"
     },
     {
