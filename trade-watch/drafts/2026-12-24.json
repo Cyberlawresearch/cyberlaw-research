@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "base_main_sha": "0fd6e3e8019c2a5533c365989e789710d5a15a8d",
-  "phase": "publishing",
+  "phase": "published_source_diagnostics_incomplete",
   "publication_ready": true,
   "items": [
     {
@@ -267,20 +267,33 @@
     "USA": "国会、白宫、BIS、CBP、Federal Register，新增进口商阶段执行和北美挂车、韩国钢管",
     "Mexico": "美国商务部厢式挂车AD/CVD终裁"
   },
-  "last_error": null,
+  "last_error": {
+    "stage": "source diagnostics",
+    "run_id": 51479569923,
+    "job_id": 159088545780,
+    "message": "The operation was canceled; source link check timed out, no artifact",
+    "at": "2026-12-24T01:17:22.004Z",
+    "retry_count": 0
+  },
   "next_actions": [
-    "等待当前提交Pages并回读正文、首页、归档及来源"
+    "保持发布；后续巡检复核来源连通性，不改原始链接或任务"
   ],
-  "updated_at": "2026-12-24T01:01:13.397Z",
+  "updated_at": "2026-12-24T01:17:22.004Z",
   "deduplication": "逐期对照12月17—23日全部七期正文；美中延期由12月18日仅原则延期变为有具体日期，S.6088新增总统审议及决策日期，其他均为独立新事项。",
   "source_verification": "所有原始/权威新闻来源实际打开；澳洲两份官方公告网页工具完整核验，云环境直连403或超时，保留正式公告链接及后续公开诊断。Reuters原站直连401，改用已实读的授权转载，非改事实；来源均具体对应。",
   "issue": 107,
   "news_count": 11,
   "final_sweep_at": "2026-12-24T01:01:13.397Z",
   "publication_attempt": {
-    "time": "2026-12-24T01:01:51.799Z",
-    "phase": "main_written_waiting_pages",
+    "time": "2026-12-24T01:17:22.004Z",
+    "phase": "published_source_diagnostics_incomplete",
     "commit": "c5c93becc24bd3f64f269fc0af813043bbf0fb1e",
-    "files_written": 3
+    "files_written": 3,
+    "pages_run": 51478505150,
+    "pages_status": "success",
+    "guard_run": 51479569876,
+    "guard_status": "success",
+    "source_run": 51479569923,
+    "source_status": "cancelled at 8-minute timeout; no diagnostic artifact; 21 links DOM matches, factual verification done independently, Australian two notices accessible through web reader but shell connection timed out"
   }
 }
