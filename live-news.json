@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24T05:20:51.417296+00:00",
+  "checked_at": "2026-12-24T06:22:56.740152+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "2a5881f442d898bdb51e",
+      "title": "《辽宁省未成年人保护条例》2027年2月1日起施行",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754055.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-24T14:17:47+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "7e9e51bec26640cb469a",
       "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
@@ -218,16 +228,6 @@
       "date_kind": "published",
       "title_zh": "游戏平台itch.io披露旧服务器数据泄露，涉及2015年4月前注册的账户",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f6ee6d354cef5bed5973",
-      "title": "进一步规范网络餐饮服务经营行为 五起“幽灵外卖”典型案例公布",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753671.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-23T19:22:04+08:00",
-      "date_kind": "published"
     },
     {
       "id": "0abda17ccc7f50053c94",
