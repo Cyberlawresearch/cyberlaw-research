@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24T01:20:35.217601+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-24T01:21:26.087452+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 2,
   "items": [
     {
       "id": "656d3264fca01787b536",
@@ -16,16 +16,14 @@
       "date_kind": "published"
     },
     {
-      "id": "869fc3541a47a485ce8c",
-      "title": "US Energy Department proposes rule to restrict foreign equipment on power grid",
-      "url": "https://www.reuters.com/legal/litigation/us-energy-department-proposes-rule-restrict-foreign-equipment-power-grid-2026-12-23/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "网络安全",
-      "published_at": "2026-12-23T21:42:29+00:00",
-      "date_kind": "published",
-      "title_zh": "美国能源部拟对外国生产的大电网设备及相关软件交易实施安全审查",
-      "translation_model": "assistant-zh-v1"
+      "id": "e9de73f7f78de2081870",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-23T22:19:38+00:00",
+      "date_kind": "published"
     },
     {
       "id": "31a63791d215f8791db1",
@@ -88,18 +86,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "ea3c99941afff53bdecf",
-      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-      "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "芯片与算力",
-      "published_at": "2026-12-23T17:47:15+00:00",
-      "date_kind": "published",
-      "title_zh": "路透社：美国芯片出口管制法案已呈交总统，决策期限据报为2027年1月1日",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "97f29dd5695c59fe0b20",
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
@@ -156,6 +142,36 @@
       "date_kind": "published"
     },
     {
+      "id": "56ad722ddc41c39f8082",
+      "title": "2026人工智能赋能产业发展暨龙粤产业合作交流大会在哈尔滨开幕",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753711.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-23T22:02:30+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "a47d002bb0a2e7606791",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-23T08:54:39-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "c231f62fa3408ae2ca4c",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source": "美国CISA",
+      "source_id": "cisa-alerts",
+      "category": "网络安全",
+      "published_at": "2026-12-23T12:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "f6ee6d354cef5bed5973",
       "title": "进一步规范网络餐饮服务经营行为 五起“幽灵外卖”典型案例公布",
       "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753671.shtml",
@@ -176,28 +192,14 @@
       "date_kind": "published"
     },
     {
-      "id": "328de0533d0b7923fee0",
-      "title": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
-      "url": "https://www.reuters.com/legal/litigation/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-2026-12-23/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "网络安全",
-      "published_at": "2026-12-23T09:06:08+00:00",
-      "date_kind": "published",
-      "title_zh": "葡萄牙启动网络危机协调机构警戒模式，应对人工智能相关网络攻击激增",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "6a0fa64e5fdcde6fff36",
-      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "出口管制与科技竞争",
-      "published_at": "2026-12-23T08:40:18+00:00",
-      "date_kind": "published",
-      "title_zh": "路透社援引知情人士：中国考虑扩大稀土出口管制回应美国芯片法案，尚无正式决定",
-      "translation_model": "assistant-zh-v1"
+      "id": "0abda17ccc7f50053c94",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-23T05:40:05-05:00",
+      "date_kind": "published"
     },
     {
       "id": "ed217881b6db912ab038",
@@ -210,18 +212,6 @@
       "date_kind": "published"
     },
     {
-      "id": "00d93fb0fda295f107a2",
-      "title": "Singapore places financial sector on heightened alert as cyberattacks rise",
-      "url": "https://www.reuters.com/legal/government/singapores-mas-places-financial-sector-heightened-alert-cyberattacks-rise-2026-12-23/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "网络安全",
-      "published_at": "2026-12-23T07:29:01+00:00",
-      "date_kind": "published",
-      "title_zh": "新加坡上调全国网络威胁警戒级别，金管局再次敦促金融机构加强安全监测和防护",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "c579ff44ca1e834f878b",
       "title": "哈萨克斯坦拟加强境外电商平台监管 破解跨境网购维权难题",
       "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753478.shtml",
@@ -230,28 +220,6 @@
       "category": "平台与数字竞争",
       "published_at": "2026-12-23T15:09:30+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "fa1e62d8365c4467549e",
-      "title": "截至10月 我国已有1245款生成式人工智能服务完成备案",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753492.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-23T14:58:39+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "88f4628d38a7b1817c1c",
-      "title": "US court finds FBI violated domestic surveillance rules",
-      "url": "https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-22T23:01:47+00:00",
-      "date_kind": "published",
-      "title_zh": "美国公开外国情报监控法院裁判：联邦调查局部分数据检索程序不符合法律要求，上诉裁判缩小认定范围",
-      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "f3449fcf073e300b23ab",
@@ -302,18 +270,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "ee67c083614d50b5cd5d",
-      "title": "Trump bets old laws can contain new AI threats",
-      "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
-      "source": "Axios",
-      "source_id": "axios",
-      "category": "人工智能治理",
-      "published_at": "2026-12-22T17:12:23+00:00",
-      "date_kind": "published",
-      "title_zh": "白宫网站公布人工智能工作组备忘录，主张协调执行现行联邦法律，保留新增规则的可能",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "e20c2abcfe640c782902",
       "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
       "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
@@ -324,6 +280,16 @@
       "date_kind": "published",
       "title_zh": "英国首相在人工智能内阁委员会会议上要求加快应对人工智能相关网络安全风险",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2b58a55869d5c2f8abc9",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-22T10:36:47-05:00",
+      "date_kind": "published"
     },
     {
       "id": "270bce885997760a564f",
@@ -348,13 +314,33 @@
       "date_kind": "published",
       "title_zh": "俄罗斯多家大型连锁药房因疑似网络攻击暂停部分业务",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "fd11a2c641581e401db4",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-22T13:33:18+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "0d65e7d824b2f9f2beab",
+      "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "source": "美国联邦贸易委员会",
+      "source_id": "ftc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-22T07:00:00-05:00",
+      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 22,
-    "pending": 0,
+    "translated": 15,
+    "pending": 7,
     "error": null
   }
 }
