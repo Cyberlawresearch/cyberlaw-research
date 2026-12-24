@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "base_main_sha": "0fd6e3e8019c2a5533c365989e789710d5a15a8d",
-  "phase": "researching",
+  "phase": "source_review",
   "publication_ready": false,
   "items": [
     {
@@ -133,6 +133,75 @@
           "https://dgtr.gov.in/sites/default/files/2026-12/Notification%20of%20PUC%20PCN%20Al%20Extrusion%2023.12.2026.pdf"
         ]
       ]
+    },
+    {
+      "id": "us-trailers",
+      "jurisdiction": "美国、加拿大、墨西哥、中国",
+      "authority": "美国商务部国际贸易管理局",
+      "date": "2026-12-23",
+      "title": "美国公布加拿大、墨西哥厢式挂车贸易救济终裁，重申中国组件申报要求",
+      "stage": "商务部肯定终裁；损害终裁及税令待定",
+      "rating": 5,
+      "facts": "12月23日《联邦公报》刊登加拿大厢式挂车及组件反倾销终裁，Manac等及其他企业幅度38.32%，两家不合作企业52.16%；墨西哥同类产品反倾销幅度6.02%至79.92%，反补贴幅度2.53%至47.15%。加拿大终裁重申含中国来源涉案组件的相关货物应按第三国案件编号C-122-218、A-122-219申报，中国组件部分及与其同一提单进境的部件适用中国双反措施。",
+      "scope": "涉案厢式挂车、组件及北美组装供应链。",
+      "impact": "在北美生产的企业应保留组件产地、采购、装配和报关记录，按具体企业幅度及海关指令核算保证金，不以最终装配地或优惠原产资格推定双反不适用。",
+      "deadline": "12月23日公布；美国国际贸易委员会在商务部终裁后45日内作出损害终裁。",
+      "sources": [
+        [
+          "加拿大反倾销终裁（联邦公报第85326页起）",
+          "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/FR-2026-12-23.pdf#page=152"
+        ],
+        [
+          "墨西哥反倾销终裁（第85316页起）",
+          "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/FR-2026-12-23.pdf#page=142"
+        ],
+        [
+          "墨西哥反补贴终裁（第85304页起）",
+          "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/FR-2026-12-23.pdf#page=130"
+        ]
+      ]
+    },
+    {
+      "id": "au-window-doors",
+      "jurisdiction": "澳大利亚、中国",
+      "authority": "澳大利亚贸易救济委员会",
+      "date": "2026-12-23",
+      "title": "澳大利亚部分终止中国铝合金门窗反倾销和反补贴调查",
+      "stage": "部分终止决定，其他出口商调查继续",
+      "rating": 4,
+      "facts": "澳大利亚贸易救济委员会发布2026/187和2026/188号通知，认定Altop Façade未倾销，终止对其反倾销调查；认定Altop等六家列名出口商及其余残余出口商的补贴幅度不超过微量标准，终止对这些出口商的反补贴调查。其余调查仍提交部长处理。",
+      "scope": "中国输澳涉案铝合金门窗及相关框架、组件，不含幕墙产品。",
+      "impact": "供应商及进口商须核对具体出口商是否属于终止范围、确定产品规格，并区分反倾销与反补贴两类决定；不能据部分终止认定所有门窗免税。",
+      "deadline": "12月23日公告；申请方可以在公布后30日内申请复审；剩余调查最终报告原定12月23日。",
+      "sources": [
+        [
+          "澳大利亚TRN 2026/187反倾销部分终止",
+          "https://www.industry.gov.au/sites/default/files/atrc/public-record/2026-12/691-843-notice-atrc-trn-2026-187-termination-of-part-of-a-dumping-investigation-no-691.pdf"
+        ],
+        [
+          "澳大利亚TRN 2026/188反补贴部分终止",
+          "https://www.industry.gov.au/sites/default/files/atrc/public-record/2026-12/691-844-notice-atrc-trn-2026-188-termination-of-part-of-a-subsidy-investigation-no-691.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "us-kr-steel-pipe",
+      "jurisdiction": "美国、韩国",
+      "authority": "美国商务部国际贸易管理局",
+      "date": "2026-12-23",
+      "title": "美国对韩国圆形焊接非合金钢管复审初裁，企业幅度0.73%至8.05%",
+      "stage": "行政复审初裁，部分企业撤回复审",
+      "rating": 3,
+      "facts": "12月23日美国商务部公布韩国圆形焊接非合金钢管2024年11月1日至2025年10月31日反倾销复审初裁，Hyundai Steel Pipe为0.73%，Husteel为8.05%，未单独审查的六家企业为4.39%；另对没有可复审暂停清算进口记录的13家企业终止本轮复审。",
+      "scope": "韩国涉案钢管生产商、进口商及在韩生产的供应链企业。",
+      "impact": "按具体供应商区分本轮审查结果与现行现金保证金率，保留进境及交易记录；新幅度为初步结果，并非对中国钢管或所有韩国钢管直接加征的新税率。",
+      "deadline": "公布后21日内提交案情陈述，反驳意见在其后5日内；听证申请在公布后30日内。",
+      "sources": [
+        [
+          "美国联邦公报：韩国钢管复审初裁（第85313页起）",
+          "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/FR-2026-12-23.pdf#page=139"
+        ]
+      ]
     }
   ],
   "coverage": {
@@ -143,11 +212,14 @@
     "UK": "TRA当日案卷巡视；挖掘机复审时间表更新待核具体日期",
     "EU": "委员会贸易动态、EUR-Lex及Reuters，未发现超前7期的重大新对华措施",
     "Japan": "METI及媒体；远程算力政策前期已刊，镓执法与日企相关",
-    "Korea": "MOTIR、korea.kr，12/23海外技术壁垒协作非新管制；美国对韩钢管复审待整理"
+    "Korea": "MOTIR官方巡视及美国对韩国钢管复审；无新半导体许可规则",
+    "Australia": "ATRC 691案官方公示、2026/187及188原文",
+    "USA": "国会、白宫、BIS、CBP、Federal Register，新增进口商阶段执行和北美挂车、韩国钢管",
+    "Mexico": "美国商务部厢式挂车AD/CVD终裁"
   },
   "last_error": null,
   "next_actions": [
-    "按法域巡视、核验、近7期去重及终扫"
+    "近七期事件去重、逐条链接复核、终扫"
   ],
-  "updated_at": "2026-12-24T00:57:54.937Z"
+  "updated_at": "2026-12-24T00:58:22.902Z"
 }
