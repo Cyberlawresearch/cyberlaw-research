@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T23:18:17.897571+00:00",
+  "checked_at": "2026-12-24T00:21:22.691124+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "656d3264fca01787b536",
+      "title": "自媒体原创遭恶意投诉后被封号 法院判定平台应担责",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753873.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-24T08:09:26+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "31a63791d215f8791db1",
       "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
@@ -176,6 +186,18 @@
       "date_kind": "published"
     },
     {
+      "id": "00d93fb0fda295f107a2",
+      "title": "Singapore places financial sector on heightened alert as cyberattacks rise",
+      "url": "https://www.reuters.com/legal/government/singapores-mas-places-financial-sector-heightened-alert-cyberattacks-rise-2026-12-23/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "网络安全",
+      "published_at": "2026-12-23T07:29:01+00:00",
+      "date_kind": "published",
+      "title_zh": "新加坡上调全国网络威胁警戒级别，金管局再次敦促金融机构加强安全监测和防护",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "c579ff44ca1e834f878b",
       "title": "哈萨克斯坦拟加强境外电商平台监管 破解跨境网购维权难题",
       "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753478.shtml",
@@ -193,16 +215,6 @@
       "source_id": "cns-scroll",
       "category": "人工智能治理",
       "published_at": "2026-12-23T14:58:39+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "bd73f5428c7f2cb9cc9f",
-      "title": "两部门：开展数据赋能服务业扩能提质行动",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753423.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-23T13:49:15+08:00",
       "date_kind": "published"
     },
     {
@@ -335,18 +347,6 @@
       "published_at": "2026-12-22T07:00:00-05:00",
       "date_kind": "published",
       "title_zh": "美国联邦贸易委员会联合两州起诉Roblox及其首席执行官，指控其儿童安全措施存在误导并侵犯儿童隐私",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "97eea15811601cbf02ef",
-      "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
-      "source": "美国联邦贸易委员会",
-      "source_id": "ftc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-22T07:00:00-05:00",
-      "date_kind": "published",
-      "title_zh": "美国联邦贸易委员会向四家应用和网站运营商发函，警示其数据收集使用可能违反儿童隐私保护规定",
       "translation_model": "assistant-zh-v1"
     }
   ],
