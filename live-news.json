@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24T00:21:22.691124+00:00",
+  "checked_at": "2026-12-24T01:20:35.217601+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -14,6 +14,18 @@
       "category": "平台与数字竞争",
       "published_at": "2026-12-24T08:09:26+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "869fc3541a47a485ce8c",
+      "title": "US Energy Department proposes rule to restrict foreign equipment on power grid",
+      "url": "https://www.reuters.com/legal/litigation/us-energy-department-proposes-rule-restrict-foreign-equipment-power-grid-2026-12-23/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "网络安全",
+      "published_at": "2026-12-23T21:42:29+00:00",
+      "date_kind": "published",
+      "title_zh": "美国能源部拟对外国生产的大电网设备及相关软件交易实施安全审查",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "31a63791d215f8791db1",
@@ -73,6 +85,18 @@
       "published_at": "2026-12-23T18:12:10+00:00",
       "date_kind": "published",
       "title_zh": "帕洛阿尔托网络公司拟收购Terra Security，扩展人工智能安全业务",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "ea3c99941afff53bdecf",
+      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+      "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "芯片与算力",
+      "published_at": "2026-12-23T17:47:15+00:00",
+      "date_kind": "published",
+      "title_zh": "路透社：美国芯片出口管制法案已呈交总统，决策期限据报为2027年1月1日",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -218,18 +242,6 @@
       "date_kind": "published"
     },
     {
-      "id": "6fcb167835b4d6ab4940",
-      "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
-      "url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "芯片与算力",
-      "published_at": "2026-12-22T23:33:47+00:00",
-      "date_kind": "published",
-      "title_zh": "特朗普称正在审阅美国芯片出口管制法案，尚未表明是否签署",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "88f4628d38a7b1817c1c",
       "title": "US court finds FBI violated domestic surveillance rules",
       "url": "https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/",
@@ -335,18 +347,6 @@
       "published_at": "2026-12-22T14:15:00+00:00",
       "date_kind": "published",
       "title_zh": "俄罗斯多家大型连锁药房因疑似网络攻击暂停部分业务",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "0d65e7d824b2f9f2beab",
-      "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
-      "source": "美国联邦贸易委员会",
-      "source_id": "ftc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-22T07:00:00-05:00",
-      "date_kind": "published",
-      "title_zh": "美国联邦贸易委员会联合两州起诉Roblox及其首席执行官，指控其儿童安全措施存在误导并侵犯儿童隐私",
       "translation_model": "assistant-zh-v1"
     }
   ],
