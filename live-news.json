@@ -1,18 +1,38 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24T08:42:03.349048+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-24T09:19:26.488118+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
     {
-      "id": "24a254fa1e43bd60b9b4",
-      "title": "坚决反对！中国贸促会回应美国国会审议通过《2026年出口管制现代化法案》",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754149.shtml",
+      "id": "8cfb8dcbdf7ffb14d333",
+      "title": "广东：到2028年底规上工业企业实现AI应用全覆盖",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754190.shtml",
       "source": "中国新闻网",
       "source_id": "cns-scroll",
-      "category": "芯片与算力",
-      "published_at": "2026-12-24T16:19:37+08:00",
+      "category": "人工智能",
+      "published_at": "2026-12-24T17:02:32+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "e2faa6cc2b859aef6043",
+      "title": "安徽加强未来产业立法研究 推动涉外法律服务更可及",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754174.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "法律政策",
+      "published_at": "2026-12-24T17:01:22+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "67ee7467305ab6e1b538",
+      "title": "广西加快构建“北上广研发+广西集成+东盟应用”科创新路径",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-24/10754167.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "数据跨境",
+      "published_at": "2026-12-24T17:00:26+08:00",
       "date_kind": "published"
     },
     {
@@ -30,8 +50,8 @@
       "title": "是否希望美国总统特朗普否决AI芯片法案？中国外交部回应",
       "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754113.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "芯片与算力",
+      "source_id": "cns-scroll",
+      "category": "出口管制",
       "published_at": "2026-12-24T15:36:30+08:00",
       "date_kind": "published"
     },
@@ -66,24 +86,16 @@
       "date_kind": "published"
     },
     {
-      "id": "8c58a0fd62e14f997da9",
-      "title": "广州为AI立法 明年起实施",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-24/10753968.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-24T10:13:12+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "7bb306b39fffad19cbdc",
-      "title": "美收紧芯片出口管制得不偿失",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "芯片与算力",
-      "published_at": "2026-12-24T09:49:12+08:00",
-      "date_kind": "published"
+      "id": "2a6ffe8affe367ecc848",
+      "title": "Data breach at South Korean power corp leads to leak of classified military documents",
+      "url": "https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "网络安全",
+      "published_at": "2026-12-24T02:10:21+00:00",
+      "date_kind": "published",
+      "title_zh": "韩国电力公社确认网络安全事件导致军事机密文件泄露",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e9de73f7f78de2081870",
@@ -95,6 +107,18 @@
       "published_at": "2026-12-23T22:19:38+00:00",
       "date_kind": "published",
       "title_zh": "OpenAI首席执行官奥尔特曼呼吁美国设立联邦人工智能安全监管机构，重点监管可能造成灾难性危害的前沿系统",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "869fc3541a47a485ce8c",
+      "title": "US Energy Department proposes rule to restrict foreign equipment on power grid",
+      "url": "https://www.reuters.com/legal/litigation/us-energy-department-proposes-rule-restrict-foreign-equipment-power-grid-2026-12-23/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "网络安全",
+      "published_at": "2026-12-23T21:42:29+00:00",
+      "date_kind": "published",
+      "title_zh": "美国能源部拟对外国生产的大电网设备及相关软件交易实施安全审查",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -158,6 +182,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "ea3c99941afff53bdecf",
+      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+      "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "芯片与算力",
+      "published_at": "2026-12-23T17:47:15+00:00",
+      "date_kind": "published",
+      "title_zh": "路透社：美国芯片出口管制法案已呈交总统，决策期限据报为2027年1月1日",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "97f29dd5695c59fe0b20",
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
@@ -206,16 +242,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "c231f62fa3408ae2ca4c",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
       "id": "0abda17ccc7f50053c94",
       "title": "Financial services giant Voya discloses data breach affecting advisors",
       "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
@@ -225,6 +251,54 @@
       "published_at": "2026-12-23T05:40:05-05:00",
       "date_kind": "published",
       "title_zh": "美国金融服务公司Voya披露数据泄露，涉及数千名金融顾问个人信息",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "328de0533d0b7923fee0",
+      "title": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
+      "url": "https://www.reuters.com/legal/litigation/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-2026-12-23/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "网络安全",
+      "published_at": "2026-12-23T09:06:08+00:00",
+      "date_kind": "published",
+      "title_zh": "葡萄牙启动网络危机协调机构警戒模式，应对人工智能相关网络攻击激增",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "6a0fa64e5fdcde6fff36",
+      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "出口管制与科技竞争",
+      "published_at": "2026-12-23T08:40:18+00:00",
+      "date_kind": "published",
+      "title_zh": "路透社援引知情人士：中国考虑扩大稀土出口管制回应美国芯片法案，尚无正式决定",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "00d93fb0fda295f107a2",
+      "title": "Singapore places financial sector on heightened alert as cyberattacks rise",
+      "url": "https://www.reuters.com/legal/government/singapores-mas-places-financial-sector-heightened-alert-cyberattacks-rise-2026-12-23/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "网络安全",
+      "published_at": "2026-12-23T07:29:01+00:00",
+      "date_kind": "published",
+      "title_zh": "新加坡上调全国网络威胁警戒级别，金管局再次敦促金融机构加强安全监测和防护",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "88f4628d38a7b1817c1c",
+      "title": "US court finds FBI violated domestic surveillance rules",
+      "url": "https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-22T23:01:47+00:00",
+      "date_kind": "published",
+      "title_zh": "美国公开外国情报监控法院裁判：联邦调查局部分数据检索程序不符合法律要求，上诉裁判缩小认定范围",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -274,73 +348,13 @@
       "date_kind": "published",
       "title_zh": "英国工党确认部分党员及支持者个人信息在网络安全事件中遭访问，已向监管部门报告",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "2b58a55869d5c2f8abc9",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-22T10:36:47-05:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "fd11a2c641581e401db4",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-22T13:33:18+00:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "97eea15811601cbf02ef",
-      "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
-      "source": "美国联邦贸易委员会",
-      "source_id": "ftc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-22T07:00:00-05:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "0d65e7d824b2f9f2beab",
-      "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
-      "source": "美国联邦贸易委员会",
-      "source_id": "ftc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-22T07:00:00-05:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "628b89e666b4204a75a1",
-      "title": "Justice Department Files Statement of Interest Explaining that Seed Patents Do Not Shield Anticompetitive Conduct from Antitrust Scrutiny",
-      "url": "https://www.justice.gov/opa/pr/justice-department-files-statement-interest-explaining-seed-patents-do-not-shield",
-      "source": "美国司法部反垄断局",
-      "source_id": "doj-atr",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "a05aa314a345085b0625",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 15,
-    "pending": 7,
+    "translated": 22,
+    "pending": 0,
     "error": null
   }
 }
