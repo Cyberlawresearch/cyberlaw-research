@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24T02:22:49.597928+00:00",
+  "checked_at": "2026-12-24T03:25:08.748925+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "3496a8f4ab6ce42ffef1",
+      "title": "民营企业参与重大项目能投啥、怎么投、咋保障 一组问答来详解",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754005.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-24T11:08:39+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "8c58a0fd62e14f997da9",
       "title": "广州为AI立法 明年起实施",
@@ -254,16 +264,6 @@
       "date_kind": "published",
       "title_zh": "路透社援引知情人士：中国考虑扩大稀土出口管制回应美国芯片法案，尚无正式决定",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ed217881b6db912ab038",
-      "title": "中国商务部对两家在华日资企业作出行政处罚",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753552.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "出口管制与科技竞争",
-      "published_at": "2026-12-23T16:09:02+08:00",
-      "date_kind": "published"
     },
     {
       "id": "00d93fb0fda295f107a2",
