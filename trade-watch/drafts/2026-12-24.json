@@ -3,11 +3,80 @@
   "base_main_sha": "0fd6e3e8019c2a5533c365989e789710d5a15a8d",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "us-cn-truce",
+      "jurisdiction": "美国、中国",
+      "authority": "美国财政部、美国贸易代表办公室",
+      "date": "2026-12-23",
+      "title": "美方宣布中美经贸休战安排延长六个月至2027年7月10日",
+      "stage": "美方宣布达成延期安排，实施文件待核",
+      "rating": 5,
+      "facts": "路透社12月23日报道，美国财政部长贝森特和贸易代表格里尔当天宣布，原定2027年1月10日届满的中美休战安排将延至7月10日。美方高级官员称，此次延期不包括先进芯片出口管制法案。中方商务部12月17日此前已表示将落实联合安排进一步延期，但尚未公布新的截止日。",
+      "scope": "中美部分关税及非关税措施暂停安排、关键矿产供应。",
+      "impact": "企业可据此调整上半年合同与物流预期，但须核对双方具体实施公告、各税号的现行附加税率及豁免期限；不能据延期认定先进芯片及算力许可自动放宽。",
+      "deadline": "原定2027年1月10日届满；美方宣布延至7月10日。",
+      "sources": [
+        [
+          "路透社：12月23日延期报道",
+          "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+        ],
+        [
+          "商务部：12月17日发布会",
+          "https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y17r/index.html"
+        ]
+      ]
+    },
+    {
+      "id": "us-chip-presentment",
+      "jurisdiction": "美国",
+      "authority": "国会、白宫",
+      "date": "2026-12-23",
+      "title": "美国芯片出口管制法案进入总统审议期，路透称1月1日为决策期限",
+      "stage": "国会两院通过，尚无签署或否决记录",
+      "rating": 5,
+      "facts": "路透社12月23日援引国会记录称，S.6088于12月21日呈交总统，按美国宪法十日（不计星期日）的规则，决策期限为2027年1月1日。特朗普在采访中表示倾向仅限制英伟达最先进芯片，仍未说明是否签署。正式送审文本第2节拟增加第1758A条，要求有关受覆盖芯片许可批准前至少15日向国会相关委员会提交申请及拟发许可证；该程序不是国会逐项批准。",
+      "scope": "受覆盖先进计算芯片、许可审批、境外算力和半导体设备供应。",
+      "impact": "企业应分别核对新许可申请与已批准许可的实际条件，评估新申请时间、合同交货和供应风险；目前不能以法案替代现行EAR规定。",
+      "deadline": "据路透报道，2027年1月1日为总统决策期限；后续法律公布与实施待定。",
+      "sources": [
+        [
+          "路透社：总统决策期限及法案状态",
+          "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/"
+        ],
+        [
+          "美国政府出版局：S.6088送审文本",
+          "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+        ]
+      ]
+    },
+    {
+      "id": "cn-gallium-penalty",
+      "jurisdiction": "中国、日本",
+      "authority": "中国商务部",
+      "date": "2026-12-23",
+      "title": "商务部处罚两家未经许可出口金属镓的在华日资企业",
+      "stage": "行政处罚决定已作出",
+      "rating": 5,
+      "facts": "商务部12月23日披露，信越（长汀）科技有限公司、赣州三德稀土产业有限公司因规避中国出口管制、未经许可大量出口管制物项金属镓，被责令停止违法行为、没收违法所得，并分别被罚约4.45亿元、7355.18万元。两案已履行告知、陈述申辩及听证程序。商务部明确案件针对个别违法企业，不影响中日正常经贸往来。",
+      "scope": "金属镓出口商、贸易商及半导体材料采购链。",
+      "impact": "出口前核对两用物项管制范围、许可证及实际货物和最终用户信息，保留报关和履约记录；境内外资企业同样受中国出口管制法约束。",
+      "deadline": "12月23日官方披露；非新的普遍对日出口禁令。",
+      "sources": [
+        [
+          "商务部：两起行政处罚案答记者问",
+          "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ee50c59727b443b3baf722ca3b37a98d.html"
+        ]
+      ]
+    }
+  ],
+  "coverage": {
+    "US": "国会、白宫、BIS、Federal Register、USTR巡视，确认送审、经贸延期报道",
+    "China": "商务部核验处罚及前期经贸安排"
+  },
   "last_error": null,
   "next_actions": [
     "按法域巡视、核验、近7期去重及终扫"
   ],
-  "updated_at": "2026-12-24T00:56:07.463Z"
+  "updated_at": "2026-12-24T00:57:00.009Z"
 }
