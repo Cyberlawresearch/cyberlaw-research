@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "base_main_sha": "0fd6e3e8019c2a5533c365989e789710d5a15a8d",
-  "phase": "deduplication_complete",
+  "phase": "source_verified",
   "publication_ready": false,
   "items": [
     {
@@ -18,8 +18,8 @@
       "deadline": "原定2027年1月10日届满；美方宣布延至7月10日。",
       "sources": [
         [
-          "路透社：12月23日延期报道",
-          "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+          "路透社：12月23日延期报道（转载）",
+          "https://wtvbam.com/2026/12/23/us-and-china-agree-on-6-month-extension-of-busan-trade-pact/"
         ],
         [
           "商务部：12月17日发布会",
@@ -41,16 +41,16 @@
       "deadline": "据路透报道，2027年1月1日为总统决策期限；后续法律公布与实施待定。",
       "sources": [
         [
-          "路透社：总统决策期限及法案状态",
-          "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/"
+          "路透社：总统决策期限及法案状态（转载）",
+          "https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711"
         ],
         [
           "美国政府出版局：S.6088送审文本",
           "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
         ],
         [
-          "路透社：稀土政策讨论（未获官方确认）",
-          "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+          "路透社：稀土政策讨论（转载，未获官方确认）",
+          "https://wdez.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
         ]
       ]
     },
@@ -212,6 +212,29 @@
       ]
     },
     {
+      "id": "uk-excavators",
+      "jurisdiction": "英国、中国",
+      "authority": "英国贸易救济局",
+      "date": "2026-12-23",
+      "title": "英国更新两宗中国挖掘机新出口商复审时间表",
+      "stage": "复审程序更新，非新税率",
+      "rating": 3,
+      "facts": "英国贸易救济局于12月23日发布NE0095、NE0096两案更新后的外部时间表。两案申请人均为Liebherr Machinery Dalian Co., Ltd.，涉及商品税号8429521000。复审于10月15日启动，书面材料截止12月18日；预计2027年1月发布核查报告、3月提出最终建议。时间表为参考安排，不具法律约束力。",
+      "scope": "涉案中国挖掘机出口商及英国进口商。",
+      "impact": "企业应按复审程序继续保存销售和生产证明，等待核查及正式决定；不能以新出口商复审已启动或时间表更新作为适用单独较低税率的依据。",
+      "deadline": "预计2027年1月核查报告、3月最终建议。",
+      "sources": [
+        [
+          "英国TRA：NE0095更新日程",
+          "https://public-file.trade-remedies.service.gov.uk/case/ne0095/submission/1372"
+        ],
+        [
+          "英国TRA：NE0096更新日程",
+          "https://public-file.trade-remedies.service.gov.uk/case/ne0096/submission/1373"
+        ]
+      ]
+    },
+    {
       "id": "us-kr-steel-pipe",
       "jurisdiction": "美国、韩国",
       "authority": "美国商务部国际贸易管理局",
@@ -236,7 +259,7 @@
     "China": "商务部核验处罚及前期经贸安排",
     "Canada": "CBSA、CITT；12/22胶合板损害裁定",
     "India": "DGTR，铝挤压调查通知",
-    "UK": "TRA当日案卷巡视；挖掘机复审时间表更新待核具体日期",
+    "UK": "TRA NE0095/NE0096两案12月23日纳入更新；实际下载两份DOCX核验日程",
     "EU": "委员会贸易动态、EUR-Lex及Reuters，未发现超前7期的重大新对华措施",
     "Japan": "METI及媒体；远程算力政策前期已刊，镓执法与日企相关",
     "Korea": "MOTIR官方巡视及美国对韩国钢管复审；无新半导体许可规则",
@@ -246,8 +269,9 @@
   },
   "last_error": null,
   "next_actions": [
-    "全部链接再次逐一核验、终扫确认"
+    "最后确认终扫及写入正文、首页、归档"
   ],
-  "updated_at": "2026-12-24T00:58:53.699Z",
-  "deduplication": "逐期对照12月17—23日全部七期正文；美中延期由12月18日仅原则延期变为有具体日期，S.6088新增总统审议及决策日期，其他均为独立新事项。"
+  "updated_at": "2026-12-24T01:01:05.006Z",
+  "deduplication": "逐期对照12月17—23日全部七期正文；美中延期由12月18日仅原则延期变为有具体日期，S.6088新增总统审议及决策日期，其他均为独立新事项。",
+  "source_verification": "所有原始/权威新闻来源实际打开；澳洲两份官方公告网页工具完整核验，云环境直连403或超时，保留正式公告链接及后续公开诊断。Reuters原站直连401，改用已实读的授权转载，非改事实；来源均具体对应。"
 }
