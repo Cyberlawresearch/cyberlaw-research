@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-24",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-24-richards-solove-confidentiality.html",
+  "target_path": "articles/2026-12-24-richards-solove-confidentiality.html",
+  "checked_at": "2026-12-24T19:59:45.148006+08:00",
+  "base_main_sha": "e2981f0569447711bc914c13be2e889cc5b2f0b0",
+  "selection": "Privacy's Other Path: Recovering the Law of Confidentiality",
+  "source_urls": [
+    "https://repository.library.washu.edu/law_scholarship/515/",
+    "https://repository.library.washu.edu/cgi/viewcontent.cgi?article=1515&context=law_scholarship",
+    "https://scholarship.law.gwu.edu/faculty_publications/925/"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "核对papers.html、papers-history-1.html全部121条目录、历史正文和paper记录原题（未重复），阅读61页馆藏PDF（含封面，正式刊本印刷页123–182），正文全文及各章节。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "bibliography": {
+    "type": "article",
+    "author": "Neil M. Richards; Daniel J. Solove",
+    "originalTitle": "Privacy's Other Path: Recovering the Law of Confidentiality",
+    "journal": "Georgetown Law Journal",
+    "year": "2007",
+    "volume": "96",
+    "issue": "",
+    "pages": "123–182",
+    "doi": "",
+    "url": "https://repository.library.washu.edu/law_scholarship/515/",
+    "cnTitle": "隐私保护的另一条路径：为什么向他人披露信息不等于放弃隐私"
+  },
+  "versions": {
+    "full_text": "WashU馆藏期刊刊本，PDF元数据和印刷刊头相符；作者顺序按正式刊本。DOI和期号未独立确认，留空。"
+  },
+  "sources": [
+    "https://repository.library.washu.edu/law_scholarship/515/",
+    "https://repository.library.washu.edu/cgi/viewcontent.cgi?article=1515&context=law_scholarship",
+    "https://scholarship.law.gwu.edu/faculty_publications/925/"
+  ],
+  "related_reading": [
+    {
+      "path": "articles/2026-09-28-warren-brandeis-right-to-privacy.html",
+      "reason": "本文直接重访的1890年论文及其人格保护论证。"
+    },
+    {
+      "path": "articles/2026-09-20-richards-hartzog-taking-trust-seriously.html",
+      "reason": "延伸理解信息接收者的信赖义务。"
+    }
+  ],
+  "timeline": null,
+  "body_length": 3439,
+  "body_sha256": "0992e34954bc2e4e58552611c51acce3a4f13f416df5b57a7fa69de32d4f9761"
+}
