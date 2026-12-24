@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-24T06:22:56.740152+00:00",
+  "checked_at": "2026-12-24T07:18:15.709043+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -44,6 +44,18 @@
       "category": "人工智能治理",
       "published_at": "2026-12-24T10:13:12+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "2a6ffe8affe367ecc848",
+      "title": "Data breach at South Korean power corp leads to leak of classified military documents",
+      "url": "https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "网络安全",
+      "published_at": "2026-12-24T02:10:21+00:00",
+      "date_kind": "published",
+      "title_zh": "韩国电力公社确认网络安全事件导致军事机密文件泄露",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "656d3264fca01787b536",
@@ -335,18 +347,6 @@
       "published_at": "2026-12-22T17:44:19.079000+00:00",
       "date_kind": "published",
       "title_zh": "英国工党确认部分党员及支持者个人信息在网络安全事件中遭访问，已向监管部门报告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "ee67c083614d50b5cd5d",
-      "title": "Trump bets old laws can contain new AI threats",
-      "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
-      "source": "Axios",
-      "source_id": "axios",
-      "category": "人工智能治理",
-      "published_at": "2026-12-22T17:12:23+00:00",
-      "date_kind": "published",
-      "title_zh": "白宫网站公布人工智能工作组备忘录，主张协调执行现行联邦法律，保留新增规则的可能",
       "translation_model": "assistant-zh-v1"
     }
   ],
