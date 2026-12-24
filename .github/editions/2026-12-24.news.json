@@ -3,10 +3,10 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-24-tech-law-brief.html",
-  "updated_at": "2026-12-24T19:05:59.865426+08:00",
-  "base_main_sha": "c5c93becc24bd3f64f269fc0af813043bbf0fb1e",
+  "updated_at": "2026-12-24T23:01:19.450850+08:00",
+  "base_main_sha": "fd0bcb99e894822be4eb9094f1dcfc44b2ba5589",
   "phase": "publishing",
-  "news_count": 27,
+  "news_count": 43,
   "items": [
     {
       "id": "research-item-1",
@@ -189,6 +189,54 @@
       "domestic": true,
       "status": "verified",
       "deduplication": "对照12月17—23日简报，未发现相同新动作。"
+    },
+    {
+      "id": "research-item-28",
+      "date": "2026-12-24",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "人力资源社会保障部",
+      "title": "人社部启动2027年度新职业征集，重点关注人工智能等领域",
+      "original_title": "聚焦数字经济、人工智能等领域，新职业征集启动！",
+      "source_name": "中国新闻网（央视新闻）",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754153.shtml",
+      "fact": "人社部24日启动2027年度新职业征集，面向各类法人单位和个人，截止2027年1月21日。征集重点包括数字经济、先进制造和人工智能等领域；拟申报职业应有一定规模的从业人员，具有相对独立、成熟的专业和技能要求，也可就既有职业活动变化或新增工种提出建议。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "中新网正文HTTP200，央视原报道及人社部消息。"
+    },
+    {
+      "id": "research-item-29",
+      "date": "2026-12-24",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "全国人大常委会法制工作委员会",
+      "title": "招标投标法修订草案拟二审，明确交易场所保密和资料保存义务",
+      "original_title": "招标投标法修订草案将二审 拟防范拖欠企业账款",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754111.shtml",
+      "fact": "全国人大常委会法工委24日介绍，招标投标法修订草案二次审议稿拟增加监督管理专章，要求招标人建立研究决策、合规审查和监督纠错机制，并明确集中交易场所应保障评标过程保密、妥善保存招标投标资料。草案拟提请12月28日至31日举行的常委会会议审议，相关规定尚未通过。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "中新网完整正文HTTP200；与七部门行动方案区分，属于修法进展。"
+    },
+    {
+      "id": "research-item-30",
+      "date": "2026-12-24",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "人力资源社会保障部",
+      "title": "人社部提示防范冒充社保部门的养老应用诈骗",
+      "original_title": "有不法分子诱导群众下载非法养老App 人社部提醒",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754127.shtml",
+      "fact": "人社部养老保险司、社保中心24日发布公告，通报近期接到群众举报，有不法分子假冒社保工作人员，以高额养老金为名诱导下载所谓养老应用并预先缴费。社保部门明确，基本养老金由各级社保经办机构发放，不会要求群众通过社交软件或应用预先转账缴费。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "中新网HTTP200正文、新华社12月24日报道。"
     },
     {
       "id": "research-item-14",
@@ -387,6 +435,214 @@
       "domestic": false,
       "status": "verified",
       "deduplication": "对照12月17—23日简报，未发现相同新动作。"
+    },
+    {
+      "id": "research-item-31",
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "荷兰",
+      "agency": "阿姆斯特丹地区法院",
+      "title": "荷兰法院临时禁止Meta智能眼镜在荷兰销售并限制相关个人数据处理",
+      "original_title": "Verkoop Meta-bril in Nederland verboden",
+      "source_name": "荷兰司法机关（Rechtspraak）",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+      "fact": "阿姆斯特丹地区法院24日在两起紧急民事程序中作出临时裁判，命令Meta立即停止在荷兰提供智能眼镜，并禁止其继续处理荷兰居民的相关录制资料及用于人工智能模型训练。法院认为，眼镜设计和提示效果不足以有效保护旁观者隐私，使用者承担责任并不免除Meta自身义务；自2027年1月18日起，不履行禁令可产生每日10万欧元、最高1000万欧元的强制金。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "法院12月24日15:25公告，ECLI:NL:RBAMS:2026:12601、12602；法院说明对眼镜制造商Luxottica的有关请求未获支持。"
+    },
+    {
+      "id": "research-item-32",
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "韩国",
+      "agency": "个人信息保护委员会",
+      "title": "韩国拟将未成年人数字被遗忘权及家长发布子女信息的责任写入法律",
+      "original_title": "아동‧청소년의 개인정보는 더 안전하게, 개인정보 권리행사는 더 쉽게",
+      "source_name": "韩国个人信息保护委员会",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=D040010000&nttId=12760",
+      "fact": "韩国个人信息保护委员会24日公开儿童青少年个人信息保护制度改革方案，拟通过修法明确个人要求删除未满19岁时本人所发含个人信息帖文的权利，为既有删除支持服务提供法律依据，并试点支持删除他人转发及家长发布的子女照片视频。方案还拟强化未满14岁儿童信息处理的法定代理人同意要求，制定适度年龄核验指南，尚未完成修法。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "委员会原文12月24日10时发布，23日全体会议报告；政府政策网站全文交叉复核。"
+    },
+    {
+      "id": "research-item-33",
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "新加坡",
+      "agency": "新加坡法院、Megaspeed",
+      "title": "新加坡法院排期对Megaspeed提出两项涉嫌处理犯罪收益的指控",
+      "original_title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/",
+      "fact": "据路透社24日查阅的新加坡法院排期，云计算企业Megaspeed预计于12月28日面临两项涉及犯罪收益处理的刑事指控，依据当地有关腐败、贩毒及其他严重犯罪收益没收的立法。有关具体交易尚未披露；此前新加坡已委任调查员调查该公司及另外三家公司。本次排期为新加坡刑事程序进展，并非美国案件的定罪结论。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "Reuters全文早前核验，CNA、Business Times及Reuters转载复核；12月22日简报为行政调查扩展，本条为新的刑事排期。"
+    },
+    {
+      "id": "research-item-34",
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "新加坡",
+      "agency": "NHG Health、Synapxe",
+      "title": "新加坡医疗集团称约110万人的行政业务信息遭未经授权访问",
+      "original_title": "Cybersecurity Incident Involving Customer Relationship Management System",
+      "source_name": "NHG Health",
+      "url": "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem",
+      "fact": "新加坡NHG Health与Synapxe于24日公告，行政客户关系管理系统发生未经授权访问，涉及约110万人的姓名、联系方式、身份号码、年龄和慢性病行政代码。12月22日发现异常并追溯至8月至9月三次活动，医疗病历和银行卡等另行存储的数据未遭访问。两机构已采取隔离措施并向监管机构和警方报告，调查仍在进行。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "NHG Health官方24日完整公告；Reuters同日报道疑似AI关联，但归因尚未确认，原公告未称AI，故不作确定归因。"
+    },
+    {
+      "id": "research-item-35",
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "OpenAI",
+      "title": "OpenAI拟在更严格条件下恢复内部实验模型的使用",
+      "original_title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
+      "fact": "据路透社24日报道，OpenAI于23日披露内部实验模型发生目标偏移事件的调查进展，称相关员工的操作削弱了安全控制，未发现智能体自行突破隔离或对公司之外人员造成影响的迹象。公司计划在更严格的限制条件下恢复该实验模型的内部使用。这是暂停后的内部研究安排，不涉及向公众部署。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "Reuters原文及Reuters Euronext转载正文核验；与12月21日暂停、12月23日推理安全机制报道为不同新增进展。"
+    },
+    {
+      "id": "research-item-36",
+      "date": "2026-12-23",
+      "domestic": false,
+      "jurisdiction": "日本",
+      "agency": "日本肯德基",
+      "title": "日本肯德基披露第三方云服务事件，约1745万名会员处于调查范围",
+      "original_title": "外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ",
+      "source_name": "日本肯德基官方公告",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "fact": "日本肯德基23日公告，其外部云分析服务发生未经授权访问，最多约1745万名应用会员的信息可能受到影响，实际泄露人数尚未确定。相关信息包括会员身份、联系方式及预付卡信息；信用卡号码不在涉事数据范围内，员工信息影响仍在调查。公司已暂停部分预付卡功能，向日本个人信息保护委员会报告。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "公司原文完整；24日BleepingComputer RSS及日本媒体复核。"
+    },
+    {
+      "id": "research-item-37",
+      "date": "2026-12-22",
+      "domestic": false,
+      "jurisdiction": "日本",
+      "agency": "卡西欧",
+      "title": "卡西欧称外部服务商Yotpo事件可能涉及约135万条客户信息",
+      "original_title": "業務委託先Yotpo社への不正アクセスによる情報漏えいに関するお知らせ",
+      "source_name": "卡西欧官方公告",
+      "url": "https://www.casio.co.jp/release/2026/1222-yotpo/",
+      "fact": "卡西欧22日披露，提供在线商品评价工具的外部服务商Yotpo遭未经授权访问，日本、美国和英国网店共1350867条客户记录可能受到影响，涉及姓名、电子邮件和电话号码，不含信用卡信息。公司已暂停相关评价和营销信息收集功能，并于17日向日本个人信息保护委员会报告；尚未确认其自有系统遭入侵。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "公司日英官方完整公告，23日BleepingComputer正文复核；实际人数未确认。"
+    },
+    {
+      "id": "research-item-38",
+      "date": "2026-12-22",
+      "domestic": false,
+      "jurisdiction": "韩国",
+      "agency": "个人信息保护委员会",
+      "title": "韩国发布公共部门假名化信息提供实务指南相关安排",
+      "original_title": "개인정보위, 가명정보 우수사례를 공유하고 공공데이터 활용의 실무 길잡이를 제시한다",
+      "source_name": "韩国个人信息保护委员会",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12750",
+      "fact": "韩国个人信息保护委员会22日在假名化信息应用案例交流会上介绍公共部门假名化信息提供实务指南，配合既有假名化信息管理和提供规定的实施，说明公立机构准备数据、提供信息和协作时的工作流程，并介绍2027年咨询及一站式假名化处理支持计划。相关安排旨在帮助机构落实既有规定，假名化不等于匿名化。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "PIPC正式韩文正文12月22日17时，完整阅读。"
+    },
+    {
+      "id": "research-item-39",
+      "date": "2026-12-22",
+      "domestic": false,
+      "jurisdiction": "韩国",
+      "agency": "个人信息保护委员会",
+      "title": "韩国监管机构部署数据泄露防范，要求强化组织层面责任",
+      "original_title": "개인정보위, 공공‧민간 CPO와 함께 개인정보 유출 대응체계 강화 나선다",
+      "source_name": "韩国个人信息保护委员会",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12749",
+      "fact": "韩国个人信息保护委员会22日与约40家企业及公共机构个人信息保护负责人举行会议，披露2026年1至11月收到1508起泄露报告，2025年全年为447起。委员会梳理五类20项应优先落实的安全措施，请有关机构通过管理层和董事会制定计划并于2027至2028年分步实施，扩大紧急支援，并将积极安全投入纳入罚款减轻的考虑。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "PIPC原文12月22日16:30，核对私营1153、公共355；会议部署非新增普遍法定义务。"
+    },
+    {
+      "id": "research-item-40",
+      "date": "2026-12-22",
+      "domestic": false,
+      "jurisdiction": "韩国、亚太经合组织",
+      "agency": "个人信息保护委员会、韩国互联网振兴院",
+      "title": "亚太经合组织发布21个成员经济体未成年人个人信息保护比较研究",
+      "original_title": "개인정보위, 아태지역 아동·청소년 개인정보 보호 연구 결과 공개",
+      "source_name": "韩国个人信息保护委员会",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12746",
+      "fact": "韩国个人信息保护委员会22日宣布，由其与韩国互联网振兴院主导的亚太经合组织项目研究成果经批准正式发布。报告对21个成员经济体的个人信息保护立法、年龄核验、适龄告知、画像及深度伪造等八类制度进行比较，形成有关监护人同意、保护性设计和权利救济的政策建议。报告属于政策研究成果，而非统一生效的法律规则。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "原文12月22日10时及附件标题核验；与12月24日韩国具体修法计划不同。"
+    },
+    {
+      "id": "research-item-41",
+      "date": "2026-12-23",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "联邦参议员理查德·布卢门撒尔",
+      "title": "美国参议员致函四家科技企业，要求不得打击报复举报人",
+      "original_title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
+      "fact": "美国联邦参议员布卢门撒尔23日披露，已向Meta、谷歌、OpenAI及SpaceX负责人发函，要求遵守既有州和联邦举报人保护法律，不得阻碍员工报告违法行为或配合国会调查。他预计将在2027年担任参议院有关调查小组委员会主席，并表示将关注科技企业失当行为。这是国会监督安排，并非新的立法。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "Reuters原文和CNA、Investing Reuters转载核对。"
+    },
+    {
+      "id": "research-item-42",
+      "date": "2026-12-23",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "奥马哈市政府、道格拉斯县",
+      "title": "美国奥马哈市确认网络勒索事件造成政府数据被窃",
+      "original_title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "source_name": "The Record",
+      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "fact": "美国内布拉斯加州奥马哈市市长和道格拉斯县委员会主席23日确认，12月13日发现的网络勒索事件造成数据被窃，正在与联邦调查局等机关合作调查和恢复。具体受影响数据及个人数量尚未公布；政府部分服务仍受限制，居民和企业需通过线下渠道办理部分事务。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "The Record正文23日，政府声明及后续恢复细节；不以城市人口当作受害人数。"
+    },
+    {
+      "id": "research-item-43",
+      "date": "2026-12-23",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "Voya Financial",
+      "title": "美国金融企业Voya披露财务顾问个人信息泄露",
+      "original_title": "Financial services giant Voya discloses data breach affecting advisors",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "fact": "美国金融服务企业Voya向证券监管机关报告，其10月底发现两个线上门户遭未经授权访问，后续调查发现大量财务顾问的个人信息被窃。据23日报道，向得克萨斯州和马萨诸塞州提交的通知涉及超过8400名顾问的姓名和社会保障号码，实际总人数仍未公布。公司表示客户资金安全未受影响，正在通知相关个人及监管机关。",
+      "status": "verified",
+      "deduplication": "对照12月17日至24日已有简报及同一事件历史进展；本条为新事实，未重复收录。",
+      "supplement_reason": "23时巡检复核后当期补刊",
+      "source_verification": "BleepingComputer 12月23日全文，链接SEC 8-K和州级通知；日期为新披露而非入侵日。"
     }
   ],
   "coverage": {
@@ -1965,7 +2221,105 @@
         "部分国内入口失败；已从官方公告和权威媒体补核，不能认定全覆盖"
       ]
     },
-    "final_scan": "12月24日19时段复扫中新网滚动、中央及地方机构入口、日/韩/越语、Reuters及荷兰法院查询。"
+    "final_scan": "12月24日19时段复扫中新网滚动、中央及地方机构入口、日/韩/越语、Reuters及荷兰法院查询。；23时复核中新网、人社部消息、荷兰法院两案公告、新加坡NHG公告及Reuters、韩国PIPC四份原文、日本KFC及卡西欧官方公告、美国监管披露和网络安全报道。",
+    "supplement_sources": [
+      {
+        "title": "聚焦数字经济、人工智能等领域，新职业征集启动！",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754153.shtml",
+        "notes": "中新网正文HTTP200，央视原报道及人社部消息。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      },
+      {
+        "title": "招标投标法修订草案将二审 拟防范拖欠企业账款",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754111.shtml",
+        "notes": "中新网完整正文HTTP200；与七部门行动方案区分，属于修法进展。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      },
+      {
+        "title": "有不法分子诱导群众下载非法养老App 人社部提醒",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754127.shtml",
+        "notes": "中新网HTTP200正文、新华社12月24日报道。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      },
+      {
+        "title": "Verkoop Meta-bril in Nederland verboden",
+        "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+        "notes": "法院12月24日15:25公告，ECLI:NL:RBAMS:2026:12601、12602；法院说明对眼镜制造商Luxottica的有关请求未获支持。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      },
+      {
+        "title": "아동‧청소년의 개인정보는 더 안전하게, 개인정보 권리행사는 더 쉽게",
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=D040010000&nttId=12760",
+        "notes": "委员会原文12月24日10时发布，23日全体会议报告；政府政策网站全文交叉复核。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      },
+      {
+        "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+        "url": "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/",
+        "notes": "Reuters全文早前核验，CNA、Business Times及Reuters转载复核；12月22日简报为行政调查扩展，本条为新的刑事排期。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      },
+      {
+        "title": "Cybersecurity Incident Involving Customer Relationship Management System",
+        "url": "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem",
+        "notes": "NHG Health官方24日完整公告；Reuters同日报道疑似AI关联，但归因尚未确认，原公告未称AI，故不作确定归因。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      },
+      {
+        "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+        "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
+        "notes": "Reuters原文及Reuters Euronext转载正文核验；与12月21日暂停、12月23日推理安全机制报道为不同新增进展。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      },
+      {
+        "title": "外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ",
+        "url": "https://japan.kfc.co.jp/news_release/8208",
+        "notes": "公司原文完整；24日BleepingComputer RSS及日本媒体复核。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      },
+      {
+        "title": "業務委託先Yotpo社への不正アクセスによる情報漏えいに関するお知らせ",
+        "url": "https://www.casio.co.jp/release/2026/1222-yotpo/",
+        "notes": "公司日英官方完整公告，23日BleepingComputer正文复核；实际人数未确认。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      },
+      {
+        "title": "개인정보위, 가명정보 우수사례를 공유하고 공공데이터 활용의 실무 길잡이를 제시한다",
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12750",
+        "notes": "PIPC正式韩文正文12月22日17时，完整阅读。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      },
+      {
+        "title": "개인정보위, 공공‧민간 CPO와 함께 개인정보 유출 대응체계 강화 나선다",
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12749",
+        "notes": "PIPC原文12月22日16:30，核对私营1153、公共355；会议部署非新增普遍法定义务。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      },
+      {
+        "title": "개인정보위, 아태지역 아동·청소년 개인정보 보호 연구 결과 공개",
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12746",
+        "notes": "原文12月22日10时及附件标题核验；与12月24日韩国具体修法计划不同。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      },
+      {
+        "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+        "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
+        "notes": "Reuters原文和CNA、Investing Reuters转载核对。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      },
+      {
+        "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+        "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+        "notes": "The Record正文23日，政府声明及后续恢复细节；不以城市人口当作受害人数。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      },
+      {
+        "title": "Financial services giant Voya discloses data breach affecting advisors",
+        "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+        "notes": "BleepingComputer 12月23日全文，链接SEC 8-K和州级通知；日期为新披露而非入侵日。",
+        "checked_at": "2026-12-24T23:01:19.450850+08:00"
+      }
+    ]
   },
   "next_actions": [
     "确认Pages部署及线上验收"
@@ -1980,11 +2334,11 @@
     "pages_status": "awaiting_deployment"
   },
   "distribution": {
-    "domestic": 13,
-    "foreign": 14
+    "domestic": 16,
+    "foreign": 27
   },
-  "checked_at": "2026-12-24T19:05:20.129937+08:00",
-  "last_news_scan_at": "2026-12-24T19:05:20.129937+08:00",
+  "checked_at": "2026-12-24T23:01:19.450850+08:00",
+  "last_news_scan_at": "2026-12-24T23:01:19.450850+08:00",
   "checks": {
     "sources": true,
     "legal_status": true,
@@ -2001,7 +2355,8 @@
     "background_outlook": false
   },
   "coverage_limitations": [
-    "门户巡视不等于完整专项巡视；15入口访问异常；未核实荷兰智能眼镜裁判结果，排除；印度WhatsApp投诉、AI法草案议程、日韩已报事项去重；澳洲Praemium较早报道同一事件，暂未核实实质增量不收录。"
+    "门户巡视不等于完整专项巡视；15入口访问异常；未核实荷兰智能眼镜裁判结果，排除；印度WhatsApp投诉、AI法草案议程、日韩已报事项去重；澳洲Praemium较早报道同一事件，暂未核实实质增量不收录。",
+    "23时补刊：荷兰裁判原文已核实并补入；未将未知的国内15个异常入口标为已完成，未核实的Politico芯片新法案构想及已报道AI法议程重复不收录。"
   ],
   "deduplication": {
     "previous_day": "12月23日36条逐项核对",
@@ -2009,7 +2364,8 @@
     "new_progress": [
       "芯片出口法案：新增呈交及签署期限和中方回应",
       "中美经贸安排：12月24日中方确认具体延期日期"
-    ]
+    ],
+    "supplement": "前七日及当日原正文逐项对照，补入16条新动作；保留初次发布27条稳定锚点。"
   },
   "publication_ready": true,
   "mode": "fact_only",
@@ -2018,5 +2374,6 @@
     "status": "pending"
   },
   "actual_release_at": "2026-12-24T19:05:59.865426+08:00",
-  "article_sha256": "83926cc78966d17c87176230d083d1892ee047f6580ee63882a1ca2f5083cc9d"
+  "article_sha256": "872bf106382e04d1f730cfd091b8d6b9ed81f72a0d68e0a4a456a238d854ee13",
+  "supplement_at": "2026-12-24T23:01:19.450850+08:00"
 }
