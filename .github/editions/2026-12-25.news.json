@@ -3,10 +3,10 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-25-tech-law-brief.html",
-  "updated_at": "2026-12-25T19:06:58.673904+08:00",
-  "base_main_sha": "1825fb613e96f26533775ed7b0af7411fc3dab4c",
-  "phase": "final_review",
-  "news_count": 19,
+  "updated_at": "2026-12-25T23:03:54.700859+08:00",
+  "base_main_sha": "5b82a77c61d74ae31a1de7eb3c88ec47f0d9c475",
+  "phase": "publishing",
+  "news_count": 27,
   "items": [
     {
       "id": "research-item-1",
@@ -160,6 +160,69 @@
       "source_checked_at": "2026-12-25T19:06:58.673904+08:00",
       "event_date_precision": "day",
       "legal_status": "公开披露/政策进展，具体状态见事实段"
+    },
+    {
+      "date": "2026-12-25",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "商务部",
+      "title": "商务部就特朗普拟签署出口管制现代化法案作出回应，表示将坚决反制",
+      "original_title": "商务部回应美拟签署《2026年出口管制现代化法案》",
+      "source_name": "中国新闻网（商务部答记者问）",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755002.shtml",
+      "fact": "针对美国总统特朗普24日表示仍将签署《2026年出口管制现代化法案》，商务部新闻发言人25日再次答记者问，强调反对相关立法，称中方将坚决反制，并认为法案实施将冲击国际产业链供应链稳定。此次表态是对总统明确拟签署后的新增回应，尚未公布具体反制措施，也未有法案已获签署的确认消息。",
+      "legal_status": "部门公开回应；美法案仍待签署确认，尚无具体反制措施",
+      "source_time": "2026-12-25T19:54:52+08:00",
+      "deduplication": "12月25日正常简报第10条为总统拟签署，12月22日商务部与24日外交部为先前回应；本条为25日19:54以后新增商务部回应。",
+      "id": "research-item-20",
+      "status": "verified",
+      "source_checked_at": "2026-12-25T23:03:54.700859+08:00",
+      "event_date_precision": "day",
+      "supplement_reason": "晚间复核发现的当期72小时内重要事实，正常19点简报未刊。"
+    },
+    {
+      "date": "2026-12-25",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "山西省气象局",
+      "title": "山西归集6905个气象监测站点，推进跨部门气象数据共享",
+      "original_title": "山西归集6905个气象站点 共享数据服务多行业",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754946.shtml",
+      "fact": "山西省气象局25日在政策吹风会上披露，已归集梳理9大行业6905个气象探测站点，推进各类监测数据共建共享。2025年9月1日起施行的《山西省气象监测设施统筹规划建设和资源共享管理办法》明确统一规划、共享标准和数据汇交制度。省气象局介绍当前重点衔接站点建设前规划、建成后三个月内备案、运行中数据汇交与标准互认。",
+      "legal_status": "既有地方政府规章实施进展，非新规出台",
+      "source_time": "2026-12-25T22:03:58+08:00",
+      "extra_sources": [
+        {
+          "url": "https://www.moj.gov.cn/pub/sfbgw/flfggz/flfggzdfzwgz/202511/t20251102_527414.html",
+          "name": "司法部转载规章原文（第10、16、21条）"
+        }
+      ],
+      "id": "research-item-21",
+      "status": "verified",
+      "source_checked_at": "2026-12-25T23:03:54.700859+08:00",
+      "event_date_precision": "day",
+      "deduplication": "12月18—25日正式简报全文检索，未见相同新增事实；与其他受影响机构或不同法域措施区分。",
+      "supplement_reason": "晚间复核发现的当期72小时内重要事实，正常19点简报未刊。"
+    },
+    {
+      "date": "2026-12-25",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "江南大学食品安全与国家战略治理实验室等",
+      "title": "食品安全治理人工智能研究报告提出统筹建设公共设施和依法共享数据",
+      "original_title": "报告建议将AI赋能食品安全治理作为公共设施统筹建设、依法共享",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755064.shtml",
+      "fact": "江南大学与《中国食品安全报》社25日在北京举办座谈会，江南大学相关实验室和研究机构发布人工智能赋能食品安全工作指引研究报告，建议统一建设行业数据和知识基础设施，推动依法共享，建立权威可溯的法规、标准、执法及裁判案例语料体系。会议还展示抽检高质量数据集和中外食品标准比对平台等成果。报告为研究建议，并非已发布的监管规范。",
+      "legal_status": "研究报告及应用展示，非监管规范",
+      "source_time": "2026-12-25T21:44:26+08:00",
+      "id": "research-item-22",
+      "status": "verified",
+      "source_checked_at": "2026-12-25T23:03:54.700859+08:00",
+      "event_date_precision": "day",
+      "deduplication": "12月18—25日正式简报全文检索，未见相同新增事实；与其他受影响机构或不同法域措施区分。",
+      "supplement_reason": "晚间复核发现的当期72小时内重要事实，正常19点简报未刊。"
     },
     {
       "id": "research-item-10",
@@ -330,6 +393,121 @@
       "source_checked_at": "2026-12-25T19:06:58.673904+08:00",
       "event_date_precision": "day",
       "legal_status": "公开披露/政策进展，具体状态见事实段"
+    },
+    {
+      "date": "2026-12-25",
+      "domestic": false,
+      "jurisdiction": "日本",
+      "agency": "个人信息保护委员会",
+      "title": "日本个人信息保护委员会公布下一财年预算案，拟加强修法实施和监管能力",
+      "original_title": "令和９年度予算案等の概要",
+      "source_name": "日本个人信息保护委员会（预算案PDF）",
+      "url": "https://www.ppc.go.jp/files/pdf/261225_yosan_gaiyou.pdf",
+      "fact": "日本个人信息保护委员会25日公开2027财年预算案，预算总额拟为38.30亿日元，较本财年增加2.57亿日元、增长7.2%。文件明确推进2026年修订个人信息保护法配套政令、规则及指引，调查隐私增强技术，改进个人信息监管方法及泄露事件处理，开展地方公共团体初动响应培训。所公布的是预算案，而非已经获得批准的最终拨款。",
+      "legal_status": "下一财年预算案公布",
+      "extra_sources": [
+        {
+          "url": "https://www.ppc.go.jp/aboutus/budget/budget_R9/",
+          "name": "官方预算案目录"
+        }
+      ],
+      "id": "research-item-23",
+      "status": "verified",
+      "source_checked_at": "2026-12-25T23:03:54.700859+08:00",
+      "event_date_precision": "day",
+      "deduplication": "12月18—25日正式简报全文检索，未见相同新增事实；与其他受影响机构或不同法域措施区分。",
+      "supplement_reason": "晚间复核发现的当期72小时内重要事实，正常19点简报未刊。"
+    },
+    {
+      "date": "2026-12-25",
+      "domestic": false,
+      "jurisdiction": "印度尼西亚",
+      "agency": "通信与数字事务部",
+      "title": "印度尼西亚通信与数字事务部要求运营商三小时内处理监测发现的网络质量问题",
+      "original_title": "Konektivitas Nasional Menguat, Komdigi Pastikan Keandalan Layanan di Tengah Mobilitas Masyarakat",
+      "source_name": "印度尼西亚通信与数字事务部",
+      "url": "https://portal.komdigi.go.id/kanal-publik/berita-kini/konektivitas-nasional-menguat-komdigi-pastikan-keandalan-layanan-di-tengah-mobilitas-masyarakat",
+      "fact": "印度尼西亚通信与数字事务部25日公布年末假期电信服务保障安排，由35个监测机构及11个主要值守点开展24小时监测，联合值守至2027年1月6日。部长要求移动运营商对该部门监测系统识别的网络质量问题最迟三小时内处理，并要求准备备用电力、替代传输线路和技术人员。该要求针对假期服务保障措施。",
+      "legal_status": "主管部门假期运行和服务保障要求",
+      "source_time": "2026-12-25T15:00:00+07:00",
+      "id": "research-item-24",
+      "status": "verified",
+      "source_checked_at": "2026-12-25T23:03:54.700859+08:00",
+      "event_date_precision": "day",
+      "deduplication": "12月18—25日正式简报全文检索，未见相同新增事实；与其他受影响机构或不同法域措施区分。",
+      "supplement_reason": "晚间复核发现的当期72小时内重要事实，正常19点简报未刊。"
+    },
+    {
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "澳大利亚",
+      "agency": "MatchWorks、Services Australia",
+      "title": "澳大利亚政府委托就业服务机构MatchWorks披露数据泄露，约2.5万名客户获通知",
+      "original_title": "Data Breach – December 2026",
+      "source_name": "MatchWorks官方通知（24日更新）",
+      "url": "https://www.matchworks.com.au/news/data-breach-december-2026/",
+      "fact": "澳大利亚就业服务机构MatchWorks更新事件公告，确认未经授权的第三方访问并下载了含客户个人信息的文件，24日已向受影响客户逐一发送通知。澳大利亚广播公司引述机构称约2.5万名客户涉及本次事件，个别通知所列信息包括社会保障及残障、医疗资料。机构已报告有关部门，并与Services Australia合作提供额外保护。",
+      "legal_status": "机构确认事件并通知客户；影响资料因人而异",
+      "extra_sources": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870",
+          "name": "澳大利亚广播公司核实通知人数与资料类别"
+        }
+      ],
+      "id": "research-item-25",
+      "status": "verified",
+      "source_checked_at": "2026-12-25T23:03:54.700859+08:00",
+      "event_date_precision": "day",
+      "deduplication": "12月18—25日正式简报全文检索，未见相同新增事实；与其他受影响机构或不同法域措施区分。",
+      "supplement_reason": "晚间复核发现的当期72小时内重要事实，正常19点简报未刊。"
+    },
+    {
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "澳大利亚",
+      "agency": "Supré",
+      "title": "澳大利亚服装零售商Supré通知32462名客户可能受到支付数据泄露影响",
+      "original_title": "Supré apologises to 32,000 online shoppers after hackers stole credit card details over six weeks",
+      "source_name": "The Guardian（企业声明）",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks",
+      "fact": "澳大利亚服装零售商Supré披露，网上结算环节发生数据安全事件，11月10日至12月24日期间部分客户支付卡及个人资料可能被取得。企业表示已联系32462名可能受影响的消费者，停止使用涉事外部网站分析服务，经安全专家复核后确认网站恢复正常，并报告澳大利亚信息专员办公室和网络安全中心。",
+      "legal_status": "企业披露、通知及处理；潜在影响人数",
+      "extra_sources": [
+        {
+          "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746",
+          "name": "澳大利亚广播公司早期报道"
+        }
+      ],
+      "id": "research-item-26",
+      "status": "verified",
+      "source_checked_at": "2026-12-25T23:03:54.700859+08:00",
+      "event_date_precision": "day",
+      "deduplication": "12月18—25日正式简报全文检索，未见相同新增事实；与其他受影响机构或不同法域措施区分。",
+      "supplement_reason": "晚间复核发现的当期72小时内重要事实，正常19点简报未刊。"
+    },
+    {
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "瑞典",
+      "agency": "Teknikmagasinet、Norce",
+      "title": "瑞典电商技术供应商数据泄露新增受影响零售商Teknikmagasinet",
+      "original_title": "Teknikmagasinet hackat – uppgifter läckta",
+      "source_name": "Omni（援引企业通知）",
+      "url": "https://omni.se/teknikmagasinet-hackat-uppgifter-lackta/a/KLpAy7",
+      "fact": "瑞典媒体24日报道，电子产品零售商Teknikmagasinet通知客户，技术供应商遭入侵后其客户订单资料也被未经授权访问。瑞典公共广播电视的文字新闻进一步报告，涉事Norce平台的约30家企业此前受到事件影响，供应商表示被取得的资料包括联系方式和订单信息，不包括银行卡或银行账户信息。此次为新增披露的受影响零售商，尚未公布其客户数量。",
+      "legal_status": "供应商事件新增受影响企业公开披露",
+      "extra_sources": [
+        {
+          "url": "https://texttv.nu/109/hackare-tog-kunddata-fran-e-handel-37554915",
+          "name": "SVT文字新闻（存档）"
+        }
+      ],
+      "id": "research-item-27",
+      "status": "verified",
+      "source_checked_at": "2026-12-25T23:03:54.700859+08:00",
+      "event_date_precision": "day",
+      "deduplication": "12月18—25日正式简报全文检索，未见相同新增事实；与其他受影响机构或不同法域措施区分。",
+      "supplement_reason": "晚间复核发现的当期72小时内重要事实，正常19点简报未刊。"
     }
   ],
   "coverage": {
@@ -1392,6 +1570,48 @@
         "source": "澳大利亚",
         "result": "MatchWorks二十四日消息已见主页但单独正文未读取，待核"
       }
+    ],
+    "supplement_sources": [
+      {
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755002.shtml",
+        "result": "原始正文或官方/权威报道核验，通过",
+        "time": "2026-12-25T23:03:54.700859+08:00"
+      },
+      {
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754946.shtml",
+        "result": "原始正文或官方/权威报道核验，通过",
+        "time": "2026-12-25T23:03:54.700859+08:00"
+      },
+      {
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755064.shtml",
+        "result": "原始正文或官方/权威报道核验，通过",
+        "time": "2026-12-25T23:03:54.700859+08:00"
+      },
+      {
+        "url": "https://www.ppc.go.jp/files/pdf/261225_yosan_gaiyou.pdf",
+        "result": "原始正文或官方/权威报道核验，通过",
+        "time": "2026-12-25T23:03:54.700859+08:00"
+      },
+      {
+        "url": "https://portal.komdigi.go.id/kanal-publik/berita-kini/konektivitas-nasional-menguat-komdigi-pastikan-keandalan-layanan-di-tengah-mobilitas-masyarakat",
+        "result": "原始正文或官方/权威报道核验，通过",
+        "time": "2026-12-25T23:03:54.700859+08:00"
+      },
+      {
+        "url": "https://www.matchworks.com.au/news/data-breach-december-2026/",
+        "result": "原始正文或官方/权威报道核验，通过",
+        "time": "2026-12-25T23:03:54.700859+08:00"
+      },
+      {
+        "url": "https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks",
+        "result": "原始正文或官方/权威报道核验，通过",
+        "time": "2026-12-25T23:03:54.700859+08:00"
+      },
+      {
+        "url": "https://omni.se/teknikmagasinet-hackat-uppgifter-lackta/a/KLpAy7",
+        "result": "原始正文或官方/权威报道核验，通过",
+        "time": "2026-12-25T23:03:54.700859+08:00"
+      }
     ]
   },
   "next_actions": [
@@ -1407,11 +1627,11 @@
     "pages_status": "awaiting_deployment"
   },
   "distribution": {
-    "domestic": 9,
-    "foreign": 10
+    "domestic": 12,
+    "foreign": 15
   },
-  "checked_at": "2026-12-25T19:06:58.673904+08:00",
-  "last_news_scan_at": "2026-12-25T19:06:58.673904+08:00",
+  "checked_at": "2026-12-25T23:03:54.700859+08:00",
+  "last_news_scan_at": "2026-12-25T23:03:54.700859+08:00",
   "checks": {
     "sources": true,
     "legal_status": true,
@@ -1428,7 +1648,7 @@
     "background_outlook": false
   },
   "publication_ready": true,
-  "coverage_limitations": "实际巡视62个国内来源入口，15个访问失败，按主题及可靠来源补查；未完成全部扩展法域逐机构巡视，国内重大遗漏复核仍保留false。对英、欧、美、日、韩、越南及东南亚分别检索；英欧未发现经核验的近期新增监管事项，瑞典及英国来源另查，未将超过窗口或此前已刊事实重复入选。",
+  "coverage_limitations": "实际巡视62个国内来源入口，15个访问失败，按主题及可靠来源补查；未完成全部扩展法域逐机构巡视，国内重大遗漏复核仍保留false。对英、欧、美、日、韩、越南及东南亚分别检索；英欧未发现经核验的近期新增监管事项，瑞典及英国来源另查，未将超过窗口或此前已刊事实重复入选。 晚间进一步核对新增商务部回应、山西、食品安全报告、日本PPC、印尼电信及澳瑞泄露，已补刊8条；未完成全部扩展来源复核，不将覆盖置true。",
   "deduplication": {
     "history_dates": [
       "2026-12-18",
@@ -1439,7 +1659,31 @@
       "2026-12-23",
       "2026-12-24"
     ],
-    "notes": "审查七日完整正文标题及事件：已刊KFC、Casio、韩国PIPC、NHG、荷兰Meta、OpenAI、Fidelity等剔除；S6088于24日总统明确拟签是不同于呈交的新进展。劲牌实际12月17日公布，剔除。"
+    "notes": "审查七日完整正文标题及事件：已刊KFC、Casio、韩国PIPC、NHG、荷兰Meta、OpenAI、Fidelity等剔除；S6088于24日总统明确拟签是不同于呈交的新进展。劲牌实际12月17日公布，剔除。",
+    "supplement_review": {
+      "checked_at": "2026-12-25T23:03:54.700859+08:00",
+      "history_dates": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "added": [
+        "research-item-20",
+        "research-item-21",
+        "research-item-22",
+        "research-item-23",
+        "research-item-24",
+        "research-item-25",
+        "research-item-26",
+        "research-item-27"
+      ],
+      "excluded": "22:14中新网商务部重复报道、CAS已刊、荷兰Meta及韩海关重复、专家一般论坛意见、CBPR 12月15—17日旧会议、印尼OJK 21日旧公告。"
+    }
   },
   "mode": "fact_only",
   "analysis_pending": true,
@@ -1447,5 +1691,5 @@
     "status": "pending"
   },
   "actual_release_at": "2026-12-25T19:06:58.673904+08:00",
-  "article_sha256": "ec95294851bfc09567512fda5c20cb72edafb7eb177e88680c90388e42fdbeb4"
+  "article_sha256": "249353417b2bdb696e85f5c47cf78a57b1377d9ae7725aa203ab107cac5b6370"
 }
