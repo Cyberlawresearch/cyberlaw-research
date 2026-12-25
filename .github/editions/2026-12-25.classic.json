@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-25",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-25-gierke-medieval-political-theories.html",
+  "target_path": "articles/2026-12-25-gierke-medieval-political-theories.html",
+  "checked_at": "2026-12-25T20:03:40.955688+08:00",
+  "base_main_sha": "da2877939e3e0d56fd78b642b815148e3f7d3243",
+  "selection": "Political Theories of the Middle Age",
+  "source_urls": [
+    "https://oll.libertyfund.org/titles/maitland-political-theories-of-the-middle-ages-1881-1900",
+    "https://socserv2.mcmaster.ca/~econ/ugcm/3ll3/gierke/MedPolTheo.pdf",
+    "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/organic-tendencies-in-medieval-political-thought/F21A5F6C8EE2D8BE9C03A100ABC76DCC"
+  ],
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "history_scope": "核查classics.html、classics-history.html及全部经典记录和正文原题，无重复。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "book": {
+    "author": "Otto von Gierke",
+    "original_title": "Political Theories of the Middle Age",
+    "publisher": "Cambridge University Press",
+    "year": 1900,
+    "edition": "梅特兰英译初版1900年；据1922年重印本（德文原节1881年）",
+    "title_zh": "中世纪政治理论",
+    "text_used": "麦克马斯特大学公开完整PDF，138个扫描页（多为双页），封面与版权页、梅特兰导言、十节分析目录和正文第1—100页系统核对；附注及来源索引。"
+  },
+  "original_verification": "按英译本完整十节正文依章核对分析目录及主要段落，区分译者导言与基尔克正文，不声称已读全部德文《德国团体法》。",
+  "critics": [
+    {
+      "name": "Ewart Lewis",
+      "work": "Organic Tendencies in Medieval Political Thought, American Political Science Review 32(5), 1938, 849–876, DOI 10.2307/1948223",
+      "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/abs/organic-tendencies-in-medieval-political-thought/F21A5F6C8EE2D8BE9C03A100ABC76DCC",
+      "scope": "核对原刊公开Extract，作者明确质疑基尔克关于团体性质、负责人关系及团体间关系的中心命题，限定到中世纪公法思想家理论。"
+    }
+  ],
+  "sections": 20,
+  "prose_length": 5582,
+  "body_sha256": "58e034035ebbd84593e251cb0a183bf51b752fc3a9e848bfc38e977eaa26e4e8"
+}
