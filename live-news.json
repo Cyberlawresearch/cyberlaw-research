@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-25T01:20:07.037485+00:00",
+  "checked_at": "2026-12-25T02:17:35.243623+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "fe0dbabdec410957b12b",
+      "title": "天津数据产业集团揭牌成立 聚力激活数据要素潜能",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754530.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-25T09:27:07+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "e440337cb053d1dcfd99",
       "title": "不因应用AI减员降薪！湖北一企业在涨薪同时缩短工时",
@@ -122,16 +132,6 @@
       "date_kind": "published",
       "title_zh": "新加坡医疗集团NHG Health披露疑似人工智能辅助网络攻击，约110万人个人信息可能遭未经授权访问",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "558a663cc4c2851e9c5a",
-      "title": "有不法分子诱导群众下载非法养老App 人社部提醒",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754127.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "网络安全",
-      "published_at": "2026-12-24T16:06:54+08:00",
-      "date_kind": "published"
     },
     {
       "id": "aa9cd7b05a403d2c5024",
