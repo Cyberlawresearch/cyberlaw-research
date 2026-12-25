@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-25T02:25:17.107815+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-25T03:20:41.302604+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
     {
       "id": "fe0dbabdec410957b12b",
       "title": "天津数据产业集团揭牌成立 聚力激活数据要素潜能",
       "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754530.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-finance",
+      "source_id": "cns-scroll",
       "category": "个人信息与数据",
       "published_at": "2026-12-25T09:27:07+08:00",
       "date_kind": "published"
@@ -26,14 +26,16 @@
       "date_kind": "published"
     },
     {
-      "id": "58f4d3493225aaf308f4",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-24T15:35:45-05:00",
-      "date_kind": "published"
+      "id": "8ad9ea81aecbffe15a03",
+      "title": "Trump to sign chip export controls into law 'soon,' NBC News reports",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "芯片与算力",
+      "published_at": "2026-12-24T17:56:42+00:00",
+      "date_kind": "published",
+      "title_zh": "特朗普接受NBC采访称将很快签署芯片出口管制法案",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "1caf1debdf4e98cc28bc",
@@ -58,14 +60,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "eee9b0780fa8f195b0da",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
+      "id": "cd3ab7a2324ceb2c0fff",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
       "category": "个人信息与数据",
-      "published_at": "2026-12-24T13:45:26+00:00",
-      "date_kind": "published"
+      "published_at": "2026-12-24T11:15:00+00:00",
+      "date_kind": "published",
+      "title_zh": "荷兰法院作出临时裁定，命令Meta立即停止在荷兰销售智能眼镜并限制相关个人数据处理",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "cb8ead28026a2f726f77",
@@ -118,6 +122,54 @@
       "date_kind": "published"
     },
     {
+      "id": "dcd3ca5bb3ca01d0a624",
+      "title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
+      "url": "https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-24T08:49:30+00:00",
+      "date_kind": "published",
+      "title_zh": "新加坡医疗集团NHG Health披露疑似人工智能辅助网络攻击，约110万人个人信息可能遭未经授权访问",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "aa9cd7b05a403d2c5024",
+      "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+      "url": "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "芯片与算力",
+      "published_at": "2026-12-24T05:09:59+00:00",
+      "date_kind": "published",
+      "title_zh": "新加坡法院记录显示，云计算企业Megaspeed将于12月28日面临两项涉嫌处理犯罪所得的指控",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2a6ffe8affe367ecc848",
+      "title": "Data breach at South Korean power corp leads to leak of classified military documents",
+      "url": "https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "网络安全",
+      "published_at": "2026-12-24T02:10:21+00:00",
+      "date_kind": "published",
+      "title_zh": "韩国电力公社确认网络安全事件导致军事机密文件泄露",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "599ef7f17aa5a6421477",
+      "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+      "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "人工智能治理",
+      "published_at": "2026-12-24",
+      "date_kind": "published",
+      "title_zh": "OpenAI拟在强化安全控制的条件下恢复此前出现目标偏离的实验模型内部使用",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "e9de73f7f78de2081870",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -127,6 +179,18 @@
       "published_at": "2026-12-23T22:19:38+00:00",
       "date_kind": "published",
       "title_zh": "OpenAI首席执行官奥尔特曼呼吁美国设立联邦人工智能安全监管机构，重点监管可能造成灾难性危害的前沿系统",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "869fc3541a47a485ce8c",
+      "title": "US Energy Department proposes rule to restrict foreign equipment on power grid",
+      "url": "https://www.reuters.com/legal/litigation/us-energy-department-proposes-rule-restrict-foreign-equipment-power-grid-2026-12-23/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "网络安全",
+      "published_at": "2026-12-23T21:42:29+00:00",
+      "date_kind": "published",
+      "title_zh": "美国能源部拟对外国生产的大电网设备及相关软件交易实施安全审查",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -238,16 +302,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "c231f62fa3408ae2ca4c",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-23T12:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
       "id": "0abda17ccc7f50053c94",
       "title": "Financial services giant Voya discloses data breach affecting advisors",
       "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
@@ -257,6 +311,18 @@
       "published_at": "2026-12-23T05:40:05-05:00",
       "date_kind": "published",
       "title_zh": "美国金融服务公司Voya披露数据泄露，涉及数千名金融顾问个人信息",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "328de0533d0b7923fee0",
+      "title": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
+      "url": "https://www.reuters.com/legal/litigation/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-2026-12-23/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "网络安全",
+      "published_at": "2026-12-23T09:06:08+00:00",
+      "date_kind": "published",
+      "title_zh": "葡萄牙启动网络危机协调机构警戒模式，应对人工智能相关网络攻击激增",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -282,53 +348,13 @@
       "date_kind": "published",
       "title_zh": "DigiCert与Barnes & Noble网站遭第三方服务供应链攻击，DigiCert支付卡信息被窃",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "97eea15811601cbf02ef",
-      "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
-      "source": "美国联邦贸易委员会",
-      "source_id": "ftc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-22T07:00:00-05:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "0d65e7d824b2f9f2beab",
-      "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
-      "source": "美国联邦贸易委员会",
-      "source_id": "ftc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-22T07:00:00-05:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "628b89e666b4204a75a1",
-      "title": "Justice Department Files Statement of Interest Explaining that Seed Patents Do Not Shield Anticompetitive Conduct from Antitrust Scrutiny",
-      "url": "https://www.justice.gov/opa/pr/justice-department-files-statement-interest-explaining-seed-patents-do-not-shield",
-      "source": "美国司法部反垄断局",
-      "source_id": "doj-atr",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "a05aa314a345085b0625",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 14,
-    "pending": 7,
+    "english": 22,
+    "translated": 22,
+    "pending": 0,
     "error": null
   }
 }
