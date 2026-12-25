@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "base_main_sha": "107b7fe09e567e501c7680763855e78638aa9a1f",
-  "phase": "published_main_awaiting_pages",
+  "phase": "published",
   "publication_ready": true,
   "items": [
     {
@@ -228,9 +228,7 @@
     "Australia": "ATRC最新公告：23日门窗已报，其他菲律宾菠萝延期不收录"
   },
   "last_error": null,
-  "next_actions": [
-    "等待对应Pages部署；核实公开页面及来源链接"
-  ],
+  "next_actions": [],
   "deduplication": {
     "window": "2026-12-18 to 2026-12-24",
     "checked": 7,
@@ -252,7 +250,7 @@
   },
   "publication_attempt": {
     "timestamp": "2026-12-25T01:04:04.037Z",
-    "stage": "main_readback_verified",
+    "stage": "public_verified",
     "commit": "1825fb613e96f26533775ed7b0af7411fc3dab4c",
     "paths": [
       "trade-watch/issues/2026-12-25.html",
@@ -264,6 +262,17 @@
       "853d513283dd2f49b56681e131f726df5b3e5c3a",
       "88a6d3f5ac4edc46eef6b1e485a2242cfeebb047"
     ],
-    "pages_run": 51698642923
+    "pages_run": 51698642923,
+    "verified_at": "2026-12-25T01:11:00.848Z",
+    "guard_run": 51699519333,
+    "source_diagnostics_run": 51699519308,
+    "public_page_http": [
+      200,
+      200,
+      200
+    ],
+    "public_source_http": "15/15 HTTP 200",
+    "archive_entries": 108,
+    "early_guard_note": "51647462490 延迟到北京时间02:51检查未到9点的本期，误报；当前对应部署的独立守卫与来源检查均通过"
   }
 }
