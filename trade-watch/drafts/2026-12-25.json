@@ -3,12 +3,96 @@
   "base_main_sha": "107b7fe09e567e501c7680763855e78638aa9a1f",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "us-chip-signing-intent",
+      "date": "2026-12-24",
+      "region": "美国、中国",
+      "agency": "美国总统、美国国会",
+      "stage": "总统表示拟签署，尚未核实正式签署",
+      "rank": 5,
+      "title": "特朗普明确表示拟签署先进芯片出口管制法案",
+      "body": "路透社12月24日报道，特朗普当天接受采访并在佛罗里达州再次表示拟签署S.6088。相较前一日尚未确定是否签署的情况，总统态度已明确。法案送审文本涉及受覆盖先进芯片许可的国会事前通知、芯片追踪及盟友设备出口限制。中国驻美使馆表示将视情况采取反制。",
+      "scope": "受覆盖先进计算芯片、半导体设备及相关出口许可。",
+      "impact": "企业应复核拟交付产品的许可状态、合同交付条件及新许可审批周期；目前仍按现行EAR和许可条件执行，不将总统表态视为法律生效。",
+      "deadline": "12月24日作出签署意向表态；正式签署、生效和后续实施规则待核。",
+      "sources": [
+        [
+          "路透社：总统签署意向及中方回应",
+          "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+        ],
+        [
+          "美国政府出版局：S.6088送审文本",
+          "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+        ]
+      ]
+    },
+    {
+      "id": "sg-megaspeed",
+      "date": "2026-12-24",
+      "region": "新加坡、美国",
+      "agency": "新加坡法院",
+      "stage": "法院排期，拟提出两项指控",
+      "rank": 5,
+      "title": "新加坡Megaspeed将面临涉犯罪所得的两项刑事指控",
+      "body": "路透社12月24日援引法院排期报道，新加坡将在12月28日对云计算公司Megaspeed提起两项与犯罪所得处理有关的指控；具体涉案交易尚未公开。新加坡此前已就服务器购买申报问题开展调查，美国亦持续调查涉嫌违反先进芯片出口管制的交易。新加坡本次拟控罪与美国出口管制案件并非同一法律程序。",
+      "scope": "新加坡涉及Megaspeed及相关服务器销售、云计算服务和金融交易的企业。",
+      "impact": "企业应核查合同交易对手、受益所有人、支付和交付记录，并根据适用法律及现行名单审查供应与服务合同；法院排期并不等于定罪。",
+      "deadline": "据法院排期，12月28日拟出庭。",
+      "sources": [
+        [
+          "路透社：法院排期及拟控罪",
+          "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/"
+        ]
+      ]
+    },
+    {
+      "id": "uk-clc-pause",
+      "date": "2026-12-22",
+      "region": "英国",
+      "agency": "英国出口管制联合机构ECJU",
+      "stage": "现行分类咨询暂停措施延续",
+      "rank": 4,
+      "title": "英国继续暂停出口管制清单分类咨询新申请，许可审查不受影响",
+      "body": "英国出口管制联合机构发布2026/29号出口商通知，延续暂停受理新的控制清单分类咨询（CLC）请求，以优先处理出口许可申请。既有分类申请继续处理，机构预计2027年3月底前完成；分类咨询服务的后续安排将在4月1日前更新。暂停仅针对分类咨询，不影响出口许可证提交和审查。",
+      "scope": "在英国出口战略管制货物、软件及技术的企业。",
+      "impact": "企业须自行核查管制清单；不确定是否受控时可通过LITE或SPIRE提交含充分技术资料的许可申请，不得因咨询暂停而省略许可核查。",
+      "deadline": "预计2027年3月底清理既有分类请求，4月1日前更新服务安排。",
+      "sources": [
+        [
+          "英国ECJU：出口商通知2026/29",
+          "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service"
+        ]
+      ]
+    },
+    {
+      "id": "uk-lubricants-review",
+      "date": "2026-12-23",
+      "region": "英国、立陶宛、阿联酋",
+      "agency": "英国贸易救济局及商务与贸易部",
+      "stage": "复核后调整反倾销税，12月24日生效",
+      "rank": 3,
+      "title": "英国复核下调立陶宛一家润滑油企业反倾销税率至48.51%",
+      "body": "英国12月23日发布2026/40号公告，接受贸易救济局复核建议，将立陶宛UAB SCT Lubricants涉案发动机油及液压油的反倾销税率由84.72%降至48.51%，追溯适用至2025年12月12日。复核认为原先未充分证明企业与英国进口商的关联关系导致实际出口价格不可靠；其他出口商税率不变。",
+      "scope": "原产立陶宛、阿联酋的公告所列发动机油和液压油。",
+      "impact": "从该企业采购的英国进口商可核对既有税款并申请适用的差额退还；其他供应商仍按各自适用税率申报，复核结果亦提示关联交易实际出口价格证据的重要性。",
+      "deadline": "2026年12月24日生效，新税率追溯至2025年12月12日。",
+      "sources": [
+        [
+          "英国政府：贸易救济公告2026/40",
+          "https://www.gov.uk/government/publications/trade-remedies-notice-provisional-anti-dumping-duty-on-certain-engine-oils-and-hydraulic-fluids-from-lithuania-and-the-united-arab-emirates-uae/trade-remedies-notice-202640-anti-dumping-duty-on-certain-engine-oils-and-hydraulic-fluids-originating-from-lithuania-and-the-united-arab-emirates"
+        ]
+      ]
+    }
+  ],
+  "coverage": {
+    "US": "Reuters、国会法案；待终扫官方签署",
+    "UK": "ECJU及TRA公告逐项核验",
+    "Singapore": "Reuters法院记录报道"
+  },
   "last_error": null,
   "next_actions": [
-    "法域与芯片出口管制逐项巡视",
-    "核验原始来源及最近7期去重",
-    "更新正式页面与入口"
+    "核查欧盟、日韩、印加澳及中方延期原文",
+    "完成其余候选与终扫"
   ]
 }
