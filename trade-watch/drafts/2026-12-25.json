@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "base_main_sha": "107b7fe09e567e501c7680763855e78638aa9a1f",
-  "phase": "researching",
+  "phase": "coverage_completed",
   "publication_ready": false,
   "items": [
     {
@@ -83,16 +83,154 @@
           "https://www.gov.uk/government/publications/trade-remedies-notice-provisional-anti-dumping-duty-on-certain-engine-oils-and-hydraulic-fluids-from-lithuania-and-the-united-arab-emirates-uae/trade-remedies-notice-202640-anti-dumping-duty-on-certain-engine-oils-and-hydraulic-fluids-originating-from-lithuania-and-the-united-arab-emirates"
         ]
       ]
+    },
+    {
+      "id": "cn-truce-confirm",
+      "date": "2026-12-24",
+      "region": "中国、美国",
+      "agency": "中国商务部",
+      "stage": "双方确认延期共识，具体落实措施待公布",
+      "rank": 5,
+      "title": "商务部正式确认中美吉隆坡经贸磋商联合安排延至明年7月10日",
+      "body": "商务部12月24日13时发表谈话，确认双方经贸团队同意将原定2027年1月10日届满的吉隆坡经贸磋商联合安排相关措施延至7月10日。相较前期美方宣布延期，此次中方正式确认具体日期。谈话未逐项公布执行文件及税号适用安排。",
+      "scope": "双方经贸磋商联合安排所涉及的关税与非关税措施。",
+      "impact": "进出口企业可据此更新2027年上半年采购及交付计划，并在报价与报关时核对相应措施的实施公告、适用税号与豁免期限；延期不意味着先进芯片出口许可自动放宽。",
+      "deadline": "延期至2027年7月10日。",
+      "sources": [
+        [
+          "商务部：12月24日发言人谈话",
+          "https://www.mofcom.gov.cn/syxwfb/art/2026/art_8d531b1eee53428a96bc0f47f3cb428d.html"
+        ]
+      ]
+    },
+    {
+      "id": "cn-us-wto-report",
+      "date": "2026-12-24",
+      "region": "中国、美国",
+      "agency": "中国商务部世贸司",
+      "stage": "年度政策评估报告发布，非新关税或争端裁决",
+      "rank": 4,
+      "title": "商务部发布2026年美国履行世贸组织规则义务情况报告",
+      "body": "商务部12月24日发布第四年年度报告，对美国单边关税、产业补贴、出口限制和投资审查等措施进行评估。报告分别讨论所谓对等关税、301条款与232条款关税，并在产业补贴部分分析半导体、光伏等产业政策，对外投资部分涉及半导体、量子及人工智能投资限制。商务部敦促美方纠正有关做法。",
+      "scope": "受美国关税、产业政策、出口与投资管制影响的跨境经营主体。",
+      "impact": "企业在美国业务合同风险评估中可将有关措施逐项区分并比对现行法律依据、税号和许可条件。该报告是中方评估立场，不等于WTO争端裁决、关税撤销或出台反制清单。",
+      "deadline": "12月24日发布，未设企业新增申报期限。",
+      "sources": [
+        [
+          "商务部：报告及中文、英文全文入口",
+          "https://www.mofcom.gov.cn/bnjg/art/2026/art_e2219e4deb6b484b9dc3b9c6f999ddff.html"
+        ],
+        [
+          "商务部世贸司：报告解读",
+          "https://www.mofcom.gov.cn/xwfb/sjfzrfb/art/2026/art_ad5c70b2ffa84e3a828c453895e1ddfb.html"
+        ]
+      ]
+    },
+    {
+      "id": "kr-ecuador-seca",
+      "date": "2026-12-23",
+      "region": "韩国、厄瓜多尔",
+      "agency": "韩国产业通商部",
+      "stage": "完成国内程序，双方确定生效日",
+      "rank": 4,
+      "title": "韩厄战略经济合作协定确定12月28日生效，五天内两次减税",
+      "body": "韩国产业通商部12月23日举行协定实施说明会，确认韩厄战略经济合作协定（SECA）将于12月28日生效。韩国国会12月2日已批准协定。按双方安排，首轮关税减让在生效日实施，第二轮在2027年1月1日实施；汽车、化妆品、家电及食品等产品将受影响，协定还包括政府采购市场开放。",
+      "scope": "韩国与厄瓜多尔原产货物、符合条件的政府采购和服务主体。",
+      "impact": "在厄瓜多尔市场经营的中国汽车、家电、化妆品企业需重新测算韩国产同类产品的税负与价格竞争力；韩国制造基地应按协定原产地规则及证明要求核验享惠资格。",
+      "deadline": "12月28日生效，2027年1月1日实施下一轮减让。",
+      "sources": [
+        [
+          "韩国产业通商部：协定生效及说明会公告",
+          "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172581/view"
+        ]
+      ]
+    },
+    {
+      "id": "in-solar-encapsulants",
+      "date": "2026-12-23",
+      "region": "印度、中国",
+      "agency": "印度贸易救济总局DGTR",
+      "stage": "反倾销调查第二次口头听证通知",
+      "rank": 4,
+      "title": "印度安排对华非EVA光伏封装胶膜反倾销调查第二次听证",
+      "body": "印度贸易救济总局12月23日发布案号6/39/2025-DGTR通知，将于2027年1月21日印度当地时间15时以视频方式举行涉及原产或出口自中国的非EVA太阳能封装材料反倾销调查口头听证。已登记利害关系方应提前提交参加信息，会后按要求递交书面意见。",
+      "scope": "中国非EVA太阳能封装材料出口商、印度进口商及相关光伏供应链。",
+      "impact": "涉案企业应核对产品是否属于调查范围，组织成本、定价与交易资料，按要求准备保密及非保密版本书面陈述；通知并非终裁或新增税率。",
+      "deadline": "2027年1月21日15时（印度当地时间）即北京时间17:30举行听证。",
+      "sources": [
+        [
+          "印度DGTR：案件进度及第二次听证通知",
+          "https://dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-solar-encapsulants-excluding-eva"
+        ],
+        [
+          "印度DGTR：12月23日正式通知PDF",
+          "https://dgtr.gov.in/sites/default/files/2026-12/OH%20Notification%20Solar%20Encapsulants%20China_0.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "eu-cbam-portal",
+      "date": "2026-12-22",
+      "region": "欧盟",
+      "agency": "欧盟委员会税务与关税同盟总司",
+      "stage": "过渡期系统关闭通知",
+      "rank": 4,
+      "title": "欧盟确认CBAM过渡期申报门户2027年1月4日关闭",
+      "body": "欧委会税务与关税同盟总司12月22日公告，碳边境调节机制（CBAM）过渡期申报门户将于2027年1月4日关闭，并建议申报人在1月3日前下载保存过渡期季度报告。门户关闭后历史数据将归档，需要查阅的申报人应向所在成员国主管机关提出请求。",
+      "scope": "CBAM过渡期申报人及向欧盟出口涉CBAM货物的生产企业。",
+      "impact": "钢铁、铝、水泥、化肥等供应链企业应与欧盟进口商协调保全历史申报及排放数据，以便后续核对。系统关闭仅涉及过渡期申报门户，不是取消正式期CBAM义务。",
+      "deadline": "2027年1月3日前建议下载，1月4日关闭。",
+      "sources": [
+        [
+          "欧委会：CBAM过渡期申报门户关闭通知",
+          "https://taxation-customs.ec.europa.eu/news/cbam-transitional-declarant-portal-closes-4-january-2027-2026-12-22_en"
+        ]
+      ]
+    },
+    {
+      "id": "us-farm-bill-cfius",
+      "date": "2026-12-23",
+      "region": "美国",
+      "agency": "美国国会、白宫、农业部",
+      "stage": "已签署成法，部分条款设实施期限",
+      "rank": 4,
+      "title": "美国签署2026年农业法，加强外资农业土地披露与投资审查信息共享",
+      "body": "美国总统12月23日签署H.R.11270《2026年农业、食品与国家安全法》。第12401节要求农业部在成法后一年内与外国投资委员会（CFIUS）建立农业土地外资报告信息共享安排；第12402节完善外资农业土地披露涉及租赁等信息的要求，第12404节规定维护外资农业土地数据系统。法律同时扩大部分农业出口促进支持。",
+      "scope": "在美农业土地持有、租赁及有关外资交易，以及美国农业出口产业。",
+      "impact": "有在美农业投资的中国企业应复核土地、租赁、投资人及报告信息，并识别既有CFIUS审查触发条件；新法加强信息共享和披露，不能概括为所有外国投资者购地一律禁止。",
+      "deadline": "12月23日签署；农业部与CFIUS的信息共享安排须于成法后一年内建立。",
+      "sources": [
+        [
+          "美国白宫：签署情况说明",
+          "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/"
+        ],
+        [
+          "美国政府出版局：H.R.11270最终文本（第12401—12404节）",
+          "https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm"
+        ],
+        [
+          "众议院农业委员会：签署公告",
+          "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8309"
+        ]
+      ]
     }
   ],
   "coverage": {
     "US": "Reuters、国会法案；待终扫官方签署",
     "UK": "ECJU及TRA公告逐项核验",
-    "Singapore": "Reuters法院记录报道"
+    "Singapore": "Reuters法院记录报道",
+    "China": "商务部12月24日延期声明、年度WTO报告与解读",
+    "India": "DGTR铝挤压昨日已发、非EVA听证新进展",
+    "Korea": "MOTIR韩厄SECA生效安排",
+    "EU": "DG TAXUD CBAM近期通知、EUR-Lex贸易措施、欧委贸易资讯巡视",
+    "Japan": "METI、Reuters：远程算力提案为12月23日已报道事项",
+    "Canada": "CBSA SIMA与CITT检索；胶合板及低压电缆前期已报，暂无新可核验重大措施",
+    "Australia": "ATRC最新公告：23日门窗已报，其他菲律宾菠萝延期不收录"
   },
   "last_error": null,
   "next_actions": [
-    "核查欧盟、日韩、印加澳及中方延期原文",
-    "完成其余候选与终扫"
+    "近七天完整正文去重及DOM源URL终审",
+    "白宫、国会/BIS芯片签署状态终扫",
+    "发布三份HTML"
   ]
 }
