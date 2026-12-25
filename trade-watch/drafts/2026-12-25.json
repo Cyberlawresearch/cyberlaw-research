@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
   "base_main_sha": "107b7fe09e567e501c7680763855e78638aa9a1f",
-  "phase": "coverage_completed",
-  "publication_ready": false,
+  "phase": "final_review",
+  "publication_ready": true,
   "items": [
     {
       "id": "us-chip-signing-intent",
@@ -12,75 +12,18 @@
       "stage": "总统表示拟签署，尚未核实正式签署",
       "rank": 5,
       "title": "特朗普明确表示拟签署先进芯片出口管制法案",
-      "body": "路透社12月24日报道，特朗普当天接受采访并在佛罗里达州再次表示拟签署S.6088。相较前一日尚未确定是否签署的情况，总统态度已明确。法案送审文本涉及受覆盖先进芯片许可的国会事前通知、芯片追踪及盟友设备出口限制。中国驻美使馆表示将视情况采取反制。",
+      "body": "美联社12月24日报道，特朗普当天在接受NBC电话采访时明确表示将签署S.6088而非行使否决权。相较前一日尚未确定是否签署的情况，总统态度已明确。法案送审文本涉及受覆盖先进芯片许可的国会事前通知、芯片追踪及盟友设备出口限制。中方警告，如法案成法将采取反制。",
       "scope": "受覆盖先进计算芯片、半导体设备及相关出口许可。",
       "impact": "企业应复核拟交付产品的许可状态、合同交付条件及新许可审批周期；目前仍按现行EAR和许可条件执行，不将总统表态视为法律生效。",
       "deadline": "12月24日作出签署意向表态；正式签署、生效和后续实施规则待核。",
       "sources": [
         [
-          "路透社：总统签署意向及中方回应",
-          "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+          "美联社：总统签署意向及中方回应（ABC转载）",
+          "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
         ],
         [
           "美国政府出版局：S.6088送审文本",
           "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
-        ]
-      ]
-    },
-    {
-      "id": "sg-megaspeed",
-      "date": "2026-12-24",
-      "region": "新加坡、美国",
-      "agency": "新加坡法院",
-      "stage": "法院排期，拟提出两项指控",
-      "rank": 5,
-      "title": "新加坡Megaspeed将面临涉犯罪所得的两项刑事指控",
-      "body": "路透社12月24日援引法院排期报道，新加坡将在12月28日对云计算公司Megaspeed提起两项与犯罪所得处理有关的指控；具体涉案交易尚未公开。新加坡此前已就服务器购买申报问题开展调查，美国亦持续调查涉嫌违反先进芯片出口管制的交易。新加坡本次拟控罪与美国出口管制案件并非同一法律程序。",
-      "scope": "新加坡涉及Megaspeed及相关服务器销售、云计算服务和金融交易的企业。",
-      "impact": "企业应核查合同交易对手、受益所有人、支付和交付记录，并根据适用法律及现行名单审查供应与服务合同；法院排期并不等于定罪。",
-      "deadline": "据法院排期，12月28日拟出庭。",
-      "sources": [
-        [
-          "路透社：法院排期及拟控罪",
-          "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/"
-        ]
-      ]
-    },
-    {
-      "id": "uk-clc-pause",
-      "date": "2026-12-22",
-      "region": "英国",
-      "agency": "英国出口管制联合机构ECJU",
-      "stage": "现行分类咨询暂停措施延续",
-      "rank": 4,
-      "title": "英国继续暂停出口管制清单分类咨询新申请，许可审查不受影响",
-      "body": "英国出口管制联合机构发布2026/29号出口商通知，延续暂停受理新的控制清单分类咨询（CLC）请求，以优先处理出口许可申请。既有分类申请继续处理，机构预计2027年3月底前完成；分类咨询服务的后续安排将在4月1日前更新。暂停仅针对分类咨询，不影响出口许可证提交和审查。",
-      "scope": "在英国出口战略管制货物、软件及技术的企业。",
-      "impact": "企业须自行核查管制清单；不确定是否受控时可通过LITE或SPIRE提交含充分技术资料的许可申请，不得因咨询暂停而省略许可核查。",
-      "deadline": "预计2027年3月底清理既有分类请求，4月1日前更新服务安排。",
-      "sources": [
-        [
-          "英国ECJU：出口商通知2026/29",
-          "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service"
-        ]
-      ]
-    },
-    {
-      "id": "uk-lubricants-review",
-      "date": "2026-12-23",
-      "region": "英国、立陶宛、阿联酋",
-      "agency": "英国贸易救济局及商务与贸易部",
-      "stage": "复核后调整反倾销税，12月24日生效",
-      "rank": 3,
-      "title": "英国复核下调立陶宛一家润滑油企业反倾销税率至48.51%",
-      "body": "英国12月23日发布2026/40号公告，接受贸易救济局复核建议，将立陶宛UAB SCT Lubricants涉案发动机油及液压油的反倾销税率由84.72%降至48.51%，追溯适用至2025年12月12日。复核认为原先未充分证明企业与英国进口商的关联关系导致实际出口价格不可靠；其他出口商税率不变。",
-      "scope": "原产立陶宛、阿联酋的公告所列发动机油和液压油。",
-      "impact": "从该企业采购的英国进口商可核对既有税款并申请适用的差额退还；其他供应商仍按各自适用税率申报，复核结果亦提示关联交易实际出口价格证据的重要性。",
-      "deadline": "2026年12月24日生效，新税率追溯至2025年12月12日。",
-      "sources": [
-        [
-          "英国政府：贸易救济公告2026/40",
-          "https://www.gov.uk/government/publications/trade-remedies-notice-provisional-anti-dumping-duty-on-certain-engine-oils-and-hydraulic-fluids-from-lithuania-and-the-united-arab-emirates-uae/trade-remedies-notice-202640-anti-dumping-duty-on-certain-engine-oils-and-hydraulic-fluids-originating-from-lithuania-and-the-united-arab-emirates"
         ]
       ]
     },
@@ -104,6 +47,25 @@
       ]
     },
     {
+      "id": "sg-megaspeed",
+      "date": "2026-12-24",
+      "region": "新加坡、美国",
+      "agency": "新加坡法院",
+      "stage": "法院排期，拟提出两项指控",
+      "rank": 5,
+      "title": "新加坡Megaspeed将面临涉犯罪所得的两项刑事指控",
+      "body": "新加坡亚洲新闻台12月24日援引法院排期报道，云计算公司Megaspeed将在12月28日面临《贪污、贩毒和其他严重罪行（没收利益）法》第54(1)(b)和54(2)(b)条的两项指控，涉及涉嫌犯罪所得的转换、转移或移出管辖范围。具体涉案交易尚未公开。新加坡此前已就服务器购买申报问题开展调查；本次拟控罪与美国出口管制案件并非同一法律程序。",
+      "scope": "新加坡涉及Megaspeed及相关服务器销售、云计算服务和金融交易的企业。",
+      "impact": "企业应核查合同交易对手、受益所有人、支付和交付记录，并根据适用法律及现行名单审查供应与服务合同；法院排期并不等于定罪。",
+      "deadline": "据法院排期，12月28日拟出庭。",
+      "sources": [
+        [
+          "新加坡亚洲新闻台：法院排期及拟控罪条款",
+          "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+        ]
+      ]
+    },
+    {
       "id": "cn-us-wto-report",
       "date": "2026-12-24",
       "region": "中国、美国",
@@ -123,6 +85,71 @@
         [
           "商务部世贸司：报告解读",
           "https://www.mofcom.gov.cn/xwfb/sjfzrfb/art/2026/art_ad5c70b2ffa84e3a828c453895e1ddfb.html"
+        ]
+      ]
+    },
+    {
+      "id": "us-farm-bill-cfius",
+      "date": "2026-12-23",
+      "region": "美国",
+      "agency": "美国国会、白宫、农业部",
+      "stage": "已签署成法，部分条款设实施期限",
+      "rank": 4,
+      "title": "美国签署2026年农业法，加强外资农业土地披露与投资审查信息共享",
+      "body": "美国总统12月23日签署H.R.11270《2026年农业、食品与国家安全法》。第12401节要求农业部在成法后一年内与外国投资委员会（CFIUS）建立农业土地外资报告信息共享安排；第12402节完善外资农业土地披露涉及租赁等信息的要求，第12404节规定维护外资农业土地数据系统。法律同时扩大部分农业出口促进支持。",
+      "scope": "在美农业土地持有、租赁及有关外资交易，以及美国农业出口产业。",
+      "impact": "有在美农业投资的中国企业应复核土地、租赁、投资人及报告信息，并识别既有CFIUS审查触发条件；新法加强信息共享和披露，不能概括为所有外国投资者购地一律禁止。",
+      "deadline": "12月23日签署；农业部与CFIUS的信息共享安排须于成法后一年内建立。",
+      "sources": [
+        [
+          "美国白宫：签署情况说明",
+          "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/"
+        ],
+        [
+          "美国政府出版局：H.R.11270最终文本（第12401—12404节）",
+          "https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm"
+        ],
+        [
+          "众议院农业委员会：签署公告",
+          "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8309"
+        ]
+      ]
+    },
+    {
+      "id": "eu-cbam-portal",
+      "date": "2026-12-22",
+      "region": "欧盟",
+      "agency": "欧盟委员会税务与关税同盟总司",
+      "stage": "过渡期系统关闭通知",
+      "rank": 4,
+      "title": "欧盟确认CBAM过渡期申报门户2027年1月4日关闭",
+      "body": "欧委会税务与关税同盟总司12月22日公告，碳边境调节机制（CBAM）过渡期申报门户将于2027年1月4日关闭，并建议申报人在1月3日前下载保存过渡期季度报告。门户关闭后历史数据将归档，需要查阅的申报人应向所在成员国主管机关提出请求。",
+      "scope": "CBAM过渡期申报人及向欧盟出口涉CBAM货物的生产企业。",
+      "impact": "钢铁、铝、水泥、化肥等供应链企业应与欧盟进口商协调保全历史申报及排放数据，以便后续核对。系统关闭仅涉及过渡期申报门户，不是取消正式期CBAM义务。",
+      "deadline": "2027年1月3日前建议下载，1月4日关闭。",
+      "sources": [
+        [
+          "欧委会：CBAM过渡期申报门户关闭通知",
+          "https://taxation-customs.ec.europa.eu/news/cbam-transitional-declarant-portal-closes-4-january-2027-2026-12-22_en"
+        ]
+      ]
+    },
+    {
+      "id": "uk-clc-pause",
+      "date": "2026-12-22",
+      "region": "英国",
+      "agency": "英国出口管制联合机构ECJU",
+      "stage": "现行分类咨询暂停措施延续",
+      "rank": 4,
+      "title": "英国继续暂停出口管制清单分类咨询新申请，许可审查不受影响",
+      "body": "英国出口管制联合机构发布2026/29号出口商通知，延续暂停受理新的控制清单分类咨询（CLC）请求，以优先处理出口许可申请。既有分类申请继续处理，机构预计2027年3月底前完成；分类咨询服务的后续安排将在4月1日前更新。暂停仅针对分类咨询，不影响出口许可证提交和审查。",
+      "scope": "在英国出口战略管制货物、软件及技术的企业。",
+      "impact": "企业须自行核查管制清单；不确定是否受控时可通过LITE或SPIRE提交含充分技术资料的许可申请，不得因咨询暂停而省略许可核查。",
+      "deadline": "预计2027年3月底清理既有分类请求，4月1日前更新服务安排。",
+      "sources": [
+        [
+          "英国ECJU：出口商通知2026/29",
+          "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service"
         ]
       ]
     },
@@ -169,54 +196,27 @@
       ]
     },
     {
-      "id": "eu-cbam-portal",
-      "date": "2026-12-22",
-      "region": "欧盟",
-      "agency": "欧盟委员会税务与关税同盟总司",
-      "stage": "过渡期系统关闭通知",
-      "rank": 4,
-      "title": "欧盟确认CBAM过渡期申报门户2027年1月4日关闭",
-      "body": "欧委会税务与关税同盟总司12月22日公告，碳边境调节机制（CBAM）过渡期申报门户将于2027年1月4日关闭，并建议申报人在1月3日前下载保存过渡期季度报告。门户关闭后历史数据将归档，需要查阅的申报人应向所在成员国主管机关提出请求。",
-      "scope": "CBAM过渡期申报人及向欧盟出口涉CBAM货物的生产企业。",
-      "impact": "钢铁、铝、水泥、化肥等供应链企业应与欧盟进口商协调保全历史申报及排放数据，以便后续核对。系统关闭仅涉及过渡期申报门户，不是取消正式期CBAM义务。",
-      "deadline": "2027年1月3日前建议下载，1月4日关闭。",
-      "sources": [
-        [
-          "欧委会：CBAM过渡期申报门户关闭通知",
-          "https://taxation-customs.ec.europa.eu/news/cbam-transitional-declarant-portal-closes-4-january-2027-2026-12-22_en"
-        ]
-      ]
-    },
-    {
-      "id": "us-farm-bill-cfius",
+      "id": "uk-lubricants-review",
       "date": "2026-12-23",
-      "region": "美国",
-      "agency": "美国国会、白宫、农业部",
-      "stage": "已签署成法，部分条款设实施期限",
-      "rank": 4,
-      "title": "美国签署2026年农业法，加强外资农业土地披露与投资审查信息共享",
-      "body": "美国总统12月23日签署H.R.11270《2026年农业、食品与国家安全法》。第12401节要求农业部在成法后一年内与外国投资委员会（CFIUS）建立农业土地外资报告信息共享安排；第12402节完善外资农业土地披露涉及租赁等信息的要求，第12404节规定维护外资农业土地数据系统。法律同时扩大部分农业出口促进支持。",
-      "scope": "在美农业土地持有、租赁及有关外资交易，以及美国农业出口产业。",
-      "impact": "有在美农业投资的中国企业应复核土地、租赁、投资人及报告信息，并识别既有CFIUS审查触发条件；新法加强信息共享和披露，不能概括为所有外国投资者购地一律禁止。",
-      "deadline": "12月23日签署；农业部与CFIUS的信息共享安排须于成法后一年内建立。",
+      "region": "英国、立陶宛、阿联酋",
+      "agency": "英国贸易救济局及商务与贸易部",
+      "stage": "复核后调整反倾销税，12月24日生效",
+      "rank": 3,
+      "title": "英国复核下调立陶宛一家润滑油企业反倾销税率至48.51%",
+      "body": "英国12月23日发布2026/40号公告，接受贸易救济局复核建议，将立陶宛UAB SCT Lubricants涉案发动机油及液压油的反倾销税率由84.72%降至48.51%，追溯适用至2025年12月12日。复核认为原先未充分证明企业与英国进口商的关联关系导致实际出口价格不可靠；其他出口商税率不变。",
+      "scope": "原产立陶宛、阿联酋的公告所列发动机油和液压油。",
+      "impact": "从该企业采购的英国进口商可核对既有税款并申请适用的差额退还；其他供应商仍按各自适用税率申报，复核结果亦提示关联交易实际出口价格证据的重要性。",
+      "deadline": "2026年12月24日生效，新税率追溯至2025年12月12日。",
       "sources": [
         [
-          "美国白宫：签署情况说明",
-          "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/"
-        ],
-        [
-          "美国政府出版局：H.R.11270最终文本（第12401—12404节）",
-          "https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm"
-        ],
-        [
-          "众议院农业委员会：签署公告",
-          "https://agriculture.house.gov/news/documentsingle.aspx?DocumentID=8309"
+          "英国政府：贸易救济公告2026/40",
+          "https://www.gov.uk/government/publications/trade-remedies-notice-provisional-anti-dumping-duty-on-certain-engine-oils-and-hydraulic-fluids-from-lithuania-and-the-united-arab-emirates-uae/trade-remedies-notice-202640-anti-dumping-duty-on-certain-engine-oils-and-hydraulic-fluids-originating-from-lithuania-and-the-united-arab-emirates"
         ]
       ]
     }
   ],
   "coverage": {
-    "US": "Reuters、国会法案；待终扫官方签署",
+    "US": "白宫、GPO送审文本、AP及Reuters独立核实总统意向；截至终扫未见正式签署",
     "UK": "ECJU及TRA公告逐项核验",
     "Singapore": "Reuters法院记录报道",
     "China": "商务部12月24日延期声明、年度WTO报告与解读",
@@ -229,8 +229,25 @@
   },
   "last_error": null,
   "next_actions": [
-    "近七天完整正文去重及DOM源URL终审",
-    "白宫、国会/BIS芯片签署状态终扫",
-    "发布三份HTML"
-  ]
+    "按现行规则正式发布完整期刊、首页、归档；部署和公开核验"
+  ],
+  "deduplication": {
+    "window": "2026-12-18 to 2026-12-24",
+    "checked": 7,
+    "related_updates": [
+      "S.6088：由态度未定到明确拟签署",
+      "经贸延期：由美方宣布到中国商务部确认",
+      "韩厄SECA：由此前批准到双方确定生效日期"
+    ],
+    "others": "无重复"
+  },
+  "source_validation": {
+    "verified_source_count": 15,
+    "method": "逐一打开来源正文、HTTP直连；两则Reuters直连401改用同事件且HTTP200的AP/CNA全文来源",
+    "checked_at": "2026-12-25T01:02:54.481Z"
+  },
+  "terminal_scan": {
+    "checked_at": "2026-12-25T01:02:54.481Z",
+    "result": "最新Reuters/AP、白宫、GPO、贸易主管机构；未见S.6088正式签署或新增经核实可入选的事项"
+  }
 }
