@@ -1,10 +1,32 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-25T06:25:06.800879+00:00",
+  "checked_at": "2026-12-25T08:23:00.348104+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "19765d927a4c3991fa28",
+      "title": "瞄准近视、肥胖、脊柱弯曲：广东探索AI赋能学生健康干预",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-25/10754757.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-25T15:51:55+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "82f2f4d16077747e1279",
+      "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+      "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-25T06:03:18+00:00",
+      "date_kind": "published",
+      "title_zh": "韩国海关称旅客申报系统疑遭AI辅助攻击，约86万人个人信息可能泄露",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "fe0dbabdec410957b12b",
       "title": "天津数据产业集团揭牌成立 聚力激活数据要素潜能",
@@ -109,16 +131,6 @@
       "source_id": "cns-scroll",
       "category": "法律政策",
       "published_at": "2026-12-24T17:01:22+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "67ee7467305ab6e1b538",
-      "title": "广西加快构建“北上广研发+广西集成+东盟应用”科创新路径",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-24/10754167.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "数据跨境",
-      "published_at": "2026-12-24T17:00:26+08:00",
       "date_kind": "published"
     },
     {
@@ -311,18 +323,6 @@
       "published_at": "2026-12-23T05:40:05-05:00",
       "date_kind": "published",
       "title_zh": "美国金融服务公司Voya披露数据泄露，涉及数千名金融顾问个人信息",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "328de0533d0b7923fee0",
-      "title": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
-      "url": "https://www.reuters.com/legal/litigation/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-2026-12-23/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "网络安全",
-      "published_at": "2026-12-23T09:06:08+00:00",
-      "date_kind": "published",
-      "title_zh": "葡萄牙启动网络危机协调机构警戒模式，应对人工智能相关网络攻击激增",
       "translation_model": "assistant-zh-v1"
     },
     {
