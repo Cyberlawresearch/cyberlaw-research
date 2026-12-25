@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "base_main_sha": "107b7fe09e567e501c7680763855e78638aa9a1f",
-  "phase": "final_review",
+  "phase": "published_main_awaiting_pages",
   "publication_ready": true,
   "items": [
     {
@@ -229,7 +229,7 @@
   },
   "last_error": null,
   "next_actions": [
-    "按现行规则正式发布完整期刊、首页、归档；部署和公开核验"
+    "等待对应Pages部署；核实公开页面及来源链接"
   ],
   "deduplication": {
     "window": "2026-12-18 to 2026-12-24",
@@ -249,5 +249,21 @@
   "terminal_scan": {
     "checked_at": "2026-12-25T01:02:54.481Z",
     "result": "最新Reuters/AP、白宫、GPO、贸易主管机构；未见S.6088正式签署或新增经核实可入选的事项"
+  },
+  "publication_attempt": {
+    "timestamp": "2026-12-25T01:04:04.037Z",
+    "stage": "main_readback_verified",
+    "commit": "1825fb613e96f26533775ed7b0af7411fc3dab4c",
+    "paths": [
+      "trade-watch/issues/2026-12-25.html",
+      "trade-watch/index.html",
+      "trade-watch/archive.html"
+    ],
+    "blobs": [
+      "db47caf017ae37a9772ce12f3a0350408e3e3775",
+      "853d513283dd2f49b56681e131f726df5b3e5c3a",
+      "88a6d3f5ac4edc46eef6b1e485a2242cfeebb047"
+    ],
+    "pages_run": 51698642923
   }
 }
