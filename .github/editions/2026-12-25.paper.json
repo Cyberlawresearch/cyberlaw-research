@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-25",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-25-solove-ai-privacy.html",
+  "target_path": "articles/2026-12-25-solove-ai-privacy.html",
+  "checked_at": "2026-12-25T19:58:38.461171+08:00",
+  "base_main_sha": "c82fff467d6c7c7a03ac96fc5c381b27b14a23c2",
+  "selection": "Artificial Intelligence and Privacy",
+  "source_urls": [
+    "https://www.floridalawreview.com/article/129976-artificial-intelligence-and-privacy",
+    "https://www.floridalawreview.com/api/v1/articles/129976-artificial-intelligence-and-privacy.pdf"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "检索全部历史正文、论文目录与核验记录原题，未发现本文；读取正式刊本73页，核对期刊卷期；DOI未核实留空。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "bibliography": {
+    "type": "article",
+    "author": "Daniel J. Solove",
+    "originalTitle": "Artificial Intelligence and Privacy",
+    "journal": "Florida Law Review",
+    "year": "2025",
+    "volume": "77",
+    "issue": "1",
+    "pages": "1–73",
+    "doi": "",
+    "url": "https://www.floridalawreview.com/article/129976-artificial-intelligence-and-privacy",
+    "cnTitle": "人工智能与隐私：个人信息保护为何不能止于数据收集"
+  },
+  "versions": {
+    "full_text": "期刊正式刊本PDF，与期刊第77卷第1期书目一致。"
+  },
+  "sources": [
+    "https://www.floridalawreview.com/article/129976-artificial-intelligence-and-privacy",
+    "https://www.floridalawreview.com/api/v1/articles/129976-artificial-intelligence-and-privacy.pdf"
+  ],
+  "related_reading": [
+    {
+      "path": "articles/2026-09-10-solove-privacy-self-management.html",
+      "reason": "个人控制模式的直接理论基础"
+    },
+    {
+      "path": "articles/2026-09-14-wachter-mittelstadt-reasonable-inferences.html",
+      "reason": "本文第38—39页明确讨论"
+    },
+    {
+      "path": "articles/2026-12-22-citron-pasquale-scored-society.html",
+      "reason": "评分与程序救济的直接补充"
+    }
+  ],
+  "timeline": null,
+  "body_length": 3468,
+  "body_sha256": "990376b2977acdfe6962fa008eb1ac64eea4a03eede739b9f071701eb1749abe"
+}
