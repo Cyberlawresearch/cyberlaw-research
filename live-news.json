@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T17:24:13.327077+00:00",
+  "checked_at": "2026-12-26T18:24:12.974269+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -324,24 +324,12 @@
       "date_kind": "published",
       "title_zh": "万维网联盟（W3C）21日披露内部系统遭入侵，已重置全部账号密码",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1cc0345fc45a9f5e190f",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-23T18:12:10+00:00",
-      "date_kind": "published",
-      "title_zh": "帕洛阿尔托网络公司拟收购Terra Security，扩展人工智能安全业务",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 18,
+    "translated": 18,
     "pending": 0,
     "error": null
   }
