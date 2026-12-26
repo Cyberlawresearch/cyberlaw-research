@@ -3,8 +3,94 @@
   "base_main_sha": "ba5d7a38ca55cd085c6d401cfc0924a750d21f61",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "us-battery-232-delay",
+      "date": "2026-12-23",
+      "region": "美国、中国",
+      "agency": "美国商务部工业与安全局（BIS）",
+      "stage": "征求意见延期通知已公开预览，拟12月29日正式刊登",
+      "rank": 5,
+      "title": "美国拟将电池及其衍生品232调查意见期限延至明年1月15日",
+      "body": "BIS于12月23日公开送刊通知，拟将电池及其衍生品进口国家安全调查书面意见截止日由2027年1月6日延至1月15日。初始征求意见公告为91 FR 82999（2026年12月16日刊登），案号BIS-2026-0199。此次仅延长征求意见时间，尚未决定是否采取232条款关税或其他措施。",
+      "scope": "全球电池及其衍生品生产商、出口商、美国进口商。",
+      "impact": "电池企业可补充对供应链依赖、国内产能、进口替代和下游成本的资料，并按要求区分商业秘密及公开版本。不得将调查延期视为新增进口关税。",
+      "deadline": "通知拟12月29日刊登；书面意见延至2027年1月15日。",
+      "sources": [
+        [
+          "美国联邦公报：送刊通知2026-26454",
+          "https://public-inspection.federalregister.gov/2026-26454.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "us-solar-ad-final",
+      "date": "2026-12-23",
+      "region": "美国、中国",
+      "agency": "美国商务部国际贸易管理局",
+      "stage": "反倾销行政复审终裁公开预览，待正式刊登",
+      "rank": 5,
+      "title": "美国公布中国晶硅光伏电池复审终裁，部分出口商幅度6.25%至25.43%",
+      "body": "美国商务部12月23日公开A-570-979案2023—2024年度复审终裁文件，拟12月28日刊登。阿特斯相关合并实体25.43%，越南Sunergy相关实体6.25%，包括比亚迪香港、晶科马来西亚、隆基马来西亚等列示出口商的幅度为20.71%。五家企业未获单独税率，三家复审被撤销；中国统一税率仍为238.95%。",
+      "scope": "中国原产晶硅光伏电池及模块、层压板和组件，及相关供货链条中的列示企业。",
+      "impact": "核对具体出口商、生产商、货物原产地和适用税率；名单中出现境外公司并不表示所有该国生产的组件均适用中国税令。新现金保证金在终裁正式刊登后按规定适用。",
+      "deadline": "拟12月28日正式刊登，自刊登日适用相关现金保证金安排。",
+      "sources": [
+        [
+          "美国联邦公报：复审终裁文件2026-26341",
+          "https://public-inspection.federalregister.gov/2026-26341.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "us-printing-plate-ad",
+      "date": "2026-12-23",
+      "region": "美国、中国",
+      "agency": "美国商务部国际贸易管理局",
+      "stage": "行政复审初裁公开预览，待正式刊登",
+      "rank": 4,
+      "title": "美国初裁中国富士胶片铝制平版印刷版倾销幅度59.13%",
+      "body": "美国商务部12月23日公开A-570-156案复审初裁，拟12月28日刊登。复审期为2024年5月1日至2025年10月31日，唯一受审企业Fujifilm Printing Plate (China) Co., Ltd.的初步加权平均倾销幅度为59.13%。现有中国统一税率为317.43%。",
+      "scope": "中国原产铝制平版印刷版及相关美国进口商。",
+      "impact": "企业及进口商应核对销售数据库、交易与成本记录，准备初裁书面陈述；初裁幅度不是新保证金税率，终裁正式刊登后才按规定更新。",
+      "deadline": "拟12月28日刊登；案件陈述期限为正式刊登后21日，反驳陈述再5日。",
+      "sources": [
+        [
+          "美国联邦公报：复审初裁文件2026-26352",
+          "https://public-inspection.federalregister.gov/2026-26352.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "us-turkiye-foil-cvd",
+      "date": "2026-12-23",
+      "region": "美国、土耳其",
+      "agency": "美国商务部国际贸易管理局",
+      "stage": "反补贴行政复审初裁公开预览，待正式刊登",
+      "rank": 4,
+      "title": "美国公布土耳其铝箔反补贴复审初裁，三家企业幅度1.64%至2.49%",
+      "body": "美国商务部12月23日公开C-489-845案2024年反补贴复审初裁，拟12月28日刊登。Assan初裁补贴率2.49%，ASAS为1.64%，Panda为2.07%；其他生产商及出口商既有税率为2.60%。终裁后才按规定调整适用保证金。",
+      "scope": "土耳其原产涉案铝箔及相关供应商与美国进口商。",
+      "impact": "在土耳其配置生产或采购环节的企业应识别实际生产商与出口商，逐项核对公司专属税率、货物范围及原产地；复审不改变中国原产货物的独立税令。",
+      "deadline": "拟12月28日刊登；终裁及后续保证金调整待公告。",
+      "sources": [
+        [
+          "美国联邦公报：复审初裁文件2026-26351",
+          "https://public-inspection.federalregister.gov/2026-26351.pdf"
+        ]
+      ]
+    }
+  ],
+  "coverage": {
+    "US": "BIS/Federal Register public inspection 23–25 Dec; no signed S.6088 confirmation; 23 Dec preview verified.",
+    "EU": "Commission trade and TAXUD notices searched; prior CBAM and EV origin items excluded.",
+    "UK": "GOV.UK sanctions and trade remedies searched; new OFSI licence verified.",
+    "Japan": "METI export control and press searched; further check pending.",
+    "Korea": "MOTIR 24 Dec EV charger technical rule PDF verified; effective date to confirm.",
+    "India": "DGTR list checked; date metadata may be misleading; individual case notices to verify.",
+    "Canada": "CBSA and CITT searched; no newer confirmed than prior issue.",
+    "Australia": "Trade Remedies Commission newest cases checked; 726 and 725 documents reviewed; no new PAD/decision."
+  },
   "last_error": null,
   "next_actions": [
     "逐法域巡视与核验",
