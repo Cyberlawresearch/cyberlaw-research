@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T13:18:19.185347+00:00",
+  "checked_at": "2026-12-26T14:22:38.886373+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -24,6 +24,30 @@
       "category": "人工智能治理",
       "published_at": "2026-12-26T16:46:54+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "622c43f33719e948ce51",
+      "title": "〖重要〗サービス停止期間中にご利用いただける学習コンテンツのご案内",
+      "url": "https://faq.benesse.co.jp/info_and_news/show/1859?site_domain=help",
+      "source": "日本倍乐生",
+      "source_id": "benesse",
+      "category": "网络安全",
+      "published_at": "2026-12-26T13:39:00+09:00",
+      "date_kind": "published",
+      "title_zh": "日本倍乐生遭非法访问后数字教育服务仍暂停，公布替代学习资源",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "8d69cf0d01b7bd13bdd2",
+      "title": "WATCHA Reports Gift and Account Data Breach",
+      "url": "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029740",
+      "source": "韩国NBNTV",
+      "source_id": "nbntv",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-26T09:13:00+09:00",
+      "date_kind": "published",
+      "title_zh": "韩国流媒体平台WATCHA披露礼品记录及账号数据泄露，已通知受影响会员",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "74277e88c04be2cb4da3",
@@ -96,6 +120,30 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-25T09:27:07+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "feea35a431ceedad486e",
+      "title": "Snappi Announcement Regarding a Data Security Incident",
+      "url": "https://www.snappibank.com/en/blog/snappi-announcement-regarding-data-security-incident/",
+      "source": "希腊Snappi银行",
+      "source_id": "snappi",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-25",
+      "date_kind": "published",
+      "title_zh": "希腊数字银行Snappi遭网络攻击，约2.07万名客户信息可能受影响",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2e0af7b6686be2635157",
+      "title": "「ゆうちょの国際送金」webサイトへの不正アクセスに伴う情報漏えいに関するお詫びとご報告について",
+      "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/abt_prs_id002150.html",
+      "source": "日本邮政银行",
+      "source_id": "japanpostbank",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-25",
+      "date_kind": "published",
+      "title_zh": "日本邮政银行国际汇款网站遭非法访问，已确认739名汇款人及收款人信息泄露",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e20a35b45bf7aaf4769a",
@@ -299,30 +347,6 @@
       "published_at": "2026-12-23T16:30:00+00:00",
       "date_kind": "published",
       "title_zh": "富达国际披露英国个人投资业务部分客户个人信息泄露，称客户资金和投资未受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "07f5519c41b491748ab3",
-      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
-      "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-23T14:33:00+00:00",
-      "date_kind": "published",
-      "title_zh": "法国会计软件商Cegid遭网络攻击，暂停两项银行连接服务，部分客户账户出现异常交易尝试",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "a47d002bb0a2e7606791",
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-23T08:54:39-05:00",
-      "date_kind": "published",
-      "title_zh": "游戏平台itch.io披露旧服务器数据泄露，涉及2015年4月前注册的账户",
       "translation_model": "assistant-zh-v1"
     }
   ],
