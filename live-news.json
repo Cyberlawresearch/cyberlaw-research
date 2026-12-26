@@ -1,20 +1,10 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T09:44:12.894906+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-26T10:21:20.622729+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
-    {
-      "id": "c1a7415fcbd03abf2dee",
-      "title": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "芯片与算力",
-      "published_at": "2026-12-26T17:01:21+08:00",
-      "date_kind": "published"
-    },
     {
       "id": "6e6750e0010fc3d4376e",
       "title": "广西召开人工智能赋能教师发展现场会 启动全覆盖培训",
@@ -23,16 +13,6 @@
       "source_id": "cns-scroll",
       "category": "人工智能治理",
       "published_at": "2026-12-26T16:46:54+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "fb66b7d2b18afd171836",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-25T23:25:29+00:00",
       "date_kind": "published"
     },
     {
@@ -66,16 +46,6 @@
       "date_kind": "published"
     },
     {
-      "id": "2157974fa72792dbb52a",
-      "title": "荷兰法院叫停Meta智能眼镜销售：担忧隐蔽拍摄侵犯隐私",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754949.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-25T19:48:53+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "8c69f2786f2cc40933ad",
       "title": "中国国家算力互联互通科研行业节点工程建设启动",
       "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754844.shtml",
@@ -86,13 +56,35 @@
       "date_kind": "published"
     },
     {
-      "id": "4411f984fad4b172c28b",
-      "title": "韩国海关申报网站遭黑客攻击 约86万人信息或遭泄露",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754883.shtml",
+      "id": "19765d927a4c3991fa28",
+      "title": "瞄准近视、肥胖、脊柱弯曲：广东探索AI赋能学生健康干预",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-25/10754757.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "网络安全",
-      "published_at": "2026-12-25T17:32:51+08:00",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-25T15:51:55+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "82f2f4d16077747e1279",
+      "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+      "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-25T06:03:18+00:00",
+      "date_kind": "published",
+      "title_zh": "韩国海关称旅客申报系统疑遭AI辅助攻击，约86万人个人信息可能泄露",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "fe0dbabdec410957b12b",
+      "title": "天津数据产业集团揭牌成立 聚力激活数据要素潜能",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754530.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-25T09:27:07+08:00",
       "date_kind": "published"
     },
     {
@@ -108,14 +100,26 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "58f4d3493225aaf308f4",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-24T15:35:45-05:00",
+      "id": "e440337cb053d1dcfd99",
+      "title": "不因应用AI减员降薪！湖北一企业在涨薪同时缩短工时",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754495.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-25T07:54:04+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "8ad9ea81aecbffe15a03",
+      "title": "Trump to sign chip export controls into law 'soon,' NBC News reports",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "芯片与算力",
+      "published_at": "2026-12-24T17:56:42+00:00",
+      "date_kind": "published",
+      "title_zh": "特朗普接受NBC采访称将很快签署芯片出口管制法案",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "a71864a518900ff6a13f",
@@ -130,14 +134,64 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "eee9b0780fa8f195b0da",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
+      "id": "cd3ab7a2324ceb2c0fff",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
       "category": "个人信息与数据",
-      "published_at": "2026-12-24T13:45:26+00:00",
-      "date_kind": "published"
+      "published_at": "2026-12-24T11:15:00+00:00",
+      "date_kind": "published",
+      "title_zh": "荷兰法院作出临时裁定，命令Meta立即停止在荷兰销售智能眼镜并限制相关个人数据处理",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "dcd3ca5bb3ca01d0a624",
+      "title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
+      "url": "https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-24T08:49:30+00:00",
+      "date_kind": "published",
+      "title_zh": "新加坡医疗集团NHG Health披露疑似人工智能辅助网络攻击，约110万人个人信息可能遭未经授权访问",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "aa9cd7b05a403d2c5024",
+      "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+      "url": "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "芯片与算力",
+      "published_at": "2026-12-24T05:09:59+00:00",
+      "date_kind": "published",
+      "title_zh": "新加坡法院记录显示，云计算企业Megaspeed将于12月28日面临两项涉嫌处理犯罪所得的指控",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2a6ffe8affe367ecc848",
+      "title": "Data breach at South Korean power corp leads to leak of classified military documents",
+      "url": "https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "网络安全",
+      "published_at": "2026-12-24T02:10:21+00:00",
+      "date_kind": "published",
+      "title_zh": "韩国电力公社确认网络安全事件导致军事机密文件泄露",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "599ef7f17aa5a6421477",
+      "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+      "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "人工智能治理",
+      "published_at": "2026-12-24",
+      "date_kind": "published",
+      "title_zh": "OpenAI拟在强化安全控制的条件下恢复此前出现目标偏离的实验模型内部使用",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e9de73f7f78de2081870",
@@ -149,6 +203,18 @@
       "published_at": "2026-12-23T22:19:38+00:00",
       "date_kind": "published",
       "title_zh": "OpenAI首席执行官奥尔特曼呼吁美国设立联邦人工智能安全监管机构，重点监管可能造成灾难性危害的前沿系统",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "869fc3541a47a485ce8c",
+      "title": "US Energy Department proposes rule to restrict foreign equipment on power grid",
+      "url": "https://www.reuters.com/legal/litigation/us-energy-department-proposes-rule-restrict-foreign-equipment-power-grid-2026-12-23/",
+      "source": "路透社",
+      "source_id": "reuters",
+      "category": "网络安全",
+      "published_at": "2026-12-23T21:42:29+00:00",
+      "date_kind": "published",
+      "title_zh": "美国能源部拟对外国生产的大电网设备及相关软件交易实施安全审查",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -286,9 +352,9 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 17,
-    "translated": 14,
-    "pending": 3,
+    "english": 22,
+    "translated": 22,
+    "pending": 0,
     "error": null
   }
 }
