@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T08:25:25.564986+00:00",
+  "checked_at": "2026-12-26T09:17:11.547241+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "6e6750e0010fc3d4376e",
+      "title": "广西召开人工智能赋能教师发展现场会 启动全覆盖培训",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755232.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-26T16:46:54+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "74277e88c04be2cb4da3",
       "title": "山西归集6905个气象站点 共享数据服务多行业",
@@ -110,16 +120,6 @@
       "date_kind": "published",
       "title_zh": "特朗普接受NBC采访称将很快签署芯片出口管制法案",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "1caf1debdf4e98cc28bc",
-      "title": "广西财政统筹逾26亿元支持人工智能及新一代信息技术产业发展",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-24/10754420.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-24T22:19:07+08:00",
-      "date_kind": "published"
     },
     {
       "id": "a71864a518900ff6a13f",
