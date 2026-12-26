@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-26",
+  "column": "brief",
+  "state": "draft",
+  "page": "articles/2026-12-26-tech-law-brief.html",
+  "updated_at": "2026-12-26T11:05:49.861Z",
+  "base_main_sha": "a79c2963c6cf1fd180b2a3f96c42eaaaadc7a9f7",
+  "phase": "research",
+  "news_count": 5,
+  "items": [
+    {
+      "id": "research-item-1",
+      "date": "2026-12-25",
+      "domestic": true,
+      "jurisdiction": "中国·北京",
+      "agency": "北京市科委、中关村管委会",
+      "title": "北京披露行政复议大模型2.0推广及政务文件合法性审核项目进展",
+      "original_title": "我委大模型赋能法治政府建设工作入选北京市2026年法治政府建设经验创新优秀项目",
+      "source_name": "北京市科委、中关村管委会",
+      "url": "https://kw.beijing.gov.cn/xwdt/bmdt/202612/t20261225_5017709.html",
+      "fact": "北京市科委12月25日公布大模型赋能法治政府建设项目入选年度优秀经验。行政复议大模型2026年升级至2.0，支持案卷分类和证据辅助审查，已推广至全市各级行政复议机关1000余个单位；政务文件合法性审核大模型仍处于方案、架构和数据集建设阶段。",
+      "legal_status": "官方项目进展",
+      "status": "verified",
+      "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
+      "source_checked_at": "2026-12-26T11:05:49.861Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-2",
+      "date": "2026-12-25",
+      "domestic": true,
+      "jurisdiction": "中国·广西",
+      "agency": "广西壮族自治区教育厅",
+      "title": "广西启动中小学教师人工智能素养全覆盖培训",
+      "original_title": "广西召开人工智能赋能教师发展现场会 启动全覆盖培训",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755232.shtml",
+      "fact": "广西12月25日在南宁启动教师人工智能素养全覆盖培训，已遴选600名学科教师、校长和教研人员作为种子教师，覆盖14个设区市、111个县级行政区。按公布的规划，2028年底实现中小学教师全员培训覆盖，累计研修不少于50学时。",
+      "legal_status": "政策实施进展",
+      "status": "verified",
+      "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
+      "source_checked_at": "2026-12-26T11:05:49.861Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-3",
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "印度",
+      "agency": "电子和信息技术部",
+      "title": "印度就人工智能监管框架征求意见，提出智能体授权、责任与救济问题",
+      "original_title": "Regulatory Framework for Artificial Intelligence in India: Towards a Safe, Trusted, Innovative, Inclusive and Future-Ready AI Ecosystem",
+      "source_name": "印度政府MyGov公开征求意见文件",
+      "url": "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf",
+      "fact": "印度电子和信息技术部12月24日发布人工智能监管框架咨询文件，就现有法律、行业规则、专门立法等路径征询意见。文件讨论智能体从事交易、分享数据和代为作出同意时的责任安排，以及可验证授权、权限撤销、操作记录、人工批准等保障，并提出对影响个人权益的决定提供解释、实质性人工复核和救济。MyGov平台及所附文件列明2027年1月31日截止，部委另一版本列1月15日。",
+      "legal_status": "征求意见",
+      "status": "verified",
+      "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
+      "source_checked_at": "2026-12-26T11:05:49.861Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-4",
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "印度",
+      "agency": "电子和信息技术部",
+      "title": "印度就网络安全保护专门立法及在线服务义务征求意见",
+      "original_title": "Consultation Paper on Online Safety",
+      "source_name": "印度政府MyGov",
+      "url": "https://innovateindia.mygov.in/online-safety/",
+      "fact": "印度政府12月24日另行启动在线安全咨询，讨论是否制定专门法律以应对在线侵害、虚假合成内容、欺诈和未成年人保护等问题。咨询涉及按风险设置网络服务提供者的义务、儿童特别保护、有时限的投诉救济和专门监管安排，MyGov平台列明2027年1月31日为意见提交截止日。",
+      "legal_status": "征求意见",
+      "status": "verified",
+      "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
+      "source_checked_at": "2026-12-26T11:05:49.861Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-5",
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "日本",
+      "agency": "最高裁判所",
+      "title": "日本最高法院为加强网络安全推迟律师端刑事诉讼数字系统启用",
+      "original_title": "刑事手続きデジタル化の新システム　弁護士の利用開始を延期　最高裁が追加でサイバー対策",
+      "source_name": "ITmedia NEWS（产经新闻）",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004410/",
+      "fact": "日本最高法院12月24日宣布，原定2027年3月启用的刑事及少年案件数字系统中，律师通过互联网提交证据、申请保释和查阅案卷等功能将推迟，力争7月12日前开放。法院将追加安全措施，开放前仍使用纸质程序；法院、警察与检察机关专用通信网络的电子令状等功能仍计划3月29日起逐步启用。",
+      "legal_status": "司法系统实施安排",
+      "status": "verified",
+      "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
+      "source_checked_at": "2026-12-26T11:05:49.861Z",
+      "event_date_precision": "day"
+    }
+  ],
+  "coverage": {
+    "domestic_sources": [
+      {
+        "source": "北京市科委、中关村管委会",
+        "entry_url": "https://kw.beijing.gov.cn/xwdt/bmdt/202612/t20261225_5017709.html",
+        "checked_at": "2026-12-26T11:05:49.861Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/sh/2026/12-26/10755232.shtml",
+        "checked_at": "2026-12-26T11:05:49.861Z",
+        "status": "checked_with_candidates"
+      }
+    ],
+    "international_sources": [
+      {
+        "source": "印度政府MyGov公开征求意见文件",
+        "entry_url": "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf",
+        "checked_at": "2026-12-26T11:05:49.861Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "印度政府MyGov",
+        "entry_url": "https://innovateindia.mygov.in/online-safety/",
+        "checked_at": "2026-12-26T11:05:49.861Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "ITmedia NEWS（产经新闻）",
+        "entry_url": "https://www.itmedia.co.jp/news/article/2612/25/2000004410/",
+        "checked_at": "2026-12-26T11:05:49.861Z",
+        "status": "checked_with_candidates"
+      }
+    ]
+  },
+  "next_actions": [
+    "继续检索与核验",
+    "完成正式发布和线上验收"
+  ],
+  "last_error": null,
+  "publication": {},
+  "checks": {},
+  "publication_ready": false
+}
