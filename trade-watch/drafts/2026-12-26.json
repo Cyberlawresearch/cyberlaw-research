@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "base_main_sha": "ba5d7a38ca55cd085c6d401cfc0924a750d21f61",
-  "phase": "publishing",
+  "phase": "published",
   "publication_ready": true,
   "items": [
     {
@@ -192,10 +192,7 @@
     "China": "Commerce ministry policy and press listings, reliable media checked; Dec 25 renewed reaction no new concrete countermeasure, no repeated chip bill."
   },
   "last_error": null,
-  "next_actions": [
-    "等待Pages成功",
-    "公开页面DOM及源链接复核"
-  ],
+  "next_actions": [],
   "source_checks": {
     "all": "10/10 direct HTTP 200 and content checked",
     "duplicate_review": "2026-12-19 through 2026-12-25 complete editions (event-level); 9 new facts; no repeated S.6088 statement",
@@ -203,7 +200,7 @@
   },
   "publication_attempt": {
     "time": "2026-12-26T01:06:00+00:00",
-    "stage": "main written; Pages queued",
+    "stage": "published and verified",
     "paths": [
       "trade-watch/issues/2026-12-26.html",
       "trade-watch/index.html",
@@ -211,6 +208,11 @@
     ],
     "commit_sha": "a79c2963c6cf1fd180b2a3f96c42eaaaadc7a9f7",
     "pages_workflow": 51875372333,
-    "main_files_verified": true
+    "main_files_verified": true,
+    "verified_at": "2026-12-26T01:17:53.470391+00:00",
+    "pages_status": "success",
+    "public_pages_ok": 3,
+    "source_links_ok": 10,
+    "source_links_total": 10
   }
 }
