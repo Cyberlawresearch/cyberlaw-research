@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T10:21:20.622729+00:00",
+  "checked_at": "2026-12-26T11:18:23.001474+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -336,24 +336,12 @@
       "date_kind": "published",
       "title_zh": "美国网络安全和基础设施安全局（CISA）将4个已知遭利用漏洞纳入目录",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "0abda17ccc7f50053c94",
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-23T05:40:05-05:00",
-      "date_kind": "published",
-      "title_zh": "美国金融服务公司Voya披露数据泄露，涉及数千名金融顾问个人信息",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
