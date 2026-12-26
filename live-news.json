@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-25T23:17:27.615218+00:00",
+  "checked_at": "2026-12-26T00:20:27.820399+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -336,24 +336,12 @@
       "date_kind": "published",
       "title_zh": "美国金融服务公司Voya披露数据泄露，涉及数千名金融顾问个人信息",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "8d6fb431b6771e507464",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-23",
-      "date_kind": "published",
-      "title_zh": "卡西欧称外部服务商Yotpo遭入侵，约135万条客户信息可能泄露",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
