@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "base_main_sha": "ba5d7a38ca55cd085c6d401cfc0924a750d21f61",
-  "phase": "researching",
+  "phase": "verification",
   "publication_ready": false,
   "items": [
     {
@@ -79,22 +79,122 @@
           "https://public-inspection.federalregister.gov/2026-26351.pdf"
         ]
       ]
+    },
+    {
+      "id": "kr-evse-metrology",
+      "date": "2026-12-24",
+      "region": "韩国",
+      "agency": "韩国产业通商部",
+      "stage": "正式修订并自公布日起施行",
+      "rank": 4,
+      "title": "韩国修订电动汽车充电器技术标准，纳入双向电能传输计量",
+      "body": "韩国产业通商部12月24日发布第2026-159号公告，明确电动汽车及插电混动汽车充电设备适用单向、双向电能传输的计量要求，新增累计电量比较法用于复检，并允许在满足条件时认可既有封印及以激光刻印标示检定证印。附件附则明确自公布日起施行。",
+      "scope": "电动汽车充电设备及涉及电能计量的相关产品，含双向充电。",
+      "impact": "中国充电设备出口商应核对韩国计量检定、产品技术资料及售后复检方案，尤其是双向设备的计量功能、准确性及封印管理；既有认证是否需更新应按具体产品和检定机构要求判断。",
+      "deadline": "2026年12月24日公布，附则规定公布日起施行。",
+      "sources": [
+        [
+          "韩国产业通商部：第2026-159号公告",
+          "https://www.motir.go.kr/kor/article/ATCL0c554f816/65140/view"
+        ],
+        [
+          "修订公告PDF",
+          "https://www.motir.go.kr/attach/down/debc2e19d8870bf491bf5e73464259e8/b408c5b2a845148e7658d2fb81e6cbc3/778bdbf5db9ced7c8fd52756c00bf0cd"
+        ]
+      ]
+    },
+    {
+      "id": "us-thai-truck-tires-ad",
+      "date": "2026-12-23",
+      "region": "美国、泰国",
+      "agency": "美国商务部国际贸易管理局",
+      "stage": "反倾销行政复审初裁，部分撤销复审",
+      "rank": 4,
+      "title": "美国公布泰国卡客车轮胎反倾销复审初裁，中国企业泰国基地受影响",
+      "body": "美国商务部12月23日刊登A-549-848案2024—2025年度复审初裁（91 FR 85301），浦林成山泰国公司初裁幅度5.34%，森麒麟泰国公司24.77%，未单独审查的列示企业10.93%；另撤销10家企业本轮复审。原有税令仍有效。",
+      "scope": "泰国原产涉案卡车、客车轮胎及相关生产商、出口商与美国进口商。",
+      "impact": "在泰生产的中国轮胎企业应依据自身被调查主体、生产出口记录及美国进口商资料核算潜在税负。初裁并未立即替换现行保证金；未被单独审查企业应确认是否列于附录II。",
+      "deadline": "12月23日刊登；案件书面陈述自刊登后21日，反驳陈述再5日。",
+      "sources": [
+        [
+          "美国联邦公报：初裁公告2026-26096",
+          "https://www.govinfo.gov/content/pkg/FR-2026-12-23/pdf/2026-26096.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "uk-iran-insolvency-licence",
+      "date": "2026-12-23",
+      "region": "英国、伊朗",
+      "agency": "英国金融制裁执行办公室（OFSI）",
+      "stage": "一般许可已生效，附严格条件",
+      "rank": 4,
+      "title": "英国发布涉Persia International Bank破产程序的一般许可",
+      "body": "英国OFSI于12月23日签发一般许可INT/2026/11801274，允许与Persia International Bank及其符合定义的英国子公司破产程序有关的付款及其他活动。许可仅在其规定范围内豁免相关伊朗制裁禁令，不允许现金支付，也不允许向位于伊朗等规定主体提供资金或经济资源；对被指定主体的付款须进入冻结账户等。",
+      "scope": "涉及该银行及其英国子公司破产程序的债权人、破产管理人、付款处理机构等。",
+      "impact": "与相关主体有应收款、合同或银行业务的企业应核对交易是否落入许可范围，遵守冻结账户、付款方式和留痕要求。首次付款后书面通知不等于监管机构认可具体活动。",
+      "deadline": "12月23日起生效，2031年12月22日23:59到期；首次付款后14日内通知，记录至少保存6年。",
+      "sources": [
+        [
+          "OFSI：一般许可INT/2026/11801274原文",
+          "https://assets.publishing.service.gov.uk/media/6b2bc21fced9b24e634cd418/General_Licence_-INT-2026-11801274-_23.12.26.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "us-german-fluid-end-amended",
+      "date": "2026-12-23",
+      "region": "美国、德国",
+      "agency": "美国商务部、美国国际贸易法院",
+      "stage": "根据法院判决修订终裁和税令，通知公开预览",
+      "rank": 3,
+      "title": "美国据法院判决调整德国锻钢液压端块反倾销终裁幅度至2.46%",
+      "body": "美国商务部12月23日公开A-428-847案修订终裁及税令通知。12月11日国际贸易法院支持商务部第三次发回重作决定；重作时不再将已由反补贴税纠正的电力市场扭曲重复计入反倾销调整。BGH及其他企业的修订倾销幅度均为2.46%。",
+      "scope": "德国原产涉案锻钢液压端块，特别是BGH及无后续替代保证金税率的企业。",
+      "impact": "进口商应区分原始税令修订、后续行政复审保证金税率和诉讼暂停清算。BGH已有后续复审税率，本通知并不改变其现行保证金；该案例对企业主张双重救济有参考价值。",
+      "deadline": "通知列明12月21日适用，拟12月28日正式刊登；部分历史报关单在诉讼期间继续暂停清算。",
+      "sources": [
+        [
+          "美国联邦公报：修订终裁及税令文件2026-26339",
+          "https://public-inspection.federalregister.gov/2026-26339.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "us-au-beef-safeguard",
+      "date": "2026-12-23",
+      "region": "美国、澳大利亚",
+      "agency": "美国贸易代表办公室（USTR）",
+      "stage": "保障措施判定已公开，拟12月28日正式刊登",
+      "rank": 3,
+      "title": "美国确认澳大利亚牛肉未触发价格型保障措施附加税",
+      "body": "USTR于12月23日公开判定通知。澳大利亚原产牛肉进口量于11月30日超过相关数量门槛，但2026年内未达到价格型保障措施的价格触发条件，因此不适用HTSUS第98章规定的相应附加税。",
+      "scope": "符合美澳自贸协定原产地条件的相关牛肉产品。",
+      "impact": "相关进口商应核对原产地、入境日期和报关税号；澳大利亚牛肉并非由此获得所有其他美国关税的普遍豁免。2027年新年度应使用新的适用税号。",
+      "deadline": "拟12月28日正式刊登；2027年1月1日起不再受理9822.04.03，合格货物可使用9822.04.01。",
+      "sources": [
+        [
+          "美国联邦公报：USTR保障措施判定2026-26229",
+          "https://public-inspection.federalregister.gov/2026-26229.pdf"
+        ]
+      ]
     }
   ],
   "coverage": {
-    "US": "BIS/Federal Register public inspection 23–25 Dec; no signed S.6088 confirmation; 23 Dec preview verified.",
-    "EU": "Commission trade and TAXUD notices searched; prior CBAM and EV origin items excluded.",
-    "UK": "GOV.UK sanctions and trade remedies searched; new OFSI licence verified.",
-    "Japan": "METI export control and press searched; further check pending.",
-    "Korea": "MOTIR 24 Dec EV charger technical rule PDF verified; effective date to confirm.",
-    "India": "DGTR list checked; date metadata may be misleading; individual case notices to verify.",
-    "Canada": "CBSA and CITT searched; no newer confirmed than prior issue.",
-    "Australia": "Trade Remedies Commission newest cases checked; 726 and 725 documents reviewed; no new PAD/decision."
+    "US": "BIS/FR 23–25 Dec public inspection, govinfo Dec 23 issue, White House and enrolled S.6088 checked; no verified signature. 5 AD/CVD/safeguard items and 232 extension verified.",
+    "EU": "Commission trade, EUR-Lex, DG TAXUD latest news checked; no new qualifying item past 72h, no duplicate EV origin/CBAM.",
+    "UK": "Official OFSI licence original; trade remedies last notice already covered; civil enforcement guidance update no independent verified substantive new rule.",
+    "Japan": "METI export controls, semiconductor strategy, press and trade searches checked; December press archive unavailable, no new confirmed licensing measure; prior remote compute proposal excluded.",
+    "Korea": "MOTIR list and 2026-159 signed amendment, supplement and applicability checked.",
+    "India": "DGTR public-hearing list, title/date searches; generic listing date 24 Dec not reliable (historical files); no new verified case decision after prior period.",
+    "Canada": "CBSA/CITT official and Finance consultation checked; latest plywood already published; consultation older than window.",
+    "Australia": "ATRC current cases and notices: Dec 24 case 726 applicant submission not ruling; case 725 submissions no PAD; USTR Australia beef safeguard checked.",
+    "China": "Commerce ministry policy and press listings, reliable media checked; Dec 25 renewed reaction no new concrete countermeasure, no repeated chip bill."
   },
   "last_error": null,
   "next_actions": [
-    "逐法域巡视与核验",
-    "最近7期去重",
-    "终扫与发布"
+    "逐链接HTTP核验",
+    "终扫及7期去重",
+    "生成正式页面"
   ]
 }
