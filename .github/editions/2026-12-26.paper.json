@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-26",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-26-ajunwa-crawford-schultz-worker-surveillance.html",
+  "target_path": "articles/2026-12-26-ajunwa-crawford-schultz-worker-surveillance.html",
+  "checked_at": "2026-12-26T20:02:13.456040+08:00",
+  "base_main_sha": "e102ad2630449bcb4fac8762e118a1551c72273f",
+  "selection": "Limitless Worker Surveillance",
+  "source_urls": [
+    "https://gretchen.law.nyu.edu/fac-articles/1030/",
+    "https://mronline.org/wp-content/uploads/2017/12/3Ajunwa-Schultz-Crawford-36.pdf"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "全仓历史论文标题、正文及记录检索原题、DOI，无重复；正式刊本42页逐页阅读，核对纽约大学机构库与刊本信息。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "bibliography": {
+    "type": "article",
+    "author": "Ifeoma Ajunwa, Kate Crawford, Jason Schultz",
+    "originalTitle": "Limitless Worker Surveillance",
+    "journal": "California Law Review",
+    "year": "2017",
+    "volume": "105",
+    "issue": "3",
+    "pages": "735–776",
+    "doi": "10.15779/Z38BR8MF94",
+    "url": "https://gretchen.law.nyu.edu/fac-articles/1030/",
+    "cnTitle": "无边界的劳动者监测：雇主管理权何以侵入私人生活"
+  },
+  "versions": {
+    "full_text": "2017正式刊本42页，非SSRN工作论文。"
+  },
+  "sources": [
+    "https://gretchen.law.nyu.edu/fac-articles/1030/",
+    "https://mronline.org/wp-content/uploads/2017/12/3Ajunwa-Schultz-Crawford-36.pdf"
+  ],
+  "related_reading": [
+    {
+      "path": "articles/2026-09-10-solove-privacy-self-management.html",
+      "reason": "与劳动关系中以同意承担信息管理负担的批评直接相关。"
+    }
+  ],
+  "timeline": null,
+  "body_length": 3344,
+  "body_sha256": "5ee7bde3273d514280dcbc58b7248c41846091862e69ef27cfcbeb1e04f7fd7b"
+}
