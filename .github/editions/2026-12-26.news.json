@@ -3,10 +3,10 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-26-tech-law-brief.html",
-  "updated_at": "2026-12-26T11:09:06.729Z",
-  "base_main_sha": "a79c2963c6cf1fd180b2a3f96c42eaaaadc7a9f7",
+  "updated_at": "2026-12-26T23:06:21.378281+08:00",
+  "base_main_sha": "de6091a88b600ee12ae6e4b6cfa50d068e397b07",
   "phase": "publishing",
-  "news_count": 18,
+  "news_count": 26,
   "items": [
     {
       "id": "research-item-1",
@@ -313,6 +313,150 @@
       "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
       "source_checked_at": "2026-12-26T11:08:25.052Z",
       "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-19",
+      "date": "2026-12-24",
+      "jurisdiction": "中国",
+      "agency": "全国人大常委会法工委",
+      "title": "国有资产法草案三审拟充实数据资产开发利用规定",
+      "original_title": "国有资产法草案拟三审：充实境外国有资产管理、数据资产开发利用规定",
+      "source_name": "澎湃新闻（全国人大常委会法工委记者会）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34777588",
+      "fact": "全国人大常委会法工委12月24日举行记者会，介绍拟于12月28日至31日召开的常委会会议审议事项。国有资产法草案拟提请三次审议，其中涉及不同类型国有资产所有者职责、国有企业科技进步作用、境外国有资产管理和数据资产开发利用等内容。此次披露的是拟审议稿的修改方向，具体条文尚待审议。",
+      "legal_status": "立法程序，拟三审",
+      "domestic": true,
+      "status": "verified",
+      "deduplication": "12月19—26日简报原文与核验记录对照，独立事件或实质新增披露，晚间复核补刊。",
+      "source_checked_at": "2026-12-26T23:06:21.378281+08:00",
+      "event_date_precision": "day",
+      "supplement_reason": "23时巡检发现正常推送后新增披露或此前遗漏，尚在72小时内"
+    },
+    {
+      "id": "research-item-20",
+      "date": "2026-12-24",
+      "jurisdiction": "中国·河北",
+      "agency": "河北省人大常委会法工委",
+      "title": "河北数据条例草案公开征求意见，拟明确委托处理数据权益与授权运营规则",
+      "original_title": "关于《河北省数据条例（草案）》公开征求意见的通知",
+      "source_name": "河北省人大常委会",
+      "url": "https://www.hbrd.gov.cn/system/2026/12/24/102259499.shtml",
+      "fact": "河北省人大常委会法工委12月24日公布数据条例草案，征求意见至2027年1月25日。第22条拟规定，除法律、行政法规或合同另有安排外，受托方不享有原始、过程和结果数据的持有、使用、经营权益；第29、30条拟规范公共数据运营机构竞争性选定及政府指导价。第41条还提出探索人工智能安全监管和训练、输出安全合规审查规则。",
+      "legal_status": "地方性法规草案，征求意见中",
+      "domestic": true,
+      "status": "verified",
+      "deduplication": "12月19—26日简报原文与核验记录对照，独立事件或实质新增披露，晚间复核补刊。",
+      "source_checked_at": "2026-12-26T23:06:21.378281+08:00",
+      "event_date_precision": "day",
+      "supplement_reason": "23时巡检发现正常推送后新增披露或此前遗漏，尚在72小时内"
+    },
+    {
+      "id": "research-item-21",
+      "date": "2026-12-26",
+      "jurisdiction": "中国·北京",
+      "agency": "北京市海淀区",
+      "title": "北京众智园启动，发布人工智能国际合作与治理等三大功能平台",
+      "original_title": "众智园在北京启动 将建设国家众智人工智能产业园",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755396.shtml",
+      "fact": "北京市海淀区12月26日披露，众智园正式启动，建设目标为国家众智人工智能产业园。活动发布人工智能自主创新策源、全栈可控智算产业链、全球人工智能合作与治理三大功能平台，多家企业签约入驻。园区拟衔接研发、基础设施、产业应用及国际合作，尚非新的人工智能监管规范。",
+      "legal_status": "产业园启动与平台发布",
+      "domestic": true,
+      "status": "verified",
+      "deduplication": "12月19—26日简报原文与核验记录对照，独立事件或实质新增披露，晚间复核补刊。",
+      "source_checked_at": "2026-12-26T23:06:21.378281+08:00",
+      "event_date_precision": "day",
+      "supplement_reason": "23时巡检发现正常推送后新增披露或此前遗漏，尚在72小时内"
+    },
+    {
+      "id": "research-item-22",
+      "date": "2026-12-25",
+      "jurisdiction": "希腊",
+      "agency": "Snappi银行",
+      "title": "希腊数字银行Snappi通报网络攻击，约2.07万名客户信息可能受影响",
+      "original_title": "Snappi Announcement Regarding a Data Security Incident",
+      "source_name": "Snappi银行",
+      "url": "https://www.snappibank.com/en/blog/snappi-announcement-regarding-data-security-incident/",
+      "fact": "Snappi银行12月25日通报，24日遭遇网络安全事件，初步调查显示20737名客户的个人及部分金融信息可能受影响，涉及联系方式、税务识别号、账户、交易或贷款等信息，部分转账对手信息亦可能涉及。银行称未涉及密码、PIN码、卡片安全码或可直接读取的完整卡号，已通知监管机构及受影响客户，并称暂未发现资金受损。",
+      "legal_status": "企业披露，调查中",
+      "domestic": false,
+      "status": "verified",
+      "deduplication": "12月19—26日简报原文与核验记录对照，独立事件或实质新增披露，晚间复核补刊。",
+      "source_checked_at": "2026-12-26T23:06:21.378281+08:00",
+      "event_date_precision": "day",
+      "supplement_reason": "23时巡检发现正常推送后新增披露或此前遗漏，尚在72小时内"
+    },
+    {
+      "id": "research-item-23",
+      "date": "2026-12-25",
+      "jurisdiction": "日本",
+      "agency": "日本邮政银行",
+      "title": "日本邮政银行国际汇款网站遭非法访问，确认739人的信息泄露",
+      "original_title": "「ゆうちょの国際送金」webサイトへの不正アクセスに伴う情報漏えいに関するお詫びとご報告について",
+      "source_name": "日本邮政银行",
+      "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/abt_prs_id002150.html",
+      "fact": "日本邮政银行12月25日披露，国际汇款网站受到非法访问，已确认379名汇款人及360名收款人的信息泄露，涉及姓名、地址、账户号码等信息。银行已暂停该网站，向有关部门报告并推进个别通知；目前未确认账户余额、密码或PIN码泄露，也未发现未经授权的国际汇款。",
+      "legal_status": "企业披露，调查中",
+      "domestic": false,
+      "status": "verified",
+      "deduplication": "12月19—26日简报原文与核验记录对照，独立事件或实质新增披露，晚间复核补刊。",
+      "source_checked_at": "2026-12-26T23:06:21.378281+08:00",
+      "event_date_precision": "day",
+      "supplement_reason": "23时巡检发现正常推送后新增披露或此前遗漏，尚在72小时内"
+    },
+    {
+      "id": "research-item-24",
+      "date": "2026-12-26",
+      "jurisdiction": "日本",
+      "agency": "倍乐生公司",
+      "title": "日本倍乐生数字教育服务因网络安全事件仍暂停，提供临时学习资源",
+      "original_title": "〖重要〗サービス停止期間中にご利用いただける学習コンテンツのご案内",
+      "source_name": "倍乐生公司",
+      "url": "https://faq.benesse.co.jp/info_and_news/show/1859?site_domain=help",
+      "fact": "日本教育服务商倍乐生12月24日检测到部分会员网站受到非法访问，为安全检查暂停个人及学校数字服务。12月26日，公司更新服务公告，表示数字教材仍无法正常提供，部分课程已开放临时学习资源以减少对学生的影响。公司仍在调查，未公布本次事件的确切泄露范围和受影响人数。",
+      "legal_status": "企业服务中断公告，调查中",
+      "domestic": false,
+      "status": "verified",
+      "deduplication": "12月19—26日简报原文与核验记录对照，独立事件或实质新增披露，晚间复核补刊。",
+      "source_checked_at": "2026-12-26T23:06:21.378281+08:00",
+      "event_date_precision": "day",
+      "supplement_reason": "23时巡检发现正常推送后新增披露或此前遗漏，尚在72小时内"
+    },
+    {
+      "id": "research-item-25",
+      "date": "2026-12-26",
+      "jurisdiction": "韩国",
+      "agency": "WATCHA",
+      "title": "韩国流媒体平台WATCHA披露礼品记录及账号数据泄露",
+      "original_title": "WATCHA Reports Gift and Account Data Breach",
+      "source_name": "NBNTV Global",
+      "url": "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029740",
+      "fact": "NBNTV于12月26日报道，韩国流媒体平台WATCHA披露非法访问导致694名会员发送的1289条礼品记录及另一个会员的账号信息泄露，两组人员是否重叠尚不明确。公司称已向相关会员发出通知，并于12月22日向韩国互联网振兴院报告；公开报道尚未确认是否另向个人信息保护委员会报告。",
+      "legal_status": "媒体转引企业披露，调查处置",
+      "domestic": false,
+      "status": "verified",
+      "deduplication": "12月19—26日简报原文与核验记录对照，独立事件或实质新增披露，晚间复核补刊。",
+      "source_checked_at": "2026-12-26T23:06:21.378281+08:00",
+      "event_date_precision": "day",
+      "supplement_reason": "23时巡检发现正常推送后新增披露或此前遗漏，尚在72小时内"
+    },
+    {
+      "id": "research-item-26",
+      "date": "2026-12-25",
+      "jurisdiction": "新西兰",
+      "agency": "Coastguard Tautiaki Moana",
+      "title": "新西兰海上救援机构数据库遭第三方服务入侵，网站暂停",
+      "original_title": "Coastguard hit by Christmas Day cyber-attack",
+      "source_name": "1News",
+      "url": "https://www.1news.co.nz/2026/12/25/coastguard-hit-by-christmas-day-cyber-attack/",
+      "fact": "新西兰海上搜救慈善机构Coastguard于12月25日披露，未经授权的第三方通过其邮件服务平台访问数据库，机构已切断该平台连接、通知隐私专员办公室并暂停网站。机构称未有完整信用卡号码被取走，其他资料是否涉及仍在调查；海上搜救、应用程序和无线电服务不受影响，在线课程学员获三周延期。",
+      "legal_status": "机构披露，调查中",
+      "domestic": false,
+      "status": "verified",
+      "deduplication": "12月19—26日简报原文与核验记录对照，独立事件或实质新增披露，晚间复核补刊。",
+      "source_checked_at": "2026-12-26T23:06:21.378281+08:00",
+      "event_date_precision": "day",
+      "supplement_reason": "23时巡检发现正常推送后新增披露或此前遗漏，尚在72小时内"
     }
   ],
   "coverage": {
@@ -1261,11 +1405,11 @@
   },
   "publication_ready": true,
   "distribution": {
-    "domestic": 8,
-    "foreign": 10
+    "domestic": 11,
+    "foreign": 15
   },
-  "checked_at": "2026-12-26T11:09:06.729Z",
-  "last_news_scan_at": "2026-12-26T11:09:06.729Z",
+  "checked_at": "2026-12-26T23:06:21.378281+08:00",
+  "last_news_scan_at": "2026-12-26T23:06:21.378281+08:00",
   "coverage_limitations": "62个国内栏目入口实际巡视，15个访问失败；主题和机构反查补足入选来源。部分栏目首页无完整日期、国际扩展来源未逐一深入，国内全面覆盖检查保留false。日韩越均进行当地语言查询；越南无合格新增，英国、欧盟、美国主管机关假期期间未核实新规。",
   "deduplication": {
     "history_dates": [
@@ -1277,7 +1421,7 @@
       "2026-12-24",
       "2026-12-25"
     ],
-    "notes": "对照近7日正文及记录；排除韩国海关、Meta眼镜、特朗普拟签、数据赋能服务业、2026年12月24/25补刊既有事件；泰航公告为11月旧闻，不纳入。跨境验证以24日横琴披露为准；未重复前晚补刊，未使用超72小时源。"
+    "notes": "对照近7日正文及记录；排除韩国海关、Meta眼镜、特朗普拟签、数据赋能服务业、2026年12月24/25补刊既有事件；泰航公告为11月旧闻，不纳入。跨境验证以24日横琴披露为准；未重复前晚补刊，未使用超72小时源。；23时巡检核对河北数据条例草案、国有资产法三审拟议、众智园、五条域外独立新披露共8条。日本数字厅电子申报泄露已刊25日，不重复。国内全覆盖仍未完成，不改已有false。"
   },
   "mode": "fact_only",
   "analysis_pending": true,
@@ -1285,5 +1429,20 @@
     "status": "pending"
   },
   "actual_release_at": "2026-12-26T19:09:23.418157+08:00",
-  "article_sha256": "dbfdcef9098477affba91bc316705f46526d95055f93f5175a6c6ec8d990fb8d"
+  "article_sha256": "7e0d67ee9749de958b3bced66eef11465d8697eda062e78e7d7d957a2d354110",
+  "late_supplement": {
+    "checked_at": "2026-12-26T23:06:21.378281+08:00",
+    "added_ids": [
+      "research-item-19",
+      "research-item-20",
+      "research-item-21",
+      "research-item-22",
+      "research-item-23",
+      "research-item-24",
+      "research-item-25",
+      "research-item-26"
+    ],
+    "count": 8,
+    "reason": "当期漏闻补刊；保留原18条和稳定锚点。"
+  }
 }
