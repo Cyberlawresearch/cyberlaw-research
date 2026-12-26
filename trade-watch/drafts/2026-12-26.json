@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "base_main_sha": "ba5d7a38ca55cd085c6d401cfc0924a750d21f61",
-  "phase": "verified",
+  "phase": "publishing",
   "publication_ready": true,
   "items": [
     {
@@ -193,13 +193,24 @@
   },
   "last_error": null,
   "next_actions": [
-    "发布第109期正文",
-    "首页和归档更新",
-    "Pages及公开来源验收"
+    "等待Pages成功",
+    "公开页面DOM及源链接复核"
   ],
   "source_checks": {
     "all": "10/10 direct HTTP 200 and content checked",
     "duplicate_review": "2026-12-19 through 2026-12-25 complete editions (event-level); 9 new facts; no repeated S.6088 statement",
     "final_sweep": "Russia/UK, US chip signing, China commerce, major trade latest searches; no new signature or specific countermeasure verified; Japan direct METI endpoints 403, search indexed official sources and recent reliable alternative reports checked; no new item."
+  },
+  "publication_attempt": {
+    "time": "2026-12-26T01:06:00+00:00",
+    "stage": "main written; Pages queued",
+    "paths": [
+      "trade-watch/issues/2026-12-26.html",
+      "trade-watch/index.html",
+      "trade-watch/archive.html"
+    ],
+    "commit_sha": "a79c2963c6cf1fd180b2a3f96c42eaaaadc7a9f7",
+    "pages_workflow": 51875372333,
+    "main_files_verified": true
   }
 }
