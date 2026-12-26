@@ -1,8 +1,8 @@
 {
   "date": "2026-12-26",
   "base_main_sha": "ba5d7a38ca55cd085c6d401cfc0924a750d21f61",
-  "phase": "verification",
-  "publication_ready": false,
+  "phase": "verified",
+  "publication_ready": true,
   "items": [
     {
       "id": "us-battery-232-delay",
@@ -193,8 +193,13 @@
   },
   "last_error": null,
   "next_actions": [
-    "逐链接HTTP核验",
-    "终扫及7期去重",
-    "生成正式页面"
-  ]
+    "发布第109期正文",
+    "首页和归档更新",
+    "Pages及公开来源验收"
+  ],
+  "source_checks": {
+    "all": "10/10 direct HTTP 200 and content checked",
+    "duplicate_review": "2026-12-19 through 2026-12-25 complete editions (event-level); 9 new facts; no repeated S.6088 statement",
+    "final_sweep": "Russia/UK, US chip signing, China commerce, major trade latest searches; no new signature or specific countermeasure verified; Japan direct METI endpoints 403, search indexed official sources and recent reliable alternative reports checked; no new item."
+  }
 }
