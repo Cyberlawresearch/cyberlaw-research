@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T18:24:12.974269+00:00",
+  "checked_at": "2026-12-26T20:22:55.081008+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -288,48 +288,12 @@
       "date_kind": "published",
       "title_zh": "汇款服务商MoneyGram就2024年网络攻击与纽约州金融服务局达成500万美元和解",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "fbf40d3e5166d55d4ef4",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-23T15:19:22-05:00",
-      "date_kind": "published",
-      "title_zh": "澳大利亚多个政府部门为防范网络攻击，假日期间暂停部分在线服务",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "2acac6b73ab1058dc936",
-      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-23T20:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国奥马哈市和道格拉斯县确认遭勒索软件攻击并发生数据失窃，多州因网络攻击宣布紧急状态",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "fd56b5cbea44658e9b09",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-23T13:33:14-05:00",
-      "date_kind": "published",
-      "title_zh": "万维网联盟（W3C）21日披露内部系统遭入侵，已重置全部账号密码",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 18,
-    "translated": 18,
+    "english": 15,
+    "translated": 15,
     "pending": 0,
     "error": null
   }
