@@ -3,10 +3,10 @@
   "column": "brief",
   "state": "draft",
   "page": "articles/2026-12-26-tech-law-brief.html",
-  "updated_at": "2026-12-26T11:05:49.861Z",
+  "updated_at": "2026-12-26T11:08:25.052Z",
   "base_main_sha": "a79c2963c6cf1fd180b2a3f96c42eaaaadc7a9f7",
-  "phase": "research",
-  "news_count": 5,
+  "phase": "final_review",
+  "news_count": 18,
   "items": [
     {
       "id": "research-item-1",
@@ -92,6 +92,227 @@
       "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
       "source_checked_at": "2026-12-26T11:05:49.861Z",
       "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-6",
+      "date": "2026-12-25",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "国家数据局",
+      "title": "全国数据工作会议部署2027年数据基础制度与跨境试点",
+      "original_title": "奋力推动数字中国建设再上新台阶 以实际行动迎接党的二十一大胜利召开——2027年全国数据工作会议在京召开",
+      "source_name": "国家数据局",
+      "url": "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_pc.html",
+      "fact": "国家数据局12月25日召开全国数据工作会议，部署2027年九项工作，提出建立公共数据资源开发利用责任制，组织制定国家数据基础设施建设行动计划，继续推进可信数据空间和行业高质量数据集建设。会议同时提出细化数据安全规则、完善新技术新业态安全治理框架，拓展跨境合作试点。",
+      "legal_status": "年度工作部署",
+      "status": "verified",
+      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
+      "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-7",
+      "date": "2026-12-26",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "工业和信息化部",
+      "title": "工信部部署智能体互联网、人工智能平台经济政策与数据安全工作",
+      "original_title": "全国工业和信息化工作会议在京召开",
+      "source_name": "工业和信息化部",
+      "url": "https://wap.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html",
+      "fact": "全国工业和信息化工作会议12月25日至26日在京召开，部署2027年推进工业可信数据空间、高质量数据集和智能体互联网建设。会议提出建设超大规模智算集群、制定人工智能赋能平台经济健康发展的政策措施，完善新产业标准体系，并强化网络和数据安全保障。",
+      "legal_status": "年度工作部署",
+      "status": "verified",
+      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
+      "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-8",
+      "date": "2026-12-24",
+      "domestic": true,
+      "jurisdiction": "中国·黑龙江",
+      "agency": "黑龙江省发展改革委、省数据局",
+      "title": "黑龙江印发公共数据授权运营细则，明确场景审核及年度评估",
+      "original_title": "黑龙江出台《黑龙江省公共数据资源授权运营实施细则（试行）》促进公共数据资源价值释放",
+      "source_name": "黑龙江省人民政府",
+      "url": "https://www.hlj.gov.cn/hlj/c107857/202612/c00_32007746.shtml",
+      "fact": "黑龙江省数据局12月24日披露，省发展改革委和省数据局近日联合印发黑数规〔2026〕3号，明确授权范围、运营机构遴选及协议管理。细则要求统一建设省级授权运营平台，实行原始数据不出域及逐场景申请审核，并规定定价、收益分配、年度运营评估和运营终止机制。",
+      "legal_status": "印发规范性文件",
+      "status": "verified",
+      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
+      "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-9",
+      "date": "2026-12-25",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "中国人民银行",
+      "title": "央行公布多用途预付卡新规，明确用户信息保护与核心业务外包限制",
+      "original_title": "事关预付卡监管！央行发布第34号文，2027年6月1日起施行",
+      "source_name": "移动支付网转载中国人民银行公告全文",
+      "url": "https://www.mpaypass.com.cn/news/202612/25183826.html",
+      "fact": "中国人民银行12月25日公布储值账户运营Ⅱ类业务管理办法，自2027年6月1日起施行。办法第15条要求公开用户信息处理规则并依法取得同意；第19、21条要求机构在境内自主运营安全业务系统，不得将涉及资金和信息安全的核心业务、技术服务委托第三方处理。网络售卡和相关实名核验亦设有具体条件。",
+      "legal_status": "正式公布、尚未施行",
+      "status": "verified",
+      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
+      "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-10",
+      "date": "2026-12-25",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "全国网络安全标准化技术委员会",
+      "title": "全国网安标委就终端智能助手等生成合成内容标识实践指南征求意见",
+      "original_title": "关于对《人工智能生成合成内容标识方法 应用场景 终端智能助手（征求意见稿）》等4项网络安全标准实践指南公开征求意见的通知",
+      "source_name": "全国网络安全标准化技术委员会",
+      "url": "https://www.tc260.org.cn/tc260/tzgg/202612/04ae3d2f4f764f3db3b5380b6ddd810f.shtml",
+      "fact": "全国网安标委秘书处12月25日发布网安秘字〔2026〕142号通知，对四项网络安全标准实践指南公开征求意见。指南依据现行生成合成内容标识办法和强制性国家标准GB 45438—2025编制，涉及终端智能助手、智能对话、辅助办公等场景的标识方法，以及生成合成内容检测技术评估。通知所列意见截止日期早于发布日期，实际截止时间有待发布方确认。",
+      "legal_status": "征求意见",
+      "status": "verified",
+      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
+      "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-11",
+      "date": "2026-12-24",
+      "domestic": true,
+      "jurisdiction": "中国·粤港澳大湾区",
+      "agency": "横琴粤澳深度合作区金融发展局",
+      "title": "深港、粤澳跨境数据验证平台接通，首批跨平台应用将聚焦金融",
+      "original_title": "赋能大湾区全域数据流通新格局！粤澳、深港跨境数据验证平台正式对接",
+      "source_name": "横琴粤澳深度合作区金融发展局",
+      "url": "https://www.hengqin.gov.cn/macao_zh_hans/ztjh/wzn/jjwzn/content/post_3969610.html",
+      "fact": "横琴金融发展局12月24日披露，深港与粤澳跨境数据验证平台23日正式对接，覆盖大湾区11个城市。两平台保持独立运营，机构可通过一个接入渠道调用两方验证服务，平台本身只利用数据指纹验证真实性，不传输或存储原始数据；首批信用卡、贷款和企业融资等跨平台应用仍在部署。",
+      "legal_status": "技术平台对接",
+      "status": "verified",
+      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
+      "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-12",
+      "date": "2026-12-25",
+      "domestic": false,
+      "jurisdiction": "日本",
+      "agency": "Second Retailing",
+      "title": "日本二手零售商披露54059条支付卡及个人信息泄露",
+      "original_title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "source_name": "Second Retailing上市公司公告",
+      "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261225/20261225503545.pdf",
+      "fact": "日本Second Retailing公司12月25日公布电商平台安全事件调查结果，确认54059条订单相关信息被外部获取，包括支付卡及联系方式等。公司发现结算环节的系统日志保留了六个月相关信息，已暂停部分网站和应用服务，继续调查影响范围，并承诺承担受影响消费者的银行卡换发费用。",
+      "legal_status": "公司事件通报",
+      "status": "verified",
+      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
+      "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-13",
+      "date": "2026-12-25",
+      "domestic": false,
+      "jurisdiction": "马来西亚",
+      "agency": "CyberSecurity Malaysia",
+      "title": "马来西亚网络安全机构发布假期安全提示并公布事件统计",
+      "original_title": "Holiday Cyber Security Best Practices",
+      "source_name": "CyberSecurity Malaysia",
+      "url": "https://www.cybersecurity.my/portal-main/advisories-details/a28b25fd-003d-11f2-b873-0050568ccc16",
+      "fact": "马来西亚网络安全机构12月25日发布假期防护提示，披露Cyber999事件响应中心2026年前11个月收到9265起事件报告，而2025年全年为7616起。其提示重点包括欺诈、数据泄露、入侵和勒索软件等，要求机构在人员减少的假期继续做好监测、更新与应急准备。",
+      "legal_status": "安全指导及统计",
+      "status": "verified",
+      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
+      "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-14",
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "德国",
+      "agency": "HelloFresh",
+      "title": "德国食品配送集团HelloFresh确认跨品牌客户信息被未经授权访问",
+      "original_title": "Update on a recent security incident",
+      "source_name": "HelloFresh集团公告",
+      "url": "https://assets.ctfassets.net/irplh84t0tdt/5IqvmwH3znoiuCm2Vc7ynj/5ff6ce674dfc5f5de3d575637c4a8c01/Security_Incident_-_Group_Page__3_.pdf",
+      "fact": "HelloFresh集团12月24日确认，未经授权的人员利用人工智能辅助方式访问了旗下多个品牌的部分客户信息，企业称完整支付信息和客户密码未暴露。公司已采取措施保护系统，聘请网络安全专家参与调查，并开始直接通知受影响客户；本次尚未公开影响人数。",
+      "legal_status": "企业披露",
+      "status": "verified",
+      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
+      "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-15",
+      "date": "2026-12-25",
+      "domestic": false,
+      "jurisdiction": "韩国",
+      "agency": "NAVER Cloud",
+      "title": "韩国NAVER Cloud公共机构云服务发生数据泄露",
+      "original_title": "네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출",
+      "source_name": "韩联社",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261225061400017",
+      "fact": "韩国NAVER Cloud公司12月25日披露，面向公共机构的云服务中，部分客户管理员账号关联的电子邮件地址和电话号码泄露。公司已向个人信息保护委员会和韩国互联网振兴院报告，采取阻断外部访问等应急措施，并继续调查原因和影响规模；据公司称，相关公共机构普通服务使用者未受影响。",
+      "legal_status": "企业披露、调查中",
+      "status": "verified",
+      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
+      "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-16",
+      "date": "2026-12-25",
+      "domestic": false,
+      "jurisdiction": "国际",
+      "agency": "Google、Debian安全团队",
+      "title": "谷歌披露开源任务调度软件供应链安全事件，多款Linux发行版受影响",
+      "original_title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "fact": "12月25日安全媒体报道，谷歌研究人员在软件包审计中发现潜伏约一年的恶意代码，影响部分Debian、Ubuntu和Kali Linux软件包。研究人员23日向Debian安全团队报告，24日有关团队发布修复版本，受影响系统应及时更新；尚未确认恶意代码在实际攻击中被使用。",
+      "legal_status": "安全事件披露",
+      "status": "verified",
+      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
+      "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-17",
+      "date": "2026-12-25",
+      "domestic": false,
+      "jurisdiction": "日本",
+      "agency": "千叶县松户市",
+      "title": "日本松户市公布市长数字人政务咨询试点安排",
+      "original_title": "千葉・松戸市が総合案内用の「AI市長」実証へ　市役所庁舎移転に向け案内円滑化",
+      "source_name": "ITmedia NEWS（产经新闻）",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
+      "fact": "日本千叶县松户市12月25日公布市政服务大厅数字人试点安排，将在临时办公地点放置以市长为形象的智能咨询终端。终端依据市政府官网信息提供业务窗口及办理程序指引，并支持15种外语；计划随2027年1月4日办公地点调整启动试点，持续至3月底。",
+      "legal_status": "试点安排",
+      "status": "verified",
+      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
+      "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-18",
+      "date": "2026-12-25",
+      "domestic": false,
+      "jurisdiction": "日本",
+      "agency": "Zurich Life日本",
+      "title": "苏黎世人寿日本公司确认最多150万条数据记录泄露",
+      "original_title": "【第一報】当社システムへの不正アクセスに伴う お客さま情報の漏えいに関するお詫びとお知らせ",
+      "source_name": "Zurich Life日本公司",
+      "url": "https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225",
+      "fact": "苏黎世人寿日本公司12月25日发布首份安全事件通报，确认客户及保险营销人员信息可能涉及最多150万条数据记录，范围包括在保、已终止合同以及申请或索取资料的人员。公司暂停互联网服务并继续调查，尚未确认银行账户、银行卡、个人编号和健康信息泄露；将逐步通知受影响人员。",
+      "legal_status": "企业通报、调查中",
+      "status": "verified",
+      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
+      "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
     }
   ],
   "coverage": {
@@ -106,6 +327,42 @@
         "source": "中国新闻网",
         "entry_url": "https://www.chinanews.com.cn/sh/2026/12-26/10755232.shtml",
         "checked_at": "2026-12-26T11:05:49.861Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "国家数据局",
+        "entry_url": "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_pc.html",
+        "checked_at": "2026-12-26T11:08:25.052Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "工业和信息化部",
+        "entry_url": "https://wap.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html",
+        "checked_at": "2026-12-26T11:08:25.052Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "黑龙江省人民政府",
+        "entry_url": "https://www.hlj.gov.cn/hlj/c107857/202612/c00_32007746.shtml",
+        "checked_at": "2026-12-26T11:08:25.052Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "移动支付网转载中国人民银行公告全文",
+        "entry_url": "https://www.mpaypass.com.cn/news/202612/25183826.html",
+        "checked_at": "2026-12-26T11:08:25.052Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "全国网络安全标准化技术委员会",
+        "entry_url": "https://www.tc260.org.cn/tc260/tzgg/202612/04ae3d2f4f764f3db3b5380b6ddd810f.shtml",
+        "checked_at": "2026-12-26T11:08:25.052Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "横琴粤澳深度合作区金融发展局",
+        "entry_url": "https://www.hengqin.gov.cn/macao_zh_hans/ztjh/wzn/jjwzn/content/post_3969610.html",
+        "checked_at": "2026-12-26T11:08:25.052Z",
         "status": "checked_with_candidates"
       }
     ],
@@ -126,6 +383,48 @@
         "source": "ITmedia NEWS（产经新闻）",
         "entry_url": "https://www.itmedia.co.jp/news/article/2612/25/2000004410/",
         "checked_at": "2026-12-26T11:05:49.861Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "Second Retailing上市公司公告",
+        "entry_url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261225/20261225503545.pdf",
+        "checked_at": "2026-12-26T11:08:25.052Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "CyberSecurity Malaysia",
+        "entry_url": "https://www.cybersecurity.my/portal-main/advisories-details/a28b25fd-003d-11f2-b873-0050568ccc16",
+        "checked_at": "2026-12-26T11:08:25.052Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "HelloFresh集团公告",
+        "entry_url": "https://assets.ctfassets.net/irplh84t0tdt/5IqvmwH3znoiuCm2Vc7ynj/5ff6ce674dfc5f5de3d575637c4a8c01/Security_Incident_-_Group_Page__3_.pdf",
+        "checked_at": "2026-12-26T11:08:25.052Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "韩联社",
+        "entry_url": "https://www.yna.co.kr/amp/view/AKR20261225061400017",
+        "checked_at": "2026-12-26T11:08:25.052Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "checked_at": "2026-12-26T11:08:25.052Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "ITmedia NEWS（产经新闻）",
+        "entry_url": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
+        "checked_at": "2026-12-26T11:08:25.052Z",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "Zurich Life日本公司",
+        "entry_url": "https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225",
+        "checked_at": "2026-12-26T11:08:25.052Z",
         "status": "checked_with_candidates"
       }
     ]
