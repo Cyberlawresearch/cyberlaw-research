@@ -1,100 +1,15 @@
 {
   "date": "2026-12-26",
   "column": "brief",
-  "state": "draft",
+  "state": "verified",
   "page": "articles/2026-12-26-tech-law-brief.html",
-  "updated_at": "2026-12-26T11:08:25.052Z",
+  "updated_at": "2026-12-26T11:09:06.729Z",
   "base_main_sha": "a79c2963c6cf1fd180b2a3f96c42eaaaadc7a9f7",
-  "phase": "final_review",
+  "phase": "publishing",
   "news_count": 18,
   "items": [
     {
       "id": "research-item-1",
-      "date": "2026-12-25",
-      "domestic": true,
-      "jurisdiction": "中国·北京",
-      "agency": "北京市科委、中关村管委会",
-      "title": "北京披露行政复议大模型2.0推广及政务文件合法性审核项目进展",
-      "original_title": "我委大模型赋能法治政府建设工作入选北京市2026年法治政府建设经验创新优秀项目",
-      "source_name": "北京市科委、中关村管委会",
-      "url": "https://kw.beijing.gov.cn/xwdt/bmdt/202612/t20261225_5017709.html",
-      "fact": "北京市科委12月25日公布大模型赋能法治政府建设项目入选年度优秀经验。行政复议大模型2026年升级至2.0，支持案卷分类和证据辅助审查，已推广至全市各级行政复议机关1000余个单位；政务文件合法性审核大模型仍处于方案、架构和数据集建设阶段。",
-      "legal_status": "官方项目进展",
-      "status": "verified",
-      "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
-      "source_checked_at": "2026-12-26T11:05:49.861Z",
-      "event_date_precision": "day"
-    },
-    {
-      "id": "research-item-2",
-      "date": "2026-12-25",
-      "domestic": true,
-      "jurisdiction": "中国·广西",
-      "agency": "广西壮族自治区教育厅",
-      "title": "广西启动中小学教师人工智能素养全覆盖培训",
-      "original_title": "广西召开人工智能赋能教师发展现场会 启动全覆盖培训",
-      "source_name": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755232.shtml",
-      "fact": "广西12月25日在南宁启动教师人工智能素养全覆盖培训，已遴选600名学科教师、校长和教研人员作为种子教师，覆盖14个设区市、111个县级行政区。按公布的规划，2028年底实现中小学教师全员培训覆盖，累计研修不少于50学时。",
-      "legal_status": "政策实施进展",
-      "status": "verified",
-      "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
-      "source_checked_at": "2026-12-26T11:05:49.861Z",
-      "event_date_precision": "day"
-    },
-    {
-      "id": "research-item-3",
-      "date": "2026-12-24",
-      "domestic": false,
-      "jurisdiction": "印度",
-      "agency": "电子和信息技术部",
-      "title": "印度就人工智能监管框架征求意见，提出智能体授权、责任与救济问题",
-      "original_title": "Regulatory Framework for Artificial Intelligence in India: Towards a Safe, Trusted, Innovative, Inclusive and Future-Ready AI Ecosystem",
-      "source_name": "印度政府MyGov公开征求意见文件",
-      "url": "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf",
-      "fact": "印度电子和信息技术部12月24日发布人工智能监管框架咨询文件，就现有法律、行业规则、专门立法等路径征询意见。文件讨论智能体从事交易、分享数据和代为作出同意时的责任安排，以及可验证授权、权限撤销、操作记录、人工批准等保障，并提出对影响个人权益的决定提供解释、实质性人工复核和救济。MyGov平台及所附文件列明2027年1月31日截止，部委另一版本列1月15日。",
-      "legal_status": "征求意见",
-      "status": "verified",
-      "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
-      "source_checked_at": "2026-12-26T11:05:49.861Z",
-      "event_date_precision": "day"
-    },
-    {
-      "id": "research-item-4",
-      "date": "2026-12-24",
-      "domestic": false,
-      "jurisdiction": "印度",
-      "agency": "电子和信息技术部",
-      "title": "印度就网络安全保护专门立法及在线服务义务征求意见",
-      "original_title": "Consultation Paper on Online Safety",
-      "source_name": "印度政府MyGov",
-      "url": "https://innovateindia.mygov.in/online-safety/",
-      "fact": "印度政府12月24日另行启动在线安全咨询，讨论是否制定专门法律以应对在线侵害、虚假合成内容、欺诈和未成年人保护等问题。咨询涉及按风险设置网络服务提供者的义务、儿童特别保护、有时限的投诉救济和专门监管安排，MyGov平台列明2027年1月31日为意见提交截止日。",
-      "legal_status": "征求意见",
-      "status": "verified",
-      "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
-      "source_checked_at": "2026-12-26T11:05:49.861Z",
-      "event_date_precision": "day"
-    },
-    {
-      "id": "research-item-5",
-      "date": "2026-12-24",
-      "domestic": false,
-      "jurisdiction": "日本",
-      "agency": "最高裁判所",
-      "title": "日本最高法院为加强网络安全推迟律师端刑事诉讼数字系统启用",
-      "original_title": "刑事手続きデジタル化の新システム　弁護士の利用開始を延期　最高裁が追加でサイバー対策",
-      "source_name": "ITmedia NEWS（产经新闻）",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004410/",
-      "fact": "日本最高法院12月24日宣布，原定2027年3月启用的刑事及少年案件数字系统中，律师通过互联网提交证据、申请保释和查阅案卷等功能将推迟，力争7月12日前开放。法院将追加安全措施，开放前仍使用纸质程序；法院、警察与检察机关专用通信网络的电子令状等功能仍计划3月29日起逐步启用。",
-      "legal_status": "司法系统实施安排",
-      "status": "verified",
-      "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
-      "source_checked_at": "2026-12-26T11:05:49.861Z",
-      "event_date_precision": "day"
-    },
-    {
-      "id": "research-item-6",
       "date": "2026-12-25",
       "domestic": true,
       "jurisdiction": "中国",
@@ -111,7 +26,7 @@
       "event_date_precision": "day"
     },
     {
-      "id": "research-item-7",
+      "id": "research-item-2",
       "date": "2026-12-26",
       "domestic": true,
       "jurisdiction": "中国",
@@ -128,41 +43,7 @@
       "event_date_precision": "day"
     },
     {
-      "id": "research-item-8",
-      "date": "2026-12-24",
-      "domestic": true,
-      "jurisdiction": "中国·黑龙江",
-      "agency": "黑龙江省发展改革委、省数据局",
-      "title": "黑龙江印发公共数据授权运营细则，明确场景审核及年度评估",
-      "original_title": "黑龙江出台《黑龙江省公共数据资源授权运营实施细则（试行）》促进公共数据资源价值释放",
-      "source_name": "黑龙江省人民政府",
-      "url": "https://www.hlj.gov.cn/hlj/c107857/202612/c00_32007746.shtml",
-      "fact": "黑龙江省数据局12月24日披露，省发展改革委和省数据局近日联合印发黑数规〔2026〕3号，明确授权范围、运营机构遴选及协议管理。细则要求统一建设省级授权运营平台，实行原始数据不出域及逐场景申请审核，并规定定价、收益分配、年度运营评估和运营终止机制。",
-      "legal_status": "印发规范性文件",
-      "status": "verified",
-      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
-      "source_checked_at": "2026-12-26T11:08:25.052Z",
-      "event_date_precision": "day"
-    },
-    {
-      "id": "research-item-9",
-      "date": "2026-12-25",
-      "domestic": true,
-      "jurisdiction": "中国",
-      "agency": "中国人民银行",
-      "title": "央行公布多用途预付卡新规，明确用户信息保护与核心业务外包限制",
-      "original_title": "事关预付卡监管！央行发布第34号文，2027年6月1日起施行",
-      "source_name": "移动支付网转载中国人民银行公告全文",
-      "url": "https://www.mpaypass.com.cn/news/202612/25183826.html",
-      "fact": "中国人民银行12月25日公布储值账户运营Ⅱ类业务管理办法，自2027年6月1日起施行。办法第15条要求公开用户信息处理规则并依法取得同意；第19、21条要求机构在境内自主运营安全业务系统，不得将涉及资金和信息安全的核心业务、技术服务委托第三方处理。网络售卡和相关实名核验亦设有具体条件。",
-      "legal_status": "正式公布、尚未施行",
-      "status": "verified",
-      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
-      "source_checked_at": "2026-12-26T11:08:25.052Z",
-      "event_date_precision": "day"
-    },
-    {
-      "id": "research-item-10",
+      "id": "research-item-3",
       "date": "2026-12-25",
       "domestic": true,
       "jurisdiction": "中国",
@@ -179,7 +60,75 @@
       "event_date_precision": "day"
     },
     {
-      "id": "research-item-11",
+      "id": "research-item-4",
+      "date": "2026-12-25",
+      "domestic": true,
+      "jurisdiction": "中国·北京",
+      "agency": "北京市科委、中关村管委会",
+      "title": "北京披露行政复议大模型2.0推广及政务文件合法性审核项目进展",
+      "original_title": "我委大模型赋能法治政府建设工作入选北京市2026年法治政府建设经验创新优秀项目",
+      "source_name": "北京市科委、中关村管委会",
+      "url": "https://kw.beijing.gov.cn/xwdt/bmdt/202612/t20261225_5017709.html",
+      "fact": "北京市科委12月25日公布大模型赋能法治政府建设项目入选年度优秀经验。行政复议大模型2026年升级至2.0，支持案卷分类和证据辅助审查，已推广至全市各级行政复议机关1000余个单位；政务文件合法性审核大模型仍处于方案、架构和数据集建设阶段。",
+      "legal_status": "官方项目进展",
+      "status": "verified",
+      "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
+      "source_checked_at": "2026-12-26T11:05:49.861Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-5",
+      "date": "2026-12-25",
+      "domestic": true,
+      "jurisdiction": "中国·广西",
+      "agency": "广西壮族自治区教育厅",
+      "title": "广西启动中小学教师人工智能素养全覆盖培训",
+      "original_title": "广西召开人工智能赋能教师发展现场会 启动全覆盖培训",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755232.shtml",
+      "fact": "广西12月25日在南宁启动教师人工智能素养全覆盖培训，已遴选600名学科教师、校长和教研人员作为种子教师，覆盖14个设区市、111个县级行政区。按公布的规划，2028年底实现中小学教师全员培训覆盖，累计研修不少于50学时。",
+      "legal_status": "政策实施进展",
+      "status": "verified",
+      "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
+      "source_checked_at": "2026-12-26T11:05:49.861Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-6",
+      "date": "2026-12-24",
+      "domestic": true,
+      "jurisdiction": "中国·黑龙江",
+      "agency": "黑龙江省发展改革委、省数据局",
+      "title": "黑龙江印发公共数据授权运营细则，明确场景审核及年度评估",
+      "original_title": "黑龙江出台《黑龙江省公共数据资源授权运营实施细则（试行）》促进公共数据资源价值释放",
+      "source_name": "黑龙江省人民政府",
+      "url": "https://www.hlj.gov.cn/hlj/c107857/202612/c00_32007746.shtml",
+      "fact": "黑龙江省数据局12月24日披露，省发展改革委和省数据局近日联合印发黑数规〔2026〕3号，明确授权范围、运营机构遴选及协议管理。细则要求统一建设省级授权运营平台，实行原始数据不出域及逐场景申请审核，并规定定价、收益分配、年度运营评估和运营终止机制。",
+      "legal_status": "印发规范性文件",
+      "status": "verified",
+      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
+      "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-7",
+      "date": "2026-12-25",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "中国人民银行",
+      "title": "央行公布多用途预付卡新规，明确用户信息保护与核心业务外包限制",
+      "original_title": "事关预付卡监管！央行发布第34号文，2027年6月1日起施行",
+      "source_name": "移动支付网转载中国人民银行公告全文",
+      "url": "https://www.mpaypass.com.cn/news/202612/25183826.html",
+      "fact": "中国人民银行12月25日公布储值账户运营Ⅱ类业务管理办法，自2027年6月1日起施行。办法第15条要求公开用户信息处理规则并依法取得同意；第19、21条要求机构在境内自主运营安全业务系统，不得将涉及资金和信息安全的核心业务、技术服务委托第三方处理。网络售卡和相关实名核验亦设有具体条件。",
+      "legal_status": "正式公布、尚未施行",
+      "status": "verified",
+      "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
+      "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-8",
       "date": "2026-12-24",
       "domestic": true,
       "jurisdiction": "中国·粤港澳大湾区",
@@ -193,6 +142,57 @@
       "status": "verified",
       "deduplication": "已核对12月19日至25日简报及相关事件，为独立新增披露。",
       "source_checked_at": "2026-12-26T11:08:25.052Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-9",
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "印度",
+      "agency": "电子和信息技术部",
+      "title": "印度就人工智能监管框架征求意见，提出智能体授权、责任与救济问题",
+      "original_title": "Regulatory Framework for Artificial Intelligence in India: Towards a Safe, Trusted, Innovative, Inclusive and Future-Ready AI Ecosystem",
+      "source_name": "印度政府MyGov公开征求意见文件",
+      "url": "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf",
+      "fact": "印度电子和信息技术部12月24日发布人工智能监管框架咨询文件，就现有法律、行业规则、专门立法等路径征询意见。文件讨论智能体从事交易、分享数据和代为作出同意时的责任安排，以及可验证授权、权限撤销、操作记录、人工批准等保障，并提出对影响个人权益的决定提供解释、实质性人工复核和救济。MyGov平台及所附文件列明2027年1月31日截止，部委另一版本列1月15日。",
+      "legal_status": "征求意见",
+      "status": "verified",
+      "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
+      "source_checked_at": "2026-12-26T11:05:49.861Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-10",
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "印度",
+      "agency": "电子和信息技术部",
+      "title": "印度就在线安全专门立法及网络服务义务征求意见",
+      "original_title": "Consultation Paper on Online Safety in India",
+      "source_name": "印度政府MyGov",
+      "url": "https://innovateindia.mygov.in/online-safety/",
+      "fact": "印度政府12月24日另行启动在线安全咨询，讨论是否制定专门法律以应对在线侵害、虚假合成内容、欺诈和未成年人保护等问题。咨询涉及按风险设置网络服务提供者的义务、儿童特别保护、有时限的投诉救济和专门监管安排，MyGov平台列明2027年1月31日为意见提交截止日。",
+      "legal_status": "征求意见",
+      "status": "verified",
+      "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
+      "source_checked_at": "2026-12-26T11:05:49.861Z",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-11",
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "日本",
+      "agency": "最高裁判所",
+      "title": "日本最高法院为加强网络安全推迟律师端刑事诉讼数字系统启用",
+      "original_title": "刑事手続きデジタル化の新システム　弁護士の利用開始を延期　最高裁が追加でサイバー対策",
+      "source_name": "ITmedia NEWS（产经新闻）",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004410/",
+      "fact": "日本最高法院12月24日宣布，原定2027年3月启用的刑事及少年案件数字系统中，律师通过互联网提交证据、申请保释和查阅案卷等功能将推迟，力争7月12日前开放。法院将追加安全措施，开放前仍使用纸质程序；法院、警察与检察机关专用通信网络的电子令状等功能仍计划3月29日起逐步启用。",
+      "legal_status": "司法系统实施安排",
+      "status": "verified",
+      "deduplication": "已核对近七日标题及相关事件，独立新增事项。",
+      "source_checked_at": "2026-12-26T11:05:49.861Z",
       "event_date_precision": "day"
     },
     {
@@ -364,6 +364,809 @@
         "entry_url": "https://www.hengqin.gov.cn/macao_zh_hans/ztjh/wzn/jjwzn/content/post_3969610.html",
         "checked_at": "2026-12-26T11:08:25.052Z",
         "status": "checked_with_candidates"
+      },
+      {
+        "source": "国务院",
+        "entry_url": "https://www.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:05.331221+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "人大",
+        "entry_url": "http://www.npc.gov.cn/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:12.613907+08:00",
+        "candidate_titles": [
+          "关于成立世界人工智能合作组织的协定",
+          "个人信息保护法违法处理个人信息行政责任规则的新特点"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "http://www.npc.gov.cn/c2/c30834/202611/t20261118_458879.html",
+          "http://www.npc.gov.cn/c2/c30834/202111/t20211110_314534.html"
+        ]
+      },
+      {
+        "source": "网信办",
+        "entry_url": "https://www.cac.gov.cn/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:06.374966+08:00",
+        "candidate_titles": [
+          "关于开展第三批个人信息保护合规审计人员能力评价工作的通知",
+          "关于对《网络安全标识 消费类智能门锁安全要求》等3项网络安全标准实践指南公开征求意见的通知",
+          "国家互联网信息办公室关于公开征求《实施网络安全标识的产品目录（第二批）》及相关实施规则意见的通知"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.cac.gov.cn/2026-11/25/c_1797277551485213.htm",
+          "https://www.cac.gov.cn/2026-11/20/c_1796931128243078.htm",
+          "https://www.cac.gov.cn/2026-11/20/c_1796931132798351.htm"
+        ]
+      },
+      {
+        "source": "工信部",
+        "entry_url": "https://www.miit.gov.cn/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:06.586496+08:00",
+        "candidate_titles": [
+          "工业和信息化部举行《“人工智能+软件”专项行动实施方案》新闻发布会",
+          "吉林通信管理局组织开展2026年通信行业网络安全和数据安全应急演练",
+          "国家级零碳工厂、零碳算力设施建设名单（第一批）公示"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.miit.gov.cn/xwfb/xwfbh/bxwfbh/art/2026/art_95c0b992336a4cb1b87ec3ccc576a669.html",
+          "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_6773eea68ad44e3ba385304cc50f270d.html",
+          "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_69195759a60344949c5d60b3375daa72.html"
+        ]
+      },
+      {
+        "source": "科技部",
+        "entry_url": "https://www.most.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:05.107771+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "商务部",
+        "entry_url": "https://www.mofcom.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:04.550350+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "国家数据局",
+        "entry_url": "https://www.nda.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:06.090699+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "发改委",
+        "entry_url": "https://www.ndrc.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:05.281464+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "市场监管总局",
+        "entry_url": "https://www.samr.gov.cn/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:06.304063+08:00",
+        "candidate_titles": [
+          "经营者集中 反垄断审查",
+          "经营者集中 反垄断审查"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "http://jyzjz.samr.gov.cn/",
+          "javascript:void(0)"
+        ]
+      },
+      {
+        "source": "公安部",
+        "entry_url": "https://www.mps.gov.cn/",
+        "status": "access_failed",
+        "checked_at": "2026-12-26T19:06:05.470176+08:00",
+        "notes": "HTTP Error 521: Unknown",
+        "candidate_titles": [],
+        "candidate_links": []
+      },
+      {
+        "source": "最高法",
+        "entry_url": "https://www.court.gov.cn/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:11.391890+08:00",
+        "candidate_titles": [
+          "最高法举行人工智能辅助审判意见征求意见座谈会 广..."
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.court.gov.cn/zixun/xiangqing/518131.html"
+        ]
+      },
+      {
+        "source": "最高检",
+        "entry_url": "https://www.spp.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:05.301029+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "金融监管总局",
+        "entry_url": "https://www.nfra.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:05.633416+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "人民银行",
+        "entry_url": "https://www.pbc.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:05.975278+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "证监会",
+        "entry_url": "https://www.csrc.gov.cn/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:06.298556+08:00",
+        "candidate_titles": [
+          "关于同意江苏神州半导体科技股份有限公司首次公开发行股票注册的批复"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.csrc.gov.cn/csrc/c105906/c7678545/content.shtml"
+        ]
+      },
+      {
+        "source": "海关",
+        "entry_url": "http://www.customs.gov.cn/",
+        "status": "access_failed",
+        "checked_at": "2026-12-26T19:06:05.936436+08:00",
+        "notes": "HTTP Error 412: Precondition Failed",
+        "candidate_titles": [],
+        "candidate_links": []
+      },
+      {
+        "source": "知识产权局",
+        "entry_url": "https://www.cnipa.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:05.564529+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "能源局",
+        "entry_url": "https://www.nea.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:06.934965+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "TC260",
+        "entry_url": "https://www.tc260.org.cn/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:12.671994+08:00",
+        "candidate_titles": [
+          "全国网络安全标准化技术委员会2026年第二次“标准周”活动圆满收官",
+          "全国网络安全标准化技术委员会2026年第一次全体委员会议在珠海召开",
+          "全国网络安全标准化技术委员会2025年第一次全体委员会议在苏州召开",
+          "全国网络安全标准化技术委员会2024年第一次全体会议在京召开",
+          "2026-12-10\r\n\t\t\t\t\t\t\t\t\t\t \r\n\t\t\t\t\t\t\t\t\t\t网络安全国家标准基础知识培训活动在北京顺利举办",
+          "2026-11-23\r\n\t\t\t\t\t\t\t\t\t\t \r\n\t\t\t\t\t\t\t\t\t\t《网络安全标准化工作月报》2026年10月",
+          "2026-12-25\r\n\t\t\t\t\t\t\t\t\t\t \r\n\t\t\t\t\t\t\t\t\t\t关于对《人工智能生成合成内容标识方法 应用场景 终端智能助手（征求意见稿）》等4项网络安全标准实践指南公开征求",
+          "2026-12-11\r\n\t\t\t\t\t\t\t\t\t\t \r\n\t\t\t\t\t\t\t\t\t\t关于发布《网络安全标准实践指南——个人信息保护 个人信息识别指南》的通知",
+          "2026-12-01\r\n\t\t\t\t\t\t\t\t\t\t \r\n\t\t\t\t\t\t\t\t\t\t关于征集ISO/IEC JTC1/SC27、SC44网络安全及隐私保护国际标准提案的通知"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.tc260.org.cn/tc260/xwdt1/202609/82b38e25c8904dcf906450f99f489759.shtml",
+          "https://www.tc260.org.cn/tc260/xwdt1/202604/03df3b74b6ea4e1d8b2a40e2364b030e.shtml",
+          "https://www.tc260.org.cn/tc260/xwdt1/202504/06f1f18511474d2885d622b05616f2dc.shtml",
+          "https://www.tc260.org.cn/tc260/xwdt1/202404/83debc7e404846c9b3d7fd3236016a8e.shtml",
+          "https://www.tc260.org.cn/tc260/xwdt1/202612/33686e464be0424b8e82e710707dadc6.shtml",
+          "https://www.tc260.org.cn/tc260/xwdt1/202611/f0a7797e4e2944938b68f8082179b169.shtml",
+          "https://www.tc260.org.cn/tc260/tzgg/202612/04ae3d2f4f764f3db3b5380b6ddd810f.shtml",
+          "https://www.tc260.org.cn/tc260/tzgg/202612/1f38ae6dffab47f5b7b3e432f3ceaaaf.shtml",
+          "https://www.tc260.org.cn/tc260/tzgg/202612/48b510ff68e448fab4e435834260a47f.shtml"
+        ]
+      },
+      {
+        "source": "TC609",
+        "entry_url": "https://www.nda.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:09.854270+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "TC28",
+        "entry_url": "https://www.tc28.org/",
+        "status": "access_failed",
+        "checked_at": "2026-12-26T19:06:09.256621+08:00",
+        "notes": "HTTP Error 503: Service Unavailable",
+        "candidate_titles": [],
+        "candidate_links": []
+      },
+      {
+        "source": "标准委",
+        "entry_url": "https://www.sac.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:13.842148+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "信通院",
+        "entry_url": "https://www.caict.ac.cn/",
+        "status": "access_failed",
+        "checked_at": "2026-12-26T19:06:11.255982+08:00",
+        "notes": "HTTP Error 412: Precondition Failed",
+        "candidate_titles": [],
+        "candidate_links": []
+      },
+      {
+        "source": "CNCERT",
+        "entry_url": "https://www.cert.org.cn/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:16.781456+08:00",
+        "candidate_titles": [
+          "关于发布第十一届CNCERT网络安全 应急服务支撑单位遴选结果的通知",
+          "关于部分智能体技能包（Skills）存在越狱和挖矿风险的安全公告  2026-06-09       部分智能体技能包（Skills）以“大模型越狱”、“挖矿赚钱”等名义公开传播，",
+          "2026年世界互联网大会乌镇峰会网络安全技术发展与国际合作论坛举行  2026-11-06      11月4日，2026年世界互联网大会乌镇峰会网络安全技术发展与国际合作论坛在浙",
+          "“银狐”木马专项——恶意域名及恶意IP（七）  2026-10-20      近期，中国互联网网络安全威胁治理联盟（以下简称CCTGA）启动了“银狐”木马专项打击行动，重点围绕控",
+          "网络安全信息与动态周报-2026年第51期  2026-12-23",
+          "网络安全信息与动态周报-2026年第50期  2026-12-16",
+          "2026年人工智能技术赋能网络安全应用测试公告  2026-05-16",
+          "关于发布第十一届CNCERT网络安全应急服务支撑单位遴选结果的通知  2026-04-26",
+          "汇聚行业力量，共筑国家网络安全屏障——第十一届CNCERT网络安全应急服务支撑单位遴选侧记  2026-04-26",
+          "2026年世界互联网大会乌镇峰会网络安全技术发展与国际合作论坛举行  2026-11-06",
+          "中国—东盟网络安全应急响应能力建设研讨会在北京举办  2026-08-27",
+          "2025年世界互联网大会乌镇峰会网络安全技术发展与国际合作论坛举行  2025-11-09"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.cert.org.cn/portal/xwzx/cncertdt/2026/4/e6bc9cefa3ba4f25ab6293a709aa6d72.htm",
+          "https://www.cert.org.cn/portal/yjtb/qtwxtb/2026/7/a6cb7ff6f59f47c2bd42d74f00aadd06.htm",
+          "https://www.cert.org.cn/portal/xwzx/cncertdt/2026/11/434b4136f2554dc0a4d48c031e15aa55.htm",
+          "https://www.cert.org.cn/portal/xwzx/cncertdt/2026/10/f741ffddea7a4dc1a97631a248ed6816.htm",
+          "https://www.cert.org.cn/portal/tsbg/aqbg/zb/2026/12/2b6905d52441432a8ef4c8f8d98742ab.htm",
+          "https://www.cert.org.cn/portal/tsbg/aqbg/zb/2026/12/b38ba6dec1e74814a8cde81ae4798e9b.htm",
+          "https://www.cert.org.cn/portal/xwzx/gnyw/2026/7/bfabed8e895f4e78918817dd6a243851.htm",
+          "https://www.cert.org.cn/portal/xwzx/gnyw/2026/7/35a69fb5144349299b426f562e378f31.htm",
+          "https://www.cert.org.cn/portal/xwzx/gnyw/2026/7/3941242bb557499aa46ec7b19d1f8f65.htm",
+          "https://www.cert.org.cn/portal/xwzx/gjyw/2026/11/a5a67d1af65a457783f3167694c432a6.htm",
+          "https://www.cert.org.cn/portal/xwzx/gjyw/2026/8/cefe37b796b04e8885e3e78227dc3a90.htm",
+          "https://www.cert.org.cn/portal/xwzx/gjyw/2026/3/a95ebebae5314daea8a90d1194a14ce7.htm"
+        ]
+      },
+      {
+        "source": "北京",
+        "entry_url": "https://www.beijing.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:11.081706+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "上海",
+        "entry_url": "https://www.shanghai.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:13.392201+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "广东",
+        "entry_url": "https://www.gd.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:14.020140+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "浙江",
+        "entry_url": "https://www.zj.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:12.184258+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "江苏",
+        "entry_url": "https://www.jiangsu.gov.cn/",
+        "status": "access_failed",
+        "checked_at": "2026-12-26T19:06:10.338205+08:00",
+        "notes": "HTTP Error 403: Forbidden",
+        "candidate_titles": [],
+        "candidate_links": []
+      },
+      {
+        "source": "四川",
+        "entry_url": "https://www.sc.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:11.879875+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "重庆",
+        "entry_url": "https://www.cq.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:11.725725+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "贵州",
+        "entry_url": "https://www.guizhou.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:11.222595+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "广西",
+        "entry_url": "https://www.gxzf.gov.cn/",
+        "status": "access_failed",
+        "checked_at": "2026-12-26T19:06:10.723209+08:00",
+        "notes": "HTTP Error 503: Service Unavailable",
+        "candidate_titles": [],
+        "candidate_links": []
+      },
+      {
+        "source": "海南",
+        "entry_url": "https://www.hainan.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:12.080862+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "内蒙古",
+        "entry_url": "https://www.nmg.gov.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:15.721106+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "雄安",
+        "entry_url": "https://www.xiongan.gov.cn/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:14.446525+08:00",
+        "candidate_titles": [
+          "雄安人工智能实训基地推动产教精准对接",
+          "实施“两大行动”解读丨全面实施“人工智能+”行动"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.xiongan.gov.cn/20261225/401324908ef9450d98e8c560dc733056/c.html",
+          "https://www.xiongan.gov.cn/20261215/dbee134f931643f28e818012724743f4/c.html"
+        ]
+      },
+      {
+        "source": "新华社",
+        "entry_url": "https://www.news.cn/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:13.987523+08:00",
+        "candidate_titles": [
+          "江西企培依托新华GEO智能体平台 赋能本土品牌可信建设"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.news.cn/digital/20261218/cc9255f25cd3457f8efa6205be4f0760/c.html"
+        ]
+      },
+      {
+        "source": "人民日报",
+        "entry_url": "http://www.people.com.cn/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:14.458441+08:00",
+        "candidate_titles": [
+          "确保人工智能风险全流程可控",
+          "“词元出海”：让更多国家跟上人工智能时代",
+          "词元，是人工智能处理信息的最小计量单位。今年，中国企业把它“打包”成商品，通过应用程序接口（API）向境外客户提供海量推理服务。如今，词元出海产业已在全国超20个城市布局，从单点试",
+          "“算力”成了高校的新补贴",
+          "“时代呼唤勇立技术潮头的搏击者，也一定能造就这样的搏击者。”作为深势科技创始人兼首席科学家，张林峰一直执着于攀登技术巅峰，打造AI for Science（人工智能驱动的科学研究）"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "http://theory.people.com.cn/n1/2026/1226/c40531-40858298.html",
+          "http://finance.people.com.cn/n1/2026/1226/c1004-40858242.html",
+          "http://finance.people.com.cn/n1/2026/1226/c1004-40858242.html",
+          "http://edu.people.com.cn/n1/2026/1225/c1006-40857735.html",
+          "http://fangtan.people.com.cn/n1/2023/1229/c441632-40149490.html"
+        ]
+      },
+      {
+        "source": "央视",
+        "entry_url": "https://news.cctv.com/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:15.672684+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "央广",
+        "entry_url": "https://www.cnr.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:16.455311+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "中新网",
+        "entry_url": "https://www.chinanews.com.cn/scroll-news/2026/1224/news.shtml",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:14.795443+08:00",
+        "candidate_titles": [
+          "全球媒体聚焦 | 外媒关注中国人工智能加速普及 创新成果惠及更多民众",
+          "广西财政统筹逾26亿元支持人工智能及新一代信息技术产业发展",
+          "聚焦数字经济、人工智能等领域，新职业征集启动！",
+          "报道称在伊朗无人机中发现的芯片与中国有关 中方：反对没有根据的恶意关联",
+          "是否希望美国总统特朗普否决AI芯片法案？中国外交部回应",
+          "人工智能与就业，不是非此即彼的选择题",
+          "美收紧芯片出口管制得不偿失",
+          "北京市大学生“人工智能+”创新大赛决赛..."
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.chinanews.com.cn/gj/2026/12-24/10754468.shtml",
+          "https://www.chinanews.com.cn/aseaninfo/2026/12-24/10754420.shtml",
+          "https://www.chinanews.com.cn/gn/2026/12-24/10754153.shtml",
+          "https://www.chinanews.com.cn/gn/2026/12-24/10754120.shtml",
+          "https://www.chinanews.com.cn/gn/2026/12-24/10754113.shtml",
+          "https://www.chinanews.com.cn/ll/2026/12-24/10753969.shtml",
+          "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml",
+          "https://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214926.shtml"
+        ]
+      },
+      {
+        "source": "法治日报",
+        "entry_url": "https://www.legaldaily.com.cn/",
+        "status": "access_failed",
+        "checked_at": "2026-12-26T19:06:14.622533+08:00",
+        "notes": "HTTP Error 503: Service Unavailable",
+        "candidate_titles": [],
+        "candidate_links": []
+      },
+      {
+        "source": "人民法院报",
+        "entry_url": "https://rmfyb.chinacourt.org/",
+        "status": "access_failed",
+        "checked_at": "2026-12-26T19:06:16.710483+08:00",
+        "notes": "HTTP Error 503: Service Unavailable",
+        "candidate_titles": [],
+        "candidate_links": []
+      },
+      {
+        "source": "检察日报",
+        "entry_url": "https://newspaper.jcrb.com/",
+        "status": "access_failed",
+        "checked_at": "2026-12-26T19:06:19.699410+08:00",
+        "notes": "HTTP Error 503: Service Unavailable",
+        "candidate_titles": [],
+        "candidate_links": []
+      },
+      {
+        "source": "人民邮电报",
+        "entry_url": "https://www.cnii.com.cn/",
+        "status": "access_failed",
+        "checked_at": "2026-12-26T19:06:15.705053+08:00",
+        "notes": "HTTP Error 503: Service Unavailable",
+        "candidate_titles": [],
+        "candidate_links": []
+      },
+      {
+        "source": "财新",
+        "entry_url": "https://www.caixin.com/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:16.618156+08:00",
+        "candidate_titles": [
+          "GPT周报｜字节跳动大模型“一号位”吴永辉辞职；OpenAI智能体“结婚”“生女” 后被叫停；法院判决Meta在荷兰停售AI眼镜",
+          "GPT周报｜字节跳动大模型“一号位”吴永辉辞职；OpenAI智能体“结婚”“生女” 后被叫停；法院判决Meta在荷兰停售AI眼镜",
+          "生成式人工智能服务：Beijing-AskCaiXin-20261118S0312"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.caixin.com/2026-12-25/102519010.html",
+          "https://www.caixin.com/2026-12-25/102519010.html",
+          "https://beian.cac.gov.cn/"
+        ]
+      },
+      {
+        "source": "第一财经",
+        "entry_url": "https://www.yicai.com/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:17.459551+08:00",
+        "candidate_titles": [
+          "普洛斯算力中心引入浙江国资战略股东",
+          "半导体设备ETF出清中，超跌品种轮动修复延续？  【今日速览】全市场资金行为的本质是年末防御思维主导下的“宽基托底、债基避险、主题出清”格局。科技成长仍然出清在途，今天早盘ETF市",
+          "28:10   国产芯片•硬核自研的攻坚力量丨【懂行•国产算力】第一集",
+          "工信部：推动人工智能终端消费应用 培育银发产品、超高清、虚拟现实等消费增长点  工信部：推动人工智能终端消费应用 培育银发产品、超高清、虚拟现实等消费增长点        1230",
+          "盘前必读丨中国半导体行业协会发表声明；京东宣布向追觅注资  机构认为，看好科技和周期，建议从资产效率提升方向寻找周期龙头。        12-23 08:11",
+          "盘前必读丨美股芯片股集体反弹；北方稀土控股股东拟大手笔增持  机构认为，指数缩量二次探底，期待变盘窗口的向上突破。        12-24 08:07",
+          "公司与行业1225丨海外芯片管控影响有多大？       原创      昨天 20:11",
+          "纳指跌超1%终结四连阳，英伟达重挫4.6%，芯片股哀鸿遍野，中概股涨跌不一，国际油价涨超3%  美国国会通过新的芯片出口管制法案，芯片股应声回落。        12-23 07:",
+          "施乐、柯达“起死回生”！网络安全担忧点燃复古技术爆炒：胶卷，复印机……  施乐五个交易日最大涨幅接近150%。        12-24 07:30"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.yicai.com/news/102794012.html",
+          "https://www.yicai.com/vip/news/103507032.html",
+          "https://www.yicai.com/video/103381090.html",
+          "https://www.yicai.com/news/103508026.html",
+          "https://www.yicai.com/news/103502382.html",
+          "https://www.yicai.com/news/103504256.html",
+          "https://www.yicai.com/news/103507671.html",
+          "https://www.yicai.com/news/103502362.html",
+          "https://www.yicai.com/news/103504244.html"
+        ]
+      },
+      {
+        "source": "21财经",
+        "entry_url": "https://www.21jingji.com/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:17.989868+08:00",
+        "candidate_titles": [
+          "21专访｜汇丰梁君馡：AI投资不单押芯片，紧盯美联储3月信号"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://m.21jingji.com/article/20261225/herald/6ff70b6eb85858881eeb5c4f836202d7.html"
+        ]
+      },
+      {
+        "source": "证券时报",
+        "entry_url": "https://www.stcn.com/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:18.764731+08:00",
+        "candidate_titles": [
+          "605289，再获算力大单！",
+          "本周机构重点聚焦半导体产业链 中际旭创成调研“团宠”",
+          "行云科技，又签算力重大合同！",
+          "本周机构重点聚焦半导体产业链 中际旭创成调研“团宠”",
+          "羲禾科技登陆科创板：全球第一独立第三方硅光芯片厂商上市亮相，首日开盘涨幅达263.02%",
+          "AI时代，网络安全要防在事发之前",
+          "605289，再获算力大单！",
+          "端侧AI：算力的“最后一公里”，和一场从“被动响应”到“主动预判”的迁徙丨黄金眼",
+          "东南亚AI算力棋局：从消费电子、PCB到半导体、光模块，中国龙头如何落子？| 智库"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.stcn.com/article/detail/4397023.html",
+          "https://www.stcn.com/article/detail/4396879.html",
+          "https://www.stcn.com/article/detail/4396856.html",
+          "https://www.stcn.com/article/detail/4396879.html",
+          "https://www.stcn.com/article/detail/4396843.html",
+          "https://www.stcn.com/article/detail/4395235.html",
+          "https://www.stcn.com/article/detail/4397023.html",
+          "https://www.stcn.com/article/detail/4374276.html",
+          "https://www.stcn.com/article/detail/4322925.html"
+        ]
+      },
+      {
+        "source": "经济观察报",
+        "entry_url": "https://www.eeo.com.cn/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:21.224396+08:00",
+        "candidate_titles": [
+          "大棚里的“新农人”｜我和我的AI搭子 \n     模型固然可以依托数据与算法，在一次次纠错中持续迭代成长，但对这些变量的综合权衡，还是要靠有经验的技术员最后定夺。AI是分担压力的助",
+          "给智能体做“心电图” | 我和我的AI搭子 \n     为了完成某个任务而开放的权限，能否随着任务结束而被收回？智能体没有遇到攻击者，但它自身为什么还会“作恶”？      新科技",
+          "闪存先跌、内存仍紧：2027年存储芯片价格怎么走？ \n     在过去一年多同步暴涨的闪存与内存，在2026年底走向分化。      制造",
+          "闪存先跌、内存仍紧：2027年存储芯片价格怎",
+          "中国大模型“算力大迁徙”，国产芯片能否顺",
+          "AI智能体时代的商业逻辑变革 \r\n               随着AI智能体的兴起，整个商业环境正迎来一场深刻的变革。对应地，我们也必须及时转变观察视角，将关注的重心转移到AI智",
+          "全球AI芯片行业，正走到新的十字路口 \r\n               任何试图通过封锁来维持技术优势的策略，最终都会催生出更强大的替代力量。改变这一切的唯一道路，需要重新回到波普",
+          "-->\n             \n             \n               冯雨晨 \n               关注芯片、云计算、半导体及硬科技领域\n \n邮箱",
+          "-->\n             \n             \n               郑晨烨 \n               资深记者。关注新能源、半导体、智能汽车等新产业",
+          "微众银行助力深港、粤澳跨境数据验证平台互联互通 促进大湾区数据安全有序流动"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "http://www.eeo.com.cn/2026/1226/1140880.shtml",
+          "http://www.eeo.com.cn/2026/1226/1140852.shtml",
+          "http://www.eeo.com.cn/2026/1225/1140519.shtml",
+          "http://www.eeo.com.cn/2026/1225/1140519.shtml",
+          "http://www.eeo.com.cn/2026/1219/1132188.shtml",
+          "http://www.eeo.com.cn/2025/0506/725011.shtml",
+          "http://www.eeo.com.cn/2025/0520/727674.shtml",
+          "http://space.eeo.com.cn/fengyuchen",
+          "http://space.eeo.com.cn/zhengchenye",
+          "http://www.eeo.com.cn/2026/1225/1139770.shtml"
+        ]
+      },
+      {
+        "source": "澎湃",
+        "entry_url": "https://www.thepaper.cn/",
+        "status": "access_failed",
+        "checked_at": "2026-12-26T19:06:21.280230+08:00",
+        "notes": "HTTP Error 403: Forbidden",
+        "candidate_titles": [],
+        "candidate_links": []
+      },
+      {
+        "source": "界面",
+        "entry_url": "https://www.jiemian.com/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:19.364870+08:00",
+        "candidate_titles": [
+          "“密码危机”来临，深圳公司具备抗量子密码能力的芯片已批量出货",
+          "微众银行助力深港、粤澳跨境数据验证平台互联互通 促进大湾区数据安全有序流动",
+          "差评的算法权重更大？谣言！大众点评举办“商家交流会”厘清经营误区"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.jiemian.com/article/15480452.html",
+          "https://www.jiemian.com/article/15488463.html",
+          "https://www.jiemian.com/article/15485993.html"
+        ]
+      },
+      {
+        "source": "新京报",
+        "entry_url": "https://www.bjnews.com.cn/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:19.420644+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "南都",
+        "entry_url": "https://www.oeeee.com/",
+        "status": "access_failed",
+        "checked_at": "2026-12-26T19:06:19.230288+08:00",
+        "notes": "HTTP Error 493: Unknown",
+        "candidate_titles": [],
+        "candidate_links": []
+      },
+      {
+        "source": "36氪",
+        "entry_url": "https://36kr.com/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:21.578178+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "虎嗅",
+        "entry_url": "https://www.huxiu.com/",
+        "status": "access_failed",
+        "checked_at": "2026-12-26T19:06:31.532824+08:00",
+        "notes": "The read operation timed out",
+        "candidate_titles": [],
+        "candidate_links": []
+      },
+      {
+        "source": "钛媒体",
+        "entry_url": "https://www.tmtpost.com/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:26.607635+08:00",
+        "candidate_titles": [
+          "独家｜算力中心试着绕开电网配绿电，离网试验的方案与订单首次披露",
+          "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；",
+          "谷歌DeepMind发布MultiVerse代理基准，最优组合成功率70%；英伟达以开放模型扩展物理AI、机器人与自动驾驶；亚马逊用短信智能体切入购物但守住结账入口；OpenAI实",
+          "15:09  Nvidia开源新AI智能体，可将代码转化为可编辑的3D场景",
+          "独家｜算力中心试着绕开电网配绿电，离网试验的方案与订单首次披露",
+          "独家｜算力中心试着绕开电网配绿电，离网试验的方案与订单首次披露",
+          "2026 T-EDGE创新大会｜硅谷专场｜人工智能革命、科学突破与全球市场",
+          "国产算力2026：告别“堆卡”，国产算力在焦虑中换了一套算法"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.tmtpost.com/8251111.html",
+          "https://www.tmtpost.com/8253848.html",
+          "https://www.tmtpost.com/8253813.html",
+          "https://www.tmtpost.com/nictation/8253945.html",
+          "https://www.tmtpost.com/8251111.html",
+          "https://www.tmtpost.com/8251111.html",
+          "https://www.tmtpost.com/watch/WAoPrZ",
+          "https://www.tmtpost.com/8223860.html"
+        ]
+      },
+      {
+        "source": "机器之心",
+        "entry_url": "https://www.jiqizhixin.com/",
+        "status": "checked_no_qualifying_item",
+        "checked_at": "2026-12-26T19:06:21.456742+08:00",
+        "candidate_titles": [],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": []
+      },
+      {
+        "source": "量子位",
+        "entry_url": "https://www.qbitai.com/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:23.699952+08:00",
+        "candidate_titles": [
+          "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+          "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+          "GPT-6.3 Astra视频压缩算法，被逆向了！"
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.qbitai.com/2026/12/519077.html",
+          "https://www.qbitai.com/2026/12/519644.html",
+          "https://www.qbitai.com/2026/12/519541.html"
+        ]
+      },
+      {
+        "source": "雷峰网",
+        "entry_url": "https://www.leiphone.com/",
+        "status": "access_failed",
+        "checked_at": "2026-12-26T19:06:22.699555+08:00",
+        "notes": "HTTP Error 502: Bad Gateway",
+        "candidate_titles": [],
+        "candidate_links": []
+      },
+      {
+        "source": "安全内参",
+        "entry_url": "https://www.secrss.com/",
+        "status": "access_failed",
+        "checked_at": "2026-12-26T19:06:25.220694+08:00",
+        "notes": "HTTP Error 503: Service Unavailable",
+        "candidate_titles": [],
+        "candidate_links": []
+      },
+      {
+        "source": "FreeBuf",
+        "entry_url": "https://www.freebuf.com/",
+        "status": "checked_with_candidates",
+        "checked_at": "2026-12-26T19:06:24.706602+08:00",
+        "candidate_titles": [
+          "谈思AutoSec11周年 | 中国汽车网络安全及AI安全合规峰会火热报名中！",
+          "谈思AutoSec11周年 | 中国汽车网络安全及AI安全合规峰会火热报名中！聚焦AI汽车安全，落地实战破局产业痛点",
+          "AutoSec China 2027：谈思AutoSec11周年年会 | 中国汽车网络安全及AI安全合规峰会2027将于「3月9-10日」重..."
+        ],
+        "notes": "实际访问栏目，筛查主题链接，日期与事件需另核验",
+        "candidate_links": [
+          "https://www.freebuf.com/articles/520336.html",
+          "https://www.freebuf.com/articles/520336.html",
+          "https://www.freebuf.com/articles/520336.html"
+        ]
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/scroll-news/2026/1226/news.shtml",
+        "checked_at": "2026-12-26T18:21:20+08:00",
+        "status": "checked_with_candidates",
+        "notes": "复扫最近1—2小时；教师培训入选，芯片评论无新增法律进展剔除。"
       }
     ],
     "international_sources": [
@@ -430,11 +1233,56 @@
     ]
   },
   "next_actions": [
-    "继续检索与核验",
-    "完成正式发布和线上验收"
+    "原子提交正文与入口",
+    "核验Pages及线上阅读"
   ],
   "last_error": null,
-  "publication": {},
-  "checks": {},
-  "publication_ready": false
+  "publication": {
+    "article_written": false,
+    "index_updated": false,
+    "briefs_updated": false,
+    "archive_updated": false,
+    "current_edition_updated": false,
+    "pages_status": "not_started"
+  },
+  "checks": {
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true,
+    "domestic_major_omission_review": false,
+    "domestic_full_coverage": false,
+    "local_language_scan_korea_japan_vietnam": true,
+    "prior_background_checked": false,
+    "background_outlook": false
+  },
+  "publication_ready": true,
+  "distribution": {
+    "domestic": 8,
+    "foreign": 10
+  },
+  "checked_at": "2026-12-26T11:09:06.729Z",
+  "last_news_scan_at": "2026-12-26T11:09:06.729Z",
+  "coverage_limitations": "62个国内栏目入口实际巡视，15个访问失败；主题和机构反查补足入选来源。部分栏目首页无完整日期、国际扩展来源未逐一深入，国内全面覆盖检查保留false。日韩越均进行当地语言查询；越南无合格新增，英国、欧盟、美国主管机关假期期间未核实新规。",
+  "deduplication": {
+    "history_dates": [
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25"
+    ],
+    "notes": "对照近7日正文及记录；排除韩国海关、Meta眼镜、特朗普拟签、数据赋能服务业、2026年12月24/25补刊既有事件；泰航公告为11月旧闻，不纳入。跨境验证以24日横琴披露为准；未重复前晚补刊，未使用超72小时源。"
+  },
+  "mode": "fact_only",
+  "analysis_pending": true,
+  "analysis": {
+    "status": "pending"
+  }
 }
