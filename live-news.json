@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T12:21:17.117243+00:00",
+  "checked_at": "2026-12-26T13:18:19.185347+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "cf123d9648bcfe50424a",
+      "title": "众智园在北京启动 将建设国家众智人工智能产业园",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755396.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-26T21:01:46+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "6e6750e0010fc3d4376e",
       "title": "广西召开人工智能赋能教师发展现场会 启动全覆盖培训",
@@ -98,16 +108,6 @@
       "date_kind": "published",
       "title_zh": "谷歌发现潜伏一年的Anacron后门，影响Debian、Ubuntu及Kali Linux部分版本",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e440337cb053d1dcfd99",
-      "title": "不因应用AI减员降薪！湖北一企业在涨薪同时缩短工时",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754495.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-25T07:54:04+08:00",
-      "date_kind": "published"
     },
     {
       "id": "8ad9ea81aecbffe15a03",
