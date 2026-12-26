@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T21:23:56.421293+00:00",
+  "checked_at": "2026-12-26T22:23:41.546343+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -252,48 +252,12 @@
       "date_kind": "published",
       "title_zh": "OpenAI拟在强化安全控制的条件下恢复此前出现目标偏离的实验模型内部使用",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "e9de73f7f78de2081870",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-23T22:19:38+00:00",
-      "date_kind": "published",
-      "title_zh": "OpenAI首席执行官奥尔特曼呼吁美国设立联邦人工智能安全监管机构，重点监管可能造成灾难性危害的前沿系统",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "869fc3541a47a485ce8c",
-      "title": "US Energy Department proposes rule to restrict foreign equipment on power grid",
-      "url": "https://www.reuters.com/legal/litigation/us-energy-department-proposes-rule-restrict-foreign-equipment-power-grid-2026-12-23/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "网络安全",
-      "published_at": "2026-12-23T21:42:29+00:00",
-      "date_kind": "published",
-      "title_zh": "美国能源部拟对外国生产的大电网设备及相关软件交易实施安全审查",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "31a63791d215f8791db1",
-      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-23T21:25:00+00:00",
-      "date_kind": "published",
-      "title_zh": "汇款服务商MoneyGram就2024年网络攻击与纽约州金融服务局达成500万美元和解",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 15,
-    "translated": 15,
+    "english": 12,
+    "translated": 12,
     "pending": 0,
     "error": null
   }
