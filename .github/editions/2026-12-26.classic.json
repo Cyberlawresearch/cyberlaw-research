@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-26",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-26-beard-supreme-court-constitution.html",
+  "target_path": "articles/2026-12-26-beard-supreme-court-constitution.html",
+  "checked_at": "2026-12-26T20:06:12.209396+08:00",
+  "base_main_sha": "52f1167595604c1992893ae8bf390387d8603512",
+  "selection": "The Supreme Court and the Constitution",
+  "source_urls": [
+    "https://www.loc.gov/item/12015629/",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a9/The_Supreme_court_and_the_Constitution_%28IA_cu31924020105536%29.pdf",
+    "https://www.jstor.org/stable/2141031",
+    "https://www.jstor.org/stable/2141105"
+  ],
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "history_scope": "全部历史经典索引与正文原题检索未发现重复。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "book": {
+    "author": "Charles A. Beard",
+    "original_title": "The Supreme Court and the Constitution",
+    "publisher": "The Macmillan Company",
+    "year": 1912,
+    "edition": "1912年6月初版，康奈尔大学馆藏扫描本",
+    "title_zh": "最高法院与宪法",
+    "text_used": "康奈尔大学图书馆1912年原刊扫描150页，核对扉页、序言、目录及正文1—127页七章。"
+  },
+  "original_verification": "按全书目录、每页正文和各章关键段落系统核对；区分1912年3月论文与6月扩写成书。",
+  "critics": [
+    {
+      "name": "Louis B. Boudin",
+      "work": "Government by Judiciary, Political Science Quarterly 26(2), 1911, 238–270, DOI 10.2307/2141031",
+      "url": "https://www.jstor.org/stable/2141031",
+      "scope": "先行反对论证，核对学术期刊原始书目及可读原文，结合本书对该文的具体回应。"
+    }
+  ],
+  "sections": 18,
+  "prose_length": 6184,
+  "body_sha256": "582a635d47aa63f0ebe7dc4a4e8157dd5adc132b902f43db74ae79c80b154e34"
+}
