@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T16:25:50.724635+00:00",
+  "checked_at": "2026-12-26T17:24:13.327077+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "d83bcec0872da0222a12",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-26T11:49:38-05:00",
+      "date_kind": "published",
+      "title_zh": "美国奥兰多医疗集团证实AI辅助网络攻击导致部分医疗信息系统中断",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "cf123d9648bcfe50424a",
       "title": "众智园在北京启动 将建设国家众智人工智能产业园",
@@ -324,36 +336,12 @@
       "date_kind": "published",
       "title_zh": "帕洛阿尔托网络公司拟收购Terra Security，扩展人工智能安全业务",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "97f29dd5695c59fe0b20",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-23T16:43:29+00:00",
-      "date_kind": "published",
-      "title_zh": "Cloudflare披露其事件响应团队自12月1日起收到的求助数量增长3000%，人工智能相关网络攻击增加",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "48310d2a9a64b7539739",
-      "title": "Fidelity becomes latest UK investment platform to report data breach",
-      "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-23T16:30:00+00:00",
-      "date_kind": "published",
-      "title_zh": "富达国际披露英国个人投资业务部分客户个人信息泄露，称客户资金和投资未受影响",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 20,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
