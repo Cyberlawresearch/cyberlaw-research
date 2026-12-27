@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-27",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-27-smith-justice-and-the-poor.html",
+  "target_path": "articles/2026-12-27-smith-justice-and-the-poor.html",
+  "checked_at": "2026-12-27T20:06:42.205584+08:00",
+  "base_main_sha": "a51c6a84fd716533b4dd2feead9129691b326412",
+  "selection": "Justice and the Poor: A Study of the Present Denial of Justice to the Poor and of the Agencies Making More Equal Their Position Before the Law, with Particular Reference to Legal Aid Work in the United States",
+  "source_urls": [
+    "https://archive.org/details/justicepoorstudy00smit",
+    "https://archive.org/details/justiceandpoora00smitgoog",
+    "https://www.amacad.org/publication/daedalus/lawyers-legal-profession-access-justice-united-states-brief-history",
+    "https://katalog.slub-dresden.de/en/id/17-553636618"
+  ],
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "history_scope": "全仓历史经典索引、正文及记录核对作者和原题，无重复。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "book": {
+    "author": "Reginald Heber Smith",
+    "original_title": "Justice and the Poor: A Study of the Present Denial of Justice to the Poor and of the Agencies Making More Equal Their Position Before the Law, with Particular Reference to Legal Aid Work in the United States",
+    "publisher": "Published for the Carnegie Foundation for the Advancement of Teaching by Scribner",
+    "year": 1921,
+    "edition": "1921年馆藏扫描本；初刊1919年，另对照标注第二版的历史扫描",
+    "title_zh": "正义与贫困者",
+    "text_used": "两份历史馆藏完整OCR文本，分别核对书目、扉页、目录、三部分25章、关键案例与结论、统计附录；初刊1919。"
+  },
+  "original_verification": "系统核对各章开头、中心论证、代表性案例及结论，结合目录、完整OCR与书目确认结构。",
+  "critics": [
+    {
+      "name": "Robert W. Gordon",
+      "work": "Lawyers, the Legal Profession & Access to Justice in the United States: A Brief History, Dædalus, Winter 2019",
+      "url": "https://www.amacad.org/publication/daedalus/lawyers-legal-profession-access-justice-united-states-brief-history",
+      "scope": "具体评述史密斯忽略妇女法律援助组织、专业化与社会工作边界、传统援助经费困难。"
+    }
+  ],
+  "sections": 19,
+  "prose_length": 6667,
+  "body_sha256": "8b2b9651d4b6da2b5421da0ba135185ddaec7471625844596a74268255a6f68b"
+}
