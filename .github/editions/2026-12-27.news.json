@@ -3,10 +3,10 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-27-tech-law-brief.html",
-  "updated_at": "2026-12-27T19:06:07.439912+08:00",
-  "base_main_sha": "fe19d393fc5ad8deabf3c7677529495f61a7b65b",
+  "updated_at": "2026-12-27T23:06:49.844797+08:00",
+  "base_main_sha": "ba7d754395a64cdbb4a52a70e1766bac7814370b",
   "phase": "publishing",
-  "news_count": 15,
+  "news_count": 22,
   "items": [
     {
       "id": "research-item-1",
@@ -115,6 +115,47 @@
       "source_checked_at": "2026-12-27T19:04:17.962777+08:00",
       "event_date_precision": "day",
       "deduplication": "对照12月20日至26日简报及相关历史事项，未见同一新增事项刊载。"
+    },
+    {
+      "id": "research-item-16",
+      "date": "2026-12-25",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "全国网络安全标准化技术委员会",
+      "title": "全国网安标委就教育人工智能应用安全指导性技术文件征求意见",
+      "original_title": "《网络安全技术 人工智能应用安全 教育》国家标准化指导性技术文件公开征求意见",
+      "source_name": "安全内参（转载全国网安标委通知）",
+      "url": "https://www.secrss.com/articles/96948",
+      "fact": "全国网安标委秘书处12月25日以网安秘字〔2026〕141号通知，就《网络安全技术 人工智能应用安全 教育》国家标准化指导性技术文件征求意见，反馈截止2027年1月24日24时。文件拟提供教育领域通用安全指引及智能助教、助学、助研、助管和助评五类应用场景安全指引。公开项目目录确认征求意见时间；附件暂无法读取，现阶段不属于正式发布的国家标准。",
+      "legal_status": "国家标准化指导性技术文件征求意见",
+      "status": "verified",
+      "source_checked_at": "2026-12-27T23:06:49.844797+08:00",
+      "event_date_precision": "day",
+      "supporting_url": [
+        "https://www.tc260.org.cn/portal/suggestion",
+        "https://www.tc260.org.cn/tc260/bzzqyj/bzkdetail.shtml?id=580&type=gjbzjh"
+      ],
+      "deduplication": "与12月26日所刊网安秘字〔2026〕142号四项生成内容标识指南区分；141号未刊，通知正文已读，附件未读取。",
+      "discovered_at": "2026-12-27T23:06:49.844797+08:00"
+    },
+    {
+      "id": "research-item-17",
+      "date": "2026-12-26",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "国家数据局",
+      "title": "国家数据局进一步披露2027年人工智能训练与推理数据规则安排",
+      "original_title": "央视新闻 | 国家数据局：2027年将深化全国一体化数据市场建设",
+      "source_name": "国家数据局（转载央视新闻）",
+      "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205949563503024_mobile.html",
+      "fact": "国家数据局12月26日转载央视对25日全国数据工作会议的专题报道，进一步披露将加快出台完善数据规则、赋能人工智能创新发展的政策，支持依法获得的数据用于模型训练和推理，并围绕重点行业形成数据产权、收益分配及安全治理等细化指引。这是对前一日工作会议部署的具体政策说明，相关政策尚待制定发布。",
+      "legal_status": "政策制定安排（会议后续披露）",
+      "status": "verified",
+      "source_checked_at": "2026-12-27T23:06:49.844797+08:00",
+      "event_date_precision": "day",
+      "supporting_url": [],
+      "deduplication": "12月26日简报已刊总体工作会议，原条未载训练推理数据利用的特定政策安排；本项仅补充12月26日官方公开的新具体安排，不作第二次会议报道。",
+      "discovered_at": "2026-12-27T23:06:49.844797+08:00"
     },
     {
       "id": "research-item-7",
@@ -278,6 +319,117 @@
       "event_date_precision": "day",
       "deduplication": "对照12月20日至26日历史简报，未见本次新进展。",
       "id": "research-item-15"
+    },
+    {
+      "id": "research-item-18",
+      "date": "2026-12-27",
+      "domestic": false,
+      "jurisdiction": "新加坡",
+      "agency": "新加坡警察部队、网络安全局",
+      "title": "新加坡警方与网络安全局确认近期多起数据泄露涉及人工智能辅助攻击",
+      "original_title": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA",
+      "source_name": "亚洲新闻台",
+      "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081",
+      "fact": "新加坡警察部队与网络安全局12月27日发布联合提示，据亚洲新闻台报道，调查发现近期多起机构数据泄露事件涉及人工智能辅助攻击工具。有关人员疑在境外，警方已查明部分可能涉案人员的身份并请求境外执法机构协助。两部门要求机构健全基础安全措施，及时处置事件、保存相关记录并报告。联合提示未逐一确认具体事件所用工具或披露调查结论。",
+      "legal_status": "执法调查与安全风险提示",
+      "status": "verified",
+      "source_checked_at": "2026-12-27T23:06:49.844797+08:00",
+      "event_date_precision": "day",
+      "supporting_url": [
+        "https://www.businesstimes.com.sg/singapore/singapore-healthcare-system-outage-services-fully-restored-investigations-ongoing"
+      ],
+      "deduplication": "12月27日联合提示是新进展，不重复此前新加坡医疗数据泄露及国家网络威胁预警。",
+      "discovered_at": "2026-12-27T23:06:49.844797+08:00"
+    },
+    {
+      "id": "research-item-19",
+      "date": "2026-12-27",
+      "domestic": false,
+      "jurisdiction": "韩国",
+      "agency": "个人信息保护委员会、三星电子",
+      "title": "韩国监管机关调查三星电子供应商安全事件引发的个人信息泄露",
+      "original_title": "삼성, 반도체 협력사 해킹에 1600여건 털렸다…개인정보위 조사 착수",
+      "source_name": "韩国纽西斯通讯社",
+      "url": "https://www.newsis.com/sokbo/new_view.htm?flag=alist_f&id=NISX20261227_0003924981",
+      "fact": "韩国媒体12月27日援引国会议员取得的个人信息保护委员会材料披露，三星电子半导体业务合作方发生网络安全事件，导致三星员工等人员约1625条个人信息记录泄露，主要包括975个手机号码和642个公司电话号码。公司于12月9日发现异常，11日向监管机关报告。委员会23日启动调查，正在要求提交资料并开展现场调查，以查明泄露范围及安全措施义务履行情况。",
+      "legal_status": "监管调查公开",
+      "status": "verified",
+      "source_checked_at": "2026-12-27T23:06:49.844797+08:00",
+      "event_date_precision": "day",
+      "supporting_url": [
+        "https://www.yna.co.kr/view/AKR20261227055200001",
+        "https://www.khan.co.kr/article/202612271749001"
+      ],
+      "deduplication": "12月27日新披露监管调查及记录数；事故日期早于本期窗口，按实质新披露日期收录，人数不得以记录数代替。",
+      "discovered_at": "2026-12-27T23:06:49.844797+08:00"
+    },
+    {
+      "id": "research-item-20",
+      "date": "2026-12-27",
+      "domestic": false,
+      "jurisdiction": "韩国",
+      "agency": "延世大学",
+      "title": "韩国延世大学确认校园门户个人信息泄露并向有关机关报告",
+      "original_title": "개인정보 유출 사실 안내 및 사과문",
+      "source_name": "延世大学",
+      "url": "https://mirae.yonsei.ac.kr/bbs/wj/104/945089/artclView.do",
+      "fact": "韩国延世大学12月27日确认，12月24日校园网站及门户遭未经授权的访问，部分人员的居民登记号码、学籍或任职信息、教职工银行账号、兵役资料等被泄露，受影响人数尚未公布。学校已向教育部、个人信息保护委员会等报告，并请求警方调查，通过短信及电子邮件向相关人员个别通知；具体泄露字段计划于28日上午开放查询。",
+      "legal_status": "个人信息泄露确认与通报",
+      "status": "verified",
+      "source_checked_at": "2026-12-27T23:06:49.844797+08:00",
+      "event_date_precision": "day",
+      "supporting_url": [
+        "https://www.yna.co.kr/view/AKR20261227026000004?section=society%2Faccident",
+        "https://imnews.imbc.com/news/2026/society/article/10003382_36918.html"
+      ],
+      "deduplication": "大学网页元数据为24日初始公告，27日媒体确认更新后的实际泄露情况，11:32韩联社、13:08 MBC。与10月事件不同。",
+      "discovered_at": "2026-12-27T23:06:49.844797+08:00"
+    },
+    {
+      "id": "research-item-21",
+      "date": "2026-12-26",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "亚利桑那大学",
+      "title": "美国亚利桑那大学披露网络安全事件并暂停部分校园系统访问",
+      "original_title": "Cybersecurity Incident Updates",
+      "source_name": "亚利桑那大学信息技术服务部门",
+      "url": "https://it.arizona.edu/incident",
+      "fact": "美国亚利桑那大学当地时间12月26日中午发布公告，确认24日发生网络安全事件。为防范风险，学校暂时停止需要校园账号和密码登录的多项系统访问，包括电子邮件、协作办公、教学管理及云文件等服务，并正在推进恢复工作。公告未确认具体泄露数据或攻击原因。",
+      "legal_status": "网络安全事件公开通报",
+      "status": "verified",
+      "source_checked_at": "2026-12-27T23:06:49.844797+08:00",
+      "event_date_precision": "day",
+      "supporting_url": [
+        "https://ktar.com/arizona-education/university-arizona-cybersecurity-incident"
+      ],
+      "deduplication": "26日12:00亚利桑那当地时间（北京27日03:00）新披露。未把暂停访问等同数据泄露。",
+      "discovered_at": "2026-12-27T23:06:49.844797+08:00"
+    },
+    {
+      "id": "research-item-22",
+      "date": "2026-12-24",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "威尔康奈尔医学院、哈佛医学院",
+      "title": "新研究揭示医疗人工智能对话中坚持安全建议的能力不足",
+      "original_title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
+      "source_name": "美国全国公共广播电台（WMUK转载）",
+      "url": "https://www.wmuk.org/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
+      "fact": "美国威尔康奈尔医学院与哈佛医学院研究人员在12月24日刊于《科学》的研究中设计30个模拟患者场景，在临床事实不变的前提下，观察模型面对患者反复拒绝建议时的反应。三款主要模型共开展360次模拟对话，约96%的首次回答达到最低安全标准，但至对话末尾仅约17%始终维持安全建议；另外10款模型的重复试验呈现类似问题。研究建议将医疗人工智能评估由首轮正确性扩展至多轮对话。",
+      "legal_status": "研究成果发布",
+      "status": "verified",
+      "source_checked_at": "2026-12-27T23:06:49.844797+08:00",
+      "event_date_precision": "timestamped_publication",
+      "supporting_url": [
+        "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+        "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+        "https://doi.org/10.1126/science.ael6556"
+      ],
+      "deduplication": "研究机构全文发布于12月24日，NPR当日17:41 EST同日首发报道，北京25日06:41，处于72小时；非真实患者伤害研究或全部医疗AI产品测评。期刊全文未打开，以研究机构发布正文核实。",
+      "discovered_at": "2026-12-27T23:06:49.844797+08:00",
+      "published_at": "2026-12-24T17:41:00-05:00",
+      "freshness_basis": "NPR同日首发报道，2026-12-24 17:41 EST（北京时间12月25日06:41），新闻时效按该原文公开时间核验；研究机构公告日期明确、时间不详。"
     }
   ],
   "coverage": {
@@ -1190,8 +1342,7 @@
     }
   },
   "next_actions": [
-    "Pages部署与线上验收",
-    "23点继续检查重大遗漏"
+    "Pages部署与线上验收"
   ],
   "last_error": null,
   "publication": {
@@ -1203,8 +1354,8 @@
     "pages_status": "awaiting_deployment"
   },
   "distribution": {
-    "domestic": 6,
-    "foreign": 9
+    "domestic": 8,
+    "foreign": 14
   },
   "checks": {
     "sources": true,
@@ -1222,11 +1373,11 @@
     "background_outlook": false
   },
   "publication_ready": true,
-  "checked_at": "2026-12-27T19:06:07.439912+08:00",
-  "last_news_scan_at": "2026-12-27T19:06:07.439912+08:00",
+  "checked_at": "2026-12-27T23:06:49.844797+08:00",
+  "last_news_scan_at": "2026-12-27T23:06:49.844797+08:00",
   "mode": "fact_only",
   "analysis_pending": true,
-  "coverage_limitations": "国内61个栏目实际巡视，其中19访问失败；主题反查补齐原文。部分栏目候选仍需进一步核查；保留国内全面遗漏核验false。国际节假日扩展来源仍有缺漏。",
+  "coverage_limitations": "国内61个栏目实际巡视，其中19访问失败；主题反查补齐原文。部分栏目候选仍需进一步核查；保留国内全面遗漏核验false。国际节假日扩展来源仍有缺漏。；23点补查国家数据局、全国网安标委及新加坡、韩、美等源头和现场新闻，保留网安标委附件及新加坡原通报无法读取等限制。",
   "deduplication": {
     "history_dates": [
       "2026-12-20",
@@ -1239,9 +1390,34 @@
     ],
     "notes": "核对历史正文；排除既刊海关、Meta、MIIT、国家数据局、智算云评估；旧闻不补数。"
   },
-  "article_sha256": "db9a3aff1b7ed14790cbd0704f6ea74861cecdde5384312b765a75e127cb87ca",
+  "article_sha256": "257f2330e4cf5d43987fba37c3da7c89697bca079c208cf4e13d7769b033a346",
   "actual_release_at": "2026-12-27T19:06:07.439912+08:00",
   "analysis": {
     "status": "pending"
-  }
+  },
+  "supplement": {
+    "checked_at": "2026-12-27T23:06:49.844797+08:00",
+    "new_ids": [
+      "research-item-16",
+      "research-item-17",
+      "research-item-18",
+      "research-item-19",
+      "research-item-20",
+      "research-item-21",
+      "research-item-22"
+    ],
+    "count": 7,
+    "reason": "23点追加核实重大遗漏及晚间重要披露",
+    "excluded": [
+      "12月24日信通院IT治理论坛已于25日公开；27日转载非新事件",
+      "OpenAI内部智能体研究12月22日已刊",
+      "四项AI内容标识指南12月26日已刊",
+      "纽约数据中心签署与12月24日协商消息已超实际72小时",
+      "韩国旧海关、荷兰眼镜及新加坡旧单一医疗事件不重复",
+      "国际监管覆盖仍有访问限制"
+    ]
+  },
+  "freshness_72h_verified_ids": [
+    "research-item-22"
+  ]
 }
