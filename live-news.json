@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-27T01:24:04.118267+00:00",
+  "checked_at": "2026-12-27T02:19:05.877119+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -228,24 +228,12 @@
       "date_kind": "published",
       "title_zh": "新加坡法院记录显示，云计算企业Megaspeed将于12月28日面临两项涉嫌处理犯罪所得的指控",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "2a6ffe8affe367ecc848",
-      "title": "Data breach at South Korean power corp leads to leak of classified military documents",
-      "url": "https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "网络安全",
-      "published_at": "2026-12-24T02:10:21+00:00",
-      "date_kind": "published",
-      "title_zh": "韩国电力公社确认网络安全事件导致军事机密文件泄露",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 11,
-    "translated": 11,
+    "english": 10,
+    "translated": 10,
     "pending": 0,
     "error": null
   }
