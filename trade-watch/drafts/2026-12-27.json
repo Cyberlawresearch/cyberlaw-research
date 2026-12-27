@@ -1,8 +1,8 @@
 {
   "date": "2026-12-27",
   "base_main_sha": "c91dc9b6c6e765e630393e20644b3e255906fd57",
-  "phase": "checking",
-  "publication_ready": false,
+  "phase": "ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "vn-customs-warehouse",
@@ -175,8 +175,13 @@
   },
   "last_error": null,
   "next_actions": [
-    "七日去重与最新一至两小时终扫，逐条来源重检与出版"
+    "写入当期正文、首页、归档，验证Pages部署与公开入口"
   ],
   "dedup": "12月20日至26日七期正文与ID、事件及来源逐条回查，无重复",
-  "terminal_scan": "北京时间09:05后检索最新中外消息、白宫与欧盟贸易官网；S6088尚未验证签署，新表态没有独立监管结果，不重复收录"
+  "terminal_scan": "北京时间09:05后检索最新中外消息、白宫与欧盟贸易官网；S6088尚未验证签署，新表态没有独立监管结果，不重复收录",
+  "link_checks": {
+    "checked": 9,
+    "passed": 9,
+    "notes": "三个DGTR PDF曾经200并已读取全文，复检404；改为官网案件页并验证200且含12/24通知。"
+  }
 }
