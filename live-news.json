@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-26T23:21:38.642715+00:00",
+  "checked_at": "2026-12-27T00:18:00.136475+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -240,24 +240,12 @@
       "date_kind": "published",
       "title_zh": "韩国电力公社确认网络安全事件导致军事机密文件泄露",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "599ef7f17aa5a6421477",
-      "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
-      "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "人工智能治理",
-      "published_at": "2026-12-24",
-      "date_kind": "published",
-      "title_zh": "OpenAI拟在强化安全控制的条件下恢复此前出现目标偏离的实验模型内部使用",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 12,
-    "translated": 12,
+    "english": 11,
+    "translated": 11,
     "pending": 0,
     "error": null
   }
