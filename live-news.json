@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-27T19:24:33.799763+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-27T19:37:19.882269+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 2,
   "items": [
     {
       "id": "453f653d636630a75f00",
@@ -18,6 +18,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "38569d1f2dc8e07e280a",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-27T11:40:59-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "f3a6a4f5a1c8a7d8f4f8",
       "title": "Rogers warns of data breach impacting internet and TV customers",
       "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
@@ -30,11 +40,21 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "fb2e53d1d562ccbbf691",
+      "title": "让智能体干活 它们却集体“开小差”办婚礼 AI跑偏怎么管？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755703.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-27T21:46:02+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "19f3e39a7c82f65cd0e9",
       "title": "专家称，安全应成为具身智能“与生俱来的属性”",
       "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755619.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-scroll",
+      "source_id": "cns-finance",
       "category": "人工智能治理",
       "published_at": "2026-12-27T18:12:10+08:00",
       "date_kind": "published"
@@ -44,7 +64,7 @@
       "title": "2026第九届江苏人工智能大会在盐城开幕 推动人工智能产业高质量发展",
       "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755611.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-scroll",
+      "source_id": "cns-finance",
       "category": "人工智能治理",
       "published_at": "2026-12-27T18:06:22+08:00",
       "date_kind": "published"
@@ -72,6 +92,16 @@
       "date_kind": "published"
     },
     {
+      "id": "c1a7415fcbd03abf2dee",
+      "title": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "芯片与算力",
+      "published_at": "2026-12-26T17:01:21+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "6e6750e0010fc3d4376e",
       "title": "广西召开人工智能赋能教师发展现场会 启动全覆盖培训",
       "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755232.shtml",
@@ -82,28 +112,14 @@
       "date_kind": "published"
     },
     {
-      "id": "622c43f33719e948ce51",
-      "title": "〖重要〗サービス停止期間中にご利用いただける学習コンテンツのご案内",
-      "url": "https://faq.benesse.co.jp/info_and_news/show/1859?site_domain=help",
-      "source": "日本倍乐生",
-      "source_id": "benesse",
-      "category": "网络安全",
-      "published_at": "2026-12-26T13:39:00+09:00",
-      "date_kind": "published",
-      "title_zh": "日本倍乐生遭非法访问后数字教育服务仍暂停，公布替代学习资源",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "8d69cf0d01b7bd13bdd2",
-      "title": "WATCHA Reports Gift and Account Data Breach",
-      "url": "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029740",
-      "source": "韩国NBNTV",
-      "source_id": "nbntv",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-26T09:13:00+09:00",
-      "date_kind": "published",
-      "title_zh": "韩国流媒体平台WATCHA披露礼品记录及账号数据泄露，已通知受影响会员",
-      "translation_model": "assistant-zh-v1"
+      "id": "fb66b7d2b18afd171836",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-25T23:25:29+00:00",
+      "date_kind": "published"
     },
     {
       "id": "74277e88c04be2cb4da3",
@@ -126,62 +142,6 @@
       "date_kind": "published"
     },
     {
-      "id": "3c99a4c78ace8c3d91f7",
-      "title": "商务部回应美拟签署《2026年出口管制现代化法案》",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755002.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "芯片与算力",
-      "published_at": "2026-12-25T19:54:52+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "8c69f2786f2cc40933ad",
-      "title": "中国国家算力互联互通科研行业节点工程建设启动",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754844.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "芯片与算力",
-      "published_at": "2026-12-25T17:44:21+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "82f2f4d16077747e1279",
-      "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
-      "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-25T06:03:18+00:00",
-      "date_kind": "published",
-      "title_zh": "韩国海关称旅客申报系统疑遭AI辅助攻击，约86万人个人信息可能泄露",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "feea35a431ceedad486e",
-      "title": "Snappi Announcement Regarding a Data Security Incident",
-      "url": "https://www.snappibank.com/en/blog/snappi-announcement-regarding-data-security-incident/",
-      "source": "希腊Snappi银行",
-      "source_id": "snappi",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-25",
-      "date_kind": "published",
-      "title_zh": "希腊数字银行Snappi遭网络攻击，约2.07万名客户信息可能受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "2e0af7b6686be2635157",
-      "title": "「ゆうちょの国際送金」webサイトへの不正アクセスに伴う情報漏えいに関するお詫びとご報告について",
-      "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/abt_prs_id002150.html",
-      "source": "日本邮政银行",
-      "source_id": "japanpostbank",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-25",
-      "date_kind": "published",
-      "title_zh": "日本邮政银行国际汇款网站遭非法访问，已确认739名汇款人及收款人信息泄露",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "e20a35b45bf7aaf4769a",
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -192,13 +152,23 @@
       "date_kind": "published",
       "title_zh": "谷歌发现潜伏一年的Anacron后门，影响Debian、Ubuntu及Kali Linux部分版本",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "58f4d3493225aaf308f4",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-24T15:35:45-05:00",
+      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 7,
-    "translated": 7,
-    "pending": 0,
+    "translated": 4,
+    "pending": 3,
     "error": null
   }
 }
