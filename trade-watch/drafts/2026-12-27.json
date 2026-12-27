@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "base_main_sha": "c91dc9b6c6e765e630393e20644b3e255906fd57",
-  "phase": "researching",
+  "phase": "checking",
   "publication_ready": false,
   "items": [
     {
@@ -94,8 +94,8 @@
       "deadline": "1月5日上午前提交参会信息，1月6日16:30听证；书面陈述期限届时确定。",
       "sources": [
         [
-          "印度DGTR：陶瓷餐具、厨具日落复审听证通知",
-          "https://www.dgtr.gov.in/sites/default/files/2026-12/Ceramic%20OH%20Notification.pdf"
+          "印度DGTR：陶瓷餐具、厨具日落复审案（12月24日听证通知）",
+          "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-ceramic-tablewares-and-kitchen"
         ]
       ]
     },
@@ -113,12 +113,12 @@
       "deadline": "甲酯案1月6日上午前登记、1月7日听证；乙酯案1月7日上午前登记、1月8日听证。",
       "sources": [
         [
-          "印度DGTR：甲酯案听证通知",
-          "https://www.dgtr.gov.in/sites/default/files/2026-12/MCF%20OH%20Notice.pdf"
+          "印度DGTR：甲酯案（12月24日听证通知）",
+          "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-methyl-chloroformates-mcf-any"
         ],
         [
-          "印度DGTR：乙酯案听证通知",
-          "https://www.dgtr.gov.in/sites/default/files/2026-12/ECF%20OH%20Notification.pdf"
+          "印度DGTR：乙酯案（12月24日听证通知）",
+          "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-ethyl-chloroformates-ecf-any"
         ]
       ]
     },
@@ -165,7 +165,7 @@
     "China": "商务部政策发布与通知已核验",
     "Japan": "税关12月25日更新及12月24日风险提示原文已核验，METI直接403且替代检索无新管制",
     "Vietnam": "政府公报第656号PDF通读",
-    "India": "DGTR三份12月24日盖章通知原文下载HTTP200，三份旧公告因日期不符排除",
+    "India": "DGTR三份12月24日盖章通知原文下载HTTP200，三份旧公告因日期不符排除；PDF复验间歇404，使用已核验的案件页链接，原始PDF已读取全文",
     "Korea": "MOTIR新闻、公告目录已检索，已收录事项不重复；新增石油价格为国内价格措施",
     "US": "FR 12月24/25无刊，S6088总统签署未验证；继续查近期官方动态",
     "UK": "TRA、ECJU、财政部、DEFRA官方公告，新增原产地勘误和食品出口支持",
@@ -176,5 +176,7 @@
   "last_error": null,
   "next_actions": [
     "七日去重与最新一至两小时终扫，逐条来源重检与出版"
-  ]
+  ],
+  "dedup": "12月20日至26日七期正文与ID、事件及来源逐条回查，无重复",
+  "terminal_scan": "北京时间09:05后检索最新中外消息、白宫与欧盟贸易官网；S6088尚未验证签署，新表态没有独立监管结果，不重复收录"
 }
