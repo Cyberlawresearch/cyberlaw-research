@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-27T15:18:55.325608+00:00",
+  "checked_at": "2026-12-27T16:18:18.917676+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "f3a6a4f5a1c8a7d8f4f8",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-27T10:37:46-05:00",
+      "date_kind": "published",
+      "title_zh": "加拿大电信运营商罗杰斯通报网络安全事件，部分宽带及电视用户个人信息可能泄露",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "19f3e39a7c82f65cd0e9",
       "title": "专家称，安全应成为具身智能“与生俱来的属性”",
@@ -184,8 +196,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 6,
-    "translated": 6,
+    "english": 7,
+    "translated": 7,
     "pending": 0,
     "error": null
   }
