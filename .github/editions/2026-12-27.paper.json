@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-27",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-27-kaminski-urban-right-to-contest-ai.html",
+  "target_path": "articles/2026-12-27-kaminski-urban-right-to-contest-ai.html",
+  "checked_at": "2026-12-27T20:01:18.684993+08:00",
+  "base_main_sha": "168cb441273514908dd17c3a0b25ee13ad157f46",
+  "selection": "The Right to Contest AI",
+  "source_urls": [
+    "https://www.columbialawreview.org/content/the-right-to-contest-ai/",
+    "https://www.colorado.edu/law/sites/default/files/attached-files/kaminski-urban-the_right_to_contest_ai.pdf",
+    "https://scholar.law.colorado.edu/faculty-articles/1393/"
+  ],
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "history_scope": "全仓正文、历史索引及核验记录检索原题、SSRN标识，无重复；正式刊本92页正文通读，核对期刊与科罗拉多大学机构库。",
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "bibliography": {
+    "type": "article",
+    "author": "Margot E. Kaminski, Jennifer M. Urban",
+    "originalTitle": "The Right to Contest AI",
+    "journal": "Columbia Law Review",
+    "year": "2021",
+    "volume": "121",
+    "issue": "7",
+    "pages": "1957–2047",
+    "doi": "",
+    "url": "https://www.columbialawreview.org/content/the-right-to-contest-ai/",
+    "cnTitle": "对人工智能决定提出异议的权利"
+  },
+  "versions": {
+    "full_text": "2021正式刊本，非SSRN工作论文；未核实正式刊本DOI。"
+  },
+  "sources": [
+    "https://www.columbialawreview.org/content/the-right-to-contest-ai/",
+    "https://www.colorado.edu/law/sites/default/files/attached-files/kaminski-urban-the_right_to_contest_ai.pdf",
+    "https://scholar.law.colorado.edu/faculty-articles/1393/"
+  ],
+  "related_reading": [
+    {
+      "path": "articles/2026-12-22-citron-pasquale-scored-society.html",
+      "reason": "本篇直接评述该文对自动化评分正当程序的主张。"
+    }
+  ],
+  "timeline": null,
+  "body_length": 3072,
+  "body_sha256": "abd77b6fbdca5475fd862d828a3566d67cde74507974c791c042c45cf76f80fa"
+}
