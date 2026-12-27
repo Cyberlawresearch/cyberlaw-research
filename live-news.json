@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-27T10:23:40.663495+00:00",
+  "checked_at": "2026-12-27T11:23:06.413005+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -192,24 +192,12 @@
       "date_kind": "published",
       "title_zh": "日本肯德基称第三方云服务遭入侵，最多约1745万名会员信息可能泄露（调查范围）",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "cd3ab7a2324ceb2c0fff",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-24T11:15:00+00:00",
-      "date_kind": "published",
-      "title_zh": "荷兰法院作出临时裁定，命令Meta立即停止在荷兰销售智能眼镜并限制相关个人数据处理",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 8,
-    "translated": 8,
+    "english": 7,
+    "translated": 7,
     "pending": 0,
     "error": null
   }
