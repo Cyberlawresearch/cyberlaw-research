@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "base_main_sha": "c91dc9b6c6e765e630393e20644b3e255906fd57",
-  "phase": "deploying",
+  "phase": "published",
   "publication_ready": true,
   "items": [
     {
@@ -174,22 +174,22 @@
     "Australia": "ADC公告入口超时，公开检索未确认新公告；既有澳洲案件去重"
   },
   "last_error": null,
-  "next_actions": [
-    "核对最终提交对应Pages及公开三页面"
-  ],
+  "next_actions": [],
   "dedup": "12月20日至26日七期正文与ID、事件及来源逐条回查，无重复",
   "terminal_scan": "北京时间09:05后检索最新中外消息、白宫与欧盟贸易官网；S6088尚未验证签署，新表态没有独立监管结果，不重复收录",
   "link_checks": {
     "checked": 9,
     "passed": 9,
-    "notes": "三个DGTR PDF曾经200并已读取全文，复检404；改为官网案件页并验证200且含12/24通知。"
+    "notes": "三个DGTR PDF曾经200并已读取全文，复检404；改为官网案件页并验证200且含12/24通知。",
+    "post_deploy": 9
   },
   "publication_attempt": {
     "at": "2026-12-27T01:05:50.136Z",
-    "stage": "main三文件已写入并逐个回读一致",
+    "stage": "Pages成功，公开三页及全部9条来源HTTP200、结构和链接一致",
     "commit": "fe19d393fc5ad8deabf3c7677529495f61a7b65b",
     "body_sha": "eba79f29dbe521380fcda3af49d6d62d98f3c00b",
     "index_sha": "37512696a6814eaa6c000cf45d908ab854ea023c",
-    "archive_sha": "b90f80aa7606881befbf2728e6b53a7f23c70721"
+    "archive_sha": "b90f80aa7606881befbf2728e6b53a7f23c70721",
+    "pages_run": 52035659940
   }
 }
