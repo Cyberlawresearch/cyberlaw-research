@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-27T13:23:12.035918+00:00",
+  "checked_at": "2026-12-27T14:21:12.800394+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -180,24 +180,12 @@
       "date_kind": "published",
       "title_zh": "特朗普接受NBC采访称将很快签署芯片出口管制法案",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "a71864a518900ff6a13f",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-24T09:00:43-05:00",
-      "date_kind": "published",
-      "title_zh": "日本肯德基称第三方云服务遭入侵，最多约1745万名会员信息可能泄露（调查范围）",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 7,
-    "translated": 7,
+    "english": 6,
+    "translated": 6,
     "pending": 0,
     "error": null
   }
