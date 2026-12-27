@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-27T08:23:59.591045+00:00",
+  "checked_at": "2026-12-27T09:24:04.195885+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -204,24 +204,12 @@
       "date_kind": "published",
       "title_zh": "荷兰法院作出临时裁定，命令Meta立即停止在荷兰销售智能眼镜并限制相关个人数据处理",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "dcd3ca5bb3ca01d0a624",
-      "title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
-      "url": "https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-24T08:49:30+00:00",
-      "date_kind": "published",
-      "title_zh": "新加坡医疗集团NHG Health披露疑似人工智能辅助网络攻击，约110万人个人信息可能遭未经授权访问",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 9,
-    "translated": 9,
+    "english": 8,
+    "translated": 8,
     "pending": 0,
     "error": null
   }
