@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-27T04:18:12.177788+00:00",
+  "checked_at": "2026-12-27T05:19:18.814409+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -216,24 +216,12 @@
       "date_kind": "published",
       "title_zh": "新加坡医疗集团NHG Health披露疑似人工智能辅助网络攻击，约110万人个人信息可能遭未经授权访问",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "aa9cd7b05a403d2c5024",
-      "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
-      "url": "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "芯片与算力",
-      "published_at": "2026-12-24T05:09:59+00:00",
-      "date_kind": "published",
-      "title_zh": "新加坡法院记录显示，云计算企业Megaspeed将于12月28日面临两项涉嫌处理犯罪所得的指控",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 10,
-    "translated": 10,
+    "english": 9,
+    "translated": 9,
     "pending": 0,
     "error": null
   }
