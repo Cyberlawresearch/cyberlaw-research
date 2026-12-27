@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-27T16:18:18.917676+00:00",
+  "checked_at": "2026-12-27T17:26:04.961032+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "453f653d636630a75f00",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-27T17:18:49+00:00",
+      "date_kind": "published",
+      "title_zh": "英国沃达丰确认遭网络攻击，部分客户信息被访问",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "f3a6a4f5a1c8a7d8f4f8",
       "title": "Rogers warns of data breach impacting internet and TV customers",
@@ -196,8 +208,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 7,
-    "translated": 7,
+    "english": 8,
+    "translated": 8,
     "pending": 0,
     "error": null
   }
