@@ -1,0 +1,61 @@
+{
+  "history_scope": "全仓论文历史索引、正文、记录中检索原题及作者，无同篇。正式刊本21页逐段阅读全文；机构库核对卷期、页码。",
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "versions": {
+    "full_text": "2008年期刊正式刊本21页；未核实正式DOI。"
+  },
+  "body_length": 2789,
+  "timeline": null,
+  "date": "2026-12-28",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-28-cohen-privacy-visibility-transparency-exposure.html",
+  "target_path": "articles/2026-12-28-cohen-privacy-visibility-transparency-exposure.html",
+  "checked_at": "2026-12-28T20:03:28.414846+08:00",
+  "base_main_sha": "46cd16a1b884b29ef080c0cee520887d8c066956",
+  "selection": "Privacy, Visibility, Transparency, and Exposure",
+  "source_urls": [
+    "https://lawreview.uchicago.edu/sites/default/files/75_1_Cohen.pdf",
+    "https://chicagounbound.uchicago.edu/uclrev/vol75/iss1/8/",
+    "https://scholarship.law.georgetown.edu/facpub/805/"
+  ],
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "body_sha256": "f7fc1445de56fc9ccba492a747ec45c44deba8e4c4c1cc30d76e5a7e1625ba83",
+  "bibliography": {
+    "type": "article",
+    "author": "Julie E. Cohen",
+    "originalTitle": "Privacy, Visibility, Transparency, and Exposure",
+    "journal": "The University of Chicago Law Review",
+    "year": "2008",
+    "volume": "75",
+    "issue": "1",
+    "pages": "181–201",
+    "doi": "",
+    "url": "https://lawreview.uchicago.edu/sites/default/files/75_1_Cohen.pdf",
+    "cnTitle": "隐私、可见性、透明化与暴露"
+  },
+  "sources": [
+    "https://lawreview.uchicago.edu/sites/default/files/75_1_Cohen.pdf",
+    "https://chicagounbound.uchicago.edu/uclrev/vol75/iss1/8/",
+    "https://scholarship.law.georgetown.edu/facpub/805/"
+  ],
+  "related_reading": [
+    {
+      "path": "articles/2026-12-17-cohen-what-privacy-is-for.html",
+      "reason": "延续本篇关于隐私保障自主性形成与人格发展条件的理论。"
+    }
+  ]
+}
