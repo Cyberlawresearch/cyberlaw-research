@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T10:21:12.702730+00:00",
+  "checked_at": "2026-12-28T11:18:42.129401+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -98,6 +98,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "5677e413727ce4aacd08",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-27T11:32:00-08:00",
+      "date_kind": "published",
+      "title_zh": "谷歌开始部署Gemini密码安全保护措施，拟限制利用模型削弱密码技术安全性的行为",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "453f653d636630a75f00",
       "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
       "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
@@ -160,8 +172,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 5,
-    "translated": 5,
+    "english": 6,
+    "translated": 6,
     "pending": 0,
     "error": null
   }
