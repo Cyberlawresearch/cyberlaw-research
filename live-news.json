@@ -1,10 +1,50 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T14:26:19.828181+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-28T16:19:24.251277+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "253a7835f2b990457fa3",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "人工智能治理",
+      "published_at": "2026-12-28T10:45:22-05:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "5318dedaface5a41bedb",
+      "title": "马来亚银行新加坡网上银行平台遭网络攻击 约1160名客户受影响",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756258.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "网络安全",
+      "published_at": "2026-12-28T23:03:02+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "752047f3aa227d57ae25",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "dd47c738f7add23d5446",
+      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+      "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-28T14:45:00+00:00",
+      "date_kind": "published"
+    },
     {
       "id": "ab42d85396559c214b3d",
       "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
@@ -28,6 +68,16 @@
       "date_kind": "published",
       "title_zh": "学术出版商施普林格·自然遭遇网络攻击，多项平台暂时关闭",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "b8e7787a5cf9a95d182b",
+      "title": "（年终特稿）国产算力撑起中国AI下一程",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756164.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-28T18:43:03+08:00",
+      "date_kind": "published"
     },
     {
       "id": "6826a0403269502df3d4",
@@ -90,26 +140,6 @@
       "date_kind": "published"
     },
     {
-      "id": "21d284b3adcd89dfec4d",
-      "title": "银行业监督管理法修订草案三审 完善运用人工智能技术开展监管的规定",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755799.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-28T10:11:33+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "442d428407051261ec7b",
-      "title": "国有资产法草案三审 明确加强境外国有资产管理",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755762.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-28T09:27:40+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "30bce7bad3c21c42ea7d",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -146,6 +176,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "38569d1f2dc8e07e280a",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-27T11:40:59-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "f3a6a4f5a1c8a7d8f4f8",
       "title": "Rogers warns of data breach impacting internet and TV customers",
       "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
@@ -170,35 +210,21 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "622c43f33719e948ce51",
-      "title": "〖重要〗サービス停止期間中にご利用いただける学習コンテンツのご案内",
-      "url": "https://faq.benesse.co.jp/info_and_news/show/1859?site_domain=help",
-      "source": "日本倍乐生",
-      "source_id": "benesse",
-      "category": "网络安全",
-      "published_at": "2026-12-26T13:39:00+09:00",
-      "date_kind": "published",
-      "title_zh": "日本倍乐生遭非法访问后数字教育服务仍暂停，公布替代学习资源",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "8d69cf0d01b7bd13bdd2",
-      "title": "WATCHA Reports Gift and Account Data Breach",
-      "url": "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029740",
-      "source": "韩国NBNTV",
-      "source_id": "nbntv",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-26T09:13:00+09:00",
-      "date_kind": "published",
-      "title_zh": "韩国流媒体平台WATCHA披露礼品记录及账号数据泄露，已通知受影响会员",
-      "translation_model": "assistant-zh-v1"
+      "id": "fb66b7d2b18afd171836",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-25T23:25:29+00:00",
+      "date_kind": "published"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 8,
-    "translated": 8,
-    "pending": 0,
+    "english": 12,
+    "translated": 7,
+    "pending": 5,
     "error": null
   }
 }
