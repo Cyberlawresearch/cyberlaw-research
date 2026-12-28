@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T17:26:22.687119+00:00",
+  "checked_at": "2026-12-28T19:25:27.444699+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "761fe952185b6e72ad91",
+      "title": "University of Arizona delays classes after cyberattack",
+      "url": "https://therecord.media/arizona-cyberattack-university-ai",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-28T19:15:00+00:00",
+      "date_kind": "published",
+      "title_zh": "美国亚利桑那大学遭网络攻击，冬季学期课程推迟",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "9bcaf571f7b7e7c42ce7",
       "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
@@ -232,8 +244,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 11,
-    "translated": 11,
+    "english": 12,
+    "translated": 12,
     "pending": 0,
     "error": null
   }
