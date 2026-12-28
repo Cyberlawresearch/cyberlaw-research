@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "base_main_sha": "8ab505ac9ff258fe4cfe9f235eb7727b5681e38a",
-  "phase": "publication_ready",
+  "phase": "main_written",
   "publication_ready": true,
   "items": [
     {
@@ -127,8 +127,8 @@
   },
   "last_error": null,
   "next_actions": [
-    "写入当期正文、首页、归档",
-    "Pages验收"
+    "确认Pages部署成功",
+    "公开正文、首页、归档与8个链接验收"
   ],
   "dedup": {
     "checked": "2026-12-21 至 2026-12-27 七期全部正文",
@@ -142,5 +142,12 @@
     "checked": "原始公告及正式文本逐项打开；日本两条原始链接404已改为内阁府可实际访问的正式资料；Reuters URL 401，改用可读取的美联社转载及国会最终文本。",
     "sources": 8,
     "all_readable": true
+  },
+  "publication_attempt": {
+    "stage": "three files written and read back; pages queued",
+    "main_commit": "b196e9a1f63fa48073c77ae11b9f213657fe24f3",
+    "workflow_run_id": 52200258841,
+    "errors": [],
+    "source_links_verified": 8
   }
 }
