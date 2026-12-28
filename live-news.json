@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T05:21:36.841095+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-28T05:59:54.852333+00:00",
+  "sources_ok": 14,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 3,
   "items": [
     {
       "id": "754ddd7dcd8e2b4473fe",
       "title": "我国境内发现针对人工智能开发环境的木马病毒",
       "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755870.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-scroll",
+      "source_id": "cns-china",
       "category": "人工智能治理",
       "published_at": "2026-12-28T11:38:33+08:00",
       "date_kind": "published"
@@ -30,7 +30,7 @@
       "title": "银行业监督管理法修订草案三审 完善运用人工智能技术开展监管的规定",
       "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755799.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-scroll",
+      "source_id": "cns-china",
       "category": "人工智能治理",
       "published_at": "2026-12-28T10:11:33+08:00",
       "date_kind": "published"
@@ -58,6 +58,16 @@
       "date_kind": "published",
       "title_zh": "英国沃达丰确认遭网络攻击，部分客户信息被访问",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "38569d1f2dc8e07e280a",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-27T11:40:59-05:00",
+      "date_kind": "published"
     },
     {
       "id": "f3a6a4f5a1c8a7d8f4f8",
@@ -124,28 +134,14 @@
       "date_kind": "published"
     },
     {
-      "id": "622c43f33719e948ce51",
-      "title": "〖重要〗サービス停止期間中にご利用いただける学習コンテンツのご案内",
-      "url": "https://faq.benesse.co.jp/info_and_news/show/1859?site_domain=help",
-      "source": "日本倍乐生",
-      "source_id": "benesse",
-      "category": "网络安全",
-      "published_at": "2026-12-26T13:39:00+09:00",
-      "date_kind": "published",
-      "title_zh": "日本倍乐生遭非法访问后数字教育服务仍暂停，公布替代学习资源",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "8d69cf0d01b7bd13bdd2",
-      "title": "WATCHA Reports Gift and Account Data Breach",
-      "url": "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029740",
-      "source": "韩国NBNTV",
-      "source_id": "nbntv",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-26T09:13:00+09:00",
-      "date_kind": "published",
-      "title_zh": "韩国流媒体平台WATCHA披露礼品记录及账号数据泄露，已通知受影响会员",
-      "translation_model": "assistant-zh-v1"
+      "id": "fb66b7d2b18afd171836",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-25T23:25:29+00:00",
+      "date_kind": "published"
     },
     {
       "id": "74277e88c04be2cb4da3",
@@ -156,25 +152,13 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-25T22:03:58+08:00",
       "date_kind": "published"
-    },
-    {
-      "id": "82f2f4d16077747e1279",
-      "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
-      "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
-      "source": "路透社",
-      "source_id": "reuters",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-25T06:03:18+00:00",
-      "date_kind": "published",
-      "title_zh": "韩国海关称旅客申报系统疑遭AI辅助攻击，约86万人个人信息可能泄露",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 6,
-    "translated": 6,
-    "pending": 0,
+    "translated": 4,
+    "pending": 2,
     "error": null
   }
 }
