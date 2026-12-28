@@ -1,0 +1,53 @@
+{
+  "history_scope": "检索全仓历史经典索引、正文、核验记录作者与原题，未发现同书；1895年完整馆藏OCR系统核对扉页、译者序、导论和七卷分析目录、各章起始与关键章节论证；直接校核1896年麦基奇第56—57页。",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "book": {
+    "author": "Johann Kaspar Bluntschli",
+    "original_title": "The Theory of the State",
+    "publisher": "Clarendon Press",
+    "year": 1895,
+    "edition": "授权英译第三版；1895年；德文第六版",
+    "title_zh": "国家论",
+    "text_used": "1895年英译第三版完整扫描OCR（正文至约550页），为《现代国家理论》第一部分一般国家学。"
+  },
+  "original_verification": "扉页与译者序、完整分析目录、导论三章、七卷全部章节范围与关键段落系统核对；区分译者说明。",
+  "critics": [
+    {
+      "name": "William Sharp McKechnie",
+      "work": "The State and the Individual (1896), pp. 56–57",
+      "url": "https://archive.org/details/cu31924030456713",
+      "scope": "直接批评将有机体学说混入国家概念与生物学类比的不当推演。"
+    }
+  ],
+  "sections": 22,
+  "prose_length": 7206,
+  "date": "2026-12-28",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-28-bluntschli-theory-of-state.html",
+  "target_path": "articles/2026-12-28-bluntschli-theory-of-state.html",
+  "checked_at": "2026-12-28T20:08:26.848437+08:00",
+  "base_main_sha": "c5162124be5e0762b6b5b686b1b212951a8b7d00",
+  "selection": "The Theory of the State",
+  "source_urls": [
+    "https://archive.org/details/theoryofstate00blunuoft",
+    "https://catalogue.nli.ie/Record/vtls000451810",
+    "https://archive.org/details/cu31924030456713",
+    "https://www.cambridge.org/core/journals/international-and-comparative-law-quarterly/article/abs/influence-of-german-statetheory-on-the-design-of-the-australian-constitution/72D5C6F8CB0BB32BFC43AB51E5BB4A58"
+  ],
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "body_sha256": "bd6838956ec615d05055935c535f86ce981578bb9a2c1fee7a5a3c34710daa1a"
+}
