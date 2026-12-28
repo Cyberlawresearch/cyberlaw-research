@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "base_main_sha": "8ab505ac9ff258fe4cfe9f235eb7727b5681e38a",
-  "phase": "main_written",
+  "phase": "published",
   "publication_ready": true,
   "items": [
     {
@@ -126,10 +126,7 @@
     "Other": "巴西GECEX公告23/24日，墨西哥DOF未发现窗口内新措施"
   },
   "last_error": null,
-  "next_actions": [
-    "确认Pages部署成功",
-    "公开正文、首页、归档与8个链接验收"
-  ],
+  "next_actions": [],
   "dedup": {
     "checked": "2026-12-21 至 2026-12-27 七期全部正文",
     "new_fact": "S.6088总统27日改为不签但允许成法，与25日期拟签不同；其余当期事项未在七期收录；韩厄协定已在25日预告，排除；一般评论及时效外公告排除"
@@ -144,10 +141,18 @@
     "all_readable": true
   },
   "publication_attempt": {
-    "stage": "three files written and read back; pages queued",
+    "stage": "verified published",
     "main_commit": "b196e9a1f63fa48073c77ae11b9f213657fe24f3",
     "workflow_run_id": 52200258841,
-    "errors": [],
-    "source_links_verified": 8
+    "workflow_conclusion": "success",
+    "public_page_status": [
+      200,
+      200,
+      200
+    ],
+    "issue_count": 5,
+    "source_links_verified": 8,
+    "archive_entries": 111,
+    "errors": []
   }
 }
