@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "base_main_sha": "8ab505ac9ff258fe4cfe9f235eb7727b5681e38a",
-  "phase": "researching",
-  "publication_ready": false,
+  "phase": "publication_ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "us-chip-bill-no-signature",
@@ -17,10 +17,6 @@
       "impact": "芯片供货商和数据中心须重新核对法案成法后的许可、国会审查、远程访问和追踪要求；境外算力服务合同需关注后续BIS规则及既有授权能否持续。国会最终文本要求成法后60日内制定远程访问许可规则，不能将其写成今日已生效的具体新许可义务。",
       "deadline": "预计2027年1月1日成法；最终成法日及配套规则仍待核实。",
       "sources": [
-        [
-          "路透社：特朗普最新表态",
-          "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
-        ],
         [
           "美国政府出版局：S.6088国会最终文本",
           "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf"
@@ -81,18 +77,18 @@
       "stage": "内阁决定增长战略，具体修法尚待提交",
       "rank": 4,
       "title": "日本通过增长战略执行计划，拟扩大重要物资供需两端的经济安保措施",
-      "body": "日本内阁12月25日决定《日本成长战略执行计划》，明确拟通过修订经济安全保障推进法等措施，从供给端和需求端同时强化供应链，并争取在下一届通常国会提出相关法案。24日专家会议提言建议将重要物资使用企业纳入计划认定、支持范围，并对供应连续性影响显著的使用企业设置行动计划和定期报告制度；拟议措施目前尚未成为法律。",
+      "body": "日本内阁12月25日决定《日本成长战略执行计划》，明确未来5年为集中投资期，预计官民投资约160万亿日元。此前24日公布的下一届通常国会拟提出法案清单明确，拟修订《经济安全保障推进法》，从需求端与供给端同时强化供应链，并以法律规定进一步措施。现阶段属于政策决定及修法安排，尚无新强制义务生效。",
       "scope": "日本重要物资生产、采购企业及包括中国企业在内的跨境供应商。",
       "impact": "向日本关键产业供应零部件及原材料的企业应评估日本客户未来可能要求的供应链披露及替代安排；在日本投资的企业则应关注计划认定、资金支持的具体资格条件，而非将内阁政策视作当下新增强制义务。",
       "deadline": "12月25日内阁决定；目标为下一届通常国会提交相关修法。",
       "sources": [
         [
-          "日本首相官邸：12月25日内阁决定",
-          "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122501.html"
+          "日本内阁府：12月25日增长战略担当大臣谈话",
+          "https://www5.cao.go.jp/keizai1/danwa/261225_yosandanwa.pdf"
         ],
         [
-          "内阁官房：增长战略执行计划",
-          "https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/jgs_plan2026.pdf"
+          "日本内阁府：下一届通常国会拟提出法案事项（资料6）",
+          "https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/1224shiryo_06.pdf"
         ]
       ]
     },
@@ -131,14 +127,20 @@
   },
   "last_error": null,
   "next_actions": [
-    "逐链接核验及生成页面"
+    "写入当期正文、首页、归档",
+    "Pages验收"
   ],
   "dedup": {
     "checked": "2026-12-21 至 2026-12-27 七期全部正文",
     "new_fact": "S.6088总统27日改为不签但允许成法，与25日期拟签不同；其余当期事项未在七期收录；韩厄协定已在25日预告，排除；一般评论及时效外公告排除"
   },
   "final_scan": {
-    "checked_at": "2026-12-28T01:15:00Z",
-    "result": "中外贸易与芯片出口管制追加终扫，未发现另一项符合条件的重大新事实；以实际后续核验时钟为准"
+    "checked_at": "2026-12-28T01:08:56Z",
+    "result": "中外贸易与芯片出口管制追加终扫，未发现另一项符合条件的重大新事实。"
+  },
+  "source_verification": {
+    "checked": "原始公告及正式文本逐项打开；日本两条原始链接404已改为内阁府可实际访问的正式资料；Reuters URL 401，改用可读取的美联社转载及国会最终文本。",
+    "sources": 8,
+    "all_readable": true
   }
 }
