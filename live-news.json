@@ -1,10 +1,34 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T12:21:14.847959+00:00",
+  "checked_at": "2026-12-28T13:19:03.002331+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "ab42d85396559c214b3d",
+      "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+      "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-28T13:00:00+00:00",
+      "date_kind": "published",
+      "title_zh": "波兰克拉科夫市遭网络攻击，停车缴费及市政服务受影响",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "017f14f3972ee8ebbda9",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-28T07:23:41-05:00",
+      "date_kind": "published",
+      "title_zh": "学术出版商施普林格·自然遭遇网络攻击，多项平台暂时关闭",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "6826a0403269502df3d4",
       "title": "中国节能发布绿色低碳AI技术成果 启动央企数据互联互通工程",
@@ -172,8 +196,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 6,
-    "translated": 6,
+    "english": 8,
+    "translated": 8,
     "pending": 0,
     "error": null
   }
