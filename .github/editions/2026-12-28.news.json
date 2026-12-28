@@ -3,10 +3,10 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-28-tech-law-brief.html",
-  "updated_at": "2026-12-28T19:10:01.760552+08:00",
-  "base_main_sha": "b196e9a1f63fa48073c77ae11b9f213657fe24f3",
+  "updated_at": "2026-12-28T22:59:05.180852+08:00",
+  "base_main_sha": "31ccefc2e1e3b40e33281b2791778c2acf044032",
   "phase": "publishing",
-  "news_count": 19,
+  "news_count": 23,
   "items": [
     {
       "id": "research-item-1",
@@ -160,6 +160,23 @@
       "source_checked_at": "2026-12-28T19:09:11.824366+08:00",
       "event_date_precision": "day",
       "deduplication": "已与12月21日至27日简报逐事件比对，未收录同一新增进展。"
+    },
+    {
+      "id": "research-item-20",
+      "date": "2026-12-28",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "全国人大常委会",
+      "title": "教师法修订草案首次审议，拟加重非法获取教师个人信息的法律责任",
+      "original_title": "人大常委会丨教师法修订草案强化教师权益保障",
+      "source_name": "新华网",
+      "url": "https://www1.xinhuanet.com/politics/20261228/c7d15eecb5634fe7ab4df8b17d8b857e/c.html",
+      "fact": "12月28日，教师法修订草案提请全国人大常委会首次审议。新华社披露，草案拟加强教师权益保障，对非法获取教师个人信息等侵害教师权益的行为规定更严格的法律责任。草案还涉及减轻非教育教学任务负担、培训和健康服务等保障措施。",
+      "legal_status": "草案初审",
+      "status": "verified",
+      "source_checked_at": "2026-12-28T22:59:05.180852+08:00",
+      "event_date_precision": "day",
+      "deduplication": "核对12月21日至28日已刊正文，未发现同一新增进展。"
     },
     {
       "id": "research-item-10",
@@ -345,6 +362,60 @@
       "source_checked_at": "2026-12-28T19:09:11.824505+08:00",
       "event_date_precision": "day",
       "deduplication": "已与12月21日至27日简报逐事件比对，未收录同一新增进展。"
+    },
+    {
+      "id": "research-item-21",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "日本",
+      "agency": "数字厅",
+      "title": "日本启动政府AI基础模型使用权采购，要求可在政府云独立运行并禁止向外发送输入、输出和日志",
+      "original_title": "ガバメントAI 源内におけるAIソブリンティ確保のための基盤モデルの使用権の購入",
+      "source_name": "日本数字厅",
+      "url": "https://www.digital.go.jp/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e",
+      "fact": "日本数字厅12月28日发布政府AI“源内”基础模型使用权采购公告，申请截止2027年1月27日。采购规格要求模型在政府云中运行，不得以连接外部网络进行许可验证、遥测或更新为运行前提，不得具有向供应商或其他第三方发送输入、输出及日志的功能。供应商还须说明训练数据收集方式、版权与个人信息保护合规情况；指定模型更新须符合事前通知、性能和安全性维持等条件。",
+      "legal_status": "政府采购公告，尚未选定供应商",
+      "status": "verified",
+      "source_checked_at": "2026-12-28T22:59:05.180852+08:00",
+      "event_date_precision": "day",
+      "deduplication": "核对12月21日至28日已刊正文，未发现同一新增进展。",
+      "additional_sources": [
+        "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2f3eeaf7-51cf-4f80-923d-94a87536385e/0397e613/20261228_procurement_public_notice_outline_genai_02.pdf"
+      ]
+    },
+    {
+      "id": "research-item-22",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "波兰",
+      "agency": "克拉科夫市政府",
+      "title": "波兰克拉科夫市政府更新网络安全事件通报，多数电子公共服务仍暂停",
+      "original_title": "Cyberatak na Urząd Miasta Krakowa – informacje o funkcjonowaniu urzędu i dostępności usług miejskich",
+      "source_name": "克拉科夫市政府",
+      "url": "https://krakow.pl/getPdf?dok_id=351190",
+      "fact": "12月28日，波兰克拉科夫市政府更新通报，12月23日至24日的网络攻击发生后为保护数据主动隔离其信息系统，多数电子公共服务暂不可用，证件、行政决定、缴费和联系渠道均受到影响。市政府启动业务连续性安排，部分出生登记业务计划29日恢复；尚未发现数据被加密或大规模毁损，但不能排除居民个人信息受到影响。",
+      "legal_status": "市政府事件通报",
+      "status": "verified",
+      "source_checked_at": "2026-12-28T22:59:05.180852+08:00",
+      "event_date_precision": "day",
+      "deduplication": "核对12月21日至28日已刊正文，未发现同一新增进展。"
+    },
+    {
+      "id": "research-item-23",
+      "date": "2026-12-27",
+      "domestic": false,
+      "jurisdiction": "德国",
+      "agency": "Springer Nature",
+      "title": "施普林格·自然通报网络安全事件，网站和学术出版系统仍暂停",
+      "original_title": "Notice of Cybersecurity Incident at Springer Nature",
+      "source_name": "施普林格·自然（EQS公告）",
+      "url": "https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en",
+      "fact": "学术出版商施普林格·自然12月27日晚发布公告，称24日发现网络安全事件迹象，随后为保护数据主动关闭多个系统和平台。公司与外部专家联合调查，计划未来一周分阶段恢复服务；目前网站和出版系统仍暂停，尚无证据显示研究记录受到影响。",
+      "legal_status": "企业正式披露，调查中",
+      "status": "verified",
+      "source_checked_at": "2026-12-28T22:59:05.180852+08:00",
+      "event_date_precision": "day",
+      "deduplication": "核对12月21日至28日已刊正文，未发现同一新增进展。"
     }
   ],
   "coverage": {
@@ -1475,7 +1546,7 @@
     }
   },
   "next_actions": [
-    "原子发布19条合格新闻，部署验收；剩余来源夜间补查"
+    "夜间增补4条，重新提交、部署、核验公开页面"
   ],
   "last_error": null,
   "publication": {
@@ -1487,8 +1558,8 @@
     "pages_status": "awaiting_deployment"
   },
   "distribution": {
-    "domestic": 9,
-    "foreign": 10
+    "domestic": 10,
+    "foreign": 13
   },
   "checks": {
     "sources": true,
@@ -1506,18 +1577,50 @@
     "background_outlook": false
   },
   "publication_ready": true,
-  "coverage_limitations": "60个额外国内入口实际巡视，其中14个访问失败；中央、地方和媒体部分候选尚未逐一核验完整。国际核心法域已开展独立主题检索，日本、韩国、越南当地语核验；其他国际机构及扩展巡视仍有缺口，夜间补查。",
+  "coverage_limitations": "60个额外国内入口实际巡视，其中14个访问失败；中央、地方和媒体部分候选尚未逐一核验完整。国际核心法域已开展独立主题检索，日本、韩国、越南当地语核验；其他国际机构及扩展巡视仍有缺口，夜间补查。 夜间补查新华网教师法、数字厅政府AI采购及规格书、克拉科夫市政府更新公告、EQS公司公告；补入4条。国际及国内其他未查来源仍保留原限制。",
   "deduplication": {
     "history_window": "2026-12-21至2026-12-27",
     "notes": "对照近7日标题及直接来源，URL逐条比对。人工智能法正式初审、国有资产法三审条文细节、美国总统签署立场变化与外交部当日正式回应均属各自实质新进展；越南两项法律以政府公报正式刊载日为新闻日期。未重复收录已刊载的日本、韩国既有事件。"
   },
-  "checked_at": "2026-12-28T19:10:01.760552+08:00",
-  "last_news_scan_at": "2026-12-28T19:10:01.760552+08:00",
+  "checked_at": "2026-12-28T22:59:05.180852+08:00",
+  "last_news_scan_at": "2026-12-28T22:59:05.180852+08:00",
   "mode": "fact_only",
   "analysis_pending": true,
   "analysis": {
     "status": "pending"
   },
   "actual_release_at": "2026-12-28T19:10:01.760552+08:00",
-  "article_sha256": "aec412892a35c7669da1ca61700941413b61f6724b4279806d8ebd7fd1507dfd"
+  "article_sha256": "8d7c280f640da6097d0455ddf2df79612c34be4541732dd71e606d2af34e7b2f",
+  "nightly_supplement": {
+    "checked_at": "2026-12-28T22:59:05.180852+08:00",
+    "added": [
+      "research-item-20",
+      "research-item-21",
+      "research-item-22",
+      "research-item-23"
+    ],
+    "source_checks": [
+      {
+        "url": "https://www1.xinhuanet.com/politics/20261228/c7d15eecb5634fe7ab4df8b17d8b857e/c.html",
+        "status": "verified",
+        "title": "人大常委会丨教师法修订草案强化教师权益保障"
+      },
+      {
+        "url": "https://www.digital.go.jp/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e",
+        "status": "verified",
+        "title": "ガバメントAI 源内におけるAIソブリンティ確保のための基盤モデルの使用権の購入"
+      },
+      {
+        "url": "https://krakow.pl/getPdf?dok_id=351190",
+        "status": "verified",
+        "title": "Cyberatak na Urząd Miasta Krakowa – informacje o funkcjonowaniu urzędu i dostępności usług miejskich"
+      },
+      {
+        "url": "https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en",
+        "status": "verified",
+        "title": "Notice of Cybersecurity Incident at Springer Nature"
+      }
+    ],
+    "deduplication": "逐项比对近7日及本期正文，无同一新增进展；保留已有正文和永久锚点。"
+  }
 }
