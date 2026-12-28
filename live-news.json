@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T07:19:38.774769+00:00",
+  "checked_at": "2026-12-28T08:27:11.934147+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "0a7db85a4c336c759ea4",
+      "title": "特朗普表示不会签署出口管制法案 中方回应",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755981.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "芯片与算力",
+      "published_at": "2026-12-28T15:31:49+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "754ddd7dcd8e2b4473fe",
       "title": "我国境内发现针对人工智能开发环境的木马病毒",
@@ -146,16 +156,6 @@
       "date_kind": "published",
       "title_zh": "韩国流媒体平台WATCHA披露礼品记录及账号数据泄露，已通知受影响会员",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "74277e88c04be2cb4da3",
-      "title": "山西归集6905个气象站点 共享数据服务多行业",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754946.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-25T22:03:58+08:00",
-      "date_kind": "published"
     }
   ],
   "translation": {
