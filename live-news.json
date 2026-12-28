@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T16:21:11.809442+00:00",
+  "checked_at": "2026-12-28T17:26:22.687119+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "9bcaf571f7b7e7c42ce7",
+      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-28T17:15:00+00:00",
+      "date_kind": "published",
+      "title_zh": "德国汉堡黑客大会遭网络攻击，与会者收到虚假安全警告",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "253a7835f2b990457fa3",
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
@@ -220,8 +232,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 10,
-    "translated": 10,
+    "english": 11,
+    "translated": 11,
     "pending": 0,
     "error": null
   }
