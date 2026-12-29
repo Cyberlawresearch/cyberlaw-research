@@ -3,10 +3,10 @@
   "column": "brief",
   "state": "draft",
   "page": "articles/2026-12-29-tech-law-brief.html",
-  "updated_at": "2026-12-29T18:59:00+08:00",
+  "updated_at": "2026-12-29T18:59:06+08:00",
   "base_main_sha": "58b3996eb731a4520a54e9428c2ef1475b042773",
-  "phase": "research",
-  "news_count": 13,
+  "phase": "final_review",
+  "news_count": 20,
   "items": [
     {
       "id": "research-item-1",
@@ -22,7 +22,12 @@
       "legal_status": "实施方案公布",
       "status": "verified",
       "event_date_precision": "day",
-      "deduplication": "对照12月22日至28日简报，未见同一新增事实。"
+      "deduplication": "对照12月22日至28日简报，未见同一新增事实。",
+      "supporting_sources": [
+        "https://www.thepaper.cn/newsDetail_forward_34807005",
+        "https://www.shanghai.gov.cn/?cid=101"
+      ],
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
     },
     {
       "id": "research-item-2",
@@ -38,7 +43,8 @@
       "legal_status": "监管通报",
       "status": "verified",
       "event_date_precision": "day",
-      "deduplication": "对照12月22日至28日简报，未见同一新增事实。"
+      "deduplication": "对照12月22日至28日简报，未见同一新增事实。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
     },
     {
       "id": "research-item-3",
@@ -54,7 +60,8 @@
       "legal_status": "年度立项情况披露",
       "status": "verified",
       "event_date_precision": "day",
-      "deduplication": "对照12月22日至28日简报，未见同一新增事实。"
+      "deduplication": "对照12月22日至28日简报，未见同一新增事实。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
     },
     {
       "id": "research-item-4",
@@ -70,7 +77,8 @@
       "legal_status": "联合宣言",
       "status": "verified",
       "event_date_precision": "day",
-      "deduplication": "对照12月22日至28日简报，未见同一新增事实。"
+      "deduplication": "对照12月22日至28日简报，未见同一新增事实。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
     },
     {
       "id": "research-item-5",
@@ -86,7 +94,8 @@
       "legal_status": "项目进展披露",
       "status": "verified",
       "event_date_precision": "day",
-      "deduplication": "对照12月22日至28日简报，未见同一新增事实。"
+      "deduplication": "对照12月22日至28日简报，未见同一新增事实。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
     },
     {
       "id": "research-item-6",
@@ -102,7 +111,8 @@
       "legal_status": "医院披露单例临床实践",
       "status": "verified",
       "event_date_precision": "day",
-      "deduplication": "对照12月22日至28日简报，未见同一新增事实。"
+      "deduplication": "对照12月22日至28日简报，未见同一新增事实。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
     },
     {
       "id": "research-item-7",
@@ -118,7 +128,8 @@
       "legal_status": "处罚结果公开",
       "status": "verified",
       "event_date_precision": "day",
-      "deduplication": "对照12月22日至28日简报，未见同一新增事实。"
+      "deduplication": "对照12月22日至28日简报，未见同一新增事实。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
     },
     {
       "id": "research-item-8",
@@ -134,7 +145,11 @@
       "legal_status": "会议及政府计划",
       "status": "verified",
       "event_date_precision": "day",
-      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。"
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。",
+      "supporting_sources": [
+        "https://www.ajunews.com/view/20261229114708315"
+      ],
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
     },
     {
       "id": "research-item-9",
@@ -150,7 +165,8 @@
       "legal_status": "政府材料经媒体披露",
       "status": "verified",
       "event_date_precision": "day",
-      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。"
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
     },
     {
       "id": "research-item-10",
@@ -166,7 +182,8 @@
       "legal_status": "正式提控，案件在审",
       "status": "verified",
       "event_date_precision": "day",
-      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。"
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
     },
     {
       "id": "research-item-11",
@@ -182,7 +199,8 @@
       "legal_status": "银行事件更新",
       "status": "verified",
       "event_date_precision": "day",
-      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。"
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
     },
     {
       "id": "research-item-12",
@@ -198,7 +216,8 @@
       "legal_status": "事件后续通报",
       "status": "verified",
       "event_date_precision": "day",
-      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。"
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
     },
     {
       "id": "research-item-13",
@@ -214,7 +233,127 @@
       "legal_status": "企业确认泄露",
       "status": "verified",
       "event_date_precision": "day",
-      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。"
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
+    },
+    {
+      "id": "research-item-14",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "Anthropic",
+      "title": "Anthropic停止Claude桌面端设备信息采集试验",
+      "original_title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "fact": "12月28日，媒体报道Anthropic在Claude桌面客户端移除一项设备信息采集机制。公司技术人员确认，该机制曾在部分账号测试，用于识别违规转售账号的行为，并表示测试已终止、未读取用户对话。研究人员确认更新后的客户端不再包含相关模块，受影响账号数量尚未披露。",
+      "legal_status": "企业人员回应及客户端更新",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
+    },
+    {
+      "id": "research-item-15",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "Blackboard",
+      "title": "在线教学平台Blackboard确认部分机构数据受损，启动全球服务恢复",
+      "original_title": "Blackboard confirms security breach behind global LMS outage",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "fact": "12月28日报道显示，Blackboard确认因安全事件暂停全球学习管理系统服务，少量机构的数据受到影响，公司已直接通知相关机构。平台自12月27日傍晚启动分阶段恢复，并预计24至36小时内恢复服务；受影响机构数量及数据类别尚未披露。",
+      "legal_status": "公司通报及恢复",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
+    },
+    {
+      "id": "research-item-16",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "亚利桑那大学",
+      "title": "亚利桑那大学因网络安全事件推迟冬季课程",
+      "original_title": "University of Arizona delays classes after cyberattack",
+      "source_name": "The Record",
+      "url": "https://therecord.media/arizona-cyberattack-university-ai",
+      "fact": "12月28日报道显示，亚利桑那大学在12月24日暂停多项校内信息系统后，于当地时间27日晚进一步宣布推迟冬季课程，校园无线网络仍停用。校方已启动重大事件响应程序，与外部服务商和安全专家协作恢复各类教学及管理系统，目前未给出确定恢复时间。",
+      "legal_status": "学校公布新增业务影响",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
+    },
+    {
+      "id": "research-item-17",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "Coinbase",
+      "title": "Coinbase确认加密资产平台安全事件，称客户资金未受影响",
+      "original_title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+      "source_name": "The Record",
+      "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "fact": "12月28日，Coinbase发言人向媒体指引公司此前公开回应，确认平台安全问题导致公司自有资金被盗，客户资金未受影响。公司安全负责人表示已完成修复并追索资金；外部区块链安全研究者估算相关异常提款约8411万美元，公司未确认这一金额。",
+      "legal_status": "企业确认事件",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
+    },
+    {
+      "id": "research-item-18",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "法国",
+      "agency": "Darrois Villey Maillot Brochier律师事务所、巴黎检察机关",
+      "title": "法国律师事务所确认网络攻击并报案，巴黎检方展开刑事调查",
+      "original_title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+      "source_name": "The Record",
+      "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "fact": "12月28日报道显示，巴黎律师事务所Darrois Villey Maillot Brochier确认遭受网络攻击，已提起刑事控告并联系客户。巴黎检察机关向当地媒体确认刑事调查正在进行；涉案客户资料是否遭窃及具体范围尚未获事务所证实。",
+      "legal_status": "刑事调查中",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
+    },
+    {
+      "id": "research-item-19",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "德国",
+      "agency": "混沌计算机俱乐部",
+      "title": "德国网络安全会议通信系统遭入侵，主办方调查历史通信数据留存问题",
+      "original_title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "source_name": "The Record",
+      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "fact": "12月28日报道显示，汉堡混沌通信大会主办方确认其通信系统遭未经授权使用，5144个邮箱收到虚假的安全警告。主办方表示调查发现部分原以为已删除的历史通信仍保存在系统内，目前没有发现数据被盗的证据，事件调查仍在继续。",
+      "legal_status": "组织方声明",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
+    },
+    {
+      "id": "research-item-20",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "英国",
+      "agency": "Halo",
+      "title": "英国IT服务管理平台Halo恢复托管服务，提示自托管客户暂停服务并修复",
+      "original_title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "fact": "12月28日，IT服务管理平台Halo更新事件处置情况，确认未修补的部分自托管系统已遭攻击。公司此前为安全调查暂停六个区域的托管服务，在完成修复后恢复；托管环境检查暂未发现入侵证据。公司要求自托管客户暂停相关服务并完成安全更新。",
+      "legal_status": "企业风险提示及恢复",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。",
+      "source_checked_at": "2026-12-29T18:59:06+08:00"
     }
   ],
   "coverage": {
@@ -260,9 +399,27 @@
         "entry_url": "https://www.chinanews.com.cn/fz/2026/12-29/10756517.shtml",
         "status": "checked_with_candidates",
         "notes": "当日快讯核验及此轮历史对照确认"
+      },
+      {
+        "source": "全国人大及新华社",
+        "entry_url": "https://www1.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+        "status": "checked_no_qualifying_item",
+        "notes": "草案初审已刊；新全文尚未找到"
+      },
+      {
+        "source": "国家数据局",
+        "entry_url": "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205949563503024_mobile.html",
+        "status": "checked_no_qualifying_item",
+        "notes": "12月26日会议动态已经刊发"
+      },
+      {
+        "source": "全国网安标委",
+        "entry_url": "https://www.tc260.org.cn/tc260/bzzqyj/bzkdetail.shtml?id=580&type=gjbzjh",
+        "status": "checked_no_qualifying_item",
+        "notes": "12月25日教育指南征求意见已刊"
       }
     ],
-    "notes": "已核验七条；继续国际核心来源搜索与去重。",
+    "notes": "本轮按实际公开来源及全天快讯补查；未完成全量部委、地方和媒体分组覆盖，保留未核验项目。国际搜索美、欧、英、日本、韩国、新加坡及越南；印度两项咨询已刊，澳大利亚法院材料未核实原始更新时间，不纳入。",
     "international_sources": [
       {
         "source": "韩联社",
@@ -293,26 +450,68 @@
         "source": "大林组",
         "entry_url": "https://www.obayashi.co.jp/news/detail/news20261228_3.html",
         "status": "checked_with_candidates"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/arizona-cyberattack-university-ai",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+        "status": "checked_with_candidates"
       }
     ]
   },
   "checks": {
-    "sources": false,
-    "legal_status": false,
-    "original_titles": false,
-    "timeliness": false,
-    "previous_day_event_deduplication": false,
-    "seven_day_history_deduplication": false,
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
     "domestic_major_omission_review": false,
-    "natural_chinese_reviewed": false,
-    "foreign_layout": false
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true,
+    "local_language_scan_korea_japan_vietnam": false,
+    "prior_background_checked": false,
+    "background_outlook": false
   },
   "next_actions": [
-    "国际新闻核验",
-    "最终复扫",
-    "正式发布"
+    "正式写入 main",
+    "部署及公开验收"
   ],
   "last_error": null,
   "publication": {},
-  "publication_ready": false
+  "publication_ready": true,
+  "last_news_scan_at": "2026-12-29T18:58:55+08:00",
+  "distribution": {
+    "domestic": 7,
+    "foreign": 13
+  }
 }
