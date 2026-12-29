@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T14:22:15.835271+00:00",
+  "checked_at": "2026-12-29T15:17:03.155232+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "61e898a4bad8cab8ca99",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-29T10:00:16-05:00",
+      "date_kind": "published",
+      "title_zh": "谷歌确认Gemini 4两款人工智能模型代码在安全事件中被窃",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "6728a53f02e685c1473d",
       "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
@@ -108,6 +120,18 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-29T10:31:35+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "384c237ec4143596b020",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-29",
+      "date_kind": "published",
+      "title_zh": "红帽因网络安全事件暂停Ansible Galaxy开源软件资源平台服务，调查仍在进行",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "e19ccfcf9c60494b20ad",
@@ -266,18 +290,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "d4219c9c6918bb93f8cc",
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-28",
-      "date_kind": "published",
-      "title_zh": "Anthropic在隐私争议后移除Claude桌面应用的设备信息采集模块",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "30bce7bad3c21c42ea7d",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -311,18 +323,6 @@
       "published_at": "2026-12-27T17:18:49+00:00",
       "date_kind": "published",
       "title_zh": "英国沃达丰确认遭网络攻击，部分客户信息被访问",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f3a6a4f5a1c8a7d8f4f8",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-27T10:37:46-05:00",
-      "date_kind": "published",
-      "title_zh": "加拿大电信运营商罗杰斯通报网络安全事件，部分宽带及电视用户个人信息可能泄露",
       "translation_model": "assistant-zh-v1"
     }
   ],
