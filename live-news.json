@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T09:20:45.225192+00:00",
+  "checked_at": "2026-12-29T10:22:20.316735+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -13,6 +13,16 @@
       "source_id": "cns-finance",
       "category": "人工智能",
       "published_at": "2026-12-29T17:10:55+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "3757d85d45a6f6362c1d",
+      "title": "全球首例 医学具身智能体在渝参与PIPAC治疗并独立“值守”",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756725.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能",
+      "published_at": "2026-12-29T17:10:51+08:00",
       "date_kind": "published"
     },
     {
@@ -170,16 +180,6 @@
       "date_kind": "published",
       "title_zh": "美国CISA将三项已知遭利用漏洞新增至目录",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "6826a0403269502df3d4",
-      "title": "中国节能发布绿色低碳AI技术成果 启动央企数据互联互通工程",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756112.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-28T17:42:42+08:00",
-      "date_kind": "published"
     },
     {
       "id": "1601dee3a8acf9776bf4",
