@@ -3,10 +3,10 @@
   "column": "brief",
   "state": "draft",
   "page": "articles/2026-12-29-tech-law-brief.html",
-  "updated_at": "2026-12-29T18:57:00+08:00",
+  "updated_at": "2026-12-29T18:59:00+08:00",
   "base_main_sha": "58b3996eb731a4520a54e9428c2ef1475b042773",
   "phase": "research",
-  "news_count": 7,
+  "news_count": 13,
   "items": [
     {
       "id": "research-item-1",
@@ -119,6 +119,102 @@
       "status": "verified",
       "event_date_precision": "day",
       "deduplication": "对照12月22日至28日简报，未见同一新增事实。"
+    },
+    {
+      "id": "research-item-8",
+      "date": "2026-12-29",
+      "domestic": false,
+      "jurisdiction": "韩国",
+      "agency": "科学技术信息通信部",
+      "title": "韩国召开云服务商紧急安全检查会议，拟建立跨部门网络安全专门机构",
+      "original_title": "정부, 잇단 해킹에 클라우드 업계 긴급소집…\"보안 점검 강화\"(종합)",
+      "source_name": "韩联社",
+      "url": "https://www.yna.co.kr/view/AKR20261229073351017",
+      "fact": "12月29日，韩国科学技术信息通信部召开云服务商紧急安全检查会议，向主要服务商及韩国互联网振兴院说明检查计划，要求强化自查。该部同日在国会报告，国家安保室正在筹备统筹公私部门网络安全的专门机构，并拟提前于2027年1月投入网络安全专用人工智能模型的中间版本。",
+      "legal_status": "会议及政府计划",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。"
+    },
+    {
+      "id": "research-item-9",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "韩国",
+      "agency": "科学技术信息通信部等",
+      "title": "韩国披露四款热门智能体服务的安全管理认证情况，三款不属于强制认证对象",
+      "original_title": "Trusted With Payments, Yet 3 of 4 AI Assistants Aren’t Subject to ‘Security Certification’ [AI Agent Security Blind Spots (Part 1)]",
+      "source_name": "Financial News",
+      "url": "https://en.fnnews.com/news/202612281753245542",
+      "fact": "12月28日，韩国《金融新闻》根据主管部门向国会议员提供的材料报道，四款人工智能智能体服务均未取得信息安全管理体系（ISMS）认证，其中三款不属于法定必须认证的对象。该报援引第三方应用使用统计称，四款服务在12月21日至27日合计周活跃用户约314万。",
+      "legal_status": "政府材料经媒体披露",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。"
+    },
+    {
+      "id": "research-item-10",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "新加坡",
+      "agency": "新加坡警方",
+      "title": "新加坡正式起诉Megaspeed，指控其共谋非法转移涉英伟达芯片服务器的犯罪收益",
+      "original_title": "Megaspeed International Pte Ltd Charged For Conspiring To Illegally Transfer Servers Containing Nvidia Chips, Which Were Benefits Of Criminal Conduct",
+      "source_name": "新加坡警察部队",
+      "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+      "fact": "12月28日，新加坡警方宣布Megaspeed International已被提出两项与共谋非法转移犯罪收益有关的指控，涉及576台搭载英伟达芯片的服务器，价值约1.6184亿美元。警方表示，相关调查已有五名个人及七家公司被起诉，调查仍在进行。此前简报报道的是法院排期，此次为正式提控。",
+      "legal_status": "正式提控，案件在审",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。"
+    },
+    {
+      "id": "research-item-11",
+      "date": "2026-12-27",
+      "domestic": false,
+      "jurisdiction": "新加坡",
+      "agency": "马来亚银行新加坡分行",
+      "title": "马来亚银行公布未授权交易情况，承诺赔偿受影响客户损失",
+      "original_title": "Update on Temporary Banking Service Disruption and Restrictions",
+      "source_name": "马来亚银行",
+      "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page",
+      "fact": "12月27日，马来亚银行新加坡业务公告称，约1160名客户受到未经授权活动影响，138笔未经授权转账涉及约22.7万新加坡元，银行将补偿受影响客户。银行已限制网上银行服务，并对手机银行、卡及ATM等渠道采取保护措施，正与监管及执法机构协作。",
+      "legal_status": "银行事件更新",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。"
+    },
+    {
+      "id": "research-item-12",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "日本",
+      "agency": "数字厅",
+      "title": "日本数字厅进一步公布电子申请系统停用范围及替代申请渠道",
+      "original_title": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性について",
+      "source_name": "日本数字厅",
+      "url": "https://www.digital.go.jp/press/20261225_01",
+      "fact": "日本数字厅12月28日更新电子政务系统安全事件通报，列明受影响的搬家、育儿、护照、年金和法人设立等申请功能及政府接口。暂停期间，可通过窗口或邮寄申请，临近法定期限者可与受理窗口联系；数字厅目标是在2027年1月尽早恢复。12月25日已报道初次披露的数据泄露范围，本次为具体业务影响与替代措施。",
+      "legal_status": "事件后续通报",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。"
+    },
+    {
+      "id": "research-item-13",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "日本",
+      "agency": "大林组",
+      "title": "日本大林组确认委托开发服务器泄露多年以前提供的个人信息",
+      "original_title": "当社が利用する業務システムへの不正アクセスによる個人情報の漏えいについて",
+      "source_name": "大林组",
+      "url": "https://www.obayashi.co.jp/news/detail/news20261228_3.html",
+      "fact": "12月28日，日本建筑企业大林组公告，系统开发受托方服务器遭未经授权访问，泄露了该公司约在2013年和2021年为系统开发提供的个人信息，包括发包方及施工地点相关信息、员工和离职人员姓名等。企业正确认范围并拟开展个人通知及向个人信息保护委员会报告。",
+      "legal_status": "企业确认泄露",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。"
     }
   ],
   "coverage": {
@@ -166,7 +262,39 @@
         "notes": "当日快讯核验及此轮历史对照确认"
       }
     ],
-    "notes": "已核验七条；继续国际核心来源搜索与去重。"
+    "notes": "已核验七条；继续国际核心来源搜索与去重。",
+    "international_sources": [
+      {
+        "source": "韩联社",
+        "entry_url": "https://www.yna.co.kr/view/AKR20261229073351017",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "Financial News",
+        "entry_url": "https://en.fnnews.com/news/202612281753245542",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "新加坡警察部队",
+        "entry_url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "马来亚银行",
+        "entry_url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "日本数字厅",
+        "entry_url": "https://www.digital.go.jp/press/20261225_01",
+        "status": "checked_with_candidates"
+      },
+      {
+        "source": "大林组",
+        "entry_url": "https://www.obayashi.co.jp/news/detail/news20261228_3.html",
+        "status": "checked_with_candidates"
+      }
+    ]
   },
   "checks": {
     "sources": false,
