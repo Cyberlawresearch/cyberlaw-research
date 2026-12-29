@@ -1,20 +1,10 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T00:58:16.836366+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-29T01:27:09.839628+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
-    {
-      "id": "107c36ddee9dc6cb5720",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-28T22:30:28+00:00",
-      "date_kind": "published"
-    },
     {
       "id": "761fe952185b6e72ad91",
       "title": "University of Arizona delays classes after cyberattack",
@@ -26,26 +16,6 @@
       "date_kind": "published",
       "title_zh": "美国亚利桑那大学遭网络攻击，冬季学期课程推迟",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "abf52307807800cb4029",
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-28T19:08:14+00:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "42e497a13746593b1b3a",
-      "title": "Cyberattack disrupts access to hundreds of scientific journals",
-      "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-28T18:59:00+00:00",
-      "date_kind": "published"
     },
     {
       "id": "9bcaf571f7b7e7c42ce7",
@@ -76,19 +46,9 @@
       "title": "马来亚银行新加坡网上银行平台遭网络攻击 约1160名客户受影响",
       "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756258.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-world",
+      "source_id": "cns-scroll",
       "category": "网络安全",
       "published_at": "2026-12-28T23:03:02+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "752047f3aa227d57ae25",
-      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-28T15:00:00+00:00",
       "date_kind": "published"
     },
     {
@@ -135,7 +95,9 @@
       "source_id": "cisa-alerts",
       "category": "网络安全",
       "published_at": "2026-12-28T12:00:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国CISA将三项已知遭利用漏洞新增至目录",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "6826a0403269502df3d4",
@@ -208,6 +170,42 @@
       "date_kind": "published"
     },
     {
+      "id": "60cc62fe113ab322c08d",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-28",
+      "date_kind": "published",
+      "title_zh": "日本个人编号门户系统遭入侵，部分网上政务服务暂停",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "fe0500f066b85751ee35",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-28",
+      "date_kind": "published",
+      "title_zh": "在线教学平台Blackboard确认网络安全事件导致全球学习管理服务中断",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "d4219c9c6918bb93f8cc",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-28",
+      "date_kind": "published",
+      "title_zh": "Anthropic在隐私争议后移除Claude桌面应用的设备信息采集模块",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "30bce7bad3c21c42ea7d",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -244,16 +242,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "38569d1f2dc8e07e280a",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-27T11:40:59-05:00",
-      "date_kind": "published"
-    },
-    {
       "id": "f3a6a4f5a1c8a7d8f4f8",
       "title": "Rogers warns of data breach impacting internet and TV customers",
       "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
@@ -276,13 +264,25 @@
       "date_kind": "published",
       "title_zh": "美国奥兰多医疗集团证实AI辅助网络攻击导致部分医疗信息系统中断",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "622c43f33719e948ce51",
+      "title": "〖重要〗サービス停止期間中にご利用いただける学習コンテンツのご案内",
+      "url": "https://faq.benesse.co.jp/info_and_news/show/1859?site_domain=help",
+      "source": "日本倍乐生",
+      "source_id": "benesse",
+      "category": "网络安全",
+      "published_at": "2026-12-26T13:39:00+09:00",
+      "date_kind": "published",
+      "title_zh": "日本倍乐生遭非法访问后数字教育服务仍暂停，公布替代学习资源",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 17,
-    "translated": 11,
-    "pending": 6,
+    "english": 15,
+    "translated": 15,
+    "pending": 0,
     "error": null
   }
 }
