@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T08:08:44.821853+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-29T08:22:42.674722+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
     {
-      "id": "96131a5e05be190942bf",
-      "title": "沐曦股份：以全栈自研算力底座，跑出民营硬科技的长期之路",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756552.shtml",
+      "id": "fa5d1c569d2371de32b7",
+      "title": "市场监管总局2026年发布国家计量技术规范222项",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756525.shtml",
       "source": "中国新闻网",
       "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-29T14:41:49+08:00",
+      "category": "人工智能",
+      "published_at": "2026-12-29T14:04:47+08:00",
       "date_kind": "published"
     },
     {
@@ -20,7 +20,7 @@
       "title": "网上拌两句嘴个人信息就被公开 起底网络“开盒”黑产链条",
       "url": "https://www.chinanews.com.cn/fz/2026/12-29/10756517.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-law",
+      "source_id": "cns-scroll",
       "category": "个人信息与数据",
       "published_at": "2026-12-29T13:59:16+08:00",
       "date_kind": "published"
@@ -46,16 +46,6 @@
       "date_kind": "published"
     },
     {
-      "id": "107c36ddee9dc6cb5720",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-28T22:30:28+00:00",
-      "date_kind": "published"
-    },
-    {
       "id": "50bfb3efa26d49f89b30",
       "title": "Megaspeed now faces criminal charges in Singapore",
       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
@@ -78,26 +68,6 @@
       "date_kind": "published",
       "title_zh": "美国亚利桑那大学遭网络攻击，冬季学期课程推迟",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "abf52307807800cb4029",
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-28T19:08:14+00:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "42e497a13746593b1b3a",
-      "title": "Cyberattack disrupts access to hundreds of scientific journals",
-      "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-28T18:59:00+00:00",
-      "date_kind": "published"
     },
     {
       "id": "9bcaf571f7b7e7c42ce7",
@@ -131,16 +101,6 @@
       "source_id": "cns-scroll",
       "category": "网络安全",
       "published_at": "2026-12-28T23:03:02+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "752047f3aa227d57ae25",
-      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-28T15:00:00+00:00",
       "date_kind": "published"
     },
     {
@@ -318,16 +278,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "38569d1f2dc8e07e280a",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-27T11:40:59-05:00",
-      "date_kind": "published"
-    },
-    {
       "id": "f3a6a4f5a1c8a7d8f4f8",
       "title": "Rogers warns of data breach impacting internet and TV customers",
       "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
@@ -338,13 +288,25 @@
       "date_kind": "published",
       "title_zh": "加拿大电信运营商罗杰斯通报网络安全事件，部分宽带及电视用户个人信息可能泄露",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "d83bcec0872da0222a12",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-26T11:49:38-05:00",
+      "date_kind": "published",
+      "title_zh": "美国奥兰多医疗集团证实AI辅助网络攻击导致部分医疗信息系统中断",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 17,
-    "pending": 5,
+    "english": 18,
+    "translated": 18,
+    "pending": 0,
     "error": null
   }
 }
