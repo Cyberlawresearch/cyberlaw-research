@@ -1,10 +1,32 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T12:17:17.743590+00:00",
+  "checked_at": "2026-12-29T13:25:32.889105+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "c9a6ef880560b07d5f03",
+      "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+      "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-29T13:00:00+00:00",
+      "date_kind": "published",
+      "title_zh": "俄罗斯宣布逮捕一名网络安全公司负责人，指其涉嫌为乌克兰从事间谍活动",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "78337aa32ec12166ba34",
+      "title": "多家支付机构银企直联业务端口遭AI入侵 公安机关提示风险",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756778.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "网络安全",
+      "published_at": "2026-12-29T19:53:31+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "0a813826b4d49cd8b145",
       "title": "到2028年上海拟推动2万台具身智能机器人实景应用",
@@ -76,6 +98,18 @@
       "date_kind": "published"
     },
     {
+      "id": "e19ccfcf9c60494b20ad",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-29",
+      "date_kind": "published",
+      "title_zh": "Citrix披露终端管理云服务数据泄露事件，建议客户更换访问凭据",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "50bfb3efa26d49f89b30",
       "title": "Megaspeed now faces criminal charges in Singapore",
       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
@@ -122,16 +156,6 @@
       "date_kind": "published",
       "title_zh": "法国Mistral AI披露安全事件，建议受影响用户更新访问凭据",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "5318dedaface5a41bedb",
-      "title": "马来亚银行新加坡网上银行平台遭网络攻击 约1160名客户受影响",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756258.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "网络安全",
-      "published_at": "2026-12-28T23:03:02+08:00",
-      "date_kind": "published"
     },
     {
       "id": "dd47c738f7add23d5446",
@@ -288,24 +312,12 @@
       "date_kind": "published",
       "title_zh": "加拿大电信运营商罗杰斯通报网络安全事件，部分宽带及电视用户个人信息可能泄露",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "d83bcec0872da0222a12",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-26T11:49:38-05:00",
-      "date_kind": "published",
-      "title_zh": "美国奥兰多医疗集团证实AI辅助网络攻击导致部分医疗信息系统中断",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 18,
-    "translated": 18,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
