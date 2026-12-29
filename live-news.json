@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T23:22:14.673797+00:00",
+  "checked_at": "2026-12-29T00:21:09.730250+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -228,24 +228,12 @@
       "date_kind": "published",
       "title_zh": "日本倍乐生遭非法访问后数字教育服务仍暂停，公布替代学习资源",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "8d69cf0d01b7bd13bdd2",
-      "title": "WATCHA Reports Gift and Account Data Breach",
-      "url": "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029740",
-      "source": "韩国NBNTV",
-      "source_id": "nbntv",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-26T09:13:00+09:00",
-      "date_kind": "published",
-      "title_zh": "韩国流媒体平台WATCHA披露礼品记录及账号数据泄露，已通知受影响会员",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 12,
-    "translated": 12,
+    "english": 11,
+    "translated": 11,
     "pending": 0,
     "error": null
   }
