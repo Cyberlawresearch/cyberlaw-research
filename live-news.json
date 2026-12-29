@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T04:19:37.733974+00:00",
+  "checked_at": "2026-12-29T05:25:07.705915+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -24,6 +24,18 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-29T10:31:35+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "50bfb3efa26d49f89b30",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-28T13:24:00-08:00",
+      "date_kind": "published",
+      "title_zh": "新加坡正式起诉Megaspeed，指控其涉嫌非法转移搭载英伟达芯片的服务器",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "761fe952185b6e72ad91",
@@ -288,24 +300,12 @@
       "date_kind": "published",
       "title_zh": "美国奥兰多医疗集团证实AI辅助网络攻击导致部分医疗信息系统中断",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "622c43f33719e948ce51",
-      "title": "〖重要〗サービス停止期間中にご利用いただける学習コンテンツのご案内",
-      "url": "https://faq.benesse.co.jp/info_and_news/show/1859?site_domain=help",
-      "source": "日本倍乐生",
-      "source_id": "benesse",
-      "category": "网络安全",
-      "published_at": "2026-12-26T13:39:00+09:00",
-      "date_kind": "published",
-      "title_zh": "日本倍乐生遭非法访问后数字教育服务仍暂停，公布替代学习资源",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 17,
-    "translated": 17,
+    "english": 18,
+    "translated": 18,
     "pending": 0,
     "error": null
   }
