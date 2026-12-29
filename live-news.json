@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T01:27:09.839628+00:00",
+  "checked_at": "2026-12-29T03:22:32.717962+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "69e32630a1fa8c763888",
+      "title": "违规收集个人信息、窗口乱跳转……41款APP及SDK被通报",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756433.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-29T10:31:35+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "761fe952185b6e72ad91",
       "title": "University of Arizona delays classes after cyberattack",
@@ -160,14 +170,28 @@
       "date_kind": "published"
     },
     {
-      "id": "df124a6601c23d5a32f0",
-      "title": "中国人民银行法修订草案二审 明确宏观审慎管理目标",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755812.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
+      "id": "1601dee3a8acf9776bf4",
+      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+      "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "source": "The Record",
+      "source_id": "record",
       "category": "网络安全",
-      "published_at": "2026-12-28T10:26:40+08:00",
-      "date_kind": "published"
+      "published_at": "2026-12-28",
+      "date_kind": "published",
+      "title_zh": "Coinbase确认圣诞节发生网络安全事件，外部研究人员估计约8400万美元加密货币被盗",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "88d1867898fb0b68bf27",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-28",
+      "date_kind": "published",
+      "title_zh": "HaloPSA确认自托管系统遭漏洞利用，建议相关客户暂停服务并修复",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "60cc62fe113ab322c08d",
@@ -280,8 +304,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 15,
-    "translated": 15,
+    "english": 17,
+    "translated": 17,
     "pending": 0,
     "error": null
   }
