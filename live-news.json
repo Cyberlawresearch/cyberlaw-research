@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T17:07:27.565394+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-29T18:25:59.949538+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
     {
       "id": "61e898a4bad8cab8ca99",
@@ -120,6 +120,18 @@
       "category": "个人信息与数据",
       "published_at": "2026-12-29T13:09:43+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "20719502430677a89b8d",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-29",
+      "date_kind": "published",
+      "title_zh": "美国怀俄明州因接连遭遇网络攻击宣布进入紧急状态",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "384c237ec4143596b020",
@@ -275,18 +287,6 @@
       "published_at": "2026-12-28",
       "date_kind": "published",
       "title_zh": "日本个人编号门户系统遭入侵，部分网上政务服务暂停",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "fe0500f066b85751ee35",
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-28",
-      "date_kind": "published",
-      "title_zh": "在线教学平台Blackboard确认网络安全事件导致全球学习管理服务中断",
       "translation_model": "assistant-zh-v1"
     },
     {
