@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "base_main_sha": "cedb68efac397473f110938657dd85997f5b2c76",
-  "phase": "ready",
+  "phase": "published_pending_pages",
   "publication_ready": true,
   "items": [
     {
@@ -180,7 +180,7 @@
   },
   "last_error": null,
   "next_actions": [
-    "正式发布三文件、回读、部署与公开验收"
+    "Pages部署与公开链接、源文件验收"
   ],
   "dedup": {
     "checked": "2026-12-22—2026-12-28七期完整正文",
@@ -192,5 +192,10 @@
     ]
   },
   "final_sweep": "最新检索无新的芯片法案成法或贸易救济新事实；8条逐条官方原文已打开，包含两份印度延期PDF和韩国两份官方新闻稿与PDF。",
-  "deck": "中国公布2027年关税调整方案，部分腿式机器人出口管制正式实施；美国收到LED设备、司美格鲁肽相关337投诉，印度延长两宗尼龙6反倾销调查，韩国推进再生材料认证与航空燃料制度。"
+  "deck": "中国公布2027年关税调整方案，部分腿式机器人出口管制正式实施；美国收到LED设备、司美格鲁肽相关337投诉，印度延长两宗尼龙6反倾销调查，韩国推进再生材料认证与航空燃料制度。",
+  "publication_attempt": {
+    "commit": "58b3996eb731a4520a54e9428c2ef1475b042773",
+    "repository_verified": true,
+    "public_verified": false
+  }
 }
