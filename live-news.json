@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T13:25:32.889105+00:00",
+  "checked_at": "2026-12-29T14:22:15.835271+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "6728a53f02e685c1473d",
+      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+      "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-29T13:27:00+00:00",
+      "date_kind": "published",
+      "title_zh": "美国耶鲁纽黑文医疗系统就患者数据泄露与三州达成700万美元和解，并将加强安全措施",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "c9a6ef880560b07d5f03",
       "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
@@ -316,8 +328,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
