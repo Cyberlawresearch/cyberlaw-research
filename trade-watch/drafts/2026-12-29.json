@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "base_main_sha": "cedb68efac397473f110938657dd85997f5b2c76",
-  "phase": "published_pending_pages",
+  "phase": "published",
   "publication_ready": true,
   "items": [
     {
@@ -179,9 +179,7 @@
     "半导体": "BIS/FR、美国国会法案、荷兰和日本韩国、新加坡相关主题检索；暂无S.6088成法或新技术许可规则；不重复12月28日表态"
   },
   "last_error": null,
-  "next_actions": [
-    "Pages部署与公开链接、源文件验收"
-  ],
+  "next_actions": [],
   "dedup": {
     "checked": "2026-12-22—2026-12-28七期完整正文",
     "excluded": [
@@ -196,6 +194,10 @@
   "publication_attempt": {
     "commit": "58b3996eb731a4520a54e9428c2ef1475b042773",
     "repository_verified": true,
-    "public_verified": false
+    "pages_run": 52421791324,
+    "public_verified": true,
+    "links_verified": 10,
+    "articles": 8,
+    "archive": 112
   }
 }
