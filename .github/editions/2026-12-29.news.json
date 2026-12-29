@@ -4,17 +4,17 @@
   "state": "verified",
   "phase": "publishing",
   "page": "articles/2026-12-29-tech-law-brief.html",
-  "news_count": 20,
+  "news_count": 24,
   "distribution": {
-    "domestic": 7,
-    "foreign": 13
+    "domestic": 8,
+    "foreign": 16
   },
   "mode": "fact_only",
   "analysis_pending": true,
   "published_as_backfill": false,
   "actual_release_at": "2026-12-29T18:59:51.496285+08:00",
-  "checked_at": "2026-12-29T18:58:55+08:00",
-  "last_news_scan_at": "2026-12-29T18:58:55+08:00",
+  "checked_at": "2026-12-29T22:59:22.024572+08:00",
+  "last_news_scan_at": "2026-12-29T22:59:22.024572+08:00",
   "checks": {
     "sources": true,
     "legal_status": true,
@@ -90,6 +90,20 @@
         "entry_url": "https://www.tc260.org.cn/tc260/bzzqyj/bzkdetail.shtml?id=580&type=gjbzjh",
         "status": "checked_no_qualifying_item",
         "notes": "12月25日教育指南征求意见已刊"
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/cj/2026/12-29/10756778.shtml",
+        "checked_at": "2026-12-29T22:59:22.024572+08:00",
+        "status": "checked_with_candidates",
+        "notes": "核实公安部刑侦局风险提示"
+      },
+      {
+        "source": "深圳金融（21财经转载）",
+        "entry_url": "https://m.21jingji.com/article/20261229/herald/5c485207b720425ba23d5f477b663668.html",
+        "checked_at": "2026-12-29T22:59:22.024572+08:00",
+        "status": "checked_with_candidates",
+        "notes": "实际阅读全文，核实深圳金融管理部门风险提示"
       }
     ],
     "notes": "本轮按实际公开来源及全天快讯补查；未完成全量部委、地方和媒体分组覆盖，保留未核验项目。国际搜索美、欧、英、日本、韩国、新加坡及越南；印度两项咨询已刊，澳大利亚法院材料未核实原始更新时间，不纳入。",
@@ -284,6 +298,29 @@
       "event_date_precision": "day",
       "deduplication": "对照12月22日至28日简报，未见同一新增事实。",
       "source_checked_at": "2026-12-29T18:59:06+08:00"
+    },
+    {
+      "id": "research-item-21",
+      "date": "2026-12-29",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "公安部刑侦局、深圳市地方金融管理局",
+      "title": "公安部刑侦局与深圳金融管理部门提示银企直联业务安全风险",
+      "original_title": "多家支付机构银企直联业务端口遭AI入侵 公安机关提示风险",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756778.shtml",
+      "fact": "12月29日，公安部刑侦局发布风险提示，指出近期多家支付机构银企直联业务端口遭到入侵，已有企业账户资金被盗，提醒企事业单位发现异常时及时联系银行止付、报警并保存日志。同日，深圳市地方金融管理局要求辖内商业银行和第三方支付机构加强相关业务排查和监测，及时核查管控异常交易并向公安机关移送线索。",
+      "legal_status": "风险提示",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "12月27日已刊媒体披露的事件；本次补充公安部刑侦局及地方金融管理部门12月29日的新风险提示。",
+      "source_checked_at": "2026-12-29T22:59:22.024572+08:00",
+      "additional_sources": [
+        {
+          "name": "深圳金融（21财经转载）",
+          "url": "https://m.21jingji.com/article/20261229/herald/5c485207b720425ba23d5f477b663668.html"
+        }
+      ]
     },
     {
       "id": "research-item-8",
@@ -508,6 +545,63 @@
       "event_date_precision": "day",
       "deduplication": "与12月22日至28日简报进行事件对照，属未刊或已注明的新增进展。",
       "source_checked_at": "2026-12-29T18:59:06+08:00"
+    },
+    {
+      "id": "research-item-22",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "韩国",
+      "agency": "金融委员会",
+      "title": "韩国金融委员会公布金融业后量子密码转型方案，拟将相关安全要求纳入虚拟资产上币审核",
+      "original_title": "다가오는 양자시대, 질서 있는 양자내성암호(PQC) 전환을 통해 새로운 보안체계를 수립하겠습니다.",
+      "source_name": "韩国金融委员会",
+      "url": "https://www.fsc.go.kr/no010101/88474",
+      "fact": "12月28日，韩国金融委员会召开金融业后量子密码转型会议，拟建立统一密码资产清单、优先转型标准及跨机构测试环境，优先推动共同金融基础设施和大型金融机构核心系统转型，并要求大型机构按计划向金融监督院提交转型方案、定期报告进度。虚拟资产领域拟于2027年下半年修订交易支持行业指引，将人工智能和量子计算相关安全性纳入上币审查及信息披露；自2027年第四季度起优先推动直接保护用户资产的系统转型，2028—2030年逐步扩大范围。",
+      "legal_status": "公布政策推进方案，相关行业指引拟修订",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "近7日未刊本次金融委员会金融业专项方案；区别于既有国家转型目标。",
+      "source_checked_at": "2026-12-29T22:59:22.024572+08:00"
+    },
+    {
+      "id": "research-item-23",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "纽约州、康涅狄格州和马萨诸塞州总检察长",
+      "title": "美国三州就约583万名患者敏感信息泄露与耶鲁纽黑文医疗系统达成700万美元和解",
+      "original_title": "Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data",
+      "source_name": "纽约州总检察长办公室",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-7-million-yale-new-haven-health-failing-protect",
+      "fact": "12月28日，美国纽约州、康涅狄格州及马萨诸塞州总检察长宣布，与耶鲁纽黑文医疗系统达成700万美元和解。调查认定该系统未充分保护患者信息，约583万名患者的敏感数据受到影响，包括身份证明信息、联系方式及用于识别癌症患者的标记等。约定的整改要求包括完善信息安全计划、加强身份验证和数据留存删除管理、开展员工培训、制定事件响应计划，并在未来五年每年进行信息安全评估。",
+      "legal_status": "三州监管和解",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "近7日未刊同一州监管和解；与此前私人集体诉讼和解区分。",
+      "source_checked_at": "2026-12-29T22:59:22.024572+08:00",
+      "additional_sources": [
+        {
+          "name": "康涅狄格州总检察长办公室和解文件",
+          "url": "https://portal.ct.gov/-/media/ag/press_releases/2026/ynhhs---final-ct-avc---fully-executed.pdf"
+        }
+      ]
+    },
+    {
+      "id": "research-item-24",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "Citrix",
+      "title": "Citrix披露终端管理云服务客户数据被窃，建议所有该云服务客户更换访问凭据",
+      "original_title": "Citrix discloses breach, urges customers to rotate credentials",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "fact": "Citrix于12月28日披露，其终端管理云服务在12月24日遭未经授权访问，部分客户的数据被复制，包括用户姓名、联系方式、设备信息和配置的访问凭据；受影响客户数量尚未公布。公司已阻断未经授权的访问、重建受影响环境并通知已识别的受影响客户，同时建议所有使用该云服务的客户更换相关访问凭据并检查异常活动。12月29日媒体进一步报道此事。",
+      "legal_status": "企业安全事件披露及风险处置",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "近7日未刊本次Citrix云服务事件，非其他云服务事件重复。",
+      "source_checked_at": "2026-12-29T22:59:22.024572+08:00"
     }
   ],
   "analysis": {
@@ -583,9 +677,23 @@
         "entry_url": "https://www.tc260.org.cn/tc260/bzzqyj/bzkdetail.shtml?id=580&type=gjbzjh",
         "status": "checked_no_qualifying_item",
         "notes": "12月25日教育指南征求意见已刊"
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/cj/2026/12-29/10756778.shtml",
+        "checked_at": "2026-12-29T22:59:22.024572+08:00",
+        "status": "checked_with_candidates",
+        "notes": "核实公安部刑侦局风险提示"
+      },
+      {
+        "source": "深圳金融（21财经转载）",
+        "entry_url": "https://m.21jingji.com/article/20261229/herald/5c485207b720425ba23d5f477b663668.html",
+        "checked_at": "2026-12-29T22:59:22.024572+08:00",
+        "status": "checked_with_candidates",
+        "notes": "实际阅读全文，核实深圳金融管理部门风险提示"
       }
     ],
-    "notes": "本轮按实际公开来源及全天快讯补查；未完成全量部委、地方和媒体分组覆盖，保留未核验项目。国际搜索美、欧、英、日本、韩国、新加坡及越南；印度两项咨询已刊，澳大利亚法院材料未核实原始更新时间，不纳入。",
+    "notes": "本轮按实际公开来源及全天快讯补查；未完成全量部委、地方和媒体分组覆盖，保留未核验项目。国际搜索美、欧、英、日本、韩国、新加坡及越南；印度两项咨询已刊，澳大利亚法院材料未核实原始更新时间，不纳入。；23时补查中外官方与媒体来源，新增4项。未核验的覆盖项目保持原状态。",
     "international_sources": [
       {
         "source": "韩联社",
@@ -651,17 +759,45 @@
         "source": "BleepingComputer",
         "entry_url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
         "status": "checked_with_candidates"
+      },
+      {
+        "source": "韩国金融委员会",
+        "entry_url": "https://www.fsc.go.kr/no010101/88474",
+        "checked_at": "2026-12-29T22:59:22.024572+08:00",
+        "status": "checked_with_candidates",
+        "notes": "实际正文核验"
+      },
+      {
+        "source": "纽约州总检察长办公室",
+        "entry_url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-7-million-yale-new-haven-health-failing-protect",
+        "checked_at": "2026-12-29T22:59:22.024572+08:00",
+        "status": "checked_with_candidates",
+        "notes": "实际正文核验"
+      },
+      {
+        "source": "BleepingComputer",
+        "entry_url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+        "checked_at": "2026-12-29T22:59:22.024572+08:00",
+        "status": "checked_with_candidates",
+        "notes": "实际正文核验"
       }
     ]
   },
-  "body_sha256": "533247f01e91b79b7b0f1bd00e4094a27fd3e4cb88acbbfa14e3530f405b6ee8",
-  "content_sha256": "533247f01e91b79b7b0f1bd00e4094a27fd3e4cb88acbbfa14e3530f405b6ee8",
+  "body_sha256": "b7d56344f85b9de2c8c21d87f6b315a3cebafa2654f16364ef00b6014f404192",
+  "content_sha256": "b7d56344f85b9de2c8c21d87f6b315a3cebafa2654f16364ef00b6014f404192",
   "deduplication": {
     "prior_issues": "2026-12-22—2026-12-28",
     "new_progress": [
       "Megaspeed正式起诉，12月24日排期已刊",
       "日本电子申请停用范围与替代渠道，12月25日首次披露已刊",
-      "亚利桑那大学推迟课程，12月27日事件已刊"
+      "亚利桑那大学推迟课程，12月27日事件已刊",
+      "12月27日已刊媒体披露的事件；本次补充公安部刑侦局及地方金融管理部门12月29日的新风险提示。"
     ]
+  },
+  "supplement": {
+    "checked_at": "2026-12-29T22:59:22.024572+08:00",
+    "added": 4,
+    "reason": "23时巡检补刊：新增监管风险提示、金融业密码转型方案、医疗数据执法和云服务数据泄露。",
+    "source_access_notes": "Citrix报道直连执行环境返回403，但已通过公开搜索索引读取含完整正文、日期及当事方声明的报道。其他新增正文及补充来源直连HTTP200。"
   }
 }
