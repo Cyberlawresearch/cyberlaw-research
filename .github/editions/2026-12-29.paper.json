@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-29",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-29-coglianese-citizen-participation-rulemaking.html",
+  "target_path": "articles/2026-12-29-coglianese-citizen-participation-rulemaking.html",
+  "checked_at": "2026-12-29T20:07:14.761032+08:00",
+  "base_main_sha": "803240abef8a4302c59cfb77b42db26a4b7c6e10",
+  "selection": "Citizen Participation in Rulemaking: Past, Present, and Future",
+  "source_urls": [
+    "https://dlc.dlib.indiana.edu/dlcrest/api/core/bitstreams/05e1b747-2821-4122-9ff8-6d3d5e37cf3d/content",
+    "https://scholarship.law.duke.edu/dlj/vol55/iss5/2/"
+  ],
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "body_sha256": "521f832e79d5b8748e9ea30573db5256f42ac7879c47c0152ce7446c8e79cb4a",
+  "sections": 8,
+  "prose_length": 3040,
+  "history_scope": "全仓历史论文索引、正文和核验记录检索原题及作者，未发现同篇。",
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "versions": {
+    "full_text": "机构库26页正式排版刊本，杜克法学院核对55(5):943–968；原刊PDF链接403，使用机构库原文；DOI未验证。"
+  },
+  "body_length": 3040,
+  "bibliography": {
+    "type": "article",
+    "author": "Cary Coglianese",
+    "originalTitle": "Citizen Participation in Rulemaking: Past, Present, and Future",
+    "journal": "Duke Law Journal",
+    "year": "2006",
+    "volume": "55",
+    "issue": "5",
+    "pages": "943–968",
+    "doi": "",
+    "url": "https://dlc.dlib.indiana.edu/dlcrest/api/core/bitstreams/05e1b747-2821-4122-9ff8-6d3d5e37cf3d/content",
+    "cnTitle": "规则制定中的公民参与：过去、现在与未来"
+  },
+  "sources": [
+    "https://dlc.dlib.indiana.edu/dlcrest/api/core/bitstreams/05e1b747-2821-4122-9ff8-6d3d5e37cf3d/content",
+    "https://scholarship.law.duke.edu/dlj/vol55/iss5/2/"
+  ],
+  "related_reading": [],
+  "timeline": null
+}

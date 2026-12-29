@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-29",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-29-lippmann-public-opinion.html",
+  "target_path": "articles/2026-12-29-lippmann-public-opinion.html",
+  "checked_at": "2026-12-29T20:07:14.812236+08:00",
+  "base_main_sha": "803240abef8a4302c59cfb77b42db26a4b7c6e10",
+  "selection": "Public Opinion",
+  "source_urls": [
+    "https://www.gutenberg.org/ebooks/6456",
+    "https://books.google.com/books?id=eLobn4WwbLUC",
+    "https://en.wikisource.org/wiki/Public_Opinion",
+    "https://www.gutenberg.org/files/71000/71000-h/71000-h.htm"
+  ],
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "body_sha256": "cd94711e98e4dfb8054edf475b9e2eeb0cee24e3876a65ab18c9892b0ea08292",
+  "sections": 24,
+  "prose_length": 7178,
+  "history_scope": "全仓历史经典索引及正文、核验记录检索作者和原题；没有同书。",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "book": {
+    "author": "Walter Lippmann",
+    "original_title": "Public Opinion",
+    "publisher": "The Macmillan Company",
+    "year": 1922,
+    "edition": "初刊年份1922；古腾堡电子转录本未注明印次",
+    "title_zh": "公众舆论",
+    "text_used": "古腾堡计划完整英文文本，645335字节；核对八编28章和关键论证，1929年重印扉页目录复核。"
+  },
+  "original_verification": "完整电子本八编28章逐章核对起始、关键论证、结尾；对照重印本目录和书目信息。",
+  "critics": [
+    {
+      "name": "John Dewey",
+      "work": "The Public and Its Problems (1927), Chapters IV and VI",
+      "url": "https://www.gutenberg.org/files/71000/71000-h/71000-h.htm",
+      "scope": "全能公民假设与专家知识、公众经验相互依赖的批评；并非断言李普曼否认民主。"
+    }
+  ]
+}
