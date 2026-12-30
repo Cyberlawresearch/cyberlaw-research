@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T19:16:44.607418+00:00",
+  "checked_at": "2026-12-30T20:19:23.920124+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "6e6066bdab6cfdb0f3e2",
+      "title": "Rhode Island cancels New Year court dates after cyberattack",
+      "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-30T19:58:13.810000+00:00",
+      "date_kind": "published",
+      "title_zh": "美国罗得岛州司法系统遭网络攻击，多类法院庭期暂停至1月6日",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "57c79ee1ef3be58aa47d",
       "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
@@ -290,18 +302,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "dd47c738f7add23d5446",
-      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
-      "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-28T14:45:00+00:00",
-      "date_kind": "published",
-      "title_zh": "曾代理Telegram创始人杜罗夫的法国律师事务所确认遭网络攻击",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "253932536ab08d3385e1",
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -324,24 +324,12 @@
       "date_kind": "published",
       "title_zh": "特朗普向共和党议员警告称，芯片出口管制法案将使台海冲突不可避免",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "5677e413727ce4aacd08",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-27T11:32:00-08:00",
-      "date_kind": "published",
-      "title_zh": "谷歌开始部署Gemini密码安全保护措施，拟限制利用模型削弱密码技术安全性的行为",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
