@@ -1,10 +1,70 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T07:20:44.258370+00:00",
+  "checked_at": "2026-12-30T08:22:34.641769+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "e139bd12e6dad84e3d9b",
+      "title": "场景应用分类落地 人工智能赋能江西国企高质量发展",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757326.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-30T15:59:29+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "e92c72c812232cf78d27",
+      "title": "河南全面启用新版营业执照 经营主体信息“一码可查”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757283.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "数据治理",
+      "published_at": "2026-12-30T15:35:37+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "2e37712744906ca12678",
+      "title": "施普林格·自然在网络安全事件后恢复科研内容访问",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757215.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "网络安全",
+      "published_at": "2026-12-30T15:32:19+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "89fae1652e2aa1455037",
+      "title": "马斯克、扎克伯格等五大AI公司CEO将赴美国国会作证",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757286.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "人工智能治理",
+      "published_at": "2026-12-30T15:29:49+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "c915713f7062a6689a93",
+      "title": "市场监管总局开展信用监管数据回流试点 助力优化营商环境",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757266.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "数据治理",
+      "published_at": "2026-12-30T15:26:31+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "1e6781264a93431bd050",
+      "title": "2027年元旦、春节将至 京津冀三地市场监管部门发布广告合规提示",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757220.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-30T15:26:00+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "51b5e60f8d4142918945",
       "title": "SpaceX拟部署605颗卫星打造“月链”地月通信网络，马斯克发声",
@@ -23,66 +83,6 @@
       "source_id": "cns-scroll",
       "category": "数据治理",
       "published_at": "2026-12-30T13:58:53+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "453931a4cef26915005e",
-      "title": "中国支付清算协会回应黑客借AI攻击：支付机构未接入企业与银行间的直连付款通道",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757170.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "网络安全",
-      "published_at": "2026-12-30T12:37:10+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "4861494d4f3d7f066ec9",
-      "title": "广西A超联赛架起中国—东盟数字桥 AI成果出海东盟",
-      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-30/10757152.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-30T12:04:46+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "c4d45b4bc5fd90a20a86",
-      "title": "工信部批准《汽车动力系统控制芯片技术规范》等200项行业标准",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757072.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "芯片与算力",
-      "published_at": "2026-12-30T11:25:53+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "8c5af0231d2675172db8",
-      "title": "我国平台经济领域首个强制性国家标准发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757038.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-30T10:28:12+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "019395659970339a13a6",
-      "title": "美团：2027年为骑手提供更多社保补贴，减轻骑手参保负担",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757031.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-30T09:52:32+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "b5ba3a5f77c8f300a329",
-      "title": "黑龙江省多举措强化知识产权保护 激发创新活力",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757001.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-30T09:24:22+08:00",
       "date_kind": "published"
     },
     {
@@ -266,18 +266,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "017f14f3972ee8ebbda9",
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-28T07:23:41-05:00",
-      "date_kind": "published",
-      "title_zh": "学术出版商施普林格·自然遭遇网络攻击，多项平台暂时关闭",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "253932536ab08d3385e1",
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -352,8 +340,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
