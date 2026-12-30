@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T13:19:28.783846+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-30T14:03:23.227225+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 2,
   "items": [
+    {
+      "id": "da4f0cdd5daa946394c9",
+      "title": "Slovakia confirms cyberattack on government systems",
+      "url": "https://therecord.media/slovakia-cyberattack-government-office",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-30T13:15:00+00:00",
+      "date_kind": "published"
+    },
     {
       "id": "8a4f9e74489c32c186fd",
       "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
@@ -12,7 +22,7 @@
       "source": "The Record",
       "source_id": "record",
       "category": "网络安全",
-      "published_at": "2026-12-30T12:59:09.022000+00:00",
+      "published_at": "2026-12-30T13:00:00+00:00",
       "date_kind": "published",
       "title_zh": "安全研究机构称乌兹别克斯坦数十个系统遭AI智能体辅助入侵",
       "translation_model": "assistant-zh-v1"
@@ -84,7 +94,7 @@
       "title": "一个月5家银行遭网络攻击，印度强制要求各银行模拟20多种攻击和欺诈场景",
       "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757402.shtml",
       "source": "中国新闻网",
-      "source_id": "cns-scroll",
+      "source_id": "cns-world",
       "category": "网络安全",
       "published_at": "2026-12-30T17:11:45+08:00",
       "date_kind": "published"
@@ -194,6 +204,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "f1b4936fcbbad5c8f66f",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-29T04:16:32-05:00",
+      "date_kind": "published"
+    },
+    {
       "id": "4366badecf792280f136",
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
       "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
@@ -230,16 +250,14 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "e19ccfcf9c60494b20ad",
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-29",
-      "date_kind": "published",
-      "title_zh": "Citrix披露终端管理云服务数据泄露事件，建议客户更换访问凭据",
-      "translation_model": "assistant-zh-v1"
+      "id": "107c36ddee9dc6cb5720",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-28T22:30:28+00:00",
+      "date_kind": "published"
     },
     {
       "id": "50bfb3efa26d49f89b30",
@@ -266,6 +284,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "abf52307807800cb4029",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-28T19:08:14+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "9bcaf571f7b7e7c42ce7",
       "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
       "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
@@ -276,6 +304,16 @@
       "date_kind": "published",
       "title_zh": "德国汉堡黑客大会遭网络攻击，与会者收到虚假安全警告",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "752047f3aa227d57ae25",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "date_kind": "published"
     },
     {
       "id": "dd47c738f7add23d5446",
@@ -290,18 +328,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "ab42d85396559c214b3d",
-      "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
-      "url": "https://therecord.media/krakow-poland-cyberattack-outages",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-28T13:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "波兰克拉科夫市遭网络攻击，停车缴费及市政服务受影响",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "253932536ab08d3385e1",
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -312,49 +338,13 @@
       "date_kind": "published",
       "title_zh": "美国CISA将三项已知遭利用漏洞新增至目录",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "30bce7bad3c21c42ea7d",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-27T22:15:00+00:00",
-      "date_kind": "published",
-      "title_zh": "特朗普向共和党议员警告称，芯片出口管制法案将使台海冲突不可避免",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "5677e413727ce4aacd08",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-27T11:32:00-08:00",
-      "date_kind": "published",
-      "title_zh": "谷歌开始部署Gemini密码安全保护措施，拟限制利用模型削弱密码技术安全性的行为",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "453f653d636630a75f00",
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-27T17:18:49+00:00",
-      "date_kind": "published",
-      "title_zh": "英国沃达丰确认遭网络攻击，部分客户信息被访问",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 22,
-    "pending": 0,
+    "translated": 17,
+    "pending": 5,
     "error": null
   }
 }
