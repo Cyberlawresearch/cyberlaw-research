@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T00:23:23.272483+00:00",
+  "checked_at": "2026-12-30T01:24:59.359879+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -64,6 +64,16 @@
       "date_kind": "published",
       "title_zh": "俄罗斯宣布逮捕一名网络安全公司负责人，指其涉嫌为乌克兰从事间谍活动",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "2c044e69101927985e97",
+      "title": "马来西亚《2026年网络犯罪法》将于明年1月1日生效",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756837.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-world",
+      "category": "网络安全",
+      "published_at": "2026-12-29T20:49:38+08:00",
+      "date_kind": "published"
     },
     {
       "id": "01c6dffc8e195051a49b",
@@ -145,16 +155,6 @@
       "source_id": "cns-law",
       "category": "个人信息与数据",
       "published_at": "2026-12-29T13:59:16+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "273b24a0c1785c466f04",
-      "title": "聚焦业务平台、数据管理 两项物流数字化国家标准发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756479.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-29T13:09:43+08:00",
       "date_kind": "published"
     },
     {
