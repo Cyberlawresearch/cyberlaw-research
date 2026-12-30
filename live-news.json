@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T09:20:04.779350+00:00",
+  "checked_at": "2026-12-30T10:17:32.960733+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -23,26 +23,6 @@
       "source_id": "cns-finance",
       "category": "平台与数字竞争",
       "published_at": "2026-12-30T16:50:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "e139bd12e6dad84e3d9b",
-      "title": "场景应用分类落地 人工智能赋能江西国企高质量发展",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757326.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-30T15:59:29+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "e92c72c812232cf78d27",
-      "title": "河南全面启用新版营业执照 经营主体信息“一码可查”",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757283.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "数据治理",
-      "published_at": "2026-12-30T15:35:37+08:00",
       "date_kind": "published"
     },
     {
@@ -83,6 +63,26 @@
       "source_id": "cns-finance",
       "category": "平台与数字竞争",
       "published_at": "2026-12-30T15:26:00+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "1bf1df1009e84a557a91",
+      "title": "源头防范“幽灵店铺”！平台经济领域强制性国标发布",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757196.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "平台治理",
+      "published_at": "2026-12-30T13:39:32+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "453931a4cef26915005e",
+      "title": "中国支付清算协会回应黑客借AI攻击：支付机构未接入企业与银行间的直连付款通道",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757170.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "网络安全",
+      "published_at": "2026-12-30T12:37:10+08:00",
       "date_kind": "published"
     },
     {
@@ -155,6 +155,18 @@
       "published_at": "2026-12-29T12:00:00+00:00",
       "date_kind": "published",
       "title_zh": "美国CISA将4个漏洞新增至已知遭利用漏洞目录",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "4366badecf792280f136",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-29",
+      "date_kind": "published",
+      "title_zh": "PaperCut发布紧急安全更新，修复7项漏洞，其中部分已遭攻击者利用",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -340,8 +352,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
   }
