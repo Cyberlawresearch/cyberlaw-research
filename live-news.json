@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T22:23:01.760734+00:00",
+  "checked_at": "2026-12-30T23:24:20.517118+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "3fee2b81669429e6ae3d",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-30T17:47:28-05:00",
+      "date_kind": "published",
+      "title_zh": "媒体称美国NSA确认ECC、DSA及Diffie-Hellman密码技术存在安全弱点",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "6e6066bdab6cfdb0f3e2",
       "title": "Rhode Island cancels New Year court dates after cyberattack",
@@ -275,18 +287,6 @@
       "published_at": "2026-12-29T04:16:32-05:00",
       "date_kind": "published",
       "title_zh": "美国CISA确认SonicWall身份验证绕过漏洞已遭利用",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "4366badecf792280f136",
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-29",
-      "date_kind": "published",
-      "title_zh": "PaperCut发布紧急安全更新，修复7项漏洞，其中部分已遭攻击者利用",
       "translation_model": "assistant-zh-v1"
     },
     {
