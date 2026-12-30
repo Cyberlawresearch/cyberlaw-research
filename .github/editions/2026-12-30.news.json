@@ -3,10 +3,10 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-30-tech-law-brief.html",
-  "updated_at": "2026-12-30T11:02:15.321Z",
-  "base_main_sha": "23bdad4ab0a002579fe164baecbab8019f837406",
+  "updated_at": "2026-12-30T23:03:05.673495+08:00",
+  "base_main_sha": "b424f782442901c89fa55bdda1c7f9d772e11198",
   "phase": "publishing",
-  "news_count": 23,
+  "news_count": 32,
   "items": [
     {
       "id": "research-item-1",
@@ -149,6 +149,57 @@
       "event_date_precision": "day",
       "deduplication": "对照12月23日至29日简报，未见同一新增事实。",
       "source_checked_at": "2026-12-30T19:00:00+08:00"
+    },
+    {
+      "id": "research-item-24",
+      "date": "2026-12-30",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "国家市场监管总局",
+      "title": "市场监管总局发布外卖平台补贴行为规范十条",
+      "original_title": "外卖补贴“十条”落地！平台不得强制商家骑手承担补贴成本",
+      "source_name": "央视新闻（中国新闻网转载）",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757499.shtml",
+      "fact": "12月30日，市场监管总局发布《外卖平台补贴行为规范十条》。规范要求平台不得以长期、大额补贴排除、限制市场竞争，不得利用平台规则、流量、算法等手段强制商户参与补贴或要求商户、骑手承担补贴成本，并要求在活动开展前七日公示主要补贴规则。平台可在活动前后公开自评报告，接受社会监督。",
+      "legal_status": "正式发布的监管规范",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "当日晚间新发布文件，与本期京沪平台个案处罚不同。",
+      "source_checked_at": "2026-12-30T23:03:05.673495+08:00"
+    },
+    {
+      "id": "research-item-25",
+      "date": "2026-12-30",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "海南省互联网信息办公室",
+      "title": "海南网信部门通报20款应用程序个人信息违规并责令限期整改",
+      "original_title": "海南20款App违法违规收集使用个人信息被责令限期整改",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757505.shtml",
+      "fact": "12月30日，海南省网信办通报第四季度对网络游戏、社交和实用工具类移动应用程序的个人信息保护检测结果。20款应用存在不同程度的非法获取、超范围收集或未明示收集用途等违规行为，相关运营单位被责令限期整改。网信部门将继续开展巡查监测、合规指导及整改复核。",
+      "legal_status": "监管通报及整改要求",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "当日晚间新发布，近7日未刊同一批次。",
+      "source_checked_at": "2026-12-30T23:03:05.673495+08:00"
+    },
+    {
+      "id": "research-item-26",
+      "date": "2026-12-30",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "上海市医学人工智能创新与应用促进中心等",
+      "title": "上海医学人工智能评测联盟启动虚拟验证工作组及风险监测平台升级",
+      "original_title": "2026浦江医学人工智能大会举行 医学人工智能评测联盟虚拟验证工作组成立",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757475.shtml",
+      "fact": "12月30日，浦江医学人工智能大会宣布成立医学人工智能评测联盟虚拟验证工作组，医院、药企和科研团队将联合开展虚拟医院及虚拟科研评测。升级后的上海市医学人工智能运行态势感知与安全风险轨迹监测平台贯通事前验证、事中监测和事后处置，院内识别异常后由市级平台衔接告警、整改和复测；同期发布中试基地医转服务平台。",
+      "legal_status": "行业评测及监测平台建设",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "当日晚间独立医疗评测进展，近7日未刊。",
+      "source_checked_at": "2026-12-30T23:03:05.673495+08:00"
     },
     {
       "id": "research-item-9",
@@ -407,6 +458,132 @@
       "event_date_precision": "day",
       "deduplication": "12月28日已刊事件，本条为正式恢复访问新进展。",
       "source_checked_at": "2026-12-30T11:02:15.321Z"
+    },
+    {
+      "id": "research-item-27",
+      "date": "2026-12-30",
+      "domestic": false,
+      "jurisdiction": "韩国",
+      "agency": "科学技术信息通信部",
+      "title": "韩国发布高影响人工智能可信性检测认证指南",
+      "original_title": "과기정통부, 기업의 자율적인 인공지능 신뢰성 확보를 위한 「고영향 인공지능 신뢰성 검·인증 활용안내서」 발간",
+      "source_name": "韩国政府政策简报",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796035",
+      "fact": "12月30日，韩国科学技术信息通信部发布高影响人工智能可信性检测认证指南，依据《人工智能基本法》第34条明确风险管理、结果说明、用户保护、人为管理监督及文档保存五类评测要求，区分开发者和使用者的角色，并列出申请、审查及结果确认流程。指南载有金融、招聘、医疗器械等六类试点评测案例，支持企业依第30条开展自愿检测认证。",
+      "legal_status": "正式发布指南，支持自愿检测认证",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与12月29日智能体信息安全管理认证现况及本期公共部门电话咨询指南不是同一事项。",
+      "source_checked_at": "2026-12-30T23:03:05.673495+08:00",
+      "supplementary_sources": [
+        {
+          "name": "发布附件：指南原文",
+          "url": "https://www.korea.kr/common/download.do?fileId=198621524&tblKey=GMN"
+        }
+      ]
+    },
+    {
+      "id": "research-item-28",
+      "date": "2026-12-29",
+      "domestic": false,
+      "jurisdiction": "韩国",
+      "agency": "科学技术信息通信部、韩国智能信息社会振兴院",
+      "title": "韩国发布人工智能数据建设与利用指南，纳入智能体数据及全过程质量管理",
+      "original_title": "성공적인 인공지능 전환을 위한 「인공지능 데이터 구축·활용 안내서」 발간",
+      "source_name": "韩国政府政策简报",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795748",
+      "fact": "12月29日，韩国科学技术信息通信部与智能信息社会振兴院发布人工智能数据建设与利用指南，将训练用数据、检索增强用数据及智能体任务流程、行为记录等数据分为三类，提供数据获取、加工、验证、利用的阶段性检查清单，并列出个人信息保护、著作权及偏差管理事项。指南还介绍将于2027年4月21日施行的《人工智能基本法》第15条之2所规定的训练数据综合提供系统。",
+      "legal_status": "正式发布实务指南",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与同日评测认证指南、此前个人信息处理指南对象不同。",
+      "source_checked_at": "2026-12-30T23:03:05.673495+08:00",
+      "supplementary_sources": [
+        {
+          "name": "正式发布材料",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620096&tblKey=GMN"
+        }
+      ]
+    },
+    {
+      "id": "research-item-29",
+      "date": "2026-12-29",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "Coinbase",
+      "title": "Coinbase公布自有资金损失估算约8750万美元",
+      "original_title": "Update on our December 25 2026 incident",
+      "source_name": "Coinbase官网",
+      "url": "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident",
+      "fact": "12月29日，Coinbase更新12月25日安全事件调查结果，称公司自有资金损失估计8750万美元，约相当于其9月末现金及现金等价物的1%。公司表示客户资金未受影响，未发生未经授权的系统访问，已阻止相关活动并修复问题，正与执法机关合作。此前外部研究者估计损失约8411万美元，公司当时未确认金额。",
+      "legal_status": "企业调查及损失新披露",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "12月29日简报第17条为企业初步确认及外部估算；本条为公司首次明确自身损失估算的新事实。",
+      "source_checked_at": "2026-12-30T23:03:05.673495+08:00"
+    },
+    {
+      "id": "research-item-30",
+      "date": "2026-12-28",
+      "domestic": false,
+      "jurisdiction": "乌兹别克斯坦",
+      "agency": "Group-IB",
+      "title": "安全研究机构披露智能体辅助网络入侵事件，涉及乌兹别克斯坦多行业",
+      "original_title": "CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours",
+      "source_name": "Group-IB研究报告",
+      "url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/",
+      "fact": "12月28日，网络安全机构Group-IB发布研究报告，披露10月发生的一起利用人工智能智能体辅助网络入侵的事件，涉及乌兹别克斯坦政府、金融和电信等行业。研究机构在取得的活动记录中发现37个系统的访问记录，其中一处后来被识别为诱捕系统，数字源自相关记录而非受影响机构逐一确认。研究还发现智能体对未经授权活动的限制存在不一致。",
+      "legal_status": "安全机构研究披露",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "12月28日原始报告为72小时内新披露，10月事件不作当日新发生；12月30日The Record报道补查，近7日未刊。",
+      "source_checked_at": "2026-12-30T23:03:05.673495+08:00",
+      "supplementary_sources": [
+        {
+          "name": "The Record报道",
+          "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"
+        }
+      ]
+    },
+    {
+      "id": "research-item-31",
+      "date": "2026-12-29",
+      "domestic": false,
+      "jurisdiction": "斯洛伐克",
+      "agency": "政府办公厅",
+      "title": "斯洛伐克政府办公厅确认网络攻击并暂时关闭部分服务",
+      "original_title": "Slovakia confirms cyberattack on government systems",
+      "source_name": "The Record",
+      "url": "https://therecord.media/slovakia-cyberattack-government-office",
+      "fact": "斯洛伐克政府办公厅12月29日晚确认，其信息系统遭受网络攻击，已预防性关闭部分服务并加强网络监测。办公厅表示面向公众的基本服务正常运行。截至12月30日报道时，办公厅网站仍显示维护状态，尚未公布受影响系统范围及攻击者身份。",
+      "legal_status": "政府确认安全事件",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "与此前其他欧洲政府部门事件不同，近7日未刊本次政府办公厅事件。",
+      "source_checked_at": "2026-12-30T23:03:05.673495+08:00",
+      "supplementary_sources": [
+        {
+          "name": "斯洛伐克通讯社报道",
+          "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026123000000191"
+        }
+      ]
+    },
+    {
+      "id": "research-item-32",
+      "date": "2026-12-29",
+      "domestic": false,
+      "jurisdiction": "澳大利亚",
+      "agency": "PaperCut",
+      "title": "PaperCut发布紧急安全更新，修复多项安全漏洞",
+      "original_title": "PaperCut NG/MF Security Bulletin (29 Dec 2026)",
+      "source_name": "PaperCut官方安全公告",
+      "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+      "fact": "12月29日，打印管理软件供应商PaperCut发布安全更新，公告列明七项安全问题，涉及多种操作系统中的相关产品。公司确认更新前曾发生少量针对面向互联网服务器的攻击，部分问题来自外部安全研究人员及人工智能辅助安全检测。12月30日更新的公告称，尚未确认新版发布后出现新一轮攻击，建议运营者尽快更新并检查安全状态。",
+      "legal_status": "厂商正式安全公告及修复",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "12月29日正式更新及30日状态更新，近7日未刊。",
+      "source_checked_at": "2026-12-30T23:03:05.673495+08:00"
     }
   ],
   "coverage": {
@@ -450,6 +627,36 @@
         "source": "南宁市商务局、五象新区",
         "entry_url": "https://www.chinanews.com.cn/aseaninfo/2026/12-30/10757212.shtml",
         "status": "checked_with_candidates"
+      },
+      {
+        "source": "央视新闻（中国新闻网转载）",
+        "entry_url": "https://www.chinanews.com.cn/sh/2026/12-30/10757499.shtml",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "外卖补贴“十条”落地！平台不得强制商家骑手承担补贴成本"
+        ],
+        "notes": "当日晚间新发布文件，与本期京沪平台个案处罚不同。"
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/sh/2026/12-30/10757505.shtml",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "海南20款App违法违规收集使用个人信息被责令限期整改"
+        ],
+        "notes": "当日晚间新发布，近7日未刊同一批次。"
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/jk/2026/12-30/10757475.shtml",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "2026浦江医学人工智能大会举行 医学人工智能评测联盟虚拟验证工作组成立"
+        ],
+        "notes": "当日晚间独立医疗评测进展，近7日未刊。"
       }
     ],
     "international_sources": [
@@ -527,11 +734,71 @@
         "source": "中国新闻网（企业直接回应）",
         "entry_url": "https://www.chinanews.com.cn/gj/2026/12-30/10757215.shtml",
         "status": "checked_with_candidates"
+      },
+      {
+        "source": "韩国政府政策简报",
+        "entry_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796035",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "과기정통부, 기업의 자율적인 인공지능 신뢰성 확보를 위한 「고영향 인공지능 신뢰성 검·인증 활용안내서」 발간"
+        ],
+        "notes": "与12月29日智能体信息安全管理认证现况及本期公共部门电话咨询指南不是同一事项。"
+      },
+      {
+        "source": "韩国政府政策简报",
+        "entry_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795748",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "성공적인 인공지능 전환을 위한 「인공지능 데이터 구축·활용 안내서」 발간"
+        ],
+        "notes": "与同日评测认证指南、此前个人信息处理指南对象不同。"
+      },
+      {
+        "source": "Coinbase官网",
+        "entry_url": "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "Update on our December 25 2026 incident"
+        ],
+        "notes": "12月29日简报第17条为企业初步确认及外部估算；本条为公司首次明确自身损失估算的新事实。"
+      },
+      {
+        "source": "Group-IB研究报告",
+        "entry_url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours"
+        ],
+        "notes": "12月28日原始报告为72小时内新披露，10月事件不作当日新发生；12月30日The Record报道补查，近7日未刊。"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/slovakia-cyberattack-government-office",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "Slovakia confirms cyberattack on government systems"
+        ],
+        "notes": "与此前其他欧洲政府部门事件不同，近7日未刊本次政府办公厅事件。"
+      },
+      {
+        "source": "PaperCut官方安全公告",
+        "entry_url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "PaperCut NG/MF Security Bulletin (29 Dec 2026)"
+        ],
+        "notes": "12月29日正式更新及30日状态更新，近7日未刊。"
       }
     ]
   },
   "next_actions": [
-    "正式正文及入口原子提交；部署及公开验收"
+    "晚间新增事实补刊原子提交，Pages部署及公开验收"
   ],
   "last_error": null,
   "publication": {
@@ -540,13 +807,13 @@
     "online_verified": null
   },
   "distribution": {
-    "domestic": 8,
-    "foreign": 15
+    "domestic": 11,
+    "foreign": 21
   },
   "mode": "fact_only",
   "analysis_pending": true,
-  "checked_at": "2026-12-30T19:03:18.575917+08:00",
-  "last_news_scan_at": "2026-12-30T19:03:18.575917+08:00",
+  "checked_at": "2026-12-30T23:03:05.673495+08:00",
+  "last_news_scan_at": "2026-12-30T23:03:05.673495+08:00",
   "actual_release_at": "2026-12-30T19:03:18.575917+08:00",
   "published_as_backfill": false,
   "checks": {
@@ -604,6 +871,36 @@
         "source": "南宁市商务局、五象新区",
         "entry_url": "https://www.chinanews.com.cn/aseaninfo/2026/12-30/10757212.shtml",
         "status": "checked_with_candidates"
+      },
+      {
+        "source": "央视新闻（中国新闻网转载）",
+        "entry_url": "https://www.chinanews.com.cn/sh/2026/12-30/10757499.shtml",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "外卖补贴“十条”落地！平台不得强制商家骑手承担补贴成本"
+        ],
+        "notes": "当日晚间新发布文件，与本期京沪平台个案处罚不同。"
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/sh/2026/12-30/10757505.shtml",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "海南20款App违法违规收集使用个人信息被责令限期整改"
+        ],
+        "notes": "当日晚间新发布，近7日未刊同一批次。"
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/jk/2026/12-30/10757475.shtml",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "2026浦江医学人工智能大会举行 医学人工智能评测联盟虚拟验证工作组成立"
+        ],
+        "notes": "当日晚间独立医疗评测进展，近7日未刊。"
       }
     ],
     "international_sources": [
@@ -681,9 +978,76 @@
         "source": "中国新闻网（企业直接回应）",
         "entry_url": "https://www.chinanews.com.cn/gj/2026/12-30/10757215.shtml",
         "status": "checked_with_candidates"
+      },
+      {
+        "source": "韩国政府政策简报",
+        "entry_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796035",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "과기정통부, 기업의 자율적인 인공지능 신뢰성 확보를 위한 「고영향 인공지능 신뢰성 검·인증 활용안내서」 발간"
+        ],
+        "notes": "与12月29日智能体信息安全管理认证现况及本期公共部门电话咨询指南不是同一事项。"
+      },
+      {
+        "source": "韩国政府政策简报",
+        "entry_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795748",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "성공적인 인공지능 전환을 위한 「인공지능 데이터 구축·활용 안내서」 발간"
+        ],
+        "notes": "与同日评测认证指南、此前个人信息处理指南对象不同。"
+      },
+      {
+        "source": "Coinbase官网",
+        "entry_url": "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "Update on our December 25 2026 incident"
+        ],
+        "notes": "12月29日简报第17条为企业初步确认及外部估算；本条为公司首次明确自身损失估算的新事实。"
+      },
+      {
+        "source": "Group-IB研究报告",
+        "entry_url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours"
+        ],
+        "notes": "12月28日原始报告为72小时内新披露，10月事件不作当日新发生；12月30日The Record报道补查，近7日未刊。"
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/slovakia-cyberattack-government-office",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "Slovakia confirms cyberattack on government systems"
+        ],
+        "notes": "与此前其他欧洲政府部门事件不同，近7日未刊本次政府办公厅事件。"
+      },
+      {
+        "source": "PaperCut官方安全公告",
+        "entry_url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+        "checked_at": "2026-12-30T23:03:05.673495+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "PaperCut NG/MF Security Bulletin (29 Dec 2026)"
+        ],
+        "notes": "12月29日正式更新及30日状态更新，近7日未刊。"
       }
     ],
     "notes": "全天实际巡查中外快讯及正式来源并按主题反查，复扫韩国政府、路透及中国新闻网；全国人大人工智能法草案尚无全文新进展，越南未发现核验合格新增。未完成全量部门与地方、各国监管机关独立审计，保留未完成项。"
   },
-  "body_sha256": "ff940c2c06e86b381a54349d3ab3b279aff04749b5421c0d3d8e7c35da9b347d"
+  "body_sha256": "579b2ba2b83c952ffee6b86e5ff7ca65ded3e6959db5f3e1ef8c302d580496f6",
+  "supplementary_release": {
+    "checked_at": "2026-12-30T23:03:05.673495+08:00",
+    "prior_news_count": 23,
+    "new_items": 9,
+    "reason": "23点巡检补入已核验晚间发布及72小时内此前遗漏的重要真实进展。已刊Coinbase为公司损失估算的新披露。保留原始发布时间、既有稳定锚点与前期正文。",
+    "source_audit": "晚间复核了中外实际正文、韩国两份政府新闻稿PDF及认证指南原文、PaperCut正式公告、Group-IB报告以及The Record报道；未完成全天全来源逐项复扫，不改变国内全面遗漏审计等既有false字段。"
+  }
 }
