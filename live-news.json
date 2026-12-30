@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T05:59:47.730845+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-30T06:18:07.116584+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
     {
-      "id": "1bf1df1009e84a557a91",
-      "title": "源头防范“幽灵店铺”！平台经济领域强制性国标发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757196.shtml",
+      "id": "677b4b2fefbdb05c4633",
+      "title": "南宁数字贸易创新发展大会引发热烈反响",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-30/10757212.shtml",
       "source": "中国新闻网",
       "source_id": "cns-scroll",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-30T13:39:32+08:00",
+      "category": "数据治理",
+      "published_at": "2026-12-30T13:58:53+08:00",
       "date_kind": "published"
     },
     {
@@ -56,16 +56,6 @@
       "date_kind": "published"
     },
     {
-      "id": "0d5acbcb9ec9d3c88832",
-      "title": "日本政府信息系统遭非法访问 约6.1万条个人信息疑泄露",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757047.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-30T10:11:03+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "019395659970339a13a6",
       "title": "美团：2027年为骑手提供更多社保补贴，减轻骑手参保负担",
       "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757031.shtml",
@@ -83,6 +73,16 @@
       "source_id": "cns-scroll",
       "category": "人工智能治理",
       "published_at": "2026-12-30T09:24:22+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "c56ea9af14284bda347e",
+      "title": "国家高等教育智慧教育平台2.0正式发布",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-30/10756961.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-30T07:26:22+08:00",
       "date_kind": "published"
     },
     {
@@ -158,16 +158,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "f1b4936fcbbad5c8f66f",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-29T04:16:32-05:00",
-      "date_kind": "published"
-    },
-    {
       "id": "20719502430677a89b8d",
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
       "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
@@ -204,16 +194,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "107c36ddee9dc6cb5720",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-28T22:30:28+00:00",
-      "date_kind": "published"
-    },
-    {
       "id": "50bfb3efa26d49f89b30",
       "title": "Megaspeed now faces criminal charges in Singapore",
       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
@@ -238,16 +218,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "abf52307807800cb4029",
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-28T19:08:14+00:00",
-      "date_kind": "published"
-    },
-    {
       "id": "9bcaf571f7b7e7c42ce7",
       "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
       "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
@@ -270,16 +240,6 @@
       "date_kind": "published",
       "title_zh": "法国Mistral AI披露安全事件，建议受影响用户更新访问凭据",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "752047f3aa227d57ae25",
-      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-28T15:00:00+00:00",
-      "date_kind": "published"
     },
     {
       "id": "dd47c738f7add23d5446",
@@ -340,13 +300,61 @@
       "date_kind": "published",
       "title_zh": "Coinbase确认圣诞节发生网络安全事件，外部研究人员估计约8400万美元加密货币被盗",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "88d1867898fb0b68bf27",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-28",
+      "date_kind": "published",
+      "title_zh": "HaloPSA确认自托管系统遭漏洞利用，建议相关客户暂停服务并修复",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "30bce7bad3c21c42ea7d",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "芯片与算力",
+      "published_at": "2026-12-27T22:15:00+00:00",
+      "date_kind": "published",
+      "title_zh": "特朗普向共和党议员警告称，芯片出口管制法案将使台海冲突不可避免",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "5677e413727ce4aacd08",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-27T11:32:00-08:00",
+      "date_kind": "published",
+      "title_zh": "谷歌开始部署Gemini密码安全保护措施，拟限制利用模型削弱密码技术安全性的行为",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "453f653d636630a75f00",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "网络安全",
+      "published_at": "2026-12-27T17:18:49+00:00",
+      "date_kind": "published",
+      "title_zh": "英国沃达丰确认遭网络攻击，部分客户信息被访问",
+      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
     "english": 22,
-    "translated": 18,
-    "pending": 4,
+    "translated": 22,
+    "pending": 0,
     "error": null
   }
 }
