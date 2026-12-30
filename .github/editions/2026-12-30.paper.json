@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-30",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-30-pesch-llm-administrative-decision-making.html",
+  "target_path": "articles/2026-12-30-pesch-llm-administrative-decision-making.html",
+  "checked_at": "2026-12-30T20:03:35.808583+08:00",
+  "base_main_sha": "5aa973b7439d445fe4638462ffce0b76af5ac459",
+  "selection": "Potentials and Challenges of Large Language Models (LLMs) in the Context of Administrative Decision-Making",
+  "source_urls": [
+    "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/article/potentials-and-challenges-of-large-language-models-llms-in-the-context-of-administrative-decisionmaking/EAE8564B67B49B1D77E948E058935060",
+    "https://doi.org/10.1017/err.2024.99",
+    "https://www.gesetze-im-internet.de/vwvfg/__24.html",
+    "https://www.gesetze-im-internet.de/vwvfg/__39.html",
+    "https://scholarlypublications.universiteitleiden.nl/handle/1887/3439725?m=9940749750602711&rep=01"
+  ],
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "body_sha256": "22631749be8abcbf07d5844fb625b9876c288e1ab6b1f3da4704fd196b4f8cb9",
+  "sections": 9,
+  "prose_length": 4230,
+  "history_scope": "完整历史索引、正文、核验记录检索论文原题、作者，未发现同篇。",
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "versions": {
+    "full_text": "Cambridge Core正式出版全文，I–V章逐节阅读、原题作者、卷16专题第1期、76–95页、DOI核对。"
+  },
+  "bibliography": {
+    "type": "article",
+    "author": "Paulina Jo Pesch",
+    "originalTitle": "Potentials and Challenges of Large Language Models (LLMs) in the Context of Administrative Decision-Making",
+    "journal": "European Journal of Risk Regulation",
+    "year": "2025",
+    "volume": "16",
+    "issue": "1",
+    "pages": "76–95",
+    "doi": "10.1017/err.2024.99",
+    "url": "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/article/potentials-and-challenges-of-large-language-models-llms-in-the-context-of-administrative-decisionmaking/EAE8564B67B49B1D77E948E058935060",
+    "cnTitle": "行政决定中大语言模型的潜力与挑战"
+  },
+  "sources": [
+    "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/article/potentials-and-challenges-of-large-language-models-llms-in-the-context-of-administrative-decisionmaking/EAE8564B67B49B1D77E948E058935060",
+    "https://doi.org/10.1017/err.2024.99",
+    "https://www.gesetze-im-internet.de/vwvfg/__24.html",
+    "https://www.gesetze-im-internet.de/vwvfg/__39.html",
+    "https://scholarlypublications.universiteitleiden.nl/handle/1887/3439725?m=9940749750602711&rep=01"
+  ],
+  "related_reading": [],
+  "timeline": null
+}
