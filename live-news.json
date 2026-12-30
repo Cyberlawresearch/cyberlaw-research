@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T14:03:23.227225+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-30T15:25:26.031934+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "d5eb5a133887e65313e3",
+      "title": "香港金管局发布刊物协助金融业加强网络防卫韧性",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757585.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "网络安全",
+      "published_at": "2026-12-30T22:30:25+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "da4f0cdd5daa946394c9",
       "title": "Slovakia confirms cyberattack on government systems",
@@ -109,16 +119,6 @@
       "source_id": "cns-finance",
       "category": "平台与数字竞争",
       "published_at": "2026-12-30T16:50:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "2e37712744906ca12678",
-      "title": "施普林格·自然在网络安全事件后恢复科研内容访问",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757215.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "网络安全",
-      "published_at": "2026-12-30T15:32:19+08:00",
       "date_kind": "published"
     },
     {
