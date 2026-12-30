@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T15:25:26.031934+00:00",
+  "checked_at": "2026-12-30T17:28:44.980820+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "57c79ee1ef3be58aa47d",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-30T10:26:18-05:00",
+      "date_kind": "published",
+      "title_zh": "攻击者冒充IT技术支持，约80分钟内窃取某机构近44GB数据",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "d5eb5a133887e65313e3",
       "title": "香港金管局发布刊物协助金融业加强网络防卫韧性",
@@ -242,18 +254,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "384c237ec4143596b020",
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-29",
-      "date_kind": "published",
-      "title_zh": "红帽因网络安全事件暂停Ansible Galaxy开源软件资源平台服务，调查仍在进行",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "50bfb3efa26d49f89b30",
       "title": "Megaspeed now faces criminal charges in Singapore",
       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
@@ -336,24 +336,12 @@
       "date_kind": "published",
       "title_zh": "谷歌开始部署Gemini密码安全保护措施，拟限制利用模型削弱密码技术安全性的行为",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "453f653d636630a75f00",
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "网络安全",
-      "published_at": "2026-12-27T17:18:49+00:00",
-      "date_kind": "published",
-      "title_zh": "英国沃达丰确认遭网络攻击，部分客户信息被访问",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
