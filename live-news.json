@@ -1,10 +1,40 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T11:23:13.330646+00:00",
+  "checked_at": "2026-12-30T12:22:48.854385+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "8876681800a186b1f016",
+      "title": "海南20款App违法违规收集使用个人信息被责令限期整改",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757505.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-30T20:14:13+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "4942d7910836393011f1",
+      "title": "外卖补贴“十条”落地！平台不得强制商家骑手承担补贴成本",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757499.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "平台治理",
+      "published_at": "2026-12-30T20:01:04+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "d21ccb31ea863f307936",
+      "title": "2026浦江医学人工智能大会举行 医学人工智能评测联盟虚拟验证工作组成立",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757475.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "人工智能治理",
+      "published_at": "2026-12-30T19:55:49+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "38c10484c99c24e12630",
       "title": "天津市量子科技产业联盟成立 量子密码服务平台同步发布",
@@ -56,34 +86,16 @@
       "date_kind": "published"
     },
     {
-      "id": "c915713f7062a6689a93",
-      "title": "市场监管总局开展信用监管数据回流试点 助力优化营商环境",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757266.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "数据治理",
-      "published_at": "2026-12-30T15:26:31+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "1e6781264a93431bd050",
-      "title": "2027年元旦、春节将至 京津冀三地市场监管部门发布广告合规提示",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757220.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-30T15:26:00+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "1bf1df1009e84a557a91",
-      "title": "源头防范“幽灵店铺”！平台经济领域强制性国标发布",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757196.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "平台治理",
-      "published_at": "2026-12-30T13:39:32+08:00",
-      "date_kind": "published"
+      "id": "e302be09ecac19b06e7d",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-30",
+      "date_kind": "published",
+      "title_zh": "Coinbase估算安全事件造成公司自有资金损失8750万美元，确认客户资金未受影响",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "78b87d37d63a4c3a42ef",
@@ -290,30 +302,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "1601dee3a8acf9776bf4",
-      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
-      "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-28",
-      "date_kind": "published",
-      "title_zh": "Coinbase确认圣诞节发生网络安全事件，外部研究人员估计约8400万美元加密货币被盗",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "88d1867898fb0b68bf27",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-28",
-      "date_kind": "published",
-      "title_zh": "HaloPSA确认自托管系统遭漏洞利用，建议相关客户暂停服务并修复",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "30bce7bad3c21c42ea7d",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -352,8 +340,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 22,
-    "translated": 22,
+    "english": 21,
+    "translated": 21,
     "pending": 0,
     "error": null
   }
