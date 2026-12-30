@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "base_main_sha": "979a2416824798b1aef88b2ea5b11c21c8ac17c0",
-  "phase": "publication_ready",
+  "phase": "published",
   "publication_ready": true,
   "items": [
     {
@@ -163,7 +163,15 @@
     "links": "9/9实际HTTP200；公报、法规、韩国附件、墨西哥正文已读"
   },
   "last_error": null,
-  "next_actions": [
-    "发布正文、首页和归档，核实Pages"
-  ]
+  "next_actions": [],
+  "publication_attempt": {
+    "main_sha": "23c37552d5f9e55d66032869e112785acc0a68f0",
+    "pages_run": 52651049318,
+    "status": "success",
+    "checked_at": "2026-12-30T09:10:10+08:00",
+    "public_cards": 7,
+    "archive_rows": 113,
+    "source_links": 9,
+    "notes": "9/9原文曾HTTP200；发布后DOM九条链接一致，八条HTTP200，EUR-Lex偶发202空响应，已此前打开完整官方正文并直连200。"
+  }
 }
