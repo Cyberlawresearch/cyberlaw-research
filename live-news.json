@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T20:41:23.698196+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-30T22:23:01.760734+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
     {
       "id": "6e6066bdab6cfdb0f3e2",
@@ -15,6 +15,30 @@
       "published_at": "2026-12-30T19:58:13.810000+00:00",
       "date_kind": "published",
       "title_zh": "美国罗得岛州司法系统遭网络攻击，多类法院庭期暂停至1月6日",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "88e0589642fb38261231",
+      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+      "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-30T18:38:11.738000+00:00",
+      "date_kind": "published",
+      "title_zh": "新加坡遭遇多起网络攻击，艾滋病防治机构披露勒索要求",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "629a24309f39db1d19bb",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-30T11:31:42-05:00",
+      "date_kind": "published",
+      "title_zh": "公主邮轮客户遭遇利用真实预订信息的钓鱼邮件",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -266,18 +290,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "20719502430677a89b8d",
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-29",
-      "date_kind": "published",
-      "title_zh": "美国怀俄明州因接连遭遇网络攻击宣布进入紧急状态",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "50bfb3efa26d49f89b30",
       "title": "Megaspeed now faces criminal charges in Singapore",
       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
@@ -302,18 +314,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "9bcaf571f7b7e7c42ce7",
-      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
-      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-28T17:15:00+00:00",
-      "date_kind": "published",
-      "title_zh": "德国汉堡黑客大会遭网络攻击，与会者收到虚假安全警告",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "253932536ab08d3385e1",
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -324,24 +324,12 @@
       "date_kind": "published",
       "title_zh": "美国CISA将三项已知遭利用漏洞新增至目录",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "30bce7bad3c21c42ea7d",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-27T22:15:00+00:00",
-      "date_kind": "published",
-      "title_zh": "特朗普向共和党议员警告称，芯片出口管制法案将使台海冲突不可避免",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 20,
+    "translated": 20,
     "pending": 0,
     "error": null
   }
