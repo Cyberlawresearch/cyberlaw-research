@@ -1,10 +1,34 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T12:22:48.854385+00:00",
+  "checked_at": "2026-12-30T13:19:28.783846+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "8a4f9e74489c32c186fd",
+      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-30T12:59:09.022000+00:00",
+      "date_kind": "published",
+      "title_zh": "安全研究机构称乌兹别克斯坦数十个系统遭AI智能体辅助入侵",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "3adb4cae8fc3e5631508",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-30T07:51:52-05:00",
+      "date_kind": "published",
+      "title_zh": "Linux glibc库发现存在26年之久的本地提权漏洞，影响主流发行版",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "8876681800a186b1f016",
       "title": "海南20款App违法违规收集使用个人信息被责令限期整改",
@@ -33,6 +57,16 @@
       "source_id": "cns-scroll",
       "category": "人工智能治理",
       "published_at": "2026-12-30T19:55:49+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "d6132cbad1018380e7f1",
+      "title": "中国支付清算协会回应黑客借AI攻击：企业端财务系统遭零星攻击",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757449.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "网络安全",
+      "published_at": "2026-12-30T19:25:56+08:00",
       "date_kind": "published"
     },
     {
@@ -73,16 +107,6 @@
       "source_id": "cns-world",
       "category": "网络安全",
       "published_at": "2026-12-30T15:32:19+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "89fae1652e2aa1455037",
-      "title": "马斯克、扎克伯格等五大AI公司CEO将赴美国国会作证",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757286.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "人工智能治理",
-      "published_at": "2026-12-30T15:29:49+08:00",
       "date_kind": "published"
     },
     {
@@ -254,18 +278,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "253a7835f2b990457fa3",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "人工智能治理",
-      "published_at": "2026-12-28T10:45:22-05:00",
-      "date_kind": "published",
-      "title_zh": "法国Mistral AI披露安全事件，建议受影响用户更新访问凭据",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
       "id": "dd47c738f7add23d5446",
       "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
       "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
@@ -340,8 +352,8 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
-    "translated": 21,
+    "english": 22,
+    "translated": 22,
     "pending": 0,
     "error": null
   }
