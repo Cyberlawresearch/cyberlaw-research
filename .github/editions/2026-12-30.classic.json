@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-30",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-30-tocqueville-old-regime-revolution.html",
+  "target_path": "articles/2026-12-30-tocqueville-old-regime-revolution.html",
+  "checked_at": "2026-12-30T20:00:46.837956+08:00",
+  "base_main_sha": "63c8a692fb9fd5c330c88d674d8c897f14dd2877",
+  "selection": "L'Ancien Régime et la Révolution",
+  "source_urls": [
+    "https://www.gutenberg.org/ebooks/54339",
+    "https://www.gutenberg.org/files/54339/54339-h/54339-h.htm",
+    "https://www.gutenberg.org/ebooks/54187",
+    "https://www.persee.fr/doc/ahess_0395-2649_1970_num_25_2_422226?pageId=T1_435",
+    "https://doi.org/10.1017/S1479244307001515"
+  ],
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "body_sha256": "ee15c8dbc86c6e1314c071d2ec1da34dfd1f1edef0d552bdf0f5ed998c7b8d2d",
+  "sections": 24,
+  "prose_length": 8436,
+  "history_scope": "完整历史列表、历史正文与核验记录按原题及中文标题检索，没有同书。",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "book": {
+    "author": "Alexis de Tocqueville",
+    "original_title": "L'Ancien Régime et la Révolution",
+    "publisher": "Michel Lévy frères",
+    "year": 1856,
+    "edition": "1856年法文第二版；参照1888年Henry Reeve英译第三版",
+    "title_zh": "旧制度与大革命",
+    "text_used": "古腾堡法文完整文本702024字节；1888年Reeve英译本866786字节用于比对。"
+  },
+  "original_verification": "法文第二版扉页及三卷5、12、8章目录和章节开头、中段、结尾及附录、作者注释核对；第二卷第11章由原文和英译本参照核验。",
+  "critics": [
+    {
+      "name": "François Furet",
+      "work": "Tocqueville est-il un historien de la Révolution française ? (1970), 434–451",
+      "url": "https://www.persee.fr/doc/ahess_0395-2649_1970_num_25_2_422226?pageId=T1_435",
+      "scope": "问题导向及原因层次；第435页质疑第二卷农民研究首尾分置。"
+    },
+    {
+      "name": "Annelien de Dijn",
+      "work": "The Intellectual Origins of Tocqueville’s L’Ancien Régime et la Révolution (2008), 1–25",
+      "url": "https://doi.org/10.1017/S1479244307001515",
+      "scope": "公开摘要论证正统主义中央集权批评与托克维尔语言相似，直接影响难确定。"
+    }
+  ]
+}
