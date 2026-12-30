@@ -1,8 +1,8 @@
 {
   "date": "2026-12-30",
   "base_main_sha": "979a2416824798b1aef88b2ea5b11c21c8ac17c0",
-  "phase": "fact_checked",
-  "publication_ready": false,
+  "phase": "publication_ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "sg-megaspeed-charged",
@@ -157,10 +157,13 @@
     "CA": "CBSA",
     "AU": "ATRC",
     "IN": "DGTR 列表日期异常，逐件核验",
-    "CN": "商务部与海关单一窗口"
+    "CN": "商务部与海关单一窗口",
+    "terminal_scan": "12月30日北京时间约09:00，终扫中外主管机关、S6088最新正式状态仍为12月21日送总统；未发现新签署/成法原件。印度列表日期为动态错误，实际附件为2025，未采纳。",
+    "dedup": "12月23—29日七期逐项比对；Megaspeed正式起诉和光伏正式刊登为新增程序阶段",
+    "links": "9/9实际HTTP200；公报、法规、韩国附件、墨西哥正文已读"
   },
   "last_error": null,
   "next_actions": [
-    "逐一检查来源链接、正文去重及终扫"
+    "发布正文、首页和归档，核实Pages"
   ]
 }
