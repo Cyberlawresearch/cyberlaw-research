@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-31",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-31-bakos-marotta-wurgler-fine-print.html",
+  "target_path": "articles/2026-12-31-bakos-marotta-wurgler-fine-print.html",
+  "checked_at": "2026-12-31T20:06:14.193115+08:00",
+  "base_main_sha": "084c1e99578e3127e009638578ada6125fa6f62b",
+  "selection": "Does Anyone Read the Fine Print? Consumer Attention to Standard-Form Contracts",
+  "source_urls": [
+    "https://www.law.nyu.edu/sites/default/files/upload_documents/Reunion-2017-Class%20IV-CLE-Packet.pdf",
+    "https://www.journals.uchicago.edu/doi/full/10.1086/674424",
+    "https://chicagounbound.uchicago.edu/jls/vol43/iss1/2/"
+  ],
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "body_sha256": "d46e4f8d0c9d61158c07fecc503621009b8af9fc49eaa48f526a711ef0fa723a",
+  "sections": 9,
+  "prose_length": 4134,
+  "history_scope": "完整历史精读索引及历史核验记录检索原题、作者与主题，未发现同篇。",
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "versions": {
+    "full_text": "NYU法学院2017课程材料所收正式期刊全文（原印页1–35）；第1至6节、表3至5、维护成本校准和结论核对，区分2009年工作论文。"
+  },
+  "bibliography": {
+    "type": "article",
+    "author": "Yannis Bakos; Florencia Marotta-Wurgler; David R. Trossen",
+    "originalTitle": "Does Anyone Read the Fine Print? Consumer Attention to Standard-Form Contracts",
+    "journal": "The Journal of Legal Studies",
+    "year": "2014",
+    "volume": "43",
+    "issue": "1",
+    "pages": "1–35",
+    "doi": "10.1086/674424",
+    "url": "https://www.journals.uchicago.edu/doi/full/10.1086/674424",
+    "cnTitle": "有人读格式合同中的小字条款吗？消费者对格式合同的关注"
+  },
+  "sources": [
+    "https://www.law.nyu.edu/sites/default/files/upload_documents/Reunion-2017-Class%20IV-CLE-Packet.pdf",
+    "https://www.journals.uchicago.edu/doi/full/10.1086/674424",
+    "https://chicagounbound.uchicago.edu/jls/vol43/iss1/2/"
+  ],
+  "related_reading": [
+    {
+      "path": "articles/2026-12-23-lemley-terms-of-use.html",
+      "reason": "同一网络格式合同的成立、条款公平性及信息披露争点。"
+    }
+  ],
+  "timeline": null
+}
