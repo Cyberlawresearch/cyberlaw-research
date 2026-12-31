@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T11:16:59.965916+00:00",
+  "checked_at": "2026-12-31T12:22:47.072854+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "8124830261758b37983d",
+      "title": "分阶段开放应用场景 成都大力促进智能网联汽车发展",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758172.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-31T20:17:33+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "92742fb3e948c9e402e1",
       "title": "国家发展改革委：深化广州南沙与粤港澳全面合作",
@@ -73,16 +83,6 @@
       "source_id": "cns-finance",
       "category": "人工智能治理",
       "published_at": "2026-12-31T15:19:05+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "0ef9017c19b806d7e93d",
-      "title": "虚假汽车召回短信暗藏陷阱 多地车主接连中招",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-31/10757899.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-law",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-31T14:14:00+08:00",
       "date_kind": "published"
     },
     {
@@ -312,24 +312,12 @@
       "date_kind": "published",
       "title_zh": "新加坡正式起诉Megaspeed，指控其涉嫌非法转移搭载英伟达芯片的服务器",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "253932536ab08d3385e1",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "source": "美国CISA",
-      "source_id": "cisa-alerts",
-      "category": "网络安全",
-      "published_at": "2026-12-28T12:00:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国CISA将三项已知遭利用漏洞新增至目录",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 20,
-    "translated": 20,
+    "english": 19,
+    "translated": 19,
     "pending": 0,
     "error": null
   }
