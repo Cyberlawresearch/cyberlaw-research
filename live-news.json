@@ -6,16 +6,6 @@
   "sources_failed": 2,
   "items": [
     {
-      "id": "b93fcdb916154a45a93d",
-      "title": "财经老王丨“最严”芯片禁令？损人害己！",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758011.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "芯片与算力",
-      "published_at": "2026-12-31T17:05:15+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "4bb0f3a065292e68d3c9",
       "title": "南昌红谷滩算力券开放申领 企业最高可获50万元支持",
       "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757945.shtml",
@@ -46,16 +36,6 @@
       "date_kind": "published"
     },
     {
-      "id": "65cbb4ea3cf26e5cca33",
-      "title": "美出口管制法案损人害己",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757913.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "芯片与算力",
-      "published_at": "2026-12-31T14:35:22+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "0ef9017c19b806d7e93d",
       "title": "虚假汽车召回短信暗藏陷阱 多地车主接连中招",
       "url": "https://www.chinanews.com.cn/fz/2026/12-31/10757899.shtml",
@@ -83,6 +63,26 @@
       "source_id": "cns-scroll",
       "category": "个人信息与数据",
       "published_at": "2026-12-31T13:40:28+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "7beeb76234e5ba5e2c9c",
+      "title": "事关儿童手表安全 这一强制性国家标准发布",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757802.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-31T11:16:45+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "0fc8c01696a9bda02518",
+      "title": "近半数受访青年担心App年度报告泄露或滥用个人数据",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757672.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-31T09:04:37+08:00",
       "date_kind": "published"
     },
     {
@@ -302,16 +302,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "107c36ddee9dc6cb5720",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-28T22:30:28+00:00",
-      "date_kind": "published"
-    },
-    {
       "id": "50bfb3efa26d49f89b30",
       "title": "Megaspeed now faces criminal charges in Singapore",
       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
@@ -338,9 +328,9 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
+    "english": 20,
     "translated": 20,
-    "pending": 1,
+    "pending": 0,
     "error": null
   }
 }
