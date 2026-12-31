@@ -3,8 +3,8 @@
   "column": "brief",
   "state": "verified",
   "page": "articles/2026-12-31-tech-law-brief.html",
-  "updated_at": "2026-12-31T19:03:57.231170+08:00",
-  "base_main_sha": "b70ae4d7889c036d041abb137c4edb705a7a5610",
+  "updated_at": "2026-12-31T23:01:49.159933+08:00",
+  "base_main_sha": "dfa5f0218f575617c4689403dbf2e19824c091eb",
   "phase": "publishing",
   "items": [
     {
@@ -17,14 +17,15 @@
       "original_title": "三部金融领域重要法律完成制定修改",
       "source_name": "中国新闻网",
       "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757944.shtml",
-      "fact": "12月31日，全国人大常委会表决通过金融法、修订后的银行业监督管理法及关于修改中国人民银行法的决定，三者均自2027年4月1日起施行。新修订的银行业监督管理法强化穿透式监管、金融消费者权益保护和数字化监管；人民银行法修改进一步完善中央银行宏观审慎制度。两项监管法律此前已于12月28日进入相关审议程序，本次为正式通过。",
+      "fact": "12月31日，全国人大常委会表决通过金融法、修订后的银行业监督管理法及关于修改中国人民银行法的决定，三者均自2027年4月1日起施行。新修订的银行业监督管理法强化穿透式监管、金融消费者权益保护和数字化监管；人民银行法修改进一步完善中央银行宏观审慎制度。两项监管法律此前已于12月28日进入相关审议程序，本次为正式通过。新华社当晚受权发布的金融法正文进一步明确：第三十六条约束金融营销中的违法个人信息处理，第三十七条规定互联网金融产品和服务须同时遵守金融及互联网领域规范，第三十九条要求委托第三方机构订立书面合同并依法承担责任，第八十五条建立金融数据分类分级保护制度及涉及国家安全的金融数据处理活动审查机制。",
       "legal_status": "法律通过",
       "status": "verified",
       "event_date_precision": "day",
       "deduplication": "新增立法通过；对照12月24日至30日各期新闻标题、事件及来源。",
-      "source_checked_at": "2026-12-31T19:03:18.240175+08:00",
+      "source_checked_at": "2026-12-31T23:01:49.159933+08:00",
       "supplementary_sources": [
-        "https://www.chinanews.com.cn/gn/2026/12-28/10755799.shtml"
+        "https://www.chinanews.com.cn/gn/2026/12-28/10755799.shtml",
+        "https://www1.xinhuanet.com/politics/20261231/8268db30ddc64016a7bbed35a573a210/c.html"
       ]
     },
     {
@@ -381,12 +382,160 @@
       "event_date_precision": "day",
       "deduplication": "未见同一会议及统计；对照12月24日至30日各期新闻标题、事件及来源。",
       "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "国家发展改革委",
+      "title": "国家发展改革委印发南沙深化粤港澳合作规划，探索医疗数据互认互通",
+      "original_title": "关于印发《广州南沙深化粤港澳全面合作发展规划》的通知(发改区域〔2026〕1901号)",
+      "source_name": "国家发展改革委",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410976.html",
+      "fact": "12月31日，国家发展改革委公开经国务院同意、12月29日印发的《广州南沙深化粤港澳全面合作发展规划》。规划第十项要求在国家数据跨境安全管理制度框架内探索便利化举措，实施广东自贸试验区数据出境负面清单，与港澳合作打造跨境应用场景，探索医疗数据互认互通，并推进许可证件、资格资质等数据跨区域共享。上述互认互通属于探索任务，尚非已实施的一般性跨境许可。",
+      "legal_status": "规划印发并公开",
+      "supplementary_sources": [
+        "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/P020261231579380980803.pdf"
+      ],
+      "deduplication": "新公开规划，第十项原文核验；与此前大湾区单项试点不同。 已核对12月24日至31日主刊及历史核验记录。",
+      "id": "research-item-22",
+      "status": "verified",
+      "event_date_precision": "day",
+      "source_checked_at": "2026-12-31T23:01:49.159933+08:00"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "成都市",
+      "title": "成都公布智能网联汽车发展促进办法，明确数据管理和安全保障要求",
+      "original_title": "分阶段开放应用场景 成都大力促进智能网联汽车发展",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758172.shtml",
+      "fact": "12月31日，成都公布《成都市智能网联汽车发展促进办法》，2027年2月1日起施行。据报道，办法要求分阶段开放道路测试、示范应用等场景，统筹建设统一的智能网联汽车数据管理服务平台，推进数据跨平台互联互通。相关主体须开展安全风险防控、定期检查维护，建立网络安全、数据安全和个人信息保护制度；道路测试及示范运营还须依规投保。",
+      "legal_status": "办法公布，尚未施行",
+      "supplementary_sources": [
+        "https://m.jiemian.com/article/15511314.html"
+      ],
+      "deduplication": "当晚公布成都独立办法，非重庆城市治理条例或美国联网汽车法案。 已核对12月24日至31日主刊及历史核验记录。",
+      "id": "research-item-23",
+      "status": "verified",
+      "event_date_precision": "day",
+      "source_checked_at": "2026-12-31T23:01:49.159933+08:00"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "国家能源局、国家矿山安全监察局",
+      "title": "两部门公开新版煤矿智能化建设指南，要求强化智能安全防控",
+      "original_title": "国家能源局 国家矿山安全监察局关于印发《煤矿智能化建设指南（2026年）》的通知",
+      "source_name": "国家能源局",
+      "url": "https://www.nea.gov.cn/20261231/cda3e05a67194bb3b155c4559d5529cb/c.html",
+      "fact": "12月31日，国家能源局公开12月20日印发的《煤矿智能化建设指南（2026年）》（国能发煤炭〔2026〕115号），原2021年版同时废止。新版指南提出到2030年智能化煤矿产能占比达到75%以上，要求人工智能融入生产调度和安全防控，加强多灾害风险研判、危险岗位无人化及标准制修订。上述指标为建设目标，并非已经实现的比例。",
+      "legal_status": "技术建设指引公开",
+      "supplementary_sources": [
+        "https://www.nea.gov.cn/20261231/a60f1f7ef86740a1bbcd422acb4e9fa1/c.html"
+      ],
+      "deduplication": "12月31日首次公开新版指南，非既有试点项目。 已核对12月24日至31日主刊及历史核验记录。",
+      "id": "research-item-24",
+      "status": "verified",
+      "event_date_precision": "day",
+      "source_checked_at": "2026-12-31T23:01:49.159933+08:00"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "重庆市长寿区人民法院",
+      "title": "重庆长寿法院推出适老司法服务措施，保留电话预约和上门立案渠道",
+      "original_title": "重庆基层法院打造“长法银晖”品牌 破解老年人诉讼数字鸿沟",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758092.shtml",
+      "fact": "12月31日，重庆市长寿区人民法院公布面向老年人的适老化诉讼服务措施，设置专窗和专职导诉人员，开通电话预约专线，便利行动不便及居住偏远的老年人申请上门立案、就地调解和巡回审判。法院还通过庭前了解当事人情况、庭审中加强释明及判后答疑等做法，减少因数字服务和程序理解困难造成的诉讼障碍。",
+      "legal_status": "司法服务实践发布",
+      "deduplication": "新发布适老诉讼服务具体措施，非城市综合治理条例。 已核对12月24日至31日主刊及历史核验记录。",
+      "id": "research-item-25",
+      "status": "verified",
+      "event_date_precision": "day",
+      "source_checked_at": "2026-12-31T23:01:49.159933+08:00"
+    },
+    {
+      "date": "2026-12-30",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "北京法院",
+      "title": "汽车网络测评损害商品声誉案二审维持原判",
+      "original_title": "百万粉汽车博主损害小米汽车商誉，二审被判刑一年八个月，并处罚金十万元",
+      "source_name": "观察者网（澎湃号转载）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34818278",
+      "fact": "12月30日，据观察者网从北京司法机关获悉，汽车网络测评博主损害小米汽车商品声誉案二审维持一审刑事判决，即有期徒刑一年八个月，并处罚金十万元。据报道，一审认定被告人在制作碰撞测评视频时隐瞒重要事实、传播虚假测试结论，造成商品声誉严重受损。本案为网络测评活动中的具体刑事裁判，目前尚未查到公开二审裁判文书。",
+      "legal_status": "媒体报道二审维持原判",
+      "supplementary_sources": [
+        "https://www.jiemian.com/article/15509763.html"
+      ],
+      "deduplication": "新二审结果，非此前测评规范发布；不将规范本身作为刑罚依据。 已核对12月24日至31日主刊及历史核验记录。",
+      "id": "research-item-26",
+      "status": "verified",
+      "event_date_precision": "day",
+      "source_checked_at": "2026-12-31T23:01:49.159933+08:00"
+    },
+    {
+      "date": "2026-12-30",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "新泽西州州长办公室等五州州长",
+      "title": "美国五州州长提出前沿人工智能安全监管共同政策框架",
+      "original_title": "Governor Sherrill Announces Joint Effort on AI Safety with Other Governors",
+      "source_name": "新泽西州州长办公室",
+      "url": "https://www.nj.gov/governor/news/2026/approved/20261230a.shtml",
+      "fact": "12月30日，新泽西、宾夕法尼亚、特拉华、弗吉尼亚和马里兰五州州长宣布推动共同的前沿人工智能安全政策框架，提出及时报告紧迫安全风险、保护举报人、建立应急停止机制、追究严重损害责任、确保人类持续控制、发布前后独立安全测试和强化关键基础设施防护等主张。该框架是州际政策协调与立法倡议，目前不构成五州共同生效的法律。",
+      "legal_status": "州际政策倡议，非生效法规",
+      "deduplication": "12月30日五州共同宣布，区别于新泽西州12月17日单州框架。 已核对12月24日至31日主刊及历史核验记录。",
+      "id": "research-item-27",
+      "status": "verified",
+      "event_date_precision": "day",
+      "source_checked_at": "2026-12-31T23:01:49.159933+08:00"
+    },
+    {
+      "date": "2026-12-30",
+      "domestic": false,
+      "jurisdiction": "日本",
+      "agency": "马自达株式会社",
+      "title": "马自达披露认证系统安全事件，最多10831条员工等账号信息可能泄露",
+      "original_title": "当社システムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "source_name": "马自达株式会社公告",
+      "url": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261230a.pdf",
+      "fact": "12月30日，马自达披露内部认证系统遭未授权访问，涉及其集团、销售公司和供应商等人员的账号信息最多10831条（含重复）。潜在受影响数据包括姓名、邮箱和账户认证信息，不包括客户个人信息或信用卡信息。公司已采取隔离和账号保护措施，12月29日向日本个人信息保护委员会报告；部分业务系统暂停，尚未发现相关信息被滥用或二次损害。",
+      "legal_status": "企业披露潜在个人信息泄露",
+      "deduplication": "马自达独立披露，与TOKIUM及其他企业事件不同。 已核对12月24日至31日主刊及历史核验记录。",
+      "id": "research-item-28",
+      "status": "verified",
+      "event_date_precision": "day",
+      "source_checked_at": "2026-12-31T23:01:49.159933+08:00"
+    },
+    {
+      "date": "2026-12-30",
+      "domestic": false,
+      "jurisdiction": "日本",
+      "agency": "Bell少额短期保险公司",
+      "title": "日本Bell少额短期保险披露约9.6万人次个人信息可能泄露",
+      "original_title": "当社システムに対する不正アクセスの発生および個人情報漏えいのおそれに関するお詫びとお知らせ",
+      "source_name": "Bell少额短期保险公司公告",
+      "url": "https://www.bell-shotan.co.jp/wp/wp-content/uploads/2026/12/pressrelease_20261230.pdf",
+      "fact": "12月30日，日本Bell少额短期保险披露网上投保等业务系统遭未授权访问，约9.6万人次合同相关个人信息可能泄露（含重复），涉及姓名、联系方式、合同信息等，尚未确认健康告知及银行账户信息泄露。公司已停止相关网站，新投保暂由纸质申请受理，理赔及支付继续办理，并已向福冈财务支局等主管机关报告，拟自1月4日起陆续通知相关人员。",
+      "legal_status": "企业披露潜在个人信息泄露",
+      "deduplication": "本次为2026年12月新披露，非公司2025年4月既往事件。 已核对12月24日至31日主刊及历史核验记录。",
+      "id": "research-item-29",
+      "status": "verified",
+      "event_date_precision": "day",
+      "source_checked_at": "2026-12-31T23:01:49.159933+08:00"
     }
   ],
-  "news_count": 21,
+  "news_count": 29,
   "distribution": {
-    "domestic": 10,
-    "foreign": 11
+    "domestic": 15,
+    "foreign": 14
   },
   "coverage": {
     "domestic_sources": [
@@ -478,6 +627,60 @@
         "status": "checked_with_candidates",
         "candidate_titles": [
           "外交部回应美国签署联网汽车安全法案，反对泛化国家安全概念"
+        ]
+      },
+      {
+        "source": "国家发展改革委",
+        "entry_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410976.html",
+        "checked_at": "2026-12-31T23:01:49.159933+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "国家发展改革委印发南沙深化粤港澳合作规划，探索医疗数据互认互通"
+        ]
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/cj/2026/12-31/10758172.shtml",
+        "checked_at": "2026-12-31T23:01:49.159933+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "成都公布智能网联汽车发展促进办法，明确数据管理和安全保障要求"
+        ]
+      },
+      {
+        "source": "国家能源局",
+        "entry_url": "https://www.nea.gov.cn/20261231/cda3e05a67194bb3b155c4559d5529cb/c.html",
+        "checked_at": "2026-12-31T23:01:49.159933+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "两部门公开新版煤矿智能化建设指南，要求强化智能安全防控"
+        ]
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/gn/2026/12-31/10758092.shtml",
+        "checked_at": "2026-12-31T23:01:49.159933+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "重庆长寿法院推出适老司法服务措施，保留电话预约和上门立案渠道"
+        ]
+      },
+      {
+        "source": "观察者网（澎湃号转载）",
+        "entry_url": "https://www.thepaper.cn/newsDetail_forward_34818278",
+        "checked_at": "2026-12-31T23:01:49.159933+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "汽车网络测评损害商品声誉案二审维持原判"
+        ]
+      },
+      {
+        "source": "新华网受权发布",
+        "entry_url": "https://www1.xinhuanet.com/politics/20261231/8268db30ddc64016a7bbed35a573a210/c.html",
+        "checked_at": "2026-12-31T23:01:49.159933+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "金融法正式正文（补充原有新闻）"
         ]
       }
     ],
@@ -580,6 +783,33 @@
         "candidate_titles": [
           "意大利总理府召开网络安全会议，披露第四季度确认造成影响的网络事件显著增长"
         ]
+      },
+      {
+        "source": "新泽西州州长办公室",
+        "entry_url": "https://www.nj.gov/governor/news/2026/approved/20261230a.shtml",
+        "checked_at": "2026-12-31T23:01:49.159933+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "美国五州州长提出前沿人工智能安全监管共同政策框架"
+        ]
+      },
+      {
+        "source": "马自达株式会社公告",
+        "entry_url": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261230a.pdf",
+        "checked_at": "2026-12-31T23:01:49.159933+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "马自达披露认证系统安全事件，最多10831条员工等账号信息可能泄露"
+        ]
+      },
+      {
+        "source": "Bell少额短期保险公司公告",
+        "entry_url": "https://www.bell-shotan.co.jp/wp/wp-content/uploads/2026/12/pressrelease_20261230.pdf",
+        "checked_at": "2026-12-31T23:01:49.159933+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "日本Bell少额短期保险披露约9.6万人次个人信息可能泄露"
+        ]
       }
     ],
     "final_rescan": {
@@ -591,10 +821,20 @@
       "中央部门、标准评测和地方机关尚未逐一打开完成所有固定来源；部分官网及网页工具返回不可访问，使用中新网及官方公开材料复核已入选新闻。",
       "英国、日本、越南等进行了反向检索，日本经原文核验入选；英国和越南未确认合格新进展，各固定机构未完成完整逐站巡视。",
       "财经、科技、法治媒体已开展专题检索，未逐个遍历所有名单。"
-    ]
+    ],
+    "night_check": {
+      "checked_at": "2026-12-31T23:01:49.159933+08:00",
+      "summary": "复查实时快讯、国内政策和监管、新华社、国家发展改革委、能源局、网络测评二审报道，新泽西州政府及日本企业公告，日韩等主题检索。韩国PIPC近期两项已刊；美国芯片出口法案尚未确认生效；保留已有覆盖缺口，不重复旧闻。",
+      "sources": [
+        "https://www.chinanews.com.cn/scroll-news/2026/1231/news.shtml",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS074&mCode=D040010000",
+        "https://www.nea.gov.cn/",
+        "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
+      ]
+    }
   },
   "next_actions": [
-    "正式提交后核验Pages；继续补查未覆盖来源"
+    "当晚补刊提交后核验Pages；保留未完成的全量来源巡视。"
   ],
   "last_error": null,
   "publication": {
@@ -623,10 +863,29 @@
     "prior_background_checked": false,
     "background_outlook": false
   },
-  "last_news_scan_at": "2026-12-31T19:03:57.231170+08:00",
-  "checked_at": "2026-12-31T19:04:24.191673+08:00",
+  "last_news_scan_at": "2026-12-31T23:01:49.159933+08:00",
+  "checked_at": "2026-12-31T23:01:49.159933+08:00",
   "mode": "fact_only",
   "analysis_pending": true,
-  "body_sha256": "bf3783020101924ebe10ef4ce8b4bec2f23f8b3e2a4334dd07af8958e945b1f6",
-  "actual_release_at": null
+  "body_sha256": "0028c7a770d5b2bf68e7e4afc4d077dfb73110d176538669a13e939715cf0363",
+  "actual_release_at": "2026-12-31T19:12:07+08:00",
+  "supplement": {
+    "checked_at": "2026-12-31T23:01:49.159933+08:00",
+    "original_count": 21,
+    "added_count": 8,
+    "updated_existing_ids": [
+      "research-item-1"
+    ],
+    "new_ids": [
+      "research-item-22",
+      "research-item-23",
+      "research-item-24",
+      "research-item-25",
+      "research-item-26",
+      "research-item-27",
+      "research-item-28",
+      "research-item-29"
+    ],
+    "reason": "23点巡检发现新公开或当期遗漏重要事项；保留原21条锚点，当晚补入8条，并补充金融法正式全文条款。"
+  }
 }
