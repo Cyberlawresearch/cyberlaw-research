@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T06:22:54.369070+00:00",
+  "checked_at": "2026-12-31T07:18:56.591169+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "0ef9017c19b806d7e93d",
+      "title": "虚假汽车召回短信暗藏陷阱 多地车主接连中招",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-31/10757899.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-law",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-31T14:14:00+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "c9a43c64024a7d44be95",
       "title": "到2030年 我国智能化煤矿产能比例将达到75%以上",
@@ -182,16 +192,6 @@
       "date_kind": "published",
       "title_zh": "美国CISA将8项已知遭利用漏洞新增至目录",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "d21ccb31ea863f307936",
-      "title": "2026浦江医学人工智能大会举行 医学人工智能评测联盟虚拟验证工作组成立",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757475.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "人工智能治理",
-      "published_at": "2026-12-30T19:55:49+08:00",
-      "date_kind": "published"
     },
     {
       "id": "e302be09ecac19b06e7d",
