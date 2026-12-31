@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-30T23:24:20.517118+00:00",
+  "checked_at": "2026-12-31T01:21:46.652565+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "0fc8c01696a9bda02518",
+      "title": "近半数受访青年担心App年度报告泄露或滥用个人数据",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757672.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-31T09:04:37+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "3fee2b81669429e6ae3d",
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -14,7 +24,7 @@
       "category": "网络安全",
       "published_at": "2026-12-30T17:47:28-05:00",
       "date_kind": "published",
-      "title_zh": "媒体称美国NSA确认ECC、DSA及Diffie-Hellman密码技术存在安全弱点",
+      "title_zh": "美国五部门列明四类密码技术风险，建议优先加快向后量子密码迁移",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -181,16 +191,6 @@
       "source_id": "cns-world",
       "category": "网络安全",
       "published_at": "2026-12-30T17:11:45+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "ce9e8eb225725306749f",
-      "title": "京沪市场监管部门查办外卖平台不合理限制平台内经营者案",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757350.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-30T16:50:00+08:00",
       "date_kind": "published"
     },
     {
