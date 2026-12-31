@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T04:19:54.734804+00:00",
+  "checked_at": "2026-12-31T05:23:03.218594+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -206,6 +206,18 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "7ae91ba2d0667f8c8da9",
+      "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+      "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-30",
+      "date_kind": "published",
+      "title_zh": "美国多州公布Snap未成年人保护和解方案，拟支付3.37亿美元，尚待法院批准",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
       "id": "78b87d37d63a4c3a42ef",
       "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
       "url": "https://therecord.media/playstation-privacy-policy-ai",
@@ -299,18 +311,6 @@
       "published_at": "2026-12-28T13:24:00-08:00",
       "date_kind": "published",
       "title_zh": "新加坡正式起诉Megaspeed，指控其涉嫌非法转移搭载英伟达芯片的服务器",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "761fe952185b6e72ad91",
-      "title": "University of Arizona delays classes after cyberattack",
-      "url": "https://therecord.media/arizona-cyberattack-university-ai",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-28T19:15:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国亚利桑那大学遭网络攻击，冬季学期课程推迟",
       "translation_model": "assistant-zh-v1"
     },
     {
