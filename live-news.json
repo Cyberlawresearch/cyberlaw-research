@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T01:37:54.985552+00:00",
-  "sources_ok": 15,
+  "checked_at": "2026-12-31T02:21:42.681286+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
     {
       "id": "0fc8c01696a9bda02518",
@@ -164,6 +164,16 @@
       "date_kind": "published"
     },
     {
+      "id": "90eb6bfcd95ff754257a",
+      "title": "受权发布丨中华人民共和国反间谍法实施条例",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757481.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-30T19:46:01+08:00",
+      "date_kind": "published"
+    },
+    {
       "id": "d6132cbad1018380e7f1",
       "title": "中国支付清算协会回应黑客借AI攻击：企业端财务系统遭零星攻击",
       "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757449.shtml",
@@ -181,16 +191,6 @@
       "source_id": "cns-scroll",
       "category": "网络安全",
       "published_at": "2026-12-30T18:18:21+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "ec5717139535863dd664",
-      "title": "一个月5家银行遭网络攻击，印度强制要求各银行模拟20多种攻击和欺诈场景",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757402.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-world",
-      "category": "网络安全",
-      "published_at": "2026-12-30T17:11:45+08:00",
       "date_kind": "published"
     },
     {
@@ -290,16 +290,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "107c36ddee9dc6cb5720",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "人工智能治理",
-      "published_at": "2026-12-28T22:30:28+00:00",
-      "date_kind": "published"
-    },
-    {
       "id": "50bfb3efa26d49f89b30",
       "title": "Megaspeed now faces criminal charges in Singapore",
       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
@@ -338,9 +328,9 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 21,
+    "english": 20,
     "translated": 20,
-    "pending": 1,
+    "pending": 0,
     "error": null
   }
 }
