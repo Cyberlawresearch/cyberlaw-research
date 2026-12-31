@@ -3,9 +3,9 @@
   "column": "brief",
   "state": "draft",
   "page": "articles/2026-12-31-tech-law-brief.html",
-  "updated_at": "2026-12-31T19:00:56.434336+08:00",
+  "updated_at": "2026-12-31T19:03:57.231170+08:00",
   "base_main_sha": "b70ae4d7889c036d041abb137c4edb705a7a5610",
-  "phase": "research",
+  "phase": "final_review",
   "items": [
     {
       "id": "research-item-1",
@@ -22,7 +22,10 @@
       "status": "verified",
       "event_date_precision": "day",
       "deduplication": "新增立法通过；对照12月24日至30日各期新闻标题、事件及来源。",
-      "source_checked_at": "2026-12-31T19:00:56.434336+08:00"
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00",
+      "supplementary_sources": [
+        "https://www.chinanews.com.cn/gn/2026/12-28/10755799.shtml"
+      ]
     },
     {
       "id": "research-item-2",
@@ -39,7 +42,7 @@
       "status": "verified",
       "event_date_precision": "day",
       "deduplication": "未见同一公布事件；对照12月24日至30日各期新闻标题、事件及来源。",
-      "source_checked_at": "2026-12-31T19:00:56.434336+08:00"
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
     },
     {
       "id": "research-item-3",
@@ -56,7 +59,10 @@
       "status": "verified",
       "event_date_precision": "day",
       "deduplication": "未见同一发布事件；对照12月24日至30日各期新闻标题、事件及来源。",
-      "source_checked_at": "2026-12-31T19:00:56.434336+08:00"
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00",
+      "supplementary_sources": [
+        "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf"
+      ]
     },
     {
       "id": "research-item-4",
@@ -73,7 +79,7 @@
       "status": "verified",
       "event_date_precision": "day",
       "deduplication": "未见同一案件；对照12月24日至30日各期新闻标题、事件及来源。",
-      "source_checked_at": "2026-12-31T19:00:56.434336+08:00"
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
     },
     {
       "id": "research-item-5",
@@ -90,7 +96,7 @@
       "status": "verified",
       "event_date_precision": "day",
       "deduplication": "未见同一规章；对照12月24日至30日各期新闻标题、事件及来源。",
-      "source_checked_at": "2026-12-31T19:00:56.434336+08:00"
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
     },
     {
       "id": "research-item-6",
@@ -107,7 +113,10 @@
       "status": "verified",
       "event_date_precision": "day",
       "deduplication": "未见同一批次；对照12月24日至30日各期新闻标题、事件及来源。",
-      "source_checked_at": "2026-12-31T19:00:56.434336+08:00"
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00",
+      "supplementary_sources": [
+        "https://tradeinservices.mofcom.gov.cn/article/zcfb/zcfg/202612/202843.html"
+      ]
     },
     {
       "id": "research-item-7",
@@ -124,7 +133,10 @@
       "status": "verified",
       "event_date_precision": "day",
       "deduplication": "未见同一实施进展；对照12月24日至30日各期新闻标题、事件及来源。",
-      "source_checked_at": "2026-12-31T19:00:56.434336+08:00"
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00",
+      "supplementary_sources": [
+        "https://www.cqrd.gov.cn/web/article/1552367513343193088/web/content_1552367513343193088.html"
+      ]
     },
     {
       "id": "research-item-8",
@@ -141,98 +153,468 @@
       "status": "verified",
       "event_date_precision": "day",
       "deduplication": "未见同一实施安排；对照12月24日至30日各期新闻标题、事件及来源。",
-      "source_checked_at": "2026-12-31T19:00:56.434336+08:00"
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
+    },
+    {
+      "id": "research-item-9",
+      "date": "2026-12-31",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "南昌市红谷滩区",
+      "title": "南昌红谷滩区开放算力券和词元券申领，单家企业年度最高补贴50万元",
+      "original_title": "南昌红谷滩算力券开放申领 企业最高可获50万元支持",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757945.shtml",
+      "fact": "12月30日起，南昌红谷滩区开放算力券、词元券线上申领。年度支持额度共600万元，其中算力券200万元、词元券400万元，符合条件的企业可按实际支出最高获得10%的补贴，单家企业年度支持上限为50万元。企业可在指定服务专区完成认证、提交申请并采购相关资源。",
+      "legal_status": "地方扶持政策实施",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "未见同一地方项目；对照12月24日至30日各期新闻标题、事件及来源。",
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
+    },
+    {
+      "id": "research-item-10",
+      "date": "2026-12-31",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "外交部",
+      "title": "外交部回应美国签署联网汽车安全法案，反对泛化国家安全概念",
+      "original_title": "特朗普签署法案禁止中国汽车进入美国市场 中方坚决反对",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757946.shtml",
+      "fact": "12月31日，外交部发言人毛宁回应美国总统签署限制中国汽车进入美国市场的法案。美国国会此前通过的《2026年联网汽车安全法案》（H.R.8730）涉及与指定外国有关的车辆、联网软件和硬件，并规定限制及授权机制。中方表示坚决反对泛化国家安全概念、将经贸问题政治化，并将维护自身正当合法权益。",
+      "legal_status": "外交部正式回应",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "未见同一签署后回应；美国国会此前已通过；对照12月24日至30日各期新闻标题、事件及来源。",
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00",
+      "supplementary_sources": [
+        "https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm"
+      ]
+    },
+    {
+      "id": "research-item-11",
+      "date": "2026-12-30",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "国家安全局等五部门",
+      "title": "美国五部门联合提出加快四类公钥密码机制的抗量子迁移",
+      "original_title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
+      "source_name": "美国国家安全局",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "fact": "美国国家安全局等五部门发布12月2日联合声明的后续文件，针对部分传统公钥密码受到前沿人工智能研究进展影响的风险，提出加快迁移数字签名算法、已弃用的迪菲—赫尔曼机制、基于椭圆曲线配对的密码机制，以及部分素域椭圆曲线密码。声明建议对敏感信息和系统按风险优先迁移至NIST抗量子密码标准，并未宣布这些算法已被普遍实际破解。",
+      "legal_status": "联合风险提示",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "新增具体算法迁移建议；对照12月24日至30日各期新闻标题、事件及来源。",
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
+    },
+    {
+      "id": "research-item-12",
+      "date": "2026-12-30",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "纽约州等州总检察长",
+      "title": "美国多州与Snap达成拟议3.37亿美元和解，要求限制未成年人使用时长",
+      "original_title": "Attorney General James Secures $337 Million from Snap and Reforms to Protect Children on Snapchat",
+      "source_name": "纽约州总检察长办公室",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-337-million-snap-and-reforms-protect-children",
+      "fact": "纽约州等州总检察长宣布与Snap达成拟议和解，金额3.37亿美元，尚待法院批准。改革安排包括强化年龄核验、将未满18岁用户每日使用时间限制为90分钟（消息功能除外）、限制夜间浏览及通知，并提供退出算法推荐信息流的选项。相关条款旨在减少未成年人过度使用和有害内容风险。",
+      "legal_status": "拟议和解",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "未见同一和解；对照12月24日至30日各期新闻标题、事件及来源。",
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00",
+      "supplementary_sources": [
+        "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues"
+      ]
+    },
+    {
+      "id": "research-item-13",
+      "date": "2026-12-29",
+      "domestic": false,
+      "jurisdiction": "欧盟",
+      "agency": "欧洲议会、欧盟理事会",
+      "title": "欧盟公布法规扩大GDPR处理记录义务豁免范围",
+      "original_title": "Reglamento (UE) 2026/2835 del Parlamento Europeo y del Consejo, de 16 de diciembre de 2026, por el que se modifican los Reglamentos (UE) 2016/679, (UE) 2016/1036, (UE) 2016/1037, (UE) 2017/1129, (UE) 2023/1542 y (UE) 2024/573 en lo que respecta a la ampliación de determinadas medidas de atenuación disponibles para las pequeñas y medianas empresas a las pequeñas empresas de mediana capitalización y a otras medidas de simplificación.",
+      "source_name": "西班牙《国家官方公报》（欧盟法规文本）",
+      "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-82080",
+      "fact": "欧盟官方公报刊登第2026/2835号条例，自2027年1月18日起生效。条例修改GDPR第30条第5款，原则上对雇员不足1000人的企业或组织简化处理活动记录义务；特定处理活动可能对数据主体权利及自由产生高风险，或者属于依法必须任命数据保护官的核心活动时，仍应就相应活动保留处理记录。此次修改并非豁免企业遵守GDPR全部义务。",
+      "legal_status": "欧盟条例公布",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "未见同一公布事件；对照12月24日至30日各期新闻标题、事件及来源。",
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
+    },
+    {
+      "id": "research-item-14",
+      "date": "2026-12-30",
+      "domestic": false,
+      "jurisdiction": "意大利",
+      "agency": "个人数据保护局",
+      "title": "Meta撤回对意大利数据监管机构的诉讼，2500万欧元罚款可执行",
+      "original_title": "Meta, sanzione di 25 milioni di euro. Il Gruppo rinuncia al contenzioso col Garante Privacy",
+      "source_name": "意大利个人数据保护局",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10343332",
+      "fact": "意大利个人数据保护局宣布，Meta放弃继续挑战该局2024年第609号处罚决定，2500万欧元罚款因此可执行。监管机构此前认定，Meta在2022年意大利大选前通过Facebook和Instagram收集、保存和汇总选民数据，缺少充分法律依据和明确告知。此次进展是既有处罚进入执行阶段，并非新作出的罚款。",
+      "legal_status": "既有处罚执行",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "未见同一撤诉进展；对照12月24日至30日各期新闻标题、事件及来源。",
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
+    },
+    {
+      "id": "research-item-15",
+      "date": "2026-12-30",
+      "domestic": false,
+      "jurisdiction": "意大利",
+      "agency": "个人数据保护局",
+      "title": "意大利监管部门公布近两个月逾2800起数据泄露通知",
+      "original_title": "Impennata di data breach negli ultimi due mesi in Italia. Oltre 2.800 casi segnalati al Garante dal 1° novembre ad oggi",
+      "source_name": "意大利个人数据保护局",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10343681",
+      "fact": "意大利个人数据保护局披露，自11月1日起收到超过2500起通过官方在线服务报送的数据泄露通知，另外约300起通过未经许可的电子邮件渠道报送。不到两个月的通知数量已超过2025年全年，监管机构强调高风险泄露还应依法通知有关个人。此为报送统计，并非经核实的独立网络攻击次数。",
+      "legal_status": "监管统计",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "未见同一统计；对照12月24日至30日各期新闻标题、事件及来源。",
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
+    },
+    {
+      "id": "research-item-16",
+      "date": "2026-12-30",
+      "domestic": false,
+      "jurisdiction": "韩国",
+      "agency": "个人信息保护委员会",
+      "title": "韩国发布灾害情况下死者及家属信息处理指引",
+      "original_title": "재난 상황에서 사망자, 유족·제3자 정보의 안전한 처리기준 제시",
+      "source_name": "韩国个人信息保护委员会",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12775",
+      "fact": "韩国个人信息保护委员会发布灾害情况下死者、家属等信息保护和利用指南，对应急管理机构、媒体以及平台运营者提出信息最小化、保护隐私及安全处理等要求。死者信息原则上不属于现行个人信息保护法的适用对象，但与家属及第三方信息相关联时仍需保护。满足法定紧急条件且家属难以通知亲友时，平台可按请求提供死者账户中必要的联系人电话号码，相关信息仅供丧葬通知使用并及时删除。",
+      "legal_status": "监管指南",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "未见同一指南；对照12月24日至30日各期新闻标题、事件及来源。",
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
+    },
+    {
+      "id": "research-item-17",
+      "date": "2026-12-30",
+      "domestic": false,
+      "jurisdiction": "韩国",
+      "agency": "个人信息保护委员会",
+      "title": "韩国披露上半年个人信息保护纠正措施履行率达98.1%",
+      "original_title": "개인정보위, ’26년 상반기 시정조치 98% 이행 확인",
+      "source_name": "韩国个人信息保护委员会",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12774",
+      "fact": "韩国个人信息保护委员会公布上半年到期纠正措施和有关复查的履行结果，108项措施中106项已完成，履行率98.1%。委员会同时选取年度六项改进案例，涵盖安全措施和处理透明度等内容，并将继续检查尚未落实的措施。本次统计仅反映纳入复查的具体纠正措施，不代表全部个人信息处理者的合规率。",
+      "legal_status": "执法履行检查",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "未见同一检查结果；对照12月24日至30日各期新闻标题、事件及来源。",
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
+    },
+    {
+      "id": "research-item-18",
+      "date": "2026-12-30",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "罗得岛州司法系统",
+      "title": "罗得岛州司法系统遭网络攻击，部分法院庭期暂停至1月6日",
+      "original_title": "Rhode Island cancels New Year court dates after cyberattack",
+      "source_name": "The Record",
+      "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "fact": "罗得岛州司法部门通报网络攻击导致网站、邮件和电子立案等系统中断，州首席大法官发布命令，将五个法院的庭期暂停至2027年1月6日，交通裁判机构不在暂停范围内。法院仍处理紧急事项及涉及人身自由和公共安全的案件，网络事件调查和恢复工作正在进行。",
+      "legal_status": "司法系统事件及应急措施",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "未见同一事件；对照12月24日至30日各期新闻标题、事件及来源。",
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
+    },
+    {
+      "id": "research-item-19",
+      "date": "2026-12-30",
+      "domestic": false,
+      "jurisdiction": "新加坡",
+      "agency": "Action for AIDS Singapore",
+      "title": "新加坡艾滋病防治公益机构收到勒索要求，调查检测登记信息泄露风险",
+      "original_title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+      "source_name": "The Record",
+      "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+      "fact": "新加坡艾滋病防治公益机构Action for AIDS披露，匿名邮件声称获得其匿名检测及流动检测服务登记系统中的数据并提出勒索要求。该机构正与有关机关核查说法的真实性，并已开始向可能受影响的客户发出通知。目前尚未确认所涉数据范围，也未确认此次事件是否由人工智能辅助实施。",
+      "legal_status": "事件调查",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "未见同一机构事件；对照12月24日至30日各期新闻标题、事件及来源。",
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
+    },
+    {
+      "id": "research-item-20",
+      "date": "2026-12-30",
+      "domestic": false,
+      "jurisdiction": "日本",
+      "agency": "TOKIUM",
+      "title": "日本财务云服务商披露发票提交网站信息泄露，涉及约47万条供应商登记记录",
+      "original_title": "当社アップロードサイトへの不正アクセスによる情報漏洩に関するお詫びとお知らせ",
+      "source_name": "TOKIUM",
+      "url": "https://corp.tokium.jp/news/91-ei6pzav/",
+      "fact": "TOKIUM披露其发票上传网站遭未经授权访问，调查发现9月和12月两次事件，其中9月受影响的发票发送方登记记录估计约47万条，12月涉及19930条，记录可能包含重复企业或个人。受影响信息涉及企业名称及部分个人经营者姓名等，不包括发票文件本身和登录凭据。公司已修复相关问题并向个人信息保护委员会报告。",
+      "legal_status": "企业事件披露",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "未见同一事件；对照12月24日至30日各期新闻标题、事件及来源。",
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
+    },
+    {
+      "id": "research-item-21",
+      "date": "2026-12-30",
+      "domestic": false,
+      "jurisdiction": "意大利",
+      "agency": "总理府、国家网络安全局",
+      "title": "意大利总理府召开网络安全会议，披露第四季度确认造成影响的网络事件显著增长",
+      "original_title": "P.Chigi, quadro aggravato degli attacchi cyber, 101 solo nella settimana di Natale",
+      "source_name": "安莎通讯社",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/p.chigi-quadro-aggravato-degli-attacchi-cyber-101-solo-nella-settimana_1de82307-74c1-4acd-ae99-fed3686307de.html",
+      "fact": "意大利总理府召开网络安全会议，讨论公共、私人机构以及基本服务运营者近期遭遇的网络攻击和应加强的假期防护措施。政府公布10月1日至12月28日期间有1422起经确认造成影响的网络安全事件，上年同期为137起。该统计不同于数据保护机关收到的个人数据泄露通知。",
+      "legal_status": "政府会议及统计",
+      "status": "verified",
+      "event_date_precision": "day",
+      "deduplication": "未见同一会议及统计；对照12月24日至30日各期新闻标题、事件及来源。",
+      "source_checked_at": "2026-12-31T19:03:18.240175+08:00"
     }
   ],
-  "news_count": 8,
+  "news_count": 21,
   "distribution": {
-    "domestic": 8,
-    "foreign": 0
+    "domestic": 10,
+    "foreign": 11
   },
-  "coverage": [
-    {
-      "source_group": "国内来源逐项核验",
-      "source_name": "中国新闻网",
-      "entry_url": "https://www.chinanews.com.cn/cj/2026/12-31/10757944.shtml",
-      "checked_at": "2026-12-31T19:00:56.434336+08:00",
-      "status": "checked",
-      "notes": "法律通过"
+  "coverage": {
+    "domestic_sources": [
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/cj/2026/12-31/10757944.shtml",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "三部金融法律获表决通过，强化金融业数字化监管"
+        ]
+      },
+      {
+        "source": "新华社（中国新闻网转载）",
+        "entry_url": "https://www.chinanews.com.cn/gn/2026/12-30/10757481.shtml",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "国务院公布修订后的反间谍法实施条例，明确网络、数据及人工智能相关规定"
+        ]
+      },
+      {
+        "source": "香港金融管理局",
+        "entry_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "香港金管局发布金融业人工智能网络风险管理及防护实践指南"
+        ]
+      },
+      {
+        "source": "最高人民法院知识产权法庭",
+        "entry_url": "https://ipc.court.gov.cn/zh-cn/news/view-6410.html",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "最高法公布DABUS案裁判要旨，人工智能系统不能作为专利发明人"
+        ]
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/cj/2026/12-31/10757934.shtml",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "市场监管总局修订检验检测机构管理办法，明确电商平台资质核验责任"
+        ]
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/cj/2026/12-31/10757809.shtml",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "第八批自贸试验区改革经验获准推广，涉及向平台企业开放信用监管数据"
+        ]
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/sh/2026/12-31/10758024.shtml",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "重庆城市综合治理条例即将实施，规定数字化治理中心和智能诉求分拨"
+        ]
+      },
+      {
+        "source": "中国新闻网（央视新闻转载）",
+        "entry_url": "https://www.chinanews.com.cn/gn/2026/12-31/10757802.shtml",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "儿童手表安全强制性国家标准进入实施阶段"
+        ]
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/cj/2026/12-31/10757945.shtml",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "南昌红谷滩区开放算力券和词元券申领，单家企业年度最高补贴50万元"
+        ]
+      },
+      {
+        "source": "中国新闻网",
+        "entry_url": "https://www.chinanews.com.cn/gn/2026/12-31/10757946.shtml",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "外交部回应美国签署联网汽车安全法案，反对泛化国家安全概念"
+        ]
+      }
+    ],
+    "international_sources": [
+      {
+        "source": "美国国家安全局",
+        "entry_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "美国五部门联合提出加快四类公钥密码机制的抗量子迁移"
+        ]
+      },
+      {
+        "source": "纽约州总检察长办公室",
+        "entry_url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-337-million-snap-and-reforms-protect-children",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "美国多州与Snap达成拟议3.37亿美元和解，要求限制未成年人使用时长"
+        ]
+      },
+      {
+        "source": "西班牙《国家官方公报》（欧盟法规文本）",
+        "entry_url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-82080",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "欧盟公布法规扩大GDPR处理记录义务豁免范围"
+        ]
+      },
+      {
+        "source": "意大利个人数据保护局",
+        "entry_url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10343332",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "Meta撤回对意大利数据监管机构的诉讼，2500万欧元罚款可执行"
+        ]
+      },
+      {
+        "source": "意大利个人数据保护局",
+        "entry_url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10343681",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "意大利监管部门公布近两个月逾2800起数据泄露通知"
+        ]
+      },
+      {
+        "source": "韩国个人信息保护委员会",
+        "entry_url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12775",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "韩国发布灾害情况下死者及家属信息处理指引"
+        ]
+      },
+      {
+        "source": "韩国个人信息保护委员会",
+        "entry_url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12774",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "韩国披露上半年个人信息保护纠正措施履行率达98.1%"
+        ]
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "罗得岛州司法系统遭网络攻击，部分法院庭期暂停至1月6日"
+        ]
+      },
+      {
+        "source": "The Record",
+        "entry_url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "新加坡艾滋病防治公益机构收到勒索要求，调查检测登记信息泄露风险"
+        ]
+      },
+      {
+        "source": "TOKIUM",
+        "entry_url": "https://corp.tokium.jp/news/91-ei6pzav/",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "日本财务云服务商披露发票提交网站信息泄露，涉及约47万条供应商登记记录"
+        ]
+      },
+      {
+        "source": "安莎通讯社",
+        "entry_url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/p.chigi-quadro-aggravato-degli-attacchi-cyber-101-solo-nella-settimana_1de82307-74c1-4acd-ae99-fed3686307de.html",
+        "checked_at": "2026-12-31T19:03:18.240175+08:00",
+        "status": "checked_with_candidates",
+        "candidate_titles": [
+          "意大利总理府召开网络安全会议，披露第四季度确认造成影响的网络事件显著增长"
+        ]
+      }
+    ],
+    "final_rescan": {
+      "checked_at": "2026-12-31T19:03:57.231170+08:00",
+      "entry_url": "https://www.chinanews.com.cn/scroll-news/2026/1231/news.shtml",
+      "notes": "复查18时至19时中国新闻网及人大、网信、工信等主题检索；尚未检出人工智能法草案正式全文。有观点及旧事转载，未入选。"
     },
-    {
-      "source_group": "国内来源逐项核验",
-      "source_name": "新华社（中国新闻网转载）",
-      "entry_url": "https://www.chinanews.com.cn/gn/2026/12-30/10757481.shtml",
-      "checked_at": "2026-12-31T19:00:56.434336+08:00",
-      "status": "checked",
-      "notes": "行政法规公布"
-    },
-    {
-      "source_group": "国内来源逐项核验",
-      "source_name": "香港金融管理局",
-      "entry_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/",
-      "checked_at": "2026-12-31T19:00:56.434336+08:00",
-      "status": "checked",
-      "notes": "实践指南"
-    },
-    {
-      "source_group": "国内来源逐项核验",
-      "source_name": "最高人民法院知识产权法庭",
-      "entry_url": "https://ipc.court.gov.cn/zh-cn/news/view-6410.html",
-      "checked_at": "2026-12-31T19:00:56.434336+08:00",
-      "status": "checked",
-      "notes": "终审裁判要旨公布"
-    },
-    {
-      "source_group": "国内来源逐项核验",
-      "source_name": "中国新闻网",
-      "entry_url": "https://www.chinanews.com.cn/cj/2026/12-31/10757934.shtml",
-      "checked_at": "2026-12-31T19:00:56.434336+08:00",
-      "status": "checked",
-      "notes": "部门规章公布"
-    },
-    {
-      "source_group": "国内来源逐项核验",
-      "source_name": "中国新闻网",
-      "entry_url": "https://www.chinanews.com.cn/cj/2026/12-31/10757809.shtml",
-      "checked_at": "2026-12-31T19:00:56.434336+08:00",
-      "status": "checked",
-      "notes": "改革试点推广"
-    },
-    {
-      "source_group": "国内来源逐项核验",
-      "source_name": "中国新闻网",
-      "entry_url": "https://www.chinanews.com.cn/sh/2026/12-31/10758024.shtml",
-      "checked_at": "2026-12-31T19:00:56.434336+08:00",
-      "status": "checked",
-      "notes": "地方性法规即将施行"
-    },
-    {
-      "source_group": "国内来源逐项核验",
-      "source_name": "中国新闻网（央视新闻转载）",
-      "entry_url": "https://www.chinanews.com.cn/gn/2026/12-31/10757802.shtml",
-      "checked_at": "2026-12-31T19:00:56.434336+08:00",
-      "status": "checked",
-      "notes": "强制性标准实施"
-    }
-  ],
+    "coverage_gaps": [
+      "中央部门、标准评测和地方机关尚未逐一打开完成所有固定来源；部分官网及网页工具返回不可访问，使用中新网及官方公开材料复核已入选新闻。",
+      "英国、日本、越南等进行了反向检索，日本经原文核验入选；英国和越南未确认合格新进展，各固定机构未完成完整逐站巡视。",
+      "财经、科技、法治媒体已开展专题检索，未逐个遍历所有名单。"
+    ]
+  },
   "next_actions": [
-    "继续核验国际来源及终检、发布"
+    "生成正式正文并核验版式，原子更新main；追踪对应Pages部署与线上验收"
   ],
   "last_error": null,
   "publication": {
     "pages_status": null
   },
-  "publication_ready": false,
+  "publication_ready": true,
   "checks": {
-    "sources": false,
-    "legal_status": false,
-    "original_titles": false,
-    "timeliness": false,
-    "previous_day_event_deduplication": false,
-    "seven_day_history_deduplication": false,
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
     "domestic_major_omission_review": false,
-    "natural_chinese_reviewed": false,
-    "foreign_layout": false
+    "natural_chinese_reviewed": true,
+    "foreign_layout": false,
+    "local_language_scan_korea_japan_vietnam": false,
+    "prior_background_checked": false,
+    "background_outlook": false
   },
-  "last_news_scan_at": "2026-12-31T19:00:56.434336+08:00"
+  "last_news_scan_at": "2026-12-31T19:03:57.231170+08:00",
+  "checked_at": "2026-12-31T19:03:57.231170+08:00"
 }
