@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-31",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2026-12-31-montesquieu-spirit-laws.html",
+  "target_path": "articles/2026-12-31-montesquieu-spirit-laws.html",
+  "checked_at": "2026-12-31T20:03:28.201904+08:00",
+  "base_main_sha": "e190e64eca978b13674ed8632f747b3057ee3842",
+  "selection": "De l’esprit des lois",
+  "source_urls": [
+    "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/837/Montesquieu_0171-01_EBk_v6.0.pdf",
+    "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/838/Montesquieu_0171-02_EBk_v6.0.pdf",
+    "https://avalon.law.yale.edu/18th_century/fed47.asp",
+    "https://davidhume.org/texts/pld/pa"
+  ],
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "body_sha256": "524710bfa86574d974eb727b6de0094632a88993ded69897917330a2f7d1a6cf",
+  "sections": 25,
+  "prose_length": 7497,
+  "history_scope": "全部经典索引条目及历史经典核验记录原题、中译名和作者题名检索未发现本书。",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "book": {
+    "author": "Charles-Louis de Secondat, baron de Montesquieu",
+    "original_title": "De l’esprit des lois",
+    "publisher": "T. Evans; W. Davis",
+    "year": 1777,
+    "edition": "1777年英译全集第1、2卷（原著1748年）",
+    "title_zh": "论法的精神",
+    "text_used": "1777年英译全集前两卷，OLL公版PDF，原著1748年。"
+  },
+  "original_verification": "两卷PDF均成功下载并提取全文；依次核对31编的首章、主题结构、中段，重点核对第十一编第六章、第十五编第一及第五至七章、第十九编第四章、第二十三编第十七章、第二十九编第十六章原文；另核对批评来源的原文。",
+  "critics": [
+    {
+      "name": "James Madison",
+      "work": "Federalist No. 47 (1788)",
+      "url": "https://avalon.law.yale.edu/18th_century/fed47.asp",
+      "scope": "权力分配非部门绝对隔离的解释与发展。"
+    },
+    {
+      "name": "David Hume",
+      "work": "Of the Populousness of Ancient Nations (1752)",
+      "url": "https://davidhume.org/texts/pld/pa",
+      "scope": "第3段注2明确指向孟德斯鸠第二十三编第十七至十九章，质疑古今人口估算的证据。"
+    }
+  ]
+}
