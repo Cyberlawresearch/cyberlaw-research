@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T23:18:26.920910+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-31T23:26:03.549249+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 2,
   "items": [
     {
       "id": "58c9aaacdb16caa325b2",
@@ -61,6 +61,16 @@
       "source_id": "cns-finance",
       "category": "人工智能治理",
       "published_at": "2026-12-31T20:17:33+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "c0218c2005577d25666f",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "美国CISA",
+      "source_id": "cisa-alerts",
+      "category": "网络安全",
+      "published_at": "2026-12-31T12:00:00+00:00",
       "date_kind": "published"
     },
     {
@@ -304,9 +314,9 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 18,
+    "english": 19,
     "translated": 18,
-    "pending": 0,
+    "pending": 1,
     "error": null
   }
 }
