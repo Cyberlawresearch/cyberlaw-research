@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T17:21:37.796674+00:00",
-  "sources_ok": 13,
+  "checked_at": "2026-12-31T17:49:22.197481+00:00",
+  "sources_ok": 15,
   "sources_total": 17,
-  "sources_failed": 4,
+  "sources_failed": 2,
   "items": [
     {
       "id": "58c9aaacdb16caa325b2",
@@ -302,6 +302,16 @@
       "translation_model": "assistant-zh-v1"
     },
     {
+      "id": "107c36ddee9dc6cb5720",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "source_id": "techcrunch",
+      "category": "人工智能治理",
+      "published_at": "2026-12-28T22:30:28+00:00",
+      "date_kind": "published"
+    },
+    {
       "id": "50bfb3efa26d49f89b30",
       "title": "Megaspeed now faces criminal charges in Singapore",
       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
@@ -316,9 +326,9 @@
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
+    "english": 20,
     "translated": 19,
-    "pending": 0,
+    "pending": 1,
     "error": null
   }
 }
