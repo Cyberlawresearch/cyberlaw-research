@@ -1,10 +1,40 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T07:18:56.591169+00:00",
+  "checked_at": "2026-12-31T08:24:47.420909+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "4bb0f3a065292e68d3c9",
+      "title": "南昌红谷滩算力券开放申领 企业最高可获50万元支持",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757945.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "芯片与算力",
+      "published_at": "2026-12-31T15:30:49+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "2a910a233886fac4cdfd",
+      "title": "特朗普签署法案禁止中国汽车进入美国市场 中方坚决反对",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757946.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "个人信息与数据",
+      "published_at": "2026-12-31T15:20:39+08:00",
+      "date_kind": "published"
+    },
+    {
+      "id": "6472fc647ef45fd00e40",
+      "title": "三部金融领域重要法律完成制定修改",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757944.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-finance",
+      "category": "人工智能治理",
+      "published_at": "2026-12-31T15:19:05+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "0ef9017c19b806d7e93d",
       "title": "虚假汽车召回短信暗藏陷阱 多地车主接连中招",
@@ -116,16 +146,6 @@
       "translation_model": "assistant-zh-v1"
     },
     {
-      "id": "d5eb5a133887e65313e3",
-      "title": "香港金管局发布刊物协助金融业加强网络防卫韧性",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757585.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "网络安全",
-      "published_at": "2026-12-30T22:30:25+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "da4f0cdd5daa946394c9",
       "title": "Slovakia confirms cyberattack on government systems",
       "url": "https://therecord.media/slovakia-cyberattack-government-office",
@@ -160,26 +180,6 @@
       "date_kind": "published",
       "title_zh": "Linux glibc库发现存在26年之久的本地提权漏洞，影响主流发行版",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "8876681800a186b1f016",
-      "title": "海南20款App违法违规收集使用个人信息被责令限期整改",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757505.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-30T20:14:13+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "4942d7910836393011f1",
-      "title": "外卖补贴“十条”落地！平台不得强制商家骑手承担补贴成本",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757499.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-scroll",
-      "category": "平台治理",
-      "published_at": "2026-12-30T20:01:04+08:00",
-      "date_kind": "published"
     },
     {
       "id": "7a6fc91346725b66c042",
