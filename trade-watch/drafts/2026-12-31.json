@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "base_main_sha": "c94de31f532149adaaf697f767275542177e8c51",
-  "phase": "deduplicated",
+  "phase": "verified",
   "publication_ready": false,
   "items": [
     [
@@ -190,7 +190,10 @@
   },
   "last_error": null,
   "next_actions": [
-    "逐条复核源链接与终扫",
-    "生成并核对页面"
-  ]
+    "生成并发布正文、首页、归档；回读main和Pages"
+  ],
+  "source_verification": {
+    "checked_at": "2026-12-31T09:07:00+08:00",
+    "method": "逐条打开加拿大CBSA、GovInfo联邦公报、欧委会正式通知、英国官方指引、韩国产业通商部原文；11个具体链接；与12/24–30正文及12/22磷酸钾税令进展核对；终扫未见芯片法案成法新事实。"
+  }
 }
