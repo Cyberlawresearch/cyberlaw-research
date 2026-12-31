@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T12:22:47.072854+00:00",
+  "checked_at": "2026-12-31T13:24:21.289393+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -54,6 +54,18 @@
       "category": "平台与数字竞争",
       "published_at": "2026-12-31T16:45:28+08:00",
       "date_kind": "published"
+    },
+    {
+      "id": "16068588fa302a3db17c",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2026-12-31T03:15:23-05:00",
+      "date_kind": "published",
+      "title_zh": "Vim编辑器披露影响Linux和macOS的高危漏洞，可能导致非预期命令执行，已发布修复版本",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "4bb0f3a065292e68d3c9",
@@ -287,18 +299,6 @@
       "published_at": "2026-12-29T12:00:00+00:00",
       "date_kind": "published",
       "title_zh": "美国CISA将4个漏洞新增至已知遭利用漏洞目录",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "f1b4936fcbbad5c8f66f",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-29T04:16:32-05:00",
-      "date_kind": "published",
-      "title_zh": "美国CISA确认SonicWall身份验证绕过漏洞已遭利用",
       "translation_model": "assistant-zh-v1"
     },
     {
