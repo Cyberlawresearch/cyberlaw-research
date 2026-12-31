@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T21:22:08.676489+00:00",
+  "checked_at": "2026-12-31T22:22:24.574535+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -300,24 +300,12 @@
       "date_kind": "published",
       "title_zh": "美国CISA将4个漏洞新增至已知遭利用漏洞目录",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "50bfb3efa26d49f89b30",
-      "title": "Megaspeed now faces criminal charges in Singapore",
-      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-      "source": "TechCrunch",
-      "source_id": "techcrunch",
-      "category": "芯片与算力",
-      "published_at": "2026-12-28T13:24:00-08:00",
-      "date_kind": "published",
-      "title_zh": "新加坡正式起诉Megaspeed，指控其涉嫌非法转移搭载英伟达芯片的服务器",
-      "translation_model": "assistant-zh-v1"
     }
   ],
   "translation": {
     "model": "assistant-zh-v1",
-    "english": 19,
-    "translated": 19,
+    "english": 18,
+    "translated": 18,
     "pending": 0,
     "error": null
   }
