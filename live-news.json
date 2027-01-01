@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-01T14:17:57.030344+00:00",
+  "checked_at": "2027-01-01T15:22:21.198892+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "96c37ed15d188963116b",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "网络安全",
+      "published_at": "2027-01-01T08:31:39-05:00",
+      "date_kind": "published",
+      "title_zh": "新型 iOS 漏洞利用工具瞄准 iPhone，试图窃取登录会话信息",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "8c76dbbdfaabc0ffc9fe",
       "title": "云南算力聚合平台上线 助力AI产业发展",
@@ -251,18 +263,6 @@
       "published_at": "2026-12-30T11:31:42-05:00",
       "date_kind": "published",
       "title_zh": "公主邮轮客户遭遇利用真实预订信息的钓鱼邮件",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "57c79ee1ef3be58aa47d",
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-30T10:26:18-05:00",
-      "date_kind": "published",
-      "title_zh": "攻击者冒充IT技术支持，约80分钟内窃取某机构近44GB数据",
       "translation_model": "assistant-zh-v1"
     },
     {
