@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-01T06:34:40.898575+00:00",
-  "sources_ok": 15,
+  "checked_at": "2027-01-01T08:19:13.815843+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "0e8e7129df289a9690d9",
+      "title": "海南算力券政策今起施行：买智能算力补20%",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758480.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "芯片与算力",
+      "published_at": "2027-01-01T15:59:39+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "5fa0e04f46aef0cdaba4",
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -61,6 +71,18 @@
       "published_at": "2026-12-31T09:45:30-05:00",
       "date_kind": "published",
       "title_zh": "Zoho确认数据安全事件，部分客户交互及交易相关记录可能泄露",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "04f8201cc3bb778d4701",
+      "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+      "url": "https://therecord.media/france-cyberattacks-website-offline",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-31T14:28:36.903000+00:00",
+      "date_kind": "published",
+      "title_zh": "法国因网络攻击风险升级暂停税务及证件办理等多项政务网络服务",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -172,16 +194,6 @@
       "date_kind": "published"
     },
     {
-      "id": "2a910a233886fac4cdfd",
-      "title": "特朗普签署法案禁止中国汽车进入美国市场 中方坚决反对",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757946.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-31T15:20:39+08:00",
-      "date_kind": "published"
-    },
-    {
       "id": "3fee2b81669429e6ae3d",
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
       "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
@@ -287,18 +299,6 @@
       "published_at": "2026-12-30",
       "date_kind": "published",
       "title_zh": "美国多州公布Snap未成年人保护和解方案，拟支付3.37亿美元，尚待法院批准",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "78b87d37d63a4c3a42ef",
-      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-      "url": "https://therecord.media/playstation-privacy-policy-ai",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-29T19:45:00+00:00",
-      "date_kind": "published",
-      "title_zh": "索尼修改隐私政策数月后通知玩家其数据可能用于人工智能训练",
       "translation_model": "assistant-zh-v1"
     },
     {
