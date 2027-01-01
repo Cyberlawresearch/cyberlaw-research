@@ -4,17 +4,17 @@
   "state": "verified",
   "phase": "publishing",
   "page": "articles/2027-01-01-tech-law-brief.html",
-  "news_count": 21,
+  "news_count": 34,
   "distribution": {
-    "domestic": 9,
-    "foreign": 12
+    "domestic": 15,
+    "foreign": 19
   },
   "mode": "fact_only",
   "analysis_pending": true,
   "published_as_backfill": false,
   "actual_release_at": "2027-01-01T18:58:57.217425+08:00",
-  "checked_at": "2027-01-01T10:58:44.333Z",
-  "last_news_scan_at": "2027-01-01T10:58:44.333Z",
+  "checked_at": "2027-01-01T23:08:45.490682+08:00",
+  "last_news_scan_at": "2027-01-01T23:08:45.490682+08:00",
   "checks": {
     "sources": true,
     "legal_status": true,
@@ -483,6 +483,281 @@
       "id": "research-item-21",
       "material_new_event": true,
       "new_action_details": "12月31日23点补录第29条，未随19点正常推送，本期仅补刊一次。"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "国家发展改革委",
+      "title": "国家发展改革委印发南沙深化粤港澳合作规划，探索医疗数据互认互通",
+      "original_title": "关于印发《广州南沙深化粤港澳全面合作发展规划》的通知(发改区域〔2026〕1901号)",
+      "source_name": "国家发展改革委",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410976.html",
+      "fact": "12月31日，国家发展改革委公开经国务院同意、12月29日印发的《广州南沙深化粤港澳全面合作发展规划》。规划第十项要求在国家数据跨境安全管理制度框架内探索便利化举措，实施广东自贸试验区数据出境负面清单，与港澳合作打造跨境应用场景，探索医疗数据互认互通，并推进许可证件、资格资质等数据跨区域共享。上述互认互通属于探索任务，尚非已实施的一般性跨境许可。",
+      "legal_status": "规划印发并公开",
+      "supplementary_sources": [
+        "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/P020261231579380980803.pdf"
+      ],
+      "deduplication": "12月31日23点补录第22条，未随当日19点正常推送，本期仅补刊一次。",
+      "id": "research-item-22",
+      "status": "verified",
+      "event_date_precision": "day",
+      "source_checked_at": "2027-01-01T23:08:45.490682+08:00",
+      "material_new_event": true,
+      "new_action_details": "12月31日23点补录第22条，未随当日19点正常推送，本期仅补刊一次。"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "成都市",
+      "title": "成都公布智能网联汽车发展促进办法，明确数据管理和安全保障要求",
+      "original_title": "分阶段开放应用场景 成都大力促进智能网联汽车发展",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758172.shtml",
+      "fact": "12月31日，成都公布《成都市智能网联汽车发展促进办法》，2027年2月1日起施行。据报道，办法要求分阶段开放道路测试、示范应用等场景，统筹建设统一的智能网联汽车数据管理服务平台，推进数据跨平台互联互通。相关主体须开展安全风险防控、定期检查维护，建立网络安全、数据安全和个人信息保护制度；道路测试及示范运营还须依规投保。",
+      "legal_status": "办法公布，尚未施行",
+      "supplementary_sources": [
+        "https://m.jiemian.com/article/15511314.html"
+      ],
+      "deduplication": "12月31日23点补录第23条，未随当日19点正常推送，本期仅补刊一次。",
+      "id": "research-item-23",
+      "status": "verified",
+      "event_date_precision": "day",
+      "source_checked_at": "2027-01-01T23:08:45.490682+08:00",
+      "material_new_event": true,
+      "new_action_details": "12月31日23点补录第23条，未随当日19点正常推送，本期仅补刊一次。"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "国家能源局、国家矿山安全监察局",
+      "title": "两部门公开新版煤矿智能化建设指南，要求强化智能安全防控",
+      "original_title": "国家能源局 国家矿山安全监察局关于印发《煤矿智能化建设指南（2026年）》的通知",
+      "source_name": "国家能源局",
+      "url": "https://www.nea.gov.cn/20261231/cda3e05a67194bb3b155c4559d5529cb/c.html",
+      "fact": "12月31日，国家能源局公开12月20日印发的《煤矿智能化建设指南（2026年）》（国能发煤炭〔2026〕115号），原2021年版同时废止。新版指南提出到2030年智能化煤矿产能占比达到75%以上，要求人工智能融入生产调度和安全防控，加强多灾害风险研判、危险岗位无人化及标准制修订。上述指标为建设目标，并非已经实现的比例。",
+      "legal_status": "技术建设指引公开",
+      "supplementary_sources": [
+        "https://www.nea.gov.cn/20261231/a60f1f7ef86740a1bbcd422acb4e9fa1/c.html"
+      ],
+      "deduplication": "12月31日23点补录第24条，未随当日19点正常推送，本期仅补刊一次。",
+      "id": "research-item-24",
+      "status": "verified",
+      "event_date_precision": "day",
+      "source_checked_at": "2027-01-01T23:08:45.490682+08:00",
+      "material_new_event": true,
+      "new_action_details": "12月31日23点补录第24条，未随当日19点正常推送，本期仅补刊一次。"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "重庆市长寿区人民法院",
+      "title": "重庆长寿法院推出适老司法服务措施，保留电话预约和上门立案渠道",
+      "original_title": "重庆基层法院打造“长法银晖”品牌 破解老年人诉讼数字鸿沟",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758092.shtml",
+      "fact": "12月31日，重庆市长寿区人民法院公布面向老年人的适老化诉讼服务措施，设置专窗和专职导诉人员，开通电话预约专线，便利行动不便及居住偏远的老年人申请上门立案、就地调解和巡回审判。法院还通过庭前了解当事人情况、庭审中加强释明及判后答疑等做法，减少因数字服务和程序理解困难造成的诉讼障碍。",
+      "legal_status": "司法服务实践发布",
+      "deduplication": "12月31日23点补录第25条，未随当日19点正常推送，本期仅补刊一次。",
+      "id": "research-item-25",
+      "status": "verified",
+      "event_date_precision": "day",
+      "source_checked_at": "2027-01-01T23:08:45.490682+08:00",
+      "material_new_event": true,
+      "new_action_details": "12月31日23点补录第25条，未随当日19点正常推送，本期仅补刊一次。"
+    },
+    {
+      "date": "2026-12-30",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "北京法院",
+      "title": "汽车网络测评损害商品声誉案二审维持原判",
+      "original_title": "百万粉汽车博主损害小米汽车商誉，二审被判刑一年八个月，并处罚金十万元",
+      "source_name": "观察者网（澎湃号转载）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34818278",
+      "fact": "12月30日，据观察者网从北京司法机关获悉，汽车网络测评博主损害小米汽车商品声誉案二审维持一审刑事判决，即有期徒刑一年八个月，并处罚金十万元。据报道，一审认定被告人在制作碰撞测评视频时隐瞒重要事实、传播虚假测试结论，造成商品声誉严重受损。本案为网络测评活动中的具体刑事裁判，目前尚未查到公开二审裁判文书。",
+      "legal_status": "媒体报道二审维持原判",
+      "supplementary_sources": [
+        "https://www.jiemian.com/article/15509763.html"
+      ],
+      "deduplication": "12月31日23点补录第26条，未随当日19点正常推送，本期仅补刊一次。",
+      "id": "research-item-26",
+      "status": "verified",
+      "event_date_precision": "day",
+      "source_checked_at": "2027-01-01T23:08:45.490682+08:00",
+      "material_new_event": true,
+      "new_action_details": "12月31日23点补录第26条，未随当日19点正常推送，本期仅补刊一次。"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "昆明市五华区",
+      "title": "云南云枢算力聚合平台暨词元超市上线，面向南亚东南亚提供模型调用服务",
+      "original_title": "云南算力聚合平台上线 助力AI产业发展",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml",
+      "fact": "1月1日，昆明市五华区委宣传部披露，云枢算力聚合平台暨词元超市于12月31日在云南五华跨境数字产业园正式上线。平台整合国产大模型资源，支持企业通过统一接口试用和调用不同模型，按用量核算成本；截至12月29日已上线251个模型条目，涉及12家模型厂商及研发团队，并落地工业碳足迹管理、微短剧、跨境电商等应用场景。平台将面向南亚东南亚企业和开发者拓展服务。",
+      "legal_status": "平台正式上线；境外服务为发展方向",
+      "deduplication": "当期正文及近7日历史事件核对，属于新的事实或法律实施进展。",
+      "source_checked_at": "2027-01-01T23:08:45.490682+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "平台正式上线；境外服务为发展方向",
+      "supplementary_sources": [
+        "https://yn.yunnan.cn/system/2026/12/31/034237807.shtml"
+      ],
+      "id": "research-item-27"
+    },
+    {
+      "date": "2027-01-01",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "纽约州",
+      "title": "纽约州前沿人工智能安全法施行，六家企业据报道已完成登记",
+      "original_title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+      "fact": "1月1日，纽约州《负责任人工智能安全与教育法》生效。该州《一般商业法》第1421、1422条要求前沿模型开发者在发布新模型或实质修改模型时披露透明度报告，自确认或合理相信发生重大安全事件起72小时内报告；危及生命或可能造成严重人身伤害的紧迫事件须在24小时内向适当机关披露。大型开发者另须建立并公开安全框架、报告内部使用风险评估等。路透社援引州长办公室称，Anthropic、谷歌、Meta、微软、OpenAI和SpaceX已登记。",
+      "legal_status": "州法相关规定正式施行",
+      "deduplication": "当期正文及近7日历史事件核对，属于新的事实或法律实施进展。",
+      "source_checked_at": "2027-01-01T23:08:45.490682+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "州法相关规定正式施行",
+      "supplementary_sources": [
+        "https://www.nysenate.gov/legislation/laws/GBS/1421",
+        "https://www.nysenate.gov/legislation/laws/GBS/1422"
+      ],
+      "id": "research-item-28"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "NetChoice",
+      "title": "NetChoice起诉纽约州，挑战未成年人网络安全设计法",
+      "original_title": "New York sued over children's online safety law",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/world/new-york-sued-over-childrens-online-safety-law-2026-12-31/",
+      "fact": "12月31日，互联网行业组织NetChoice向曼哈顿联邦法院起诉纽约州总检察长，要求阻止《安全设计法》的执行。该法定于1月1日生效，要求受规制平台建立年龄识别和未成年人默认隐私保护等机制。原告主张相关规定影响平台及用户的表达自由，包括成年用户匿名交流的权利。本次为针对该州未成年人网络保护立法的独立诉讼，尚未查到法院就本案作出的实体裁判。",
+      "legal_status": "提起诉讼，未确认禁令",
+      "deduplication": "当期正文及近7日历史事件核对，属于新的事实或法律实施进展。",
+      "source_checked_at": "2027-01-01T23:08:45.490682+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "提起诉讼，未确认禁令",
+      "supplementary_sources": [
+        "https://www.nysenate.gov/legislation/laws/GBS/A45-B"
+      ],
+      "id": "research-item-29"
+    },
+    {
+      "date": "2027-01-01",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "加利福尼亚州",
+      "title": "加州浏览器个人信息出售和共享退出信号义务开始适用",
+      "original_title": "AB-566 California Consumer Privacy Act of 2018: opt-out preference signal.",
+      "source_name": "加州立法信息网站",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB566",
+      "fact": "1月1日，加州《民法典》第1798.136条开始适用。该条由AB 566于2025年增订，要求适用《加州消费者隐私法》的浏览器开发或维护企业提供用户可配置的退出偏好信号，以便用户在访问网页时表达不愿其个人信息被出售或共享的选择。相关功能应便于普通用户查找和设置，企业还须在公开说明中解释其工作方式及预期效果。提供信号功能的浏览器企业不因接收信号的其他企业违反本法规定而承担该项责任。",
+      "legal_status": "法定义务开始适用",
+      "deduplication": "当期正文及近7日历史事件核对，属于新的事实或法律实施进展。",
+      "source_checked_at": "2027-01-01T23:08:45.490682+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "法定义务开始适用",
+      "supplementary_sources": [
+        "https://privacy.ca.gov/2026/01/californias-opt-me-out-act-your-privacy-just-got-easier/"
+      ],
+      "id": "research-item-30"
+    },
+    {
+      "date": "2026-12-30",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "美国加州北区联邦地区法院",
+      "title": "美国联邦法院拒绝阻止加州限制未成年人社交媒体成瘾功能立法的临时救济请求",
+      "original_title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/",
+      "fact": "12月30日，据路透社报道，加州圣何塞联邦地区法院法官拒绝谷歌、Meta和TikTok等企业阻止加州AB 1709执行的请求。该法自1月1日起实施，限制向16岁以下用户提供容易诱发强迫性使用的功能。法官在审查临时救济时认为，企业不太可能证明个性化推荐算法等受第一修正案主张的保护或相关规定违反《通信规范法》第230条。谷歌和Meta表示拟上诉；本次裁定并非诉讼实体问题的终局判决。",
+      "legal_status": "媒体报道临时救济申请遭驳回",
+      "deduplication": "当期正文及近7日历史事件核对，属于新的事实或法律实施进展。",
+      "source_checked_at": "2027-01-01T23:08:45.490682+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "媒体报道临时救济申请遭驳回",
+      "id": "research-item-31"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "Anthropic",
+      "title": "Anthropic披露误向反欺诈供应商共享部分用户数据，拟审计第三方数据处理",
+      "original_title": "Chat titles and location data erroneously shared with our fraud prevention provider",
+      "source_name": "Claude帮助中心",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "fact": "12月31日，Anthropic披露，其Claude服务曾误向反欺诈服务商Sift提供聊天、项目及生成内容的标题，部分网页地址还可能包含用户预填的提示词，在有限情况下涉及移动设备位置信息。公司称完整对话及API请求与响应未被共享，正与Sift处理相关数据删除。公司技术负责人同时表示将对数据收集和第三方服务关系开展审计，减少不必要的数据收集。本次事件与此前披露的外部未遂网络攻击性质不同。",
+      "legal_status": "企业披露非必要数据共享并启动整改",
+      "deduplication": "当期正文及近7日历史事件核对，属于新的事实或法律实施进展。",
+      "source_checked_at": "2027-01-01T23:08:45.490682+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "企业披露非必要数据共享并启动整改",
+      "supplementary_sources": [
+        "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
+      ],
+      "id": "research-item-32"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": false,
+      "jurisdiction": "意大利",
+      "agency": "Brunello Cucinelli",
+      "title": "意大利奢侈品牌Brunello Cucinelli确认企业数据遭窃并收到勒索要求",
+      "original_title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "source_name": "The Record",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "fact": "12月31日，意大利服装企业Brunello Cucinelli确认，近期网络安全事件导致企业文件被盗，并于12月30日收到勒索要求。企业称可能涉及客户和员工个人信息，具体范围尚在调查，暂未发现数据被篡改，生产、物流、销售及电商业务仍正常运行。企业正在核查新事件与12月中旬披露的事件是否有关，并怀疑近期部分入侵尝试涉及人工智能工具，尚未确认这一判断。",
+      "legal_status": "企业事件通报及调查",
+      "deduplication": "当期正文及近7日历史事件核对，属于新的事实或法律实施进展。",
+      "source_checked_at": "2027-01-01T23:08:45.490682+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "企业事件通报及调查",
+      "id": "research-item-33"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "Datadog",
+      "title": "Datadog披露合作伙伴网络账户安全事件已完成处置",
+      "original_title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/",
+      "fact": "12月31日，美国软件服务企业Datadog表示，员工登录凭据泄露导致其合作伙伴网络中的少数账户出现安全问题。公司已通知相关合作伙伴，并称已完成处置，其他系统及客户未受影响。据媒体援引合作伙伴安全通知，相关事件涉及合作伙伴的系统设置及用户联系方式等信息；具体受影响范围尚未由公司公开。",
+      "legal_status": "企业回应并称完成处置",
+      "deduplication": "当期正文及近7日历史事件核对，属于新的事实或法律实施进展。",
+      "source_checked_at": "2027-01-01T23:08:45.490682+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "企业回应并称完成处置",
+      "id": "research-item-34"
     }
   ],
   "analysis": {
@@ -495,7 +770,7 @@
     "briefs_updated": true,
     "archive_updated": true,
     "current_edition_updated": true,
-    "pages_status": "awaiting_deployment"
+    "pages_status": "awaiting_supplement_deployment"
   },
   "coverage": {
     "domestic_sources": [
@@ -574,7 +849,12 @@
       "CISA直连此前403、BIS联邦公报RSS 500；未验证S.6088最终成为法律，未刊。",
       "中国新闻网部分网页搜索工具不可读，独立HTTP访问正文200。",
       "伊利诺伊州Public Act HTML不可访问，以议会最终送签PDF与法案状态确认。"
-    ]
+    ],
+    "night_review": {
+      "checked_at": "2027-01-01T23:08:45.490682+08:00",
+      "source_checks": "当日快讯、国内中国新闻网及云南网、发改委、能源局、澎湃等，国际路透社、The Record、Claude帮助中心、加州立法信息、纽约州法；原期19点核验记录保留。",
+      "limitations": "未重跑全组来源；夜间为重大遗漏补查。Reuters正文经搜索服务直接核验，转载偶有403；未获取纽约诉状及加州裁判文书。S.6088国会网站robots限制，GovInfo仍见enrolled bill，路透社14:31 UTC报道为预期，未确认成法。"
+    }
   },
   "deduplication": {
     "carryover_exceptions": [
@@ -595,8 +875,45 @@
         "original_item": 29,
         "url": "https://www.bell-shotan.co.jp/wp/wp-content/uploads/2026/12/pressrelease_20261230.pdf",
         "reason": "23点补录，正常19点推送未包含，只补刊一次"
+      },
+      {
+        "original_issue": "2026-12-31",
+        "original_item": 22,
+        "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261231_1410976.html",
+        "reason": "前一期23点补录，正常19点推送未包含；本期仅补刊一次"
+      },
+      {
+        "original_issue": "2026-12-31",
+        "original_item": 23,
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758172.shtml",
+        "reason": "前一期23点补录，正常19点推送未包含；本期仅补刊一次"
+      },
+      {
+        "original_issue": "2026-12-31",
+        "original_item": 24,
+        "url": "https://www.nea.gov.cn/20261231/cda3e05a67194bb3b155c4559d5529cb/c.html",
+        "reason": "前一期23点补录，正常19点推送未包含；本期仅补刊一次"
+      },
+      {
+        "original_issue": "2026-12-31",
+        "original_item": 25,
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758092.shtml",
+        "reason": "前一期23点补录，正常19点推送未包含；本期仅补刊一次"
+      },
+      {
+        "original_issue": "2026-12-31",
+        "original_item": 26,
+        "url": "https://www.thepaper.cn/newsDetail_forward_34818278",
+        "reason": "前一期23点补录，正常19点推送未包含；本期仅补刊一次"
       }
     ]
   },
-  "article_sha256": "2f96e721577e355c65e8aaeceb2a36b8788e22b36398e3ed75579054ba0e1080"
+  "article_sha256": "c16d9c40a32fab21f04adbd9168a4e69694acc0aebc1707c151c4a890f4ded0e",
+  "supplement": {
+    "checked_at": "2027-01-01T23:08:45.490682+08:00",
+    "added": 13,
+    "original_count": 21,
+    "prior_main": "d6594a8cc098aba3a59ed92ecf06187dcede762b",
+    "notes": "23点巡检补查，新增与前日未随19点主刊送达的重大条目；已核对近7日避免重复。S.6088仍待美国正式成法确认，不作为成法新闻。新加坡银行赔付以及银企直联安全回应前期已收录，不重复；纽约安全设计法诉讼和加州法院裁定为报道核验，未取得原裁判或诉状。"
+  }
 }
