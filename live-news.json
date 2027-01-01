@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-01T13:22:02.722271+00:00",
+  "checked_at": "2027-01-01T14:17:57.030344+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "8c76dbbdfaabc0ffc9fe",
+      "title": "云南算力聚合平台上线 助力AI产业发展",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "芯片与算力",
+      "published_at": "2027-01-01T21:28:02+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "472aeaa7215d7239463f",
       "title": "“最强大脑”加速扩容：长春算力网冲刺万P规模",
@@ -81,6 +91,18 @@
       "published_at": "2026-12-31T09:45:30-05:00",
       "date_kind": "published",
       "title_zh": "Zoho确认数据安全事件，部分客户交互及交易相关记录可能泄露",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "6712df41185e2bc57987",
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-31T14:42:53.453000+00:00",
+      "date_kind": "published",
+      "title_zh": "意大利奢侈品牌 Brunello Cucinelli 确认企业数据遭窃并收到勒索要求",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -169,16 +191,6 @@
       "source_id": "cns-scroll",
       "category": "人工智能治理",
       "published_at": "2026-12-31T16:52:47+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "3d44be4ed97b29f72124",
-      "title": "市场监管总局修订公布《检验检测机构监督管理办法》",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757934.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-31T16:45:28+08:00",
       "date_kind": "published"
     },
     {
@@ -287,18 +299,6 @@
       "published_at": "2026-12-30T12:00:00+00:00",
       "date_kind": "published",
       "title_zh": "美国CISA将8项已知遭利用漏洞新增至目录",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "7ae91ba2d0667f8c8da9",
-      "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
-      "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "平台与数字竞争",
-      "published_at": "2026-12-30",
-      "date_kind": "published",
-      "title_zh": "美国多州公布Snap未成年人保护和解方案，拟支付3.37亿美元，尚待法院批准",
       "translation_model": "assistant-zh-v1"
     }
   ],
