@@ -71,7 +71,9 @@
       "source_id": "cisa-alerts",
       "category": "网络安全",
       "published_at": "2026-12-31T12:00:00+00:00",
-      "date_kind": "published"
+      "date_kind": "published",
+      "title_zh": "美国CISA将1项已知遭利用漏洞新增至目录",
+      "translation_model": "assistant-zh-v1"
     },
     {
       "id": "92742fb3e948c9e402e1",
@@ -315,8 +317,8 @@
   "translation": {
     "model": "assistant-zh-v1",
     "english": 19,
-    "translated": 18,
-    "pending": 1,
+    "translated": 19,
+    "pending": 0,
     "error": null
   }
 }
