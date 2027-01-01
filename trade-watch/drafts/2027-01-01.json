@@ -3,8 +3,72 @@
   "base_main_sha": "2d498e850ed2ad463ba092433d5ae89f5edca460",
   "phase": "researching",
   "publication_ready": false,
-  "items": [],
-  "coverage": {},
+  "items": [
+    {
+      "id": "us-canada-auto",
+      "date": "2026-12-31",
+      "jurisdiction": "美国、加拿大",
+      "agency": "美国总统",
+      "stage": "总统公告已签署，实施日期待商务部通知",
+      "rank": 5,
+      "title": "美国宣布将加拿大乘用车及核心汽车零部件232关税调至35%",
+      "body": "美国总统12月31日签署公告，将加拿大乘用车的232关税由25%上调至35%，加拿大核心汽车零部件适用35%。符合美墨加协定优惠待遇的车辆及零部件，仅就非美国成分价值计征。具体实施日期由商务部在联邦公报发出通知后确定。",
+      "scope": "加拿大整车及零部件产业、北美跨境供应链。",
+      "impact": "向加拿大工厂供货的中国零部件企业应核查产品税号、原产地及美国价值成分证明，重新测算北美装配后的进口成本与合同税费承担。",
+      "deadline": "12月31日签署；商务部通知刊登后1周内实施。",
+      "sources": [
+        [
+          "美国总统公告",
+          "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/"
+        ],
+        [
+          "白宫事实说明",
+          "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+        ]
+      ]
+    },
+    {
+      "id": "us-copper-duty",
+      "date": "2026-12-30",
+      "jurisdiction": "美国",
+      "agency": "美国总统",
+      "stage": "总统公告确定分阶段232税率",
+      "rank": 5,
+      "title": "美国精炼铜232关税确定为2027年15%、2028年30%",
+      "body": "12月30日总统公告确定附件列明精炼铜产品于2027年1月1日起加征15%关税，2028年1月1日起为30%，原则上叠加其他适用税费。进口商须按海关实施要求提供铜冶炼及铸造地信息。制造退税仅适用于符合公告规定的贸易伙伴商品、铜来源等条件，且排除属于双反税令产品类型的商品。",
+      "scope": "精炼铜贸易及铜加工、电子、电力设备供应链。",
+      "impact": "按附件税号区分精炼铜与既有232铜制品税率，核算进口时点、冶炼铸造证明、退税资格和采购价格联动条款。",
+      "deadline": "美国东部时间2027年1月1日00:01起15%，2028年1月1日00:01起30%。",
+      "sources": [
+        [
+          "白宫：进一步调整铜进口措施总统公告",
+          "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+        ]
+      ]
+    },
+    {
+      "id": "us-auto-invest",
+      "date": "2026-12-31",
+      "jurisdiction": "美国",
+      "agency": "美国总统、商务部",
+      "stage": "总统公告授权建立投资激励计划，企业须获批准",
+      "rank": 5,
+      "title": "美国将以汽车进口关税优惠换取本土制造产能投资",
+      "body": "12月31日总统公告要求商务部建立汽车及发动机新增产能投资激励计划。获批企业可在建设期按预计新增产能进口相应数量的同类产品，适用包含普通税和232税的10%税率，或符合USMCA优惠待遇的汽车按非美国成分征20%；特定生产设备亦可能获232税豁免。企业须承诺增加美国核心零部件采购、不降低现有美国产能，并接受持续监督。重大偏离承诺或虚假信息可能导致追溯撤销优惠。",
+      "scope": "拟在美国新建或扩建整车、发动机工厂的企业与设备、零部件供应商。",
+      "impact": "评估本地投资计划能否获得批准，提前形成建设进度、产能、采购来源和审计证据；不可将尚未获批优惠直接计入报价。",
+      "deadline": "12月31日公告；建设或扩建须最迟于2027年12月31日开工或承诺开工。",
+      "sources": [
+        [
+          "美国总统公告：强化美国汽车制造与调整进口",
+          "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/"
+        ]
+      ]
+    }
+  ],
+  "coverage": {
+    "US": "White House、FR、国会及芯片最新状态，核验中"
+  },
   "last_error": null,
   "next_actions": [
     "核查各法域与近7期去重",
