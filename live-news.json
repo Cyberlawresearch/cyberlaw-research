@@ -1,10 +1,22 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-01T02:21:47.165682+00:00",
+  "checked_at": "2027-01-01T03:19:00.811204+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
   "items": [
+    {
+      "id": "5fa0e04f46aef0cdaba4",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source": "BleepingComputer",
+      "source_id": "bc",
+      "category": "人工智能治理",
+      "published_at": "2026-12-31T15:56:00-05:00",
+      "date_kind": "published",
+      "title_zh": "美国弗吉尼亚州因人工智能助推的网络攻击风险升级宣布进入紧急状态",
+      "translation_model": "assistant-zh-v1"
+    },
     {
       "id": "58c9aaacdb16caa325b2",
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -239,18 +251,6 @@
       "published_at": "2026-12-30T12:59:09.022000+00:00",
       "date_kind": "published",
       "title_zh": "安全研究机构称乌兹别克斯坦数十个系统遭AI智能体辅助入侵",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "3adb4cae8fc3e5631508",
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-      "source": "BleepingComputer",
-      "source_id": "bc",
-      "category": "网络安全",
-      "published_at": "2026-12-30T07:51:52-05:00",
-      "date_kind": "published",
-      "title_zh": "Linux glibc库发现存在26年之久的本地提权漏洞，影响主流发行版",
       "translation_model": "assistant-zh-v1"
     },
     {
