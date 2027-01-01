@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-01T04:21:36.362864+00:00",
+  "checked_at": "2027-01-01T05:25:11.413519+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -73,6 +73,18 @@
       "published_at": "2026-12-31T13:15:00+00:00",
       "date_kind": "published",
       "title_zh": "西班牙足协遭网络攻击，球员注册及许可平台暂受影响",
+      "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "1774c090ff59e2f3a645",
+      "title": "European banks shut off online services as cyberattacks surge",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "source": "The Record",
+      "source_id": "record",
+      "category": "网络安全",
+      "published_at": "2026-12-31T12:53:55.862000+00:00",
+      "date_kind": "published",
+      "title_zh": "网络攻击增多，欧洲六国至少18家银行限制线上服务",
       "translation_model": "assistant-zh-v1"
     },
     {
@@ -287,18 +299,6 @@
       "published_at": "2026-12-29T19:45:00+00:00",
       "date_kind": "published",
       "title_zh": "索尼修改隐私政策数月后通知玩家其数据可能用于人工智能训练",
-      "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "6728a53f02e685c1473d",
-      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
-      "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
-      "source": "The Record",
-      "source_id": "record",
-      "category": "网络安全",
-      "published_at": "2026-12-29T13:27:00+00:00",
-      "date_kind": "published",
-      "title_zh": "美国耶鲁纽黑文医疗系统就患者数据泄露与三州达成700万美元和解，并将加强安全措施",
       "translation_model": "assistant-zh-v1"
     },
     {
