@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-01T01:22:02.818161+00:00",
+  "checked_at": "2027-01-01T02:21:47.165682+00:00",
   "sources_ok": 13,
   "sources_total": 17,
   "sources_failed": 4,
@@ -28,6 +28,16 @@
       "date_kind": "published",
       "title_zh": "维尔度假村发生数据泄露，第三方统计显示约895万个电子邮箱地址外泄",
       "translation_model": "assistant-zh-v1"
+    },
+    {
+      "id": "c127ae4a764db10fba8b",
+      "title": "国家知识产权局印发《知识产权代理业务互联网营销行为规范指引》",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758272.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-china",
+      "category": "平台与数字竞争",
+      "published_at": "2026-12-31T23:20:03+08:00",
+      "date_kind": "published"
     },
     {
       "id": "016367f8df8f297f514b",
@@ -145,16 +155,6 @@
       "source_id": "cns-china",
       "category": "个人信息与数据",
       "published_at": "2026-12-31T15:20:39+08:00",
-      "date_kind": "published"
-    },
-    {
-      "id": "6472fc647ef45fd00e40",
-      "title": "三部金融领域重要法律完成制定修改",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757944.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-finance",
-      "category": "人工智能治理",
-      "published_at": "2026-12-31T15:19:05+08:00",
       "date_kind": "published"
     },
     {
