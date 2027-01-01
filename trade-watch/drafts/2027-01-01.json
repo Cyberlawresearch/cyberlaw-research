@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "base_main_sha": "2d498e850ed2ad463ba092433d5ae89f5edca460",
-  "phase": "researching",
+  "phase": "verified_candidates",
   "publication_ready": false,
   "items": [
     {
@@ -64,15 +64,157 @@
           "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/"
         ]
       ]
+    },
+    {
+      "id": "us-bis-accton",
+      "date": "2026-12-30",
+      "jurisdiction": "美国",
+      "agency": "商务部工业与安全局（BIS）",
+      "stage": "官方澄清已发布，正式规则更正待刊",
+      "rank": 5,
+      "title": "BIS澄清智邦科技并非实体清单列名企业的别名",
+      "body": "BIS于12月30日澄清，最终用户审查委员会已一致同意从12月22日实体清单规则（91 FR 84485）中移除Accton Technology Corporation（智邦科技）作为Fortune Global Logistics Co.别名的记录，原因是二者为独立法人。正式更正刊登前，针对Fortune Global Logistics的实体清单限制不适用于智邦科技；该列名实体本身并未被移除。",
+      "scope": "网络设备、服务器、半导体及相关供应链交易主体。",
+      "impact": "更新名单筛查中的别名映射，保存BIS官方澄清并核实交易对手的实际法人身份及其他最终用途、最终用户限制，避免将名称相同直接视为列名。",
+      "deadline": "12月30日发布官方澄清；正式更正待刊登。",
+      "sources": [
+        [
+          "BIS：12月22日实体清单规则更正说明",
+          "https://media.bis.gov/press-release/correction-december-22-entity-list-rule"
+        ]
+      ]
+    },
+    {
+      "id": "cn-export-catalog",
+      "date": "2026-12-31",
+      "jurisdiction": "中国",
+      "agency": "商务部、海关总署",
+      "stage": "年度目录正式发布，1月1日起执行",
+      "rank": 5,
+      "title": "中国公布2027年出口许可证管理目录，涉及43种货物",
+      "body": "商务部、海关总署12月31日发布2026年第73号公告，2027年对43种货物实行出口许可证管理，涉及稀土、钨、锑、部分金属、汽车等。货物同时属于两用物项清单或临时管制范围时，普通出口许可证不能替代两用物项和技术出口许可证；已取得后者可免办普通出口许可证。旧汽车、消耗臭氧层物质、天然砂适用一批一证。",
+      "scope": "目录内金属、矿产、汽车、农产品等出口经营者。",
+      "impact": "逐项核对2027年目录税号、实际物项参数、贸易方式、许可证类别及许可条件，避免把年度目录与两用物项管制清单混同。",
+      "deadline": "2027年1月1日实施，2025年第89号公告同时废止。",
+      "sources": [
+        [
+          "商务部、海关总署2026年第73号公告",
+          "https://www.mofcom.gov.cn/zcfb/blgg/art/2026/art_c90da3c8b06f4c43ab59f8019c3cdeb2.html"
+        ]
+      ]
+    },
+    {
+      "id": "eu-eea-cbam",
+      "date": "2027-01-01",
+      "jurisdiction": "欧盟、挪威、冰岛",
+      "agency": "欧盟委员会、欧洲经济区联合委员会",
+      "stage": "共同CBAM区域正式全面适用",
+      "rank": 5,
+      "title": "挪威和冰岛今日全面实施欧盟CBAM，50吨门槛实行跨区域累计",
+      "body": "根据欧洲经济区联合委员会第283/2026号决定及欧委会实施说明，挪威和冰岛自1月1日起全面适用CBAM，不再属于该机制的第三国。钢铁、铝、化肥、水泥年度50吨门槛按三个海关区域合并计算，电力与氢不适用该吨位豁免。第三国货物已在一方自由流通并承担CBAM义务的，再进入另一方可凭证明避免重复承担；挪威、冰岛进口商在3月31日前提出许可申请的，可在审批期间继续进口。",
+      "scope": "向欧洲经济区销售CBAM覆盖商品的中国生产、出口及贸易企业。",
+      "impact": "与客户确认跨区域累计进口数量、授权主体和排放资料；保留首次自由流通及CBAM处理证据，避免重复计征或报关受阻。",
+      "deadline": "1月1日全面适用；挪威、冰岛进口商许可申请最迟3月31日。",
+      "sources": [
+        [
+          "欧委会：欧洲经济区CBAM共同区域实施说明",
+          "https://taxation-customs.ec.europa.eu/document/download/8d8c0277-4fcb-4148-a919-7e0ed5a18b68_en?filename=Notice+CBAM+implementation+following+EEA+agreement.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "us-agoa",
+      "date": "2026-12-30",
+      "jurisdiction": "美国、南非、卢旺达",
+      "agency": "美国总统",
+      "stage": "总统公告正式确定优惠资格取消",
+      "rank": 4,
+      "title": "美国取消南非和卢旺达AGOA受益国资格，其他合资格国家优惠延至2028年底",
+      "body": "美国12月30日总统公告落实《非洲增长与机会法》（AGOA）延期至2028年12月31日的安排，包括区域服装及第三国面料优惠；同时宣布自2027年1月1日起取消南非和卢旺达受益国资格，并调整美国税则相关注释。",
+      "scope": "南非和卢旺达出口商、在非洲设厂的服装及其他制造企业。",
+      "impact": "核对非洲工厂的出口商品、生产地与优惠资格，重新评估美国进口税负及订单利润；不得仅依旧版AGOA受益国标识申报免税。",
+      "deadline": "1月1日起取消两国资格；其他适用优惠延至2028年12月31日。",
+      "sources": [
+        [
+          "美国总统公告：AGOA及其他贸易措施",
+          "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+        ]
+      ]
+    },
+    {
+      "id": "us-plates-cvd",
+      "date": "2026-12-31",
+      "jurisdiction": "美国",
+      "agency": "商务部国际贸易管理局",
+      "stage": "反补贴行政复审初裁",
+      "rank": 4,
+      "title": "美国对华铝制平版印刷版反补贴复审初裁，富士胶片幅度45.25%",
+      "body": "12月31日联邦公报刊登C-570-157案2024年度反补贴复审初裁，富士胶片印版（中国）有限公司补贴幅度为45.25%。第109期报道的是同一产品反倾销复审，本次属另一反补贴程序。初裁尚不改变现金保证金，其他未获单独幅度的生产商和出口商适用税令下35.66%的其他企业税率。",
+      "scope": "中国铝制平版印刷版生产、出口及美国进口企业。",
+      "impact": "分别测算反倾销和反补贴税负，核对生产商、出口商及适用保证金；按ACCESS程序准备抗辩资料。",
+      "deadline": "12月31日刊登；书面意见21日内提交，答辩意见于该期限后5日内提交，终裁通常于刊登后120日内。",
+      "sources": [
+        [
+          "美国联邦公报91 FR 88151，2026-26590",
+          "https://www.govinfo.gov/content/pkg/FR-2026-12-31/html/2026-26590.htm"
+        ]
+      ]
+    },
+    {
+      "id": "kr-datacenter-guide",
+      "date": "2026-12-31",
+      "jurisdiction": "韩国",
+      "agency": "产业通商部、科学技术信息通信部",
+      "stage": "外商投资指南发布，特别法拟于3月实施",
+      "rank": 4,
+      "title": "韩国发布数据中心外商投资指南，涵盖许可、环境及电力评估",
+      "body": "12月31日，韩国产业通商部和科学技术信息通信部联合投资促进机构KOTRA、韩国数据中心联合会发布《2026韩国数据中心投资指南》的韩文和英文版本，涵盖从项目规划到建设的许可程序、居民接受度、环境监管、电网影响评估及拟于2027年3月施行的人工智能数据中心产业促进特别法。指南本身不是新设许可或项目审批决定。",
+      "scope": "计划在韩国设立数据中心、租用算力或投资基础设施的境外企业。",
+      "impact": "开展选址、接电、环境和社区沟通尽调，分开审查项目准入与服务器供货、远程算力客户的出口管制义务。",
+      "deadline": "12月31日公布指南；特别法预计2027年3月实施。",
+      "sources": [
+        [
+          "韩国产业通商部发布数据中心投资指南",
+          "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172608/view"
+        ]
+      ]
+    },
+    {
+      "id": "in-ecf-hearing",
+      "date": "2026-12-31",
+      "jurisdiction": "印度",
+      "agency": "贸易救济总局（DGTR）",
+      "stage": "反倾销调查听证延期，无税率决定",
+      "rank": 3,
+      "title": "印度推迟对华氯甲酸乙酯反倾销调查听证",
+      "body": "印度贸易救济总局12月31日公告，因行政安排推迟原定2027年1月8日16:30举行的中国氯甲酸乙酯（任何浓度）反倾销调查线上听证，另行公布时间。案号6/03/2026-DGTR、AD/OI/004/2026。第110期报道原听证安排，本次为该程序的具体日期变更。",
+      "scope": "中国氯甲酸乙酯出口商、印度化工及医药中间体进口商。",
+      "impact": "保留已准备的书面意见、市场成本及销售材料，及时确认新听证通知；听证延期不等于调查撤回。",
+      "deadline": "12月31日发布延期通知；新听证日期待定。",
+      "sources": [
+        [
+          "印度DGTR：氯甲酸乙酯听证延期通知",
+          "https://dgtr.gov.in/sites/default/files/2026-12/Postponement%20of%20OH%20of%20ECF%20ADD%20Investigation%20%281%29.pdf"
+        ]
+      ]
     }
   ],
   "coverage": {
-    "US": "White House、FR、国会及芯片最新状态，核验中"
+    "US": "白宫、BIS、联邦公报、GovInfo；S.6088仍无正式成法记录",
+    "EU": "EUR-Lex、欧委会CBAM/Access2Markets",
+    "UK": "GOV.UK贸易救济、制裁更新、ECJU；未发现与近期报道相比重要新增",
+    "Japan": "METI安全保障贸易管理、发布页，海关消息；未发现重要新增",
+    "Korea": "MOTIR发布与法规公告，数据中心指南",
+    "India": "DGTR与SETU，ECF听证延期",
+    "Canada": "CBSA、CITT当期案件；钢架损害决定未验证结果，未写入",
+    "Australia": "ADC消息检索，未有重要新案核实",
+    "China": "商务部年度许可证目录",
+    "Netherlands": "荷兰政府、ASML相关检索，未发现新管制决定",
+    "Other": "AGOA调整，东南亚芯片无新的确认案件"
   },
   "last_error": null,
   "next_actions": [
-    "核查各法域与近7期去重",
-    "原始来源与法律阶段核验",
-    "终扫、编排与正式发布"
+    "逐条DOM链接验证及终扫",
+    "正式发布"
   ]
 }
