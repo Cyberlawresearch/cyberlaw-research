@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-01",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2027-01-01-wexler-life-liberty-trade-secrets.html",
+  "target_path": "articles/2027-01-01-wexler-life-liberty-trade-secrets.html",
+  "checked_at": "2027-01-01T20:05:00.426637+08:00",
+  "base_main_sha": "21097cd4cfe009a6d83ca8045df62d6beedf8c42",
+  "selection": "Life, Liberty, and Trade Secrets: Intellectual Property in the Criminal Justice System",
+  "source_urls": [
+    "https://review.law.stanford.edu/wp-content/uploads/sites/3/2018/06/70-Stan.-L.-Rev.-1343.pdf",
+    "https://scholarship.law.columbia.edu/faculty_scholarship/4678/",
+    "https://ip.jotwell.com/questioning-trade-secret-privileges-in-criminal-cases/",
+    "https://www.law.berkeley.edu/article/berkeley-law-duo-sparks-proposed-bill-for-more-forensic-algorithm-access/"
+  ],
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "body_sha256": "0d54adeef984e84991e4ab3747e78bc215eb8bf76be63244ba5736de77347fcd",
+  "sections": 10,
+  "prose_length": 4572,
+  "history_scope": "完整历史papers索引及核验记录检索Wexler、原题和中译名，未发现同篇。",
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "versions": {
+    "full_text": "期刊正式2018版PDF共87页，原印页1343–1429，完整提取文本约44998词，依目录核对引言、第一至第三部分各子节、结束语及案例。2017年SSRN仅作版本区别，JOTWELL评论针对工作论文。期刊正文正式DOI未发现，留空。"
+  },
+  "bibliography": {
+    "type": "article",
+    "author": "Rebecca Wexler",
+    "originalTitle": "Life, Liberty, and Trade Secrets: Intellectual Property in the Criminal Justice System",
+    "journal": "Stanford Law Review",
+    "year": "2018",
+    "volume": "70",
+    "issue": "5",
+    "pages": "1343–1429",
+    "doi": "",
+    "url": "https://scholarship.law.columbia.edu/faculty_scholarship/4678/",
+    "cnTitle": "生命、自由与商业秘密：刑事司法中的知识产权"
+  },
+  "sources": [
+    "https://review.law.stanford.edu/wp-content/uploads/sites/3/2018/06/70-Stan.-L.-Rev.-1343.pdf",
+    "https://scholarship.law.columbia.edu/faculty_scholarship/4678/",
+    "https://ip.jotwell.com/questioning-trade-secret-privileges-in-criminal-cases/",
+    "https://www.law.berkeley.edu/article/berkeley-law-duo-sparks-proposed-bill-for-more-forensic-algorithm-access/"
+  ],
+  "related_reading": [],
+  "timeline": null,
+  "security_review": "仅保留法律制度和高层事实、司法案例、保密与程序保障；未复制攻击方法、技术执行步骤、代码或凭证；静态HTML无执行脚本或iframe。"
+}
