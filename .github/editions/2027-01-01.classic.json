@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-01",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2027-01-01-hohfeld-fundamental-legal-conceptions.html",
+  "target_path": "articles/2027-01-01-hohfeld-fundamental-legal-conceptions.html",
+  "checked_at": "2027-01-01T20:02:24.673790+08:00",
+  "base_main_sha": "bda1b0398e235292b3dcbe42f434f994d3a06ae1",
+  "selection": "Fundamental Legal Conceptions as Applied in Judicial Reasoning, and Other Legal Essays",
+  "source_urls": [
+    "https://archive.org/details/fundamentallegal00hohfuoft",
+    "https://archive.org/stream/fundamentallegal00hohfuoft/fundamentallegal00hohfuoft_djvu.txt",
+    "https://www.ccl.yale.edu/the-history-of-business-law-at-yale-archives/hohfeld-wesley-n-early-years",
+    "https://en.wikisource.org/wiki/The_Hohfeld_System_of_Fundamental_Legal_Concepts",
+    "https://openyls.law.yale.edu/bitstream/handle/20.500.13051/2295/Rights_and_Duties.pdf"
+  ],
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "body_sha256": "dd51112b32826d9a27abb257b6d912f745e1d13e0a5b1d66f53a50c771f54782",
+  "sections": 19,
+  "prose_length": 7322,
+  "history_scope": "完整classics历史索引及全部经典核验记录检索Hohfeld、霍菲尔德、霍尔菲尔德及原题关键字，无重复。",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "book": {
+    "author": "Wesley Newcomb Hohfeld",
+    "original_title": "Fundamental Legal Conceptions as Applied in Judicial Reasoning, and Other Legal Essays",
+    "publisher": "Yale University Press; Humphrey Milford, Oxford University Press",
+    "year": 1920,
+    "edition": "1919年初版，1920年第二次印本（Walter Wheeler Cook编）",
+    "title_zh": "司法推理中的基本法律概念",
+    "text_used": "多伦多大学图书馆藏1920年第二次印本，完整扫描124 PDF页、原书正文至114页。1919年初版，含库克导论及1913、1917两篇论文，不与1923增收其他文章版混同。"
+  },
+  "original_verification": "Internet Archive OCR全文395479 bytes与PDF 8787286 bytes均HTTP200。核对题名页、版权页和导论；第23—64页第一篇事实与证据、四组基本概念及例证；第65—114页第二篇对人/对世分类、六组辨析、初始/次生请求及救济程序，核对原书结尾；批评全文亦核对。",
+  "critics": [
+    {
+      "name": "Albert Kocourek",
+      "work": "The Hohfeld System of Fundamental Legal Concepts, 15 Illinois Law Review 24–39 (1920)",
+      "url": "https://en.wikisource.org/wiki/The_Hohfeld_System_of_Fundamental_Legal_Concepts",
+      "scope": "相反关系的逻辑一致性及否定性地位的对应关系质疑。"
+    },
+    {
+      "name": "Arthur L. Corbin",
+      "work": "Rights and Duties, 33 Yale Law Journal 501 (1924)",
+      "url": "https://openyls.law.yale.edu/bitstream/handle/20.500.13051/2295/Rights_and_Duties.pdf",
+      "scope": "认同分类实用性但说明分类和定义尚未完成，进一步讨论社会制度保障。"
+    }
+  ]
+}
