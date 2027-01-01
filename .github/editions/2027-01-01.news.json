@@ -1,0 +1,171 @@
+{
+  "date": "2027-01-01",
+  "column": "brief",
+  "state": "draft",
+  "page": "articles/2027-01-01-tech-law-brief.html",
+  "updated_at": "2027-01-01T10:57:04.434Z",
+  "base_main_sha": "96327c4abce0e145d58da905ecce66c9db4c6aee",
+  "phase": "writing",
+  "items": [
+    {
+      "id": "research-item-1",
+      "date": "2026-12-31",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "全国人大常委会",
+      "title": "人工智能法草案全文公开征求意见，拟规范智能体代理与重大安全事件处置",
+      "original_title": "China Solicits Public Comment on Draft Artificial Intelligence Law",
+      "source_name": "NPC Observer（转载全国人大草案及说明）",
+      "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+      "fact": "12月31日，全国人大常委会公布人工智能法草案全文，征求意见截至2027年1月29日。草案共6章81条，拟规定智能体代理行为、服务提供者安全义务及关键人工智能分级管理；针对重大突发安全事件，拟授权依应急机制中断系统运行、暂停部分功能或限制用户接入。此次为初审后的全文公开征求意见，尚未通过。",
+      "legal_status": "公开征求意见",
+      "deduplication": "12月28日已报道初审，本次新增全文公布及意见期限。",
+      "source_checked_at": "2027-01-01T10:57:04.434Z",
+      "status": "verified",
+      "event_date_precision": "day",
+      "supplementary_sources": [
+        "http://www.npc.gov.cn/flcaw/userIndex.html?lid=ff808181a22bcb4901a2c618964b5329",
+        "http://www.npc.gov.cn/flcaw/flca/ff808181a22bcb4901a2c618964b5329/attachment.pdf"
+      ],
+      "material_new_event": true,
+      "new_action_details": "12月28日已报道初审，本次新增全文公布及意见期限。"
+    },
+    {
+      "id": "research-item-2",
+      "date": "2027-01-01",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "广州市人大常委会",
+      "title": "广州市人工智能发展促进条例施行，建立公共数据目录及应用场景开放机制",
+      "original_title": "广州市人工智能发展促进条例——广州市第十六届人民代表大会常务委员会公告（第88号）",
+      "source_name": "广州市人民政府",
+      "url": "https://www.gz.gov.cn/szgzkfgx/zdgz/content/post_11167771.html",
+      "fact": "1月1日，《广州市人工智能发展促进条例》正式施行。条例要求年度公布开放和授权运营的公共数据资源目录、高质量数据集建设清单及应用场景需求清单，组织建设算力协同调度平台和算法模型辅导中心。纳入示范应用清单的人工智能产品和服务达到公开招标数额标准的，经市级以上财政部门批准可依法采用其他采购方式。",
+      "legal_status": "地方性法规施行",
+      "deduplication": "新增生效。",
+      "source_checked_at": "2027-01-01T10:57:04.434Z",
+      "status": "verified",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-3",
+      "date": "2027-01-01",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "市场监管总局",
+      "title": "组合驾驶辅助系统首项强制性国家标准实施，明确驾驶员监测和数据记录要求",
+      "original_title": "组合驾驶辅助系统首项强制性 国家标准将实施",
+      "source_name": "市场监管总局",
+      "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_9448cfc1d7b64d0abdda26245d6e9e0c.html",
+      "fact": "1月1日，《智能网联汽车 组合驾驶辅助系统安全要求》（GB 47955—2026）进入实施阶段。标准按基础单车道、基础多车道和领航驾驶辅助分类，规定系统运行范围、驾驶员状态检测、人机交互、用户告知及数据记录要求，并建立仿真、场地、道路试验与文件检验相结合的验证体系。",
+      "legal_status": "强制性标准实施",
+      "deduplication": "与12月31日成都促进办法不同。",
+      "source_checked_at": "2027-01-01T10:57:04.434Z",
+      "status": "verified",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-4",
+      "date": "2026-12-31",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "国家知识产权局",
+      "title": "国家知识产权局发布知识产权代理互联网营销规范指引",
+      "original_title": "国家知识产权局关于印发《知识产权代理业务互联网营销行为规范指引》的通知",
+      "source_name": "国家知识产权局",
+      "url": "https://www.cnipa.gov.cn/art/2026/12/31/art_75_209981.html",
+      "fact": "国家知识产权局12月31日公开《知识产权代理业务互联网营销行为规范指引》，共6章24条。指引就平台审核代理机构和从业人员资质、营销信息合规、动态监测及违法违规处置提出具体要求，重点规范虚假宣传、违规承诺和无资质代理。该指引为非强制性的一般性指导文件。",
+      "legal_status": "指引公布",
+      "deduplication": "与12月30日京津冀广告提示不同。",
+      "source_checked_at": "2027-01-01T10:57:04.434Z",
+      "status": "verified",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-5",
+      "date": "2027-01-01",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "海南省",
+      "title": "海南算力券政策施行，按实际智能算力支出20%补贴",
+      "original_title": "海南算力券政策今起施行：买智能算力补20%",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758480.shtml",
+      "fact": "1月1日，海南省算力券政策施行。使用符合条件的智能算力服务可按实际结算金额的20%申请补贴，单一申领主体每年最高200万元，单次兑付金额原则上不低于1万元。政策支持智能算力消费，不将一般存储、带宽服务等作为同类补贴对象。",
+      "legal_status": "政策施行",
+      "deduplication": "不同地区、不同政策；与12月31日南昌算力券独立。",
+      "source_checked_at": "2027-01-01T10:57:04.434Z",
+      "status": "verified",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-6",
+      "date": "2027-01-01",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "长春市发展改革委",
+      "title": "长春提出算力网建设目标，吉林省算力网实施方案完成起草",
+      "original_title": "“最强大脑”加速扩容：长春算力网冲刺万P规模",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758510.shtml",
+      "fact": "据1月1日报道，长春提出2030年算力总规模超万P、智能算力占比超过70%的目标，并拟建设统一算力资源监测调度平台，发展算力出海和跨境数据服务。《吉林省算力网建设实施方案》已完成起草，提出2030年全省在用算力达到6万P（FP16）、新建算力设施电能利用效率低于1.25等目标。该省级方案尚处起草阶段。",
+      "legal_status": "规划进展",
+      "deduplication": "新增市级目标及省级方案起草。",
+      "source_checked_at": "2027-01-01T10:57:04.434Z",
+      "status": "verified",
+      "event_date_precision": "day"
+    },
+    {
+      "id": "research-item-7",
+      "date": "2026-12-31",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "弗吉尼亚州州长",
+      "title": "弗吉尼亚州因网络安全威胁升级宣布紧急状态",
+      "original_title": "Governor Spanberger Declares State of Emergency in Response to Escalating Cyber Threats Across Virginia",
+      "source_name": "弗吉尼亚州州长办公室",
+      "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+      "fact": "12月31日，弗吉尼亚州州长签署第27号行政命令，因持续影响州内政府机构的网络攻击和不断升级的网络安全威胁宣布紧急状态。命令启动应急采购、国民警卫队网络安全支援和应急资金安排，要求州机关涉及的网络事件经州网络中心协调处置。州长办公室指出，人工智能正在提升网络攻击速度和规模。",
+      "legal_status": "行政命令",
+      "deduplication": "与12月30日怀俄明州紧急状态不同。",
+      "source_checked_at": "2027-01-01T10:57:04.434Z",
+      "status": "verified",
+      "event_date_precision": "day"
+    }
+  ],
+  "news_count": 7,
+  "distribution": {
+    "domestic": 6,
+    "foreign": 1
+  },
+  "coverage": [
+    {
+      "source_group": "全国人大",
+      "source_name": "NPC Observer及人大原始草案",
+      "checked_at": "2027-01-01T10:57:04.434Z",
+      "status": "checked",
+      "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
+    },
+    {
+      "source_group": "市场监管和知识产权",
+      "source_name": "市场监管总局、国家知识产权局",
+      "checked_at": "2027-01-01T10:57:04.434Z",
+      "status": "checked",
+      "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_9448cfc1d7b64d0abdda26245d6e9e0c.html"
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "广州、海南、长春",
+      "checked_at": "2027-01-01T10:57:04.434Z",
+      "status": "checked",
+      "url": "https://www.gz.gov.cn/szgzkfgx/zdgz/content/post_11167771.html"
+    }
+  ],
+  "next_actions": [
+    "继续国际与国内复扫、发布验收"
+  ],
+  "last_error": null,
+  "publication": {
+    "pages_status": null
+  }
+}
