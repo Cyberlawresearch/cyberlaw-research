@@ -1,8 +1,8 @@
 {
   "date": "2027-01-01",
   "base_main_sha": "2d498e850ed2ad463ba092433d5ae89f5edca460",
-  "phase": "verified_candidates",
-  "publication_ready": false,
+  "phase": "ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "us-canada-auto",
@@ -214,7 +214,9 @@
   },
   "last_error": null,
   "next_actions": [
-    "逐条DOM链接验证及终扫",
-    "正式发布"
-  ]
+    "正式写入正文及两入口、公开部署验收"
+  ],
+  "deduplication": "逐期回看2026-12-25至31日，ECF听证延期、铝印刷版反补贴与此前反倾销为不同程序；CBAM挪威冰岛实际适用日与此前默认值更新不同。S.6088暂无成法证据，不重复收录。",
+  "source_verification": "11条原始URL逐条打开查正文并HTTP 200；美国法国铬酸锶案无中国供应链重要影响未收。",
+  "final_scan": "2027-01-01 09:07北京，追加商务部、白宫、BIS、Reuters、中国牛肉及澳洲ADC终扫，无其他已核实新重大事项。"
 }
