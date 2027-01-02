@@ -2,7 +2,7 @@
   "date": "2027-01-02",
   "issue": 116,
   "base_main_sha": "fa95c3d8f64f8caafa047dbcd40aacc0b3e1f8a2",
-  "phase": "researching",
+  "phase": "verifying",
   "publication_ready": false,
   "items": [
     {
@@ -92,8 +92,8 @@
       "deadline": "12月31日立案；自通知函传送起37日提交问卷，范围及PCN意见15日并行，具体日期以通知为准。",
       "sources": [
         [
-          "DGTR：F.No.6/68/2026-DGTR立案通知",
-          "https://dgtr.gov.in/sites/default/files/2027-01/Initiation%20Notification%20English_Aluminium_CVD_31.12.2026.pdf"
+          "DGTR：F.No.6/68/2026-DGTR案件及立案通知",
+          "https://www.dgtr.gov.in/en/countervailing-duty-investigation/suo-moto-countervailing-duty-investigation-concerning-imports?blink=9491"
         ]
       ]
     },
@@ -115,17 +115,146 @@
           "https://dgtr.gov.in/sites/default/files/2027-01/Postponement%20Oral%20Hearing_CR%20300%20400%20%281%29.pdf"
         ]
       ]
+    },
+    {
+      "id": "eu-indonesia-cepa",
+      "date": "2027-01-01",
+      "jurisdiction": "欧盟、印度尼西亚",
+      "agency": "欧盟委员会",
+      "stage": "两项协定开始临时适用",
+      "rank": 5,
+      "title": "欧盟与印度尼西亚贸易和投资协定1月1日起临时适用",
+      "body": "欧盟委员会确认，2026年11月21日签署的欧印尼全面经济伙伴关系协定（CEPA）及投资保护协定（IPA）于2027年1月1日起临时适用。CEPA安排逐步削减绝大多数关税税目，并涉及原产地规则、海关合作、贸易救济、技术标准、数字贸易和投资。原产地优惠限于符合协定规则的货物；双方将强化海关信息交换，协定保留反倾销、反补贴和保障措施机制。",
+      "scope": "印尼与欧盟之间的汽车、电子、机械、纺织服装、鞋类、化工和原材料贸易及投资。",
+      "impact": "在印尼设厂的中国企业应按具体税号和协定原产地规则评估优惠资格，整理加工工序、原料来源和成本资料；中国直运货物不因转口印尼自动获得优惠，仍须符合欧盟产品合规及贸易救济要求。",
+      "deadline": "2027年1月1日起临时适用；具体产品减让按协定税率表分阶段实施。",
+      "sources": [
+        [
+          "欧委会：欧印尼协定及临时适用日期",
+          "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia/eu-indonesia-agreements_en"
+        ],
+        [
+          "欧委会：协定主要内容及原产地规则",
+          "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia/eu-indonesia-agreements/key-elements-eu-indonesia-trade-agreement-and-investment-protection-agreement_en"
+        ]
+      ]
+    },
+    {
+      "id": "us-itc-foundry",
+      "date": "2026-12-31",
+      "jurisdiction": "美国",
+      "agency": "国际贸易委员会（USITC）",
+      "stage": "337调查正式立案，尚未认定侵权",
+      "rank": 4,
+      "title": "美国对格芯晶圆及芯片启动专利337调查",
+      "body": "美国国际贸易委员会12月28日决定启动337-TA-1535，12月31日联邦公报刊登。塔尔半导体及关联企业指控GlobalFoundries（格芯）涉及五项美国专利侵权，请求有限排除令与停止令。涉案范围包括格芯特定射频、功率管理、BCD、逻辑、FinFET、FD-SOI、SiGe等工艺生产的半导体器件及晶圆、芯片，被申请人包括格芯开曼、荷兰及美国实体。",
+      "scope": "使用相关格芯工艺的芯片、晶圆及相关产品供应链。",
+      "impact": "使用相关代工工艺的设备或芯片供应商应梳理供货产品与涉案专利的关系，留存采购及授权资料，评估美国订单交付与知识产权保障条款；立案暂不意味着禁止进口。",
+      "deadline": "12月31日公告；被申请人自送达投诉及立案通知之日起20日内答辩。",
+      "sources": [
+        [
+          "联邦公报91 FR 88185–88186，2026-26608",
+          "https://www.govinfo.gov/content/pkg/FR-2026-12-31/html/2026-26608.htm"
+        ]
+      ]
+    },
+    {
+      "id": "cn-import-licenses",
+      "date": "2026-12-31",
+      "jurisdiction": "中国",
+      "agency": "商务部、海关总署",
+      "stage": "年度进口许可目录正式发布并实施",
+      "rank": 4,
+      "title": "中国公布2027年进口许可和自动进口许可目录",
+      "body": "商务部、海关总署12月31日公布2026年第71号、第72号公告，分别发布2027年自动进口许可管理货物目录和进口许可证管理货物目录，自2027年1月1日起执行；2025年第90号、第88号公告同时废止。以加工贸易方式进口自动进口目录第18和33项化肥，报关时须提交自动进口许可证。",
+      "scope": "涉及年度目录的进口商品及相关加工贸易、进出口经营主体。",
+      "impact": "进口及加工贸易企业应核对具体海关商品编号和目录类型、贸易方式与报关资料；自动进口许可和进口许可证分别管理，不得混同。",
+      "deadline": "12月31日发布，2027年1月1日起实施。",
+      "sources": [
+        [
+          "商务部、海关总署2026年第71号公告",
+          "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_6d0e955eb754479198f0f5af6807db3d.html"
+        ],
+        [
+          "商务部、海关总署2026年第72号公告",
+          "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_05191f4f9ecc4373bc52c999da7bb4cc.html"
+        ]
+      ]
+    },
+    {
+      "id": "cn-auto-qualification",
+      "date": "2026-12-30",
+      "jurisdiction": "中国",
+      "agency": "商务部、工业和信息化部、市场监管总局",
+      "stage": "年度符合申领条件企业名单公布",
+      "rank": 4,
+      "title": "中国公布2027年度汽车及摩托车出口许可证申领条件企业名单",
+      "body": "商务部、工业和信息化部、市场监管总局确认并于12月30日公开2027年度符合申领汽车、摩托车、非公路用两轮摩托车及全地形车出口许可证条件的企业名单（商务部2026年第61号公告，12月28日签发），按产品类别分列三份附件。名单确认的是符合申领条件的主体，不是所有货物直接免许可出口。",
+      "scope": "汽车、摩托车、非公路用两轮摩托车及全地形车生产、出口经营主体。",
+      "impact": "出口企业在签订2027年订单和申领许可证前核查企业名称、产品类别及名单对应关系，并同步履行年度第73号出口许可证目录及适用目的国准入要求。",
+      "deadline": "12月30日公开，适用2027年度。",
+      "sources": [
+        [
+          "商务部2026年第61号公告及三份企业名单",
+          "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_cc1cc05999ed496ca01e89ec9417a684.html"
+        ]
+      ]
+    },
+    {
+      "id": "in-opal-review",
+      "date": "2026-12-31",
+      "jurisdiction": "印度",
+      "agency": "贸易救济总局（DGTR）",
+      "stage": "反倾销税日落复审启动，未作续征决定",
+      "rank": 3,
+      "title": "印度启动对华及阿联酋乳白玻璃器皿反倾销税日落复审",
+      "body": "印度DGTR于12月31日启动AD/SSR/017/2026日落复审，涉及中国和阿联酋餐桌、厨房、办公用乳白玻璃器皿，主要参考7013税目，其他玻璃器皿不属本案范围。现行2022年第24号反倾销措施原定有效至2027年8月2日，复审将判断税令到期是否可能导致倾销和损害延续或重现。",
+      "scope": "中国及阿联酋乳白玻璃餐厨具、办公用品出口商。",
+      "impact": "核对玻璃材质、用途、税号及既有税令，及时提交成本、交易和市场数据，按净重量及换算依据编制问卷；复审立案不等于延长征税。",
+      "deadline": "12月31日立案；自申请非保密版发布或传送起37日提交问卷，范围及PCN意见15日并行。",
+      "sources": [
+        [
+          "DGTR：7/34/2026-DGTR日落复审立案通知",
+          "https://dgtr.gov.in/sites/default/files/2026-12/Opal%20Glassware-Initiation%20Notification%20-%2031.12.26%20%28Signed%29%20%281%29.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "ca-cups-inquiry",
+      "date": "2026-12-31",
+      "jurisdiction": "加拿大",
+      "agency": "加拿大国际贸易法庭（CITT）",
+      "stage": "最终损害调查正式启动，尚未裁定损害",
+      "rank": 4,
+      "title": "加拿大对中国纸板杯和容器启动最终损害调查",
+      "body": "12月31日CITT启动NQ-2026-007最终损害调查，审查原产或出口自中国的纸板杯和容器倾销及补贴是否造成或威胁造成加国产业损害。此为加拿大边境服务局初裁之后的独立损害程序，第114期报道的临时双反措施不等于本次最终损害裁定。",
+      "scope": "中国纸板杯及容器生产出口商、加方进口及下游餐饮包装企业。",
+      "impact": "出口商及进口商应按程序提交参与通知、核查临时税负、保存出口量价及市场影响证据，并关注最终损害认定对后续正式征税和合同履行的影响。",
+      "deadline": "12月31日启动；法庭计划2027年4月29日裁定损害。",
+      "sources": [
+        [
+          "CITT：NQ-2026-007启动最终损害调查",
+          "https://citt-tcce.gc.ca/en/news/tribunal-initiates-final-injury-inquiry-paperboard-cups-and-containers-china"
+        ]
+      ]
     }
   ],
   "coverage": {
     "US": "白宫正式成法公告、GovInfo；S.6088未确认成法，已安排午后再查",
     "China": "商务部车辆新法答记者问、进出口许可目录待追加",
     "Canada": "CITT钢架损害终裁、CBSA",
-    "India": "DGTR反补贴立案、不锈钢听证延期"
+    "India": "DGTR反补贴立案、不锈钢听证延期",
+    "EU": "欧委会确认欧印尼贸易投资协定临时适用，EUR-Lex日刊",
+    "UK": "GOV.UK TRA发布及ECJU检索，暂无实质新措施",
+    "Japan": "METI安全保障贸易管理、海关通达，未见新管制正式动作；1月1日海关通达为既有行政形式修订",
+    "Korea": "MOTIR当期发布，年度贸易统计非新监管措施，韩厄协定已报道",
+    "Australia": "贸易救济公告清单，未验证新实质进展",
+    "Netherlands": "政府官网及ASML定向查询，无新正式管制；格芯337程序为专利争议",
+    "Other": "印尼CEPA、印度东南亚铝制品、加拿大；S.6088未确认为法"
   },
   "last_error": null,
   "next_actions": [
-    "继续核验半导体337案、印度玻璃器皿及进口许可目录",
-    "完成其余法域巡视与近期去重，终扫"
+    "近7期去重终扫",
+    "逐一核验链接及日期，发布正文、首页、归档"
   ]
 }
