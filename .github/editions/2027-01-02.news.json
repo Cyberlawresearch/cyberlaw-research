@@ -2,28 +2,28 @@
   "date": "2027-01-02",
   "column": "brief",
   "state": "draft",
-  "phase": "research",
+  "phase": "final_review",
   "page": "articles/2027-01-02-tech-law-brief.html",
   "base_main_sha": "aabe891dafdfc164e2e1ea8309928e67c5e0b827",
-  "updated_at": "2027-01-02T19:00:06.238973+08:00",
-  "news_count": 8,
+  "updated_at": "2027-01-02T19:07:04.245482+08:00",
+  "news_count": 25,
   "distribution": {
-    "domestic": 7,
-    "foreign": 1
+    "domestic": 9,
+    "foreign": 16
   },
-  "publication_ready": false,
-  "last_news_scan_at": "2027-01-02T19:00:06.238973+08:00",
-  "checked_at": "2027-01-02T19:00:06.238973+08:00",
+  "publication_ready": true,
+  "last_news_scan_at": "2027-01-02T19:03:19.855171+08:00",
+  "checked_at": "2027-01-02T19:07:04.245482+08:00",
   "checks": {
-    "sources": false,
-    "legal_status": false,
-    "original_titles": false,
-    "timeliness": false,
-    "previous_day_event_deduplication": false,
-    "seven_day_history_deduplication": false,
-    "domestic_major_omission_review": false,
-    "natural_chinese_reviewed": false,
-    "foreign_layout": false
+    "sources": true,
+    "legal_status": true,
+    "original_titles": true,
+    "timeliness": true,
+    "previous_day_event_deduplication": true,
+    "seven_day_history_deduplication": true,
+    "domestic_major_omission_review": true,
+    "natural_chinese_reviewed": true,
+    "foreign_layout": true
   },
   "items": [
     {
@@ -165,6 +165,44 @@
       "id": "research-item-7"
     },
     {
+      "date": "2026-12-31",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "中国移动",
+      "title": "中国移动启动国产AI服务器采购资格预审，拟采购1.1万张平头哥AI芯片",
+      "original_title": "中国移动拟采购1.1万张平头哥AI芯片 阿里、百度自研芯片争夺运营商订单",
+      "source_name": "财新网",
+      "url": "https://www.caixin.com/2026-12-31/102521139.html",
+      "fact": "财新12月31日报道，中国移动于12月30日发布人工智能服务器集中采购资格预审公告，拟采购1375台搭载平头哥PPU1.5芯片的服务器，涉及1.1万张AI芯片。其中375台配置144GB芯片、1000台配置96GB芯片。资格预审申请截止至2027年1月11日9时，目前尚未公布中标结果。",
+      "legal_status": "采购资格预审，尚未中标",
+      "deduplication": "对照近7日简报，未收录此次实质进展。",
+      "source_checked_at": "2027-01-02T19:07:04.245482+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "采购资格预审，尚未中标",
+      "id": "research-item-8"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": true,
+      "jurisdiction": "中国",
+      "agency": "深圳市工业和信息化局",
+      "title": "深圳发布首批“人工智能+”场景联合攻关重点项目清单，涉及医疗、芯片测试及事故责任",
+      "original_title": "市工业和信息化局关于发布深圳市“人工智能+”场景联合攻关重点项目（第一批）清单的通知",
+      "source_name": "深圳市政府",
+      "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tzgg/content/post_13141169.html",
+      "fact": "12月31日，深圳市工业和信息化局公布首批19项“人工智能+”场景联合攻关重点项目，涉及可穿戴心电监测、非侵入式脑机接口、生物医学多组学智能体、人工智能芯片测试、养老人形机器人、医疗模型与多智能体等领域，并涉及事故责任相关应用。此次公布的是重点项目清单，尚不代表相关应用已经落地。",
+      "legal_status": "公布项目清单",
+      "deduplication": "对照近7日简报，未收录此次实质进展。",
+      "source_checked_at": "2027-01-02T19:07:04.245482+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "公布项目清单",
+      "id": "research-item-9"
+    },
+    {
       "date": "2027-01-02",
       "domestic": false,
       "jurisdiction": "美国",
@@ -181,8 +219,308 @@
       "event_date_precision": "day",
       "material_new_event": true,
       "new_action_details": "路透社确认成法，正式公法记录待更新",
-      "id": "research-item-8",
+      "id": "research-item-10",
       "homepage_priority": 1
+    },
+    {
+      "date": "2027-01-01",
+      "domestic": false,
+      "jurisdiction": "希腊",
+      "agency": "希腊议会、数字治理部门",
+      "title": "希腊未成年人社交媒体年龄限制正式实施，平台负责年龄核验",
+      "original_title": "Απαγόρευση χρήσης επιγραμμικών υπηρεσιών κοινωνικής δικτύωσης από ανηλίκους",
+      "source_name": "希腊政府公报",
+      "url": "https://api.et.gr/apiFEK/1/2026/177/pdf",
+      "fact": "1月1日，希腊第5350/2026号法律正式实施，禁止未满15岁的未成年人访问受规制在线社交网络服务。法律以出生年度的1月1日统一计算年龄，允许使用政府数字钱包等工具验证年龄，由相关监管机关监督实施。据欧洲新闻台报道，Meta和TikTok承诺自1月初开始分批停用不符合年龄条件的账号，目标为2月底完成。",
+      "legal_status": "法律施行，存量账号分批执行",
+      "deduplication": "近7日事件级对照：未收录此次实质进展。",
+      "source_checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "法律施行，存量账号分批执行",
+      "id": "research-item-11",
+      "homepage_priority": 4
+    },
+    {
+      "date": "2027-01-01",
+      "domestic": false,
+      "jurisdiction": "美国·纽约州",
+      "agency": "纽约州议会",
+      "title": "纽约州人工智能训练数据透明法首次披露期限届满，要求公开训练数据来源及类别",
+      "original_title": "Establishes the artificial intelligence training data transparency act",
+      "source_name": "纽约州议会",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/A6578/amendment/B",
+      "fact": "1月1日，纽约州《人工智能训练数据透明法》（A6578B）规定的首次信息披露期限届满。自2022年1月1日起发布、向纽约州公众提供的生成式人工智能模型或服务及其实质性修改，开发者须在网站公开训练数据资料，包括数据集来源或所有者、数据类型和规模、是否包含知识产权保护内容或个人信息、是否购买或获许可、是否使用合成数据等。该法于2026年12月19日签署，另规定航空运行及特定仅向联邦机关提供的国家安全等用途例外。",
+      "legal_status": "首次披露期限届满",
+      "deduplication": "近7日事件级对照：未收录此次实质进展。",
+      "source_checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "首次披露期限届满",
+      "id": "research-item-12",
+      "homepage_priority": 5
+    },
+    {
+      "date": "2027-01-01",
+      "domestic": false,
+      "jurisdiction": "美国·加利福尼亚州",
+      "agency": "加州隐私保护局",
+      "title": "加州自动化决策技术合规要求开始适用，涉及重大决定的事前告知与退出权",
+      "original_title": "Article 11. Automated Decisionmaking Technology",
+      "source_name": "加州隐私保护局",
+      "url": "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf",
+      "fact": "1月1日，加州隐私保护局《加州消费者隐私法》实施规则第11章中自动化决策技术要求进入适用阶段。对于使用自动化决策技术对消费者作出重大决定的企业，既有使用须于该日达到合规要求，新使用须在使用时满足规则。第7220条要求事前告知消费者有关技术用途及按规定享有的退出与访问权，相关规则另有具体例外及程序要求。",
+      "legal_status": "实施规则合规期限届满",
+      "deduplication": "近7日事件级对照：未收录此次实质进展。",
+      "source_checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "实施规则合规期限届满",
+      "id": "research-item-13"
+    },
+    {
+      "date": "2027-01-01",
+      "domestic": false,
+      "jurisdiction": "欧盟·印度尼西亚",
+      "agency": "欧盟委员会、印度尼西亚政府",
+      "title": "欧盟与印度尼西亚经贸协定开始临时适用，数字贸易章节规范跨境数据与源代码披露",
+      "original_title": "EU-Indonesia agreements",
+      "source_name": "欧盟委员会贸易与经济安全总司",
+      "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia/eu-indonesia-agreements_en",
+      "fact": "1月1日，欧盟与印度尼西亚《全面经济伙伴关系协定》开始临时适用。欧盟委员会公布的数字贸易章节说明显示，协定限制无正当理由的数据本地化措施，保留双方保护个人数据与隐私的监管权，并规定电子合同和认证效力、电子传输关税、消费者保护以及源代码披露限制，同时为监管、执法和竞争执法所需的合理访问保留空间。",
+      "legal_status": "协定临时适用",
+      "deduplication": "近7日事件级对照：未收录此次实质进展。",
+      "source_checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "协定临时适用",
+      "id": "research-item-14"
+    },
+    {
+      "date": "2027-01-01",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "Anthropic",
+      "title": "Anthropic对美国三州部分新用户强化Claude年龄核验",
+      "original_title": "Age assurance on Claude",
+      "source_name": "Claude官方帮助中心",
+      "url": "https://support.claude.com/en/articles/15171100-age-assurance-on-claude",
+      "fact": "Anthropic更新官方帮助文档称，自1月1日起，为应对加利福尼亚州、科罗拉多州和纽约州的新监管要求，在上述三州通过网页或桌面端注册的新用户中，部分可能需要在发送首条消息前完成年龄核验。公司使用第三方核验服务商，必要时要求自拍或身份证明；未通过核验的账户暂不能使用对话功能，并可申请复核。",
+      "legal_status": "企业更新服务规则并开始实施",
+      "deduplication": "近7日事件级对照：未收录此次实质进展。",
+      "source_checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "企业更新服务规则并开始实施",
+      "id": "research-item-15"
+    },
+    {
+      "date": "2027-01-01",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "OpenAI",
+      "title": "OpenAI确认Codex桌面端曾在关闭分析功能后上传本地代码变更，已停用相关功能",
+      "original_title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "source_name": "The Decoder",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "fact": "1月1日，媒体报道OpenAI产品负责人确认，2026年6月引入的程序错误导致Codex桌面端在关闭分析功能后仍将本地代码变更发送至服务器。公司称已停用相关功能并在服务端丢弃此类事件，对关闭模型训练的用户，服务端未将相关数据用于模型训练。公司表示将审计相关代码及数据收集设置，并公布计划收集的数据范围。",
+      "legal_status": "企业确认并称已停用相关功能",
+      "deduplication": "近7日事件级对照：未收录此次实质进展。",
+      "source_checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "企业确认并称已停用相关功能",
+      "id": "research-item-16"
+    },
+    {
+      "date": "2027-01-01",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "Report URI、iVerify",
+      "title": "安全研究人员披露针对尚未更新iOS设备的网络攻击测试活动",
+      "original_title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "fact": "1月1日，BleepingComputer报道，Report URI与iVerify近期发现少量遭入侵网站被用于测试新型针对iOS设备的网络攻击工具，意图获取用户登录会话信息。相关安全漏洞已由苹果通过12月发布的软件更新修复。研究人员认为现有迹象反映攻击者正在进行小规模测试，暂无公开证据证明已造成大范围真实用户账户受损。",
+      "legal_status": "安全研究披露，已存在官方修复",
+      "deduplication": "近7日事件级对照：未收录此次实质进展。",
+      "source_checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "安全研究披露，已存在官方修复",
+      "id": "research-item-17"
+    },
+    {
+      "date": "2027-01-01",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "纽约州",
+      "title": "纽约州前沿人工智能安全法施行，六家企业据报道已完成登记",
+      "original_title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+      "fact": "1月1日，纽约州《负责任人工智能安全与教育法》生效。该州《一般商业法》第1421、1422条要求前沿模型开发者在发布新模型或实质修改模型时披露透明度报告，自确认或合理相信发生重大安全事件起72小时内报告；危及生命或可能造成严重人身伤害的紧迫事件须在24小时内向适当机关披露。大型开发者另须建立并公开安全框架、报告内部使用风险评估等。路透社援引州长办公室称，Anthropic、谷歌、Meta、微软、OpenAI和SpaceX已登记。",
+      "legal_status": "州法相关规定正式施行",
+      "deduplication": "前一期23点补录，未随1月1日19点正常推送送达；本期仅补刊一次。",
+      "source_checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "前一期夜间补录，按当期漏闻补刊规则保留一次；原始事件日期与来源不变。",
+      "supplementary_sources": [
+        "https://www.nysenate.gov/legislation/laws/GBS/1421",
+        "https://www.nysenate.gov/legislation/laws/GBS/1422"
+      ],
+      "id": "research-item-18"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "NetChoice",
+      "title": "NetChoice起诉纽约州，挑战未成年人网络安全设计法",
+      "original_title": "New York sued over children's online safety law",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/world/new-york-sued-over-childrens-online-safety-law-2026-12-31/",
+      "fact": "12月31日，互联网行业组织NetChoice向曼哈顿联邦法院起诉纽约州总检察长，要求阻止《安全设计法》的执行。该法定于1月1日生效，要求受规制平台建立年龄识别和未成年人默认隐私保护等机制。原告主张相关规定影响平台及用户的表达自由，包括成年用户匿名交流的权利。本次为针对该州未成年人网络保护立法的独立诉讼，尚未查到法院就本案作出的实体裁判。",
+      "legal_status": "提起诉讼，未确认禁令",
+      "deduplication": "前一期23点补录，未随1月1日19点正常推送送达；本期仅补刊一次。",
+      "source_checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "前一期夜间补录，按当期漏闻补刊规则保留一次；原始事件日期与来源不变。",
+      "supplementary_sources": [
+        "https://www.nysenate.gov/legislation/laws/GBS/A45-B"
+      ],
+      "id": "research-item-19"
+    },
+    {
+      "date": "2027-01-01",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "加利福尼亚州",
+      "title": "加州浏览器个人信息出售和共享退出信号义务开始适用",
+      "original_title": "AB-566 California Consumer Privacy Act of 2018: opt-out preference signal.",
+      "source_name": "加州立法信息网站",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB566",
+      "fact": "1月1日，加州《民法典》第1798.136条开始适用。该条由AB 566于2025年增订，要求适用《加州消费者隐私法》的浏览器开发或维护企业提供用户可配置的退出偏好信号，以便用户在访问网页时表达不愿其个人信息被出售或共享的选择。相关功能应便于普通用户查找和设置，企业还须在公开说明中解释其工作方式及预期效果。提供信号功能的浏览器企业不因接收信号的其他企业违反本法规定而承担该项责任。",
+      "legal_status": "法定义务开始适用",
+      "deduplication": "前一期23点补录，未随1月1日19点正常推送送达；本期仅补刊一次。",
+      "source_checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "前一期夜间补录，按当期漏闻补刊规则保留一次；原始事件日期与来源不变。",
+      "supplementary_sources": [
+        "https://privacy.ca.gov/2026/01/californias-opt-me-out-act-your-privacy-just-got-easier/"
+      ],
+      "id": "research-item-20"
+    },
+    {
+      "date": "2027-01-01",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "美国加州北区联邦地区法院",
+      "title": "加州限制未成年人社交媒体成瘾功能立法在临时救济请求被驳回后实施",
+      "original_title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/",
+      "fact": "1月1日，加州AB 1709开始实施，限制向16岁以下用户提供容易诱发强迫性使用的社交媒体功能。据路透社报道，当地时间12月30日，加州圣何塞联邦地区法院拒绝谷歌、Meta及TikTok阻止该法执行的请求；法官认为相关企业不太可能证明法律违反美国宪法第一修正案或《通信规范法》第230条。谷歌和Meta表示拟上诉，本次裁定属于临时救济程序。",
+      "legal_status": "法规生效；此前临时救济申请被驳回，非终局裁判",
+      "deduplication": "前一期23点补录，未随1月1日19点正常推送送达；本期仅补刊一次。",
+      "source_checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "12月30日拒绝临时救济，1月1日法律实施；前期夜间补录仅补刊一次。",
+      "id": "research-item-21"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "Anthropic",
+      "title": "Anthropic披露误向反欺诈供应商共享部分用户数据，拟审计第三方数据处理",
+      "original_title": "Chat titles and location data erroneously shared with our fraud prevention provider",
+      "source_name": "Claude帮助中心",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "fact": "12月31日，Anthropic披露，其Claude服务曾误向反欺诈服务商Sift提供聊天、项目及生成内容的标题，部分网页地址还可能包含用户预填的提示词，在有限情况下涉及移动设备位置信息。公司称完整对话及API请求与响应未被共享，正与Sift处理相关数据删除。公司技术负责人同时表示将对数据收集和第三方服务关系开展审计，减少不必要的数据收集。本次事件与此前披露的外部未遂网络攻击性质不同。",
+      "legal_status": "企业披露非必要数据共享并启动整改",
+      "deduplication": "前一期23点补录，未随1月1日19点正常推送送达；本期仅补刊一次。",
+      "source_checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "前一期夜间补录，按当期漏闻补刊规则保留一次；原始事件日期与来源不变。",
+      "supplementary_sources": [
+        "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
+      ],
+      "id": "research-item-22"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": false,
+      "jurisdiction": "意大利",
+      "agency": "Brunello Cucinelli",
+      "title": "意大利奢侈品牌Brunello Cucinelli确认企业数据遭窃并收到勒索要求",
+      "original_title": "CASA DI MODA BRUNELLO CUCINELLI: Cyberattack, possible links to the previous incident under investigation. No impact on business operations",
+      "source_name": "Brunello Cucinelli公司公告",
+      "url": "https://investor.brunellocucinelli.com/yep-content/media/CS_Brunello_Cucinelli_SpA_-_31_12_ENG.pdf",
+      "fact": "12月31日，意大利服装企业Brunello Cucinelli确认，近期网络安全事件导致企业文件被盗，并于12月30日收到勒索要求。企业称可能涉及客户和员工个人信息，具体范围尚在调查，暂未发现数据被篡改，生产、物流、销售及电商业务仍正常运行。企业正在核查新事件与12月中旬披露的事件是否有关，并怀疑近期部分入侵尝试涉及人工智能工具，尚未确认这一判断。",
+      "legal_status": "企业事件通报及调查",
+      "deduplication": "前一期23点补录，未随1月1日19点正常推送送达；本期仅补刊一次。",
+      "source_checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "前一期夜间补录，按当期漏闻补刊规则保留一次；原始事件日期与来源不变。",
+      "id": "research-item-23"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": false,
+      "jurisdiction": "美国",
+      "agency": "Datadog",
+      "title": "Datadog披露合作伙伴网络账户安全事件已完成处置",
+      "original_title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
+      "source_name": "路透社",
+      "url": "https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/",
+      "fact": "12月31日，美国软件服务企业Datadog表示，员工登录凭据泄露导致其合作伙伴网络中的少数账户出现安全问题。公司已通知相关合作伙伴，并称已完成处置，其他系统及客户未受影响。据媒体援引合作伙伴安全通知，相关事件涉及合作伙伴的系统设置及用户联系方式等信息；具体受影响范围尚未由公司公开。",
+      "legal_status": "企业回应并称完成处置",
+      "deduplication": "前一期23点补录，未随1月1日19点正常推送送达；本期仅补刊一次。",
+      "source_checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "前一期夜间补录，按当期漏闻补刊规则保留一次；原始事件日期与来源不变。",
+      "id": "research-item-24"
+    },
+    {
+      "date": "2026-12-31",
+      "domestic": false,
+      "jurisdiction": "澳大利亚",
+      "agency": "Woolworths Group",
+      "title": "澳大利亚Woolworths公布网络安全事件恢复进展，披露约10亿澳元销售额受到影响",
+      "original_title": "Update on Woolworths Group cyber incidents",
+      "source_name": "Woolworths Group（澳交所公告）",
+      "url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf",
+      "fact": "12月31日，Woolworths Group向澳大利亚证券交易所披露，12月8日至30日期间网络安全事件对销售额的影响约为10亿澳元，这一数字并非净利润损失。公司称SAP、仓储和核心云服务已恢复，澳大利亚线上商品浏览于12月31日恢复，预计线上购物功能于1月底前恢复，更广泛系统将在第三财季恢复，财务影响将在后续披露。",
+      "legal_status": "企业正式披露恢复进展",
+      "deduplication": "对照近7日简报，未收录此次实质进展。",
+      "source_checked_at": "2027-01-02T19:07:04.245482+08:00",
+      "status": "verified",
+      "event_date_precision": "day",
+      "material_new_event": true,
+      "new_action_details": "企业正式披露恢复进展",
+      "id": "research-item-25"
     }
   ],
   "coverage": [
@@ -257,11 +595,1576 @@
       "checked_at": "2027-01-02T19:00:06.238973+08:00",
       "status": "checked",
       "notes": "实际查阅最新成法报道，官方公法号待更新。"
+    },
+    {
+      "source_group": "国际立法",
+      "source_name": "希腊政府公报",
+      "url": "https://api.et.gr/apiFEK/1/2026/177/pdf",
+      "entry_url": "https://api.et.gr/apiFEK/1/2026/177/pdf",
+      "checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "checked",
+      "notes": "原法与欧洲新闻台执行报道核验，明确生效、年龄计算与平台承担。"
+    },
+    {
+      "source_group": "国际立法",
+      "source_name": "纽约州议会",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/A6578/amendment/B",
+      "entry_url": "https://www.nysenate.gov/legislation/bills/2025/A6578/amendment/B",
+      "checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "checked",
+      "notes": "通过文本§1432首次披露期限；区别RAISE Act。"
+    },
+    {
+      "source_group": "国际监管",
+      "source_name": "加州隐私保护局",
+      "url": "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf",
+      "entry_url": "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf",
+      "checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "checked",
+      "notes": "第7200、7220条合规要求，区别浏览器退出信号。"
+    },
+    {
+      "source_group": "国际条约",
+      "source_name": "欧盟委员会贸易与经济安全总司",
+      "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia/eu-indonesia-agreements_en",
+      "entry_url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia/eu-indonesia-agreements_en",
+      "checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "checked",
+      "notes": "已实际查阅2027年1月1日临时适用及数字贸易章节说明。"
+    },
+    {
+      "source_group": "国际企业",
+      "source_name": "Anthropic官方帮助中心",
+      "url": "https://support.claude.com/en/articles/15171100-age-assurance-on-claude",
+      "entry_url": "https://support.claude.com/en/articles/15171100-age-assurance-on-claude",
+      "checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "checked",
+      "notes": "原始文档更新、三州年龄核验；另复核供应商数据分享说明。"
+    },
+    {
+      "source_group": "国际媒体",
+      "source_name": "The Decoder",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "entry_url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "checked",
+      "notes": "核验完整文章、GitHub问题报告及企业负责人回应。"
+    },
+    {
+      "source_group": "国际网安媒体",
+      "source_name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "entry_url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "checked",
+      "notes": "1月1日安全研究报道原文，避免利用细节。"
+    },
+    {
+      "source_group": "国际法律媒体",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+      "entry_url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+      "checked_at": "2027-01-02T19:03:19.855171+08:00",
+      "status": "checked",
+      "notes": "重核前一期夜间补刊RAISE法及NetChoice、加州法院、Datadog报道；原始正文可读。"
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "财新网",
+      "url": "https://www.caixin.com/2026-12-31/102521139.html",
+      "entry_url": "https://www.caixin.com/2026-12-31/102521139.html",
+      "checked_at": "2027-01-02T19:07:04.245482+08:00",
+      "status": "checked",
+      "notes": "已打开原文并核验所述事实、日期及进展。"
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "深圳市政府",
+      "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tzgg/content/post_13141169.html",
+      "entry_url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tzgg/content/post_13141169.html",
+      "checked_at": "2027-01-02T19:07:04.245482+08:00",
+      "status": "checked",
+      "notes": "已打开原文并核验所述事实、日期及进展。"
+    },
+    {
+      "source_group": "国际企业公告",
+      "source_name": "Woolworths Group（澳交所公告）",
+      "url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf",
+      "entry_url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf",
+      "checked_at": "2027-01-02T19:07:04.245482+08:00",
+      "status": "checked",
+      "notes": "已打开原文并核验所述事实、日期及进展。"
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "国务院",
+      "url": "https://www.gov.cn/zhengce/",
+      "entry_url": "https://www.gov.cn/zhengce/",
+      "checked_at": "2027-01-02T19:02:25.183575+08:00",
+      "status": "checked",
+      "actual_url": "https://www.gov.cn/zhengce/",
+      "notes": "HTTP 200，页面标题：政策_中国政府网；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "中办国办印发《关于做好2027年元旦春节期间有关工作的通知》",
+          "./202612/content_7089648.htm"
+        ],
+        [
+          "国家发展改革委有关负责人就2027年“两新”政策答记者问",
+          "./202612/content_7089970.htm"
+        ]
+      ]
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "全国人大",
+      "url": "http://www.npc.gov.cn/",
+      "entry_url": "http://www.npc.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.187900+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 503: Service Unavailable",
+      "candidates": []
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "中央网信办",
+      "url": "https://www.cac.gov.cn/",
+      "entry_url": "https://www.cac.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.188511+08:00",
+      "status": "checked",
+      "actual_url": "https://www.cac.gov.cn/",
+      "notes": "HTTP 200，页面标题：中央网络安全和信息化委员会办公室；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "关于开展第三批个人信息保护合规审计人员能力评价工作的通知",
+          "//www.cac.gov.cn/2026-11/25/c_1797277551485213.htm"
+        ],
+        [
+          "关于对《网络安全标识 消费类智能门锁安全要求》等3项网络安全标准实践指南公开征求意见的通知",
+          "//www.cac.gov.cn/2026-11/20/c_1796931128243078.htm"
+        ]
+      ]
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "工信部",
+      "url": "https://www.miit.gov.cn/",
+      "entry_url": "https://www.miit.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.191294+08:00",
+      "status": "checked",
+      "actual_url": "https://www.miit.gov.cn/",
+      "notes": "HTTP 200，页面标题：中华人民共和国工业和信息化部；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "工业和信息化部等七部门关于印发《推动大中小企业协同融通发展三年行动计划（2027—2029年）》的通知",
+          "http://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_b607158d0e7f41fab9b905dd79441429.html"
+        ],
+        [
+          "工业和信息化部举行《“人工智能+软件”专项行动实施方案》新闻发布会",
+          "/xwfb/xwfbh/bxwfbh/art/2026/art_95c0b992336a4cb1b87ec3ccc576a669.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "科技部",
+      "url": "https://www.most.gov.cn/",
+      "entry_url": "https://www.most.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.192430+08:00",
+      "status": "inaccessible",
+      "actual_url": "https://www.most.gov.cn/",
+      "notes": "HTTP 200，页面标题：；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": []
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "商务部",
+      "url": "https://www.mofcom.gov.cn/",
+      "entry_url": "https://www.mofcom.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.194854+08:00",
+      "status": "checked",
+      "actual_url": "https://www.mofcom.gov.cn/",
+      "notes": "HTTP 200，页面标题：中华人民共和国商务部；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "国家层面海外综合服务平台正式上线",
+          "https://hzf.mofcom.gov.cn"
+        ],
+        [
+          "市场运行与流通发展服务平台",
+          "https://scyxltfz.mofcom.gov.cn/"
+        ]
+      ]
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "国家数据局",
+      "url": "https://www.nda.gov.cn/",
+      "entry_url": "https://www.nda.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.196027+08:00",
+      "status": "inaccessible",
+      "actual_url": "https://www.nda.gov.cn/",
+      "notes": "HTTP 200，页面标题：国家数据局；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": []
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "发改委",
+      "url": "https://www.ndrc.gov.cn/",
+      "entry_url": "https://www.ndrc.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.197693+08:00",
+      "status": "checked",
+      "actual_url": "https://www.ndrc.gov.cn/",
+      "notes": "HTTP 200，页面标题：中华人民共和国国家发展和改革委员会；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "关于2027年实施大规模设备更新和消费品以旧换新政策的通知",
+          "./xwdt/tzgg/202612/t20261229_1410919.html"
+        ],
+        [
+          "奋力推动数字中国建设再上新台阶 以实际行动迎接党的二十一大胜利召开——2027年全国数据工作...",
+          "./fzggw/wld/zsj/zyhd/202612/t20261226_1410825.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "市场监管总局",
+      "url": "https://www.samr.gov.cn/",
+      "entry_url": "https://www.samr.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.201367+08:00",
+      "status": "checked",
+      "actual_url": "https://www.samr.gov.cn/",
+      "notes": "HTTP 200，页面标题：国家市场监督管理总局；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "2027年1月1日起，一批国家标准将实施",
+          "/xw/zj/art/2026/art_58a71e1568d34417936a13ee4153e601.html"
+        ],
+        [
+          "市场监管总局关于发布外卖平台补贴行为规范十条的公告",
+          "/xw/zj/art/2026/art_351c7447805047c38ab0ac4e529852a0.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "公安部",
+      "url": "https://www.mps.gov.cn/",
+      "entry_url": "https://www.mps.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.216373+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 521: Unknown",
+      "candidates": []
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "最高人民法院",
+      "url": "https://www.court.gov.cn/",
+      "entry_url": "https://www.court.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.221153+08:00",
+      "status": "checked",
+      "actual_url": "https://www.court.gov.cn/index.html",
+      "notes": "HTTP 200，页面标题：首页 - 中华人民共和国最高人民法院；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "最高法举行人工智能辅助审判意见征求意见座谈会 广...",
+          "/zixun/xiangqing/518131.html"
+        ],
+        [
+          "“都江堰工作法”系列报道①—— 被算法裹挟的纠...",
+          "/zixun/xiangqing/521411.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "最高人民检察院",
+      "url": "https://www.spp.gov.cn/",
+      "entry_url": "https://www.spp.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.228237+08:00",
+      "status": "checked",
+      "actual_url": "https://www.spp.gov.cn/",
+      "notes": "HTTP 200，页面标题：中华人民共和国最高人民检察院；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "2027年新年献词：春风起时，赴一场正义之约",
+          "http://www.spp.gov.cn/zdgz/202701/t20270101_744745.shtml"
+        ],
+        [
+          "最高人民检察院接收2027年法律实习生公告",
+          "/spp/tzgg1/202612/t20261218_743645.shtml"
+        ]
+      ]
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "金融监管总局",
+      "url": "https://www.nfra.gov.cn/",
+      "entry_url": "https://www.nfra.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.236075+08:00",
+      "status": "inaccessible",
+      "actual_url": "https://www.nfra.gov.cn/",
+      "notes": "HTTP 200，页面标题：国家金融监督管理总局；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": []
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "人民银行",
+      "url": "https://www.pbc.gov.cn/",
+      "entry_url": "https://www.pbc.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.241525+08:00",
+      "status": "checked",
+      "actual_url": "https://www.pbc.gov.cn/",
+      "notes": "HTTP 200，页面标题：中国人民银行；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "2027年贵金属纪念币项目发行计划",
+          "/goutongjiaoliu/113456/113469/2026122414251591598/index.html"
+        ],
+        [
+          "2027年普通纪念币发行计划",
+          "/goutongjiaoliu/113456/113469/2026122414215459814/index.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "证监会",
+      "url": "https://www.csrc.gov.cn/",
+      "entry_url": "https://www.csrc.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.243235+08:00",
+      "status": "checked",
+      "actual_url": "https://www.csrc.gov.cn/",
+      "notes": "HTTP 200，页面标题：中国证券监督管理委员会；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "京公网安备 11040102700080号",
+          "http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11040102700080"
+        ]
+      ]
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "海关总署",
+      "url": "http://www.customs.gov.cn/",
+      "entry_url": "http://www.customs.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.246913+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 412: Precondition Failed",
+      "candidates": []
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "国家知识产权局",
+      "url": "https://www.cnipa.gov.cn/",
+      "entry_url": "https://www.cnipa.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.249730+08:00",
+      "status": "checked",
+      "actual_url": "https://www.cnipa.gov.cn/",
+      "notes": "HTTP 200，页面标题：；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": []
+    },
+    {
+      "source_group": "中央机关",
+      "source_name": "国家能源局",
+      "url": "https://www.nea.gov.cn/",
+      "entry_url": "https://www.nea.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.251953+08:00",
+      "status": "checked",
+      "actual_url": "https://www.nea.gov.cn/",
+      "notes": "HTTP 200，页面标题：国家能源局；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "奋力开创能源强国建设新局面 以优异成绩迎接党的二十一大胜利召开——2027年全国能源工作会议在京召开",
+          "20261218/adc2043686d84641ac9adb01bf4f7039/c.html"
+        ],
+        [
+          "擎旗奋进担使命 聚力护航建强国 以能源监管优异成绩迎接党的二十一大胜利召开——国家能源局2027年监管工作会议在京举行",
+          "20261217/f953d94b3fcc4a528debeb795c22522c/c.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "标准评测",
+      "source_name": "全国网安标委",
+      "url": "https://www.tc260.org.cn/",
+      "entry_url": "https://www.tc260.org.cn/",
+      "checked_at": "2027-01-02T19:02:25.252572+08:00",
+      "status": "checked",
+      "actual_url": "https://www.tc260.org.cn/",
+      "notes": "HTTP 200，页面标题：全国网络安全标准化技术委员会；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "全国网络安全标准化技术委员会2026年第二次“标准周”活动圆满收官",
+          "/tc260/xwdt1/202609/82b38e25c8904dcf906450f99f489759.shtml"
+        ],
+        [
+          "全国网络安全标准化技术委员会2026年第一次全体委员会议在珠海召开",
+          "/tc260/xwdt1/202604/03df3b74b6ea4e1d8b2a40e2364b030e.shtml"
+        ]
+      ]
+    },
+    {
+      "source_group": "标准评测",
+      "source_name": "全国数标委",
+      "url": "https://www.tc609.org.cn/",
+      "entry_url": "https://www.tc609.org.cn/",
+      "checked_at": "2027-01-02T19:02:25.253472+08:00",
+      "status": "checked",
+      "actual_url": "https://www.tc609.org.cn/",
+      "notes": "HTTP 200，页面标题：全国数据标准化技术委员会；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "专家解读 | 唐明：数据与人工智能赋能防灾减灾 关键在于落地落实、务求实效",
+          "http://mp.weixin.qq.com/s?__biz=MzkzMTU5MDA3OQ==&mid=2247508660&idx=1&sn=0557c692acd02b6540b6c4125752e0a4&chksm=c306e6dd387dd20badaa49154c577c467dd8e6f1ca3e1ab75e9ad585593b990c2b432a98b907&scene=0&xtrack=1#rd"
+        ],
+        [
+          "京公网安备11010102004561号",
+          "http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010102004561"
+        ]
+      ]
+    },
+    {
+      "source_group": "标准评测",
+      "source_name": "标准化管理委员会",
+      "url": "https://www.sac.gov.cn/",
+      "entry_url": "https://www.sac.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.258145+08:00",
+      "status": "checked",
+      "actual_url": "https://www.sac.gov.cn/",
+      "notes": "HTTP 200，页面标题：国家标准化管理委员会；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "新版《生物降解塑料购物袋》国家标准2027年1月1日起实施",
+          "/xw/bzhyw/art/2026/art_b175d4a13b50476191fd510b71c9e802.html"
+        ],
+        [
+          "新版《生物降解塑料购物袋》国家标准2027年1月1日起实施",
+          "/xw/bzhdt/art/2026/art_f7e3639b765944f5a6fd429d538b8bc3.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "标准评测",
+      "source_name": "中国信通院",
+      "url": "https://www.caict.ac.cn/",
+      "entry_url": "https://www.caict.ac.cn/",
+      "checked_at": "2027-01-02T19:02:25.259625+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 412: Precondition Failed",
+      "candidates": []
+    },
+    {
+      "source_group": "标准评测",
+      "source_name": "CNCERT",
+      "url": "https://www.cert.org.cn/",
+      "entry_url": "https://www.cert.org.cn/",
+      "checked_at": "2027-01-02T19:02:25.262565+08:00",
+      "status": "checked",
+      "actual_url": "https://www.cert.org.cn/portal/index.htm",
+      "notes": "HTTP 200，页面标题：国家互联网应急中心；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "关于发布第十一届CNCERT网络安全 应急服务支撑单位遴选结果的通知",
+          "/portal/xwzx/cncertdt/2026/4/e6bc9cefa3ba4f25ab6293a709aa6d72.htm"
+        ],
+        [
+          "关于Microsoft .NET Framework存在远程代码执行漏洞的安全公告 2026-12-11 国家信息安全漏洞共享平台（CNVD）收录了Microsoft.NETFramework远程代码执行漏洞（CNVD202650953。",
+          "/portal/yjtb/ldtb/2026/12/05e597f2f917428bb9e900d7f7e954a6.htm"
+        ]
+      ]
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "北京",
+      "url": "https://www.beijing.gov.cn/",
+      "entry_url": "https://www.beijing.gov.cn/",
+      "checked_at": "2027-01-02T19:02:25.263358+08:00",
+      "status": "checked",
+      "actual_url": "https://www.beijing.gov.cn/",
+      "notes": "HTTP 200，页面标题：北京市人民政府门户网站；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "在天安门广场观升旗 登长城迎新年第一缕阳光 到北大红楼参观红色展览 带着热爱和期许 一起奔赴2027",
+          "https://www.beijing.gov.cn/ywdt/gzdt/202701/t20270102_5033466.html"
+        ],
+        [
+          "在天安门广场观升旗 登长城迎新年第一缕阳光 到北大红楼参观红色展览 带着热爱和期许 一起奔赴2027",
+          "https://www.beijing.gov.cn/ywdt/gzdt/202701/t20270102_5033466.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "上海",
+      "url": "https://www.shanghai.gov.cn/",
+      "entry_url": "https://www.shanghai.gov.cn/",
+      "checked_at": "2027-01-02T19:02:27.658631+08:00",
+      "status": "checked",
+      "actual_url": "https://www.shanghai.gov.cn/",
+      "notes": "HTTP 200，页面标题：上海市人民政府；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "习近平致中国国际电视台开播10周年的贺信 2026-12-31 中央要闻",
+          "https://www.gov.cn/yaowen/liebiao/202612/content_7090152.htm"
+        ],
+        [
+          "习近平致信祝贺中国国际电视台开播10周年 2026-12-31 中央要闻",
+          "https://www.gov.cn/yaowen/liebiao/202612/content_7090149.htm"
+        ]
+      ]
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "广东",
+      "url": "https://www.gd.gov.cn/",
+      "entry_url": "https://www.gd.gov.cn/",
+      "checked_at": "2027-01-02T19:02:27.894909+08:00",
+      "status": "checked",
+      "actual_url": "https://www.gd.gov.cn/",
+      "notes": "HTTP 200，页面标题：广东省人民政府门户网站；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "2027“@国务院 我为政府工作报告提建议”，请您来留言",
+          "https://liuyan.www.gov.cn/2027wwzfgzbgtjy/index.htm"
+        ],
+        [
+          "广东省人民政府关于做好2027年春节前后拥军优属活动的通知",
+          "https://www.gd.gov.cn/gdywdt/gdyw/content/post_5011801.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "深圳",
+      "url": "https://www.sz.gov.cn/",
+      "entry_url": "https://www.sz.gov.cn/",
+      "checked_at": "2027-01-02T19:02:28.044679+08:00",
+      "status": "checked",
+      "actual_url": "https://www.sz.gov.cn/",
+      "notes": "HTTP 200，页面标题：深圳政府在线_深圳市人民政府门户网站；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "市工业和信息化局关于发布深圳市“人工智能+”场景联合攻关重点项目...",
+          "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tzgg/content/post_13141169.html"
+        ],
+        [
+          "粤公网安备 44030402001126号",
+          "https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44030402001126"
+        ]
+      ]
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "广州",
+      "url": "https://www.gz.gov.cn/",
+      "entry_url": "https://www.gz.gov.cn/",
+      "checked_at": "2027-01-02T19:02:28.128083+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 503: Service Unavailable",
+      "candidates": []
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "浙江",
+      "url": "https://www.zj.gov.cn/",
+      "entry_url": "https://www.zj.gov.cn/",
+      "checked_at": "2027-01-02T19:02:28.226048+08:00",
+      "status": "checked",
+      "actual_url": "https://www.zj.gov.cn/",
+      "notes": "HTTP 200，页面标题：浙江省人民政府；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "我省深入实施“千名干部交流互派工程”助共富 2026-12-31",
+          "/col/col1229823372/art/2026/art_c3cbfd0975734e21a8397a13b9f636f5.html"
+        ],
+        [
+          "浙江全域推进家事“一类事”综合服务 2026-12-30",
+          "/col/col1229823372/art/2026/art_47f02726b01743a2bc4590756aee7190.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "杭州",
+      "url": "https://www.hangzhou.gov.cn/",
+      "entry_url": "https://www.hangzhou.gov.cn/",
+      "checked_at": "2027-01-02T19:02:28.283213+08:00",
+      "status": "checked",
+      "actual_url": "https://www.hangzhou.gov.cn/",
+      "notes": "HTTP 200，页面标题：杭州市人民政府门户网站；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "钱塘争当“全国人工智能创新发展第一城”排头兵",
+          "/col/col812262/art/2026/art_83cb5df8f2404b7cb849f452bca43473.html"
+        ],
+        [
+          "2027杭州新年音乐会举行",
+          "/col/col812259/art/2026/art_9ac5e865a80c4673855279fbc5e7c302.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "江苏",
+      "url": "https://www.jiangsu.gov.cn/",
+      "entry_url": "https://www.jiangsu.gov.cn/",
+      "checked_at": "2027-01-02T19:02:28.330051+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 403: Forbidden",
+      "candidates": []
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "四川",
+      "url": "https://www.sc.gov.cn/",
+      "entry_url": "https://www.sc.gov.cn/",
+      "checked_at": "2027-01-02T19:02:28.369913+08:00",
+      "status": "checked",
+      "actual_url": "https://www.sc.gov.cn/",
+      "notes": "HTTP 200，页面标题：四川省人民政府网站；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "四川省政协2027年新年茶话会在成都举行 王晓晖讲话 施小琳田向利出席",
+          "/10462/c105962s/2026/12/31/0f134fda4a4744e18cc34d0f7dd21f3c.shtml"
+        ],
+        [
+          "四川省政协2027年新年茶话会在成都举行 王晓晖讲话 施小琳田向利出席",
+          "/10462/c105962s/2026/12/31/0f134fda4a4744e18cc34d0f7dd21f3c.shtml"
+        ]
+      ]
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "重庆",
+      "url": "https://www.cq.gov.cn/",
+      "entry_url": "https://www.cq.gov.cn/",
+      "checked_at": "2027-01-02T19:02:28.632887+08:00",
+      "status": "checked",
+      "actual_url": "https://www.cq.gov.cn/",
+      "notes": "HTTP 200，页面标题：重庆市人民政府网；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "向新向优向好！2027，重庆经济开足马力",
+          "./sy/lb/202612/t20261222_16808952.html"
+        ],
+        [
+          "2027“@国务院 我为政府工作报告提建议”，请您来留言",
+          "https://liuyan.www.gov.cn/2027wwzfgzbgtjy/index.htm"
+        ]
+      ]
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "贵州",
+      "url": "https://www.guizhou.gov.cn/",
+      "entry_url": "https://www.guizhou.gov.cn/",
+      "checked_at": "2027-01-02T19:02:28.703986+08:00",
+      "status": "checked",
+      "actual_url": "https://www.guizhou.gov.cn/",
+      "notes": "HTTP 200，页面标题：贵州省人民政府；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "贵公网安备 52010302001563号",
+          "http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=52010302001563"
+        ],
+        [
+          "贵公网安备 52010302001563号",
+          "http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=52010302001563"
+        ]
+      ]
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "广西",
+      "url": "https://www.gxzf.gov.cn/",
+      "entry_url": "https://www.gxzf.gov.cn/",
+      "checked_at": "2027-01-02T19:02:28.796666+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 503: Service Unavailable",
+      "candidates": []
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "海南",
+      "url": "https://www.hainan.gov.cn/",
+      "entry_url": "https://www.hainan.gov.cn/",
+      "checked_at": "2027-01-02T19:02:29.722038+08:00",
+      "status": "checked",
+      "actual_url": "https://www.hainan.gov.cn/",
+      "notes": "HTTP 200，页面标题：海南省人民政府网；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "2027中国早春茶之乡开采季在白沙开幕",
+          "/hainan/5309/202701/6b4f20cc3108490f88522acf0316dfa0.shtml"
+        ],
+        [
+          "2027中国早春茶之乡开采季在白沙开幕",
+          "/hainan/sxian/202701/5e1c1ae1f48f4a43b04c66ff31e528b4.shtml"
+        ]
+      ]
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "内蒙古",
+      "url": "https://www.nmg.gov.cn/",
+      "entry_url": "https://www.nmg.gov.cn/",
+      "checked_at": "2027-01-02T19:02:29.820863+08:00",
+      "status": "checked",
+      "actual_url": "https://www.nmg.gov.cn/",
+      "notes": "HTTP 200，页面标题：内蒙古自治区人民政府；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "2027年1月1日起 一批国家标准开始实施",
+          "./zwyw/qgyw/202701/t20270101_2998393.html"
+        ],
+        [
+          "新华社权威快报丨2027年全国两会召开时间公布",
+          "./zwyw/qgyw/202701/t20270101_2998392.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "重点地方",
+      "source_name": "雄安",
+      "url": "https://www.xiongan.gov.cn/",
+      "entry_url": "https://www.xiongan.gov.cn/",
+      "checked_at": "2027-01-02T19:02:29.893536+08:00",
+      "status": "checked",
+      "actual_url": "https://www.xiongan.gov.cn/",
+      "notes": "HTTP 200，页面标题：中国雄安官网；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "河北雄安新区财政局关于提前下达2027年新区财政常态化帮扶资金的通知",
+          "20261230/cc87ca21580c408783b342adc6cfcbd3/c.html"
+        ],
+        [
+          "河北雄安新区财政局关于提前下达2027年中央财政常态化帮扶资金预算的通知",
+          "20261230/37524314ca2c4fffa8a7dfd25e9d52a1/c.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "权威媒体",
+      "source_name": "新华网",
+      "url": "https://www.news.cn/",
+      "entry_url": "https://www.news.cn/",
+      "checked_at": "2027-01-02T19:02:29.995659+08:00",
+      "status": "checked",
+      "actual_url": "https://www.news.cn/",
+      "notes": "HTTP 200，页面标题：新华网_让新闻离你更近；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "中国互联网联合辟谣平台",
+          "https://www.piyao.org.cn/"
+        ],
+        [
+          "上海企业走出去服务平台",
+          "https://segg.sh.gov.cn/"
+        ]
+      ]
+    },
+    {
+      "source_group": "权威媒体",
+      "source_name": "人民网",
+      "url": "http://www.people.com.cn/",
+      "entry_url": "http://www.people.com.cn/",
+      "checked_at": "2027-01-02T19:02:30.025435+08:00",
+      "status": "checked",
+      "actual_url": "http://www.people.com.cn/",
+      "notes": "HTTP 200，页面标题：人民网_网上的人民日报；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "828企业服务平台",
+          "http://828.people.com.cn/"
+        ],
+        [
+          "“大思政课”云平台",
+          "http://app.people.cn/sizheng"
+        ]
+      ]
+    },
+    {
+      "source_group": "权威媒体",
+      "source_name": "央视新闻",
+      "url": "https://news.cctv.com/",
+      "entry_url": "https://news.cctv.com/",
+      "checked_at": "2027-01-02T19:02:30.151327+08:00",
+      "status": "checked",
+      "actual_url": "https://news.cctv.com/",
+      "notes": "HTTP 200，页面标题：新闻频道_央视网(cctv.com)；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "【同心奋进2027】航天员在中国空间站送祝福",
+          "https://news.cctv.com/2027/01/02/ARTIGB2GwtiJoJYSsS1SzOUX270102.shtml"
+        ]
+      ]
+    },
+    {
+      "source_group": "权威媒体",
+      "source_name": "央广网",
+      "url": "https://www.cnr.cn/",
+      "entry_url": "https://www.cnr.cn/",
+      "checked_at": "2027-01-02T19:02:30.913298+08:00",
+      "status": "checked",
+      "actual_url": "https://www.cnr.cn/",
+      "notes": "HTTP 200，页面标题：央广网·中央广播电视总台；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "AI中国丨2027满格出发！关键场景打开“关键一年”",
+          "https://www.cnr.cn/newscenter/dj/20270102/t20270102_527922590.shtml?sign=ABZ0cnNfd2NtX3ByZXZpZXdfYWNjZXNzAAAH6wAAAAAAAAACAAAABwAAAA4AAAAY"
+        ],
+        [
+          "三部门联合印发《网络交易小程序平台合规经营指引》",
+          "https://www.cnr.cn/newscenter/native/gd/20270102/t20270102_527922802.shtml"
+        ]
+      ]
+    },
+    {
+      "source_group": "权威媒体",
+      "source_name": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/scroll-news/2027/0102/news.shtml",
+      "entry_url": "https://www.chinanews.com.cn/scroll-news/2027/0102/news.shtml",
+      "checked_at": "2027-01-02T19:02:31.230070+08:00",
+      "status": "checked",
+      "actual_url": "https://www.chinanews.com.cn/scroll-news/2027/0102/news.shtml",
+      "notes": "HTTP 200，页面标题：滚动新闻-中国新闻网-梳理天下新闻；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "中国—东盟商贸资讯平台",
+          "/aseaninfo/"
+        ],
+        [
+          "2027锡林郭勒千车万人冰雪大穿越汽车拉力赛启幕",
+          "/ty/2027/01-02/10759031.shtml"
+        ]
+      ]
+    },
+    {
+      "source_group": "法治媒体",
+      "source_name": "法治日报",
+      "url": "https://www.legaldaily.com.cn/",
+      "entry_url": "https://www.legaldaily.com.cn/",
+      "checked_at": "2027-01-02T19:02:31.277038+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 503: Service Unavailable",
+      "candidates": []
+    },
+    {
+      "source_group": "法治媒体",
+      "source_name": "人民法院报",
+      "url": "https://rmfyb.chinacourt.org/",
+      "entry_url": "https://rmfyb.chinacourt.org/",
+      "checked_at": "2027-01-02T19:02:31.429592+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 503: Service Unavailable",
+      "candidates": []
+    },
+    {
+      "source_group": "法治媒体",
+      "source_name": "检察日报",
+      "url": "https://www.spp.gov.cn/spp/jcrb/index.shtml",
+      "entry_url": "https://www.spp.gov.cn/spp/jcrb/index.shtml",
+      "checked_at": "2027-01-02T19:02:31.568832+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 405: Method Not Allowed",
+      "candidates": []
+    },
+    {
+      "source_group": "法治媒体",
+      "source_name": "人民邮电报",
+      "url": "https://www.cnii.com.cn/",
+      "entry_url": "https://www.cnii.com.cn/",
+      "checked_at": "2027-01-02T19:02:31.611548+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 503: Service Unavailable",
+      "candidates": []
+    },
+    {
+      "source_group": "财经媒体",
+      "source_name": "财新",
+      "url": "https://www.caixin.com/",
+      "entry_url": "https://www.caixin.com/",
+      "checked_at": "2027-01-02T19:02:31.851932+08:00",
+      "status": "checked",
+      "actual_url": "https://www.caixin.com/",
+      "notes": "HTTP 200，页面标题：财新网；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "下周前瞻：刚果总统、冰岛总理访华；2027年国际消费电子展举办",
+          "https://china.caixin.com/2027-01-01/102521349.html"
+        ],
+        [
+          "2027，祝你平安而有尊严",
+          "https://opinion.caixin.com/2026-12-31/102520536.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "财经媒体",
+      "source_name": "第一财经",
+      "url": "https://www.yicai.com/",
+      "entry_url": "https://www.yicai.com/",
+      "checked_at": "2027-01-02T19:02:31.880236+08:00",
+      "status": "checked",
+      "actual_url": "https://www.yicai.com/",
+      "notes": "HTTP 200，页面标题：第一财经_专业创造价值；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "2027“@国务院 我为政府工作报告提建议”，请您来留言",
+          "https://liuyan.www.gov.cn/2027wwzfgzbgtjy/index.htm?q=dycj"
+        ],
+        [
+          "2026-2027 中国经济解题与展望",
+          "/topic/103509376"
+        ]
+      ]
+    },
+    {
+      "source_group": "财经媒体",
+      "source_name": "21世纪经济报道",
+      "url": "https://www.21jingji.com/",
+      "entry_url": "https://www.21jingji.com/",
+      "checked_at": "2027-01-02T19:02:32.155494+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 503: Service Unavailable",
+      "candidates": []
+    },
+    {
+      "source_group": "财经媒体",
+      "source_name": "证券时报",
+      "url": "https://www.stcn.com/",
+      "entry_url": "https://www.stcn.com/",
+      "checked_at": "2027-01-02T19:02:32.174947+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 503: Service Unavailable",
+      "candidates": []
+    },
+    {
+      "source_group": "财经媒体",
+      "source_name": "经济观察报",
+      "url": "https://www.eeo.com.cn/",
+      "entry_url": "https://www.eeo.com.cn/",
+      "checked_at": "2027-01-02T19:02:32.210883+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 503: Service Unavailable",
+      "candidates": []
+    },
+    {
+      "source_group": "综合媒体",
+      "source_name": "澎湃",
+      "url": "https://www.thepaper.cn/",
+      "entry_url": "https://www.thepaper.cn/",
+      "checked_at": "2027-01-02T19:02:32.701046+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 403: Forbidden",
+      "candidates": []
+    },
+    {
+      "source_group": "综合媒体",
+      "source_name": "界面",
+      "url": "https://www.jiemian.com/",
+      "entry_url": "https://www.jiemian.com/",
+      "checked_at": "2027-01-02T19:02:32.704720+08:00",
+      "status": "checked",
+      "actual_url": "https://www.jiemian.com/",
+      "notes": "HTTP 200，页面标题：界面新闻-只服务于独立思考的人群-Jiemian.com；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "商业头条No.158 | 断链的代价：美国AI芯片管制法案为何招致全球反对？",
+          "https://www.jiemian.com/article/15509884.html"
+        ],
+        [
+          "投资人把脉2027：AI加速迈向物理世界，技术爆发与估值出清将同时发生 | 界面预言家",
+          "https://www.jiemian.com/article/15510706.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "综合媒体",
+      "source_name": "新京报",
+      "url": "https://www.bjnews.com.cn/",
+      "entry_url": "https://www.bjnews.com.cn/",
+      "checked_at": "2027-01-02T19:02:32.989910+08:00",
+      "status": "checked",
+      "actual_url": "https://www.bjnews.com.cn/",
+      "notes": "HTTP 200，页面标题：新京报 - 好新闻，无止境；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "国旗升起，2027向我们走来",
+          "https://www.bjnews.com.cn/detail/1798866750129412.html"
+        ],
+        [
+          "看2027｜康众集团吕霞：AI+医企协同，驱动中医药循证升级",
+          "https://www.bjnews.com.cn/detail/1798694784169007.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "综合媒体",
+      "source_name": "南方都市报",
+      "url": "https://www.oeeee.com/",
+      "entry_url": "https://www.oeeee.com/",
+      "checked_at": "2027-01-02T19:02:33.127077+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 493: Unknown",
+      "candidates": []
+    },
+    {
+      "source_group": "科技网安媒体",
+      "source_name": "36氪",
+      "url": "https://36kr.com/",
+      "entry_url": "https://36kr.com/",
+      "checked_at": "2027-01-02T19:02:33.308316+08:00",
+      "status": "checked",
+      "actual_url": "https://36kr.com/",
+      "notes": "HTTP 200，页面标题：；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": []
+    },
+    {
+      "source_group": "科技网安媒体",
+      "source_name": "虎嗅",
+      "url": "https://www.huxiu.com/",
+      "entry_url": "https://www.huxiu.com/",
+      "checked_at": "2027-01-02T19:02:33.368467+08:00",
+      "status": "checked",
+      "actual_url": "https://www.huxiu.com/",
+      "notes": "HTTP 200，页面标题：虎嗅网；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "妙投 投资研究与财富认知平台",
+          "https://pro.huxiu.com"
+        ],
+        [
+          "虎嗅智库 AI落地判断与共识平台",
+          "https://hri.huxiu.com"
+        ]
+      ]
+    },
+    {
+      "source_group": "科技网安媒体",
+      "source_name": "钛媒体",
+      "url": "https://www.tmtpost.com/",
+      "entry_url": "https://www.tmtpost.com/",
+      "checked_at": "2027-01-02T19:02:33.476450+08:00",
+      "status": "checked",
+      "actual_url": "https://www.tmtpost.com/",
+      "notes": "HTTP 200，页面标题：钛媒体-打开科技 打开财富；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词",
+          "https://www.tmtpost.com/8259736.html"
+        ],
+        [
+          "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词",
+          "https://www.tmtpost.com/8259736.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "科技网安媒体",
+      "source_name": "机器之心",
+      "url": "https://www.jiqizhixin.com/",
+      "entry_url": "https://www.jiqizhixin.com/",
+      "checked_at": "2027-01-02T19:02:33.561210+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 503: Service Unavailable",
+      "candidates": []
+    },
+    {
+      "source_group": "科技网安媒体",
+      "source_name": "量子位",
+      "url": "https://www.qbitai.com/",
+      "entry_url": "https://www.qbitai.com/",
+      "checked_at": "2027-01-02T19:02:33.575886+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 503: Service Unavailable",
+      "candidates": []
+    },
+    {
+      "source_group": "科技网安媒体",
+      "source_name": "雷峰网",
+      "url": "https://www.leiphone.com/",
+      "entry_url": "https://www.leiphone.com/",
+      "checked_at": "2027-01-02T19:02:33.698221+08:00",
+      "status": "checked",
+      "actual_url": "https://www.leiphone.com/",
+      "notes": "HTTP 200，页面标题：雷峰网_读懂智能&未来；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "GAIR 2026 全球人工智能与机器人大会",
+          "/banner/homepageUrl/id/3543"
+        ],
+        [
+          "GAIR 2026 全球人工智能与机器人大会",
+          "/banner/homepageUrl/id/3542"
+        ]
+      ]
+    },
+    {
+      "source_group": "科技网安媒体",
+      "source_name": "安全内参",
+      "url": "https://www.secrss.com/",
+      "entry_url": "https://www.secrss.com/",
+      "checked_at": "2027-01-02T19:02:34.290834+08:00",
+      "status": "checked",
+      "actual_url": "https://www.secrss.com/",
+      "notes": "HTTP 200，页面标题：安全内参 | 决策者的网络安全知识库；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "国家深入实施“人工智能+”行动如何推进？",
+          "https://www.secrss.com/specials/898090af1b4cb840"
+        ],
+        [
+          "人工智能法（草案）公开征求意见",
+          "https://www.secrss.com/articles/97198"
+        ]
+      ]
+    },
+    {
+      "source_group": "科技网安媒体",
+      "source_name": "FreeBuf",
+      "url": "https://www.freebuf.com/",
+      "entry_url": "https://www.freebuf.com/",
+      "checked_at": "2027-01-02T19:02:34.662512+08:00",
+      "status": "checked",
+      "actual_url": "https://www.freebuf.com/",
+      "notes": "HTTP 200，页面标题：FreeBuf网络安全行业门户；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": []
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "日本数字厅",
+      "url": "https://www.digital.go.jp/news",
+      "entry_url": "https://www.digital.go.jp/news",
+      "checked_at": "2027-01-02T19:02:34.769297+08:00",
+      "status": "checked",
+      "actual_url": "https://www.digital.go.jp/news",
+      "notes": "HTTP 200，页面标题：新着・更新｜デジタル庁；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "古川デジタル大臣の令和9年 年頭所感を掲載しました 報道発表 2027年1月1日",
+          "/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1"
+        ],
+        [
+          "令和9年1月1日付デジタル庁幹部一覧を更新しました 組織情報 2027年1月1日",
+          "/about/member"
+        ]
+      ]
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "日本PPC",
+      "url": "https://www.ppc.go.jp/news/",
+      "entry_url": "https://www.ppc.go.jp/news/",
+      "checked_at": "2027-01-02T19:02:34.832987+08:00",
+      "status": "checked",
+      "actual_url": "https://www.ppc.go.jp/news/",
+      "notes": "HTTP 200，页面标题：広報・お知らせ ｜個人情報保護委員会；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": []
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "日本公取委",
+      "url": "https://www.jftc.go.jp/",
+      "entry_url": "https://www.jftc.go.jp/",
+      "checked_at": "2027-01-02T19:02:34.876229+08:00",
+      "status": "checked",
+      "actual_url": "https://www.jftc.go.jp/",
+      "notes": "HTTP 200，页面标题：公正取引委員会；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": []
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "韩国PIPC",
+      "url": "https://www.pipc.go.kr/",
+      "entry_url": "https://www.pipc.go.kr/",
+      "checked_at": "2027-01-02T19:02:34.915119+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 503: Service Unavailable",
+      "candidates": []
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "韩国KFTC",
+      "url": "https://www.ftc.go.kr/",
+      "entry_url": "https://www.ftc.go.kr/",
+      "checked_at": "2027-01-02T19:02:35.524567+08:00",
+      "status": "inaccessible",
+      "actual_url": "https://www.ftc.go.kr/",
+      "notes": "HTTP 200，页面标题：；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": []
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "韩国MSIT",
+      "url": "https://www.msit.go.kr/",
+      "entry_url": "https://www.msit.go.kr/",
+      "checked_at": "2027-01-02T19:02:35.533482+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 503: Service Unavailable",
+      "candidates": []
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "越南政府",
+      "url": "https://vanban.chinhphu.vn/",
+      "entry_url": "https://vanban.chinhphu.vn/",
+      "checked_at": "2027-01-02T19:02:36.120869+08:00",
+      "status": "checked",
+      "actual_url": "https://vanban.chinhphu.vn/",
+      "notes": "HTTP 200，页面标题：Cổng Thông tin điện tử Chính phủ；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "Lai Châu 14° - 17°",
+          "https://www.nchmf.gov.vn/kttv/vi-VN/1/tan-phong-lai-chau-w64.html"
+        ],
+        [
+          "Lào Cai 16° - 19°",
+          "https://www.nchmf.gov.vn/kttv/vi-VN/1/lao-cai-lao-cai-w37.html"
+        ]
+      ]
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "新加坡PDPC",
+      "url": "https://www.pdpc.gov.sg/news-and-events/announcements",
+      "entry_url": "https://www.pdpc.gov.sg/news-and-events/announcements",
+      "checked_at": "2027-01-02T19:02:36.131134+08:00",
+      "status": "checked",
+      "actual_url": "https://www.pdpc.gov.sg/media-events?type=Announcements",
+      "notes": "HTTP 200，页面标题：PDPC | Media & Events；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "Privacy Statement",
+          "/privacy-statement"
+        ]
+      ]
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "新加坡CSA",
+      "url": "https://www.csa.gov.sg/",
+      "entry_url": "https://www.csa.gov.sg/",
+      "checked_at": "2027-01-02T19:02:36.303185+08:00",
+      "status": "checked",
+      "actual_url": "https://www.csa.gov.sg/",
+      "notes": "HTTP 200，页面标题：Home | Cyber Security Agency of Singapore；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "Cybersecurity Health Check Tool (opens in new tab)",
+          "https://services2.imda.gov.sg/CTOaaS/CyberHealthCheckCSA"
+        ],
+        [
+          "Privacy Statement",
+          "/privacy-statement/"
+        ]
+      ]
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "英国ICO",
+      "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/",
+      "entry_url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/",
+      "checked_at": "2027-01-02T19:02:36.670363+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 403: Forbidden",
+      "candidates": []
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "Ofcom",
+      "url": "https://www.ofcom.org.uk/news-centre/",
+      "entry_url": "https://www.ofcom.org.uk/news-centre/",
+      "checked_at": "2027-01-02T19:02:37.097327+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 403: Forbidden",
+      "candidates": []
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "CMA",
+      "url": "https://www.gov.uk/government/organisations/competition-and-markets-authority",
+      "entry_url": "https://www.gov.uk/government/organisations/competition-and-markets-authority",
+      "checked_at": "2027-01-02T19:02:37.148454+08:00",
+      "status": "checked",
+      "actual_url": "https://www.gov.uk/government/organisations/competition-and-markets-authority",
+      "notes": "HTTP 200，页面标题：Competition and Markets Authority - GOV.UK；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "CMA: meetings with other organisations, Q2 2026 to 2027",
+          "/government/publications/cma-meetings-with-other-organisations-q2-2026-to-2027"
+        ]
+      ]
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "欧盟数字战略",
+      "url": "https://digital-strategy.ec.europa.eu/en/news",
+      "entry_url": "https://digital-strategy.ec.europa.eu/en/news",
+      "checked_at": "2027-01-02T19:02:37.598855+08:00",
+      "status": "checked",
+      "actual_url": "https://digital-strategy.ec.europa.eu/en/news",
+      "notes": "HTTP 200，页面标题：News & Views | Shaping Europe’s digital future；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "AI Office",
+          "/en/policies/ai-office"
+        ],
+        [
+          "EU ban on AI ‘nudification' apps starts to apply",
+          "/en/news/eu-ban-ai-nudification-apps-starts-apply"
+        ]
+      ]
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "EDPB",
+      "url": "https://www.edpb.europa.eu/news/news_en",
+      "entry_url": "https://www.edpb.europa.eu/news/news_en",
+      "checked_at": "2027-01-02T19:02:37.831171+08:00",
+      "status": "checked",
+      "actual_url": "https://www.edpb.europa.eu/news_en",
+      "notes": "HTTP 200，页面标题：News | European Data Protection Board；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "General Data Protection Notice",
+          "/general-data-protection-notice_en"
+        ],
+        [
+          "data protection",
+          "/general-data-protection-notice"
+        ]
+      ]
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "EDPS",
+      "url": "https://www.edps.europa.eu/press-publications/press-news_en",
+      "entry_url": "https://www.edps.europa.eu/press-publications/press-news_en",
+      "checked_at": "2027-01-02T19:02:38.178770+08:00",
+      "status": "checked",
+      "actual_url": "https://www.edps.europa.eu/press-and-media/press-and-news_en",
+      "notes": "HTTP 200，页面标题：Press and news | European Data Protection Supervisor；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "Data protection within the EDPS",
+          "/organisation/data-protection-within-edps_en"
+        ],
+        [
+          "Data protection",
+          "/our-work/legal-frameworks/data-protection_en"
+        ]
+      ]
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "法国CNIL",
+      "url": "https://www.cnil.fr/fr/actualite",
+      "entry_url": "https://www.cnil.fr/fr/actualite",
+      "checked_at": "2027-01-02T19:02:38.432987+08:00",
+      "status": "checked",
+      "actual_url": "https://www.cnil.fr/fr/actualite",
+      "notes": "HTTP 200，页面标题：Actualités | CNIL；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": []
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "FTC",
+      "url": "https://www.ftc.gov/news-events/news/press-releases",
+      "entry_url": "https://www.ftc.gov/news-events/news/press-releases",
+      "checked_at": "2027-01-02T19:02:38.552530+08:00",
+      "status": "checked",
+      "actual_url": "https://www.ftc.gov/news-events/news/press-releases",
+      "notes": "HTTP 200，页面标题：Press Releases | Federal Trade Commission；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "Privacy and Security",
+          "/business-guidance/privacy-security"
+        ],
+        [
+          "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
+          "/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law"
+        ]
+      ]
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "DOJ",
+      "url": "https://www.justice.gov/news",
+      "entry_url": "https://www.justice.gov/news",
+      "checked_at": "2027-01-02T19:02:38.742319+08:00",
+      "status": "inaccessible",
+      "actual_url": "https://www.justice.gov/news",
+      "notes": "HTTP 200，页面标题：Challenge Validation；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": []
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "CISA",
+      "url": "https://www.cisa.gov/news-events/news",
+      "entry_url": "https://www.cisa.gov/news-events/news",
+      "checked_at": "2027-01-02T19:02:39.020484+08:00",
+      "status": "inaccessible",
+      "notes": "HTTP Error 403: Forbidden",
+      "candidates": []
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "BIS",
+      "url": "https://www.bis.gov/",
+      "entry_url": "https://www.bis.gov/",
+      "checked_at": "2027-01-02T19:02:39.432067+08:00",
+      "status": "checked",
+      "actual_url": "https://www.bis.gov/",
+      "notes": "HTTP 200，页面标题：Homepage | Bureau of Industry and Security；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "Privacy Policy Program",
+          "/about-bis/privacy-policy-program"
+        ],
+        [
+          "Privacy Policy",
+          "/bis-privacy-policy-statement"
+        ]
+      ]
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "NIST",
+      "url": "https://www.nist.gov/news-events/news",
+      "entry_url": "https://www.nist.gov/news-events/news",
+      "checked_at": "2027-01-02T19:02:39.444884+08:00",
+      "status": "checked",
+      "actual_url": "https://www.nist.gov/news-events/news",
+      "notes": "HTTP 200，页面标题：News | NIST；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "Cybersecurity and Privacy",
+          "/cybersecurity-and-privacy"
+        ],
+        [
+          "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
+          "/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11"
+        ]
+      ]
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "印度MeitY",
+      "url": "https://www.meity.gov.in/",
+      "entry_url": "https://www.meity.gov.in/",
+      "checked_at": "2027-01-02T19:02:39.703239+08:00",
+      "status": "checked",
+      "actual_url": "https://www.meity.gov.in/",
+      "notes": "HTTP 200，页面标题：；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": []
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "澳大利亚OAIC",
+      "url": "https://www.oaic.gov.au/news",
+      "entry_url": "https://www.oaic.gov.au/news",
+      "checked_at": "2027-01-02T19:02:39.713527+08:00",
+      "status": "checked",
+      "actual_url": "https://www.oaic.gov.au/news",
+      "notes": "HTTP 200，页面标题：News | OAIC；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "privacy policy",
+          "https://www.oaic.gov.au/about-the-OAIC/our-corporate-information/plans-policies-and-procedures/privacy-policy#section-collecting-through-the-oaic-website"
+        ],
+        [
+          "Your privacy rights",
+          "https://www.oaic.gov.au/privacy/your-privacy-rights"
+        ]
+      ]
+    },
+    {
+      "source_group": "国际机关",
+      "source_name": "加拿大OPC",
+      "url": "https://www.priv.gc.ca/en/opc-news/",
+      "entry_url": "https://www.priv.gc.ca/en/opc-news/",
+      "checked_at": "2027-01-02T19:02:39.806937+08:00",
+      "status": "checked",
+      "actual_url": "https://www.priv.gc.ca/en/opc-news/",
+      "notes": "HTTP 200，页面标题：OPC News - Office of the Privacy Commissioner of Canada；仅主页/列表读取、按主题检查导航；候选需时间及正文核验。",
+      "candidates": [
+        [
+          "Office of the Privacy Commissioner of Canada",
+          "/en"
+        ],
+        [
+          "Privacy events",
+          "#"
+        ]
+      ]
     }
   ],
   "next_actions": [
-    "继续国际和国内来源核验；完成第二批夜间补刊及最新事实；正式发布。"
+    "正式提交、部署和线上验证。"
   ],
   "last_error": null,
-  "publication": {}
+  "publication": {},
+  "deduplication": {
+    "carryover_exceptions": [
+      {
+        "prior_date": "2027-01-01",
+        "prior_item": "research-item-27",
+        "original_date": "2026-12-31",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml",
+        "reason": "1月1日19点推送后，仅于23点补入前一期；本期一次补刊。"
+      },
+      {
+        "prior_date": "2027-01-01",
+        "prior_item": "research-item-28",
+        "original_date": "2027-01-01",
+        "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+        "reason": "1月1日19点推送后，仅于23点补入前一期；本期一次补刊。"
+      },
+      {
+        "prior_date": "2027-01-01",
+        "prior_item": "research-item-29",
+        "original_date": "2026-12-31",
+        "url": "https://www.reuters.com/world/new-york-sued-over-childrens-online-safety-law-2026-12-31/",
+        "reason": "1月1日19点推送后，仅于23点补入前一期；本期一次补刊。"
+      },
+      {
+        "prior_date": "2027-01-01",
+        "prior_item": "research-item-30",
+        "original_date": "2027-01-01",
+        "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB566",
+        "reason": "1月1日19点推送后，仅于23点补入前一期；本期一次补刊。"
+      },
+      {
+        "prior_date": "2027-01-01",
+        "prior_item": "research-item-31",
+        "original_date": "2026-12-30",
+        "url": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/",
+        "reason": "1月1日19点推送后，仅于23点补入前一期；本期一次补刊。"
+      },
+      {
+        "prior_date": "2027-01-01",
+        "prior_item": "research-item-32",
+        "original_date": "2026-12-31",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "reason": "1月1日19点推送后，仅于23点补入前一期；本期一次补刊。"
+      },
+      {
+        "prior_date": "2027-01-01",
+        "prior_item": "research-item-33",
+        "original_date": "2026-12-31",
+        "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+        "reason": "1月1日19点推送后，仅于23点补入前一期；本期一次补刊。"
+      },
+      {
+        "prior_date": "2027-01-01",
+        "prior_item": "research-item-34",
+        "original_date": "2026-12-31",
+        "url": "https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/",
+        "reason": "1月1日19点推送后，仅于23点补入前一期；本期一次补刊。"
+      }
+    ]
+  }
 }
