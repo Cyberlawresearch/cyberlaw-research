@@ -76,6 +76,8 @@ def test(args):
             assert page.locator(".brief-home-lead h3 a").get_attribute("href") not in page.locator(".brief-home-link").evaluate_all("(links)=>links.map(a=>a.getAttribute('href'))")
             assert page.locator(".portal-tech img, .portal-tech picture").count()==0
             assert page.locator("a[href='archive.html']").count()==1
+            assert page.locator(".brief-feature-visual figcaption, .classic-credit").count()==0
+            expect(page.locator(".footer-links a[href='image-credits.html']")).to_be_visible()
             assert page.locator("#live-news-viewport").evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
             assert page.evaluate("[...document.images].filter(i=>i.getBoundingClientRect().width>0).every(i=>i.complete&&i.naturalWidth>0)")

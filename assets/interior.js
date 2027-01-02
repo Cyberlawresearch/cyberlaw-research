@@ -20,7 +20,7 @@
     if (text.includes("法学经典著作")) return "classic";
     if (text.includes("科技法研究新作")) return "newworks";
     if (text.includes("科技法技术基础") || text.includes("网信法技术基础")) return "tech";
-    if (text.includes("权威媒体AI摘编")) return "media";
+    if (text.includes("权威媒体AI摘编") || text.includes("中央权威媒体摘编")) return "media";
     if (text.includes("历史记录") || text.includes("历史归档")) return "archive";
     return "";
   }
@@ -128,7 +128,10 @@
       else links.append(link);
     }
     ensureLink("index.html", "首页", true);
-    ensureLink("media-ai.html", "权威媒体AI摘编");
+    ensureLink("media-ai.html", "中央权威媒体摘编");
+    for (const link of links.querySelectorAll("a[href]")) {
+      if (link.textContent.trim() === "权威媒体AI摘编") link.textContent = "中央权威媒体摘编";
+    }
     ensureLink("search.html", "检索");
     ensureLink("tools.html", "研究工具");
     ensureLink("archive.html", "历史归档");

@@ -16,7 +16,7 @@ from pathlib import Path
 import re
 
 
-VERSION = "20261125b"
+VERSION = "20270102a"
 BODY = re.compile(r"<body\b(?:[^\"'>]|\"[^\"]*\"|'[^']*')*>", re.I)
 HEAD_END = re.compile(r"</head\s*>", re.I)
 BLOCK = re.compile(
@@ -145,6 +145,7 @@ def transform(text: str, path: Path) -> tuple[str, str | None]:
     assets = (
         "\n<!-- shared-interior:start -->\n"
         f'<link rel="stylesheet" href="{prefix}assets/interior.css?v={VERSION}">\n'
+        f'<link rel="stylesheet" href="{prefix}assets/interior-editorial.css?v={VERSION}">\n'
         f'<script defer src="{prefix}assets/interior.js?v={VERSION}"></script>\n'
         "<!-- shared-interior:end -->\n"
     )
