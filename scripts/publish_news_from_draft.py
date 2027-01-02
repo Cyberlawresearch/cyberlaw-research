@@ -245,6 +245,68 @@ def generate_page(root, day, items, current, *, backfilled_at=None):
     return str(new_path.relative_to(root))
 
 
+def homepage_priority(item):
+    """Optional, human-reviewed placement rank (1 = lead; lower is stronger).
+    Invalid or missing values must never block a verified news edition.
+    """
+    rank = item.get("homepage_priority")
+    return rank if isinstance(rank, int) and not isinstance(rank, bool) and rank > 0 else None
+
+
+def homepage_importance(item):
+    """Deterministic fallback for homepage placement only, not a legal finding.
+
+    Prefer explicit editorial ranking, then clearly titled legislation/policy,
+    adjudication/enforcement and substantial service/safety incidents. Break
+    ties by original editorial order (stable sort), never publication date.
+    """
+    title = item["title"]
+    rank = homepage_priority(item)
+    if rank is not None:
+        return (0, rank)
+    if re.search(r"法案|法律|[一-鿿]法(?:草案|修正案|修订|正式文本|生效|施行|通过|公布|实施)|条例|规章|强制性国家标准|监管办法|合规指引", title) and re.search(r"公布|发布|通过|征求意见|实施|施行|生效|修订|废止|签署|印发", title):
+        return (1, 0)
+    if re.search(r"法院|判决|裁判|裁定|反垄断|罚款|处罚|禁令|紧急状态|监管调查|多国.*(?:中断|限制|暂停)|网络安全事件.*(?:中断|暂停)", title):
+        return (1, 1)
+    return (1, 2)
+
+
+def select_home_news(items):
+    """Preserve article order/IDs; select lead and four distinct support stories.
+
+    An explicitly selected lead takes precedence; otherwise retain the first
+    editorially ordered story. Aim for two domestic and two foreign headlines
+    when available, fill short groups from the other group, and never duplicate
+    the lead. No news item, link or legal status in the edition is altered.
+    """
+    lead = next((x for x in items if homepage_priority(x) == 1), items[0])
+    ranked = sorted((x for x in items if x["id"] != lead["id"]), key=homepage_importance)
+    domestic = [x for x in ranked if x.get("domestic") is True]
+    foreign = [x for x in ranked if x.get("domestic") is not True]
+    left, right = domestic[:2], foreign[:2]
+    if len(left) < 2:
+        right = foreign[:4-len(left)]
+    if len(right) < 2:
+        left = domestic[:4-len(right)]
+    return lead, left, right
+
+
+def set_home_headline(index, anchor, title):
+    """Keep complete verified wording, visually distinguish an informative subhead."""
+    if not index.select_one("body.homepage-edition"):
+        anchor.string = title
+        return
+    anchor.clear()
+    head, sep, tail = title.partition("，")
+    # Avoid a tiny first clause or an excessively short subheading.
+    if sep and 10 <= len(head) <= 38 and len(tail) >= 8:
+        new_child(index, anchor, "span", head, css_class="brief-headline-main")
+        new_child(index, anchor, "span", sep, css_class="brief-headline-punctuation")
+        new_child(index, anchor, "span", tail, css_class="brief-headline-sub")
+    else:
+        new_child(index, anchor, "span", title, css_class="brief-headline-main")
+
+
 def update_entrances(root, day, items, page, current):
     display = day.replace("-", ".")
     count = len(items)
@@ -268,11 +330,18 @@ def update_entrances(root, day, items, page, current):
         foreign = [x for x in items if x.get("domestic") is not True]
         text(brief.select_one(".brief-home-heading p span"), "home count").string = f"{count}条新闻"
         text(brief.select_one(".brief-home-count"), "home regional count").string = f"国内{len(domestic)} · 国际{len(foreign)}"
-        lead = items[0]
+        editorial_home = index.select_one("body.homepage-edition") is not None
+        if editorial_home:
+            lead, home_domestic, home_foreign = select_home_news(items)
+        else:
+            lead, home_domestic, home_foreign = items[0], domestic[:3], foreign[:3]
         feature = text(brief.select_one(".brief-home-lead"), "home feature")
         lead_link = text(feature.select_one("h3 a"), "feature link")
         lead_link["href"] = page + "#" + lead["id"]
-        lead_link.string = lead["title"]
+        set_home_headline(index, lead_link, lead["title"])
+        lead_button = feature.select_one(".brief-lead-read")
+        if lead_button is not None:
+            lead_button["href"] = lead_link["href"]
         text(feature.select_one(".brief-lead-summary"), "feature summary").string = lead["fact"][:140].rstrip("，。") + ("……" if len(lead["fact"]) > 140 else "")
         text(feature.select_one(".brief-lead-label"), "feature region").string = "本期要闻 / " + lead["jurisdiction"]
         art = feature.select_one(".brief-art-link")
@@ -280,20 +349,25 @@ def update_entrances(root, day, items, page, current):
             art["href"] = page + "#" + lead["id"]
         groups = brief.select(".brief-headlines-group")
         demand(len(groups) == 2, "Missing domestic or international group")
-        for block, subset in zip(groups, (domestic, foreign)):
+        for block, subset, initial in zip(groups, (home_domestic, home_foreign), (domestic, foreign)):
             go = text(block.select_one(".brief-group-heading a"), "brief group link")
             go["href"] = page
-            go.string = f"全部{len(subset)}条 →"
+            go.string = f"全部{len(initial)}条 →"
             ul = text(block.select_one("ul.brief-home-headlines"), "brief group list")
             ul.clear()
-            for item in subset[:3]:
+            for item in subset:
                 li = new_child(index, ul, "li")
                 a = new_child(index, li, "a", css_class="brief-home-link", href=page+"#"+item["id"])
-                new_child(index, a, "h4", item["title"])
+                if not editorial_home:
+                    new_child(index, a, "h4", item["title"])
                 p = new_child(index, a, "p", css_class="brief-home-meta")
                 new_child(index, p, "span", item["jurisdiction"])
                 time = new_child(index, p, "time", item["date"])
                 time["datetime"] = item["date"]
+                if editorial_home:
+                    new_child(index, a, "h4", item["title"])
+                    arrow = new_child(index, a, "span", "↗", css_class="headline-arrow")
+                    arrow["aria-hidden"] = "true"
         more = text(brief.select_one(".brief-home-more"), "complete brief link")
         more["href"] = page
         ms = more.select_one("span")
@@ -338,6 +412,8 @@ def issue_record(draft, day, items, coverage, now, page, *, backfill=False):
             "id", "domestic", "date", "jurisdiction", "agency", "title",
             "original_title", "source_name", "url", "fact"
         )})
+        if homepage_priority(entry) is not None:
+            entries[-1]["homepage_priority"] = homepage_priority(entry)
     return {
         "date": day, "column": "brief", "state": "verified", "phase": "publishing",
         "page": page, "news_count": len(items),

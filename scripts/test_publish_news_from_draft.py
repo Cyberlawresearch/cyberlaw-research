@@ -14,7 +14,7 @@ from tempfile import TemporaryDirectory
 from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
-from publish_news_from_draft import publish, FACT_CHECKS, load, verify
+from publish_news_from_draft import publish, FACT_CHECKS, load, verify, select_home_news
 
 ROOT = Path(__file__).resolve().parents[1]
 TZ = ZoneInfo("Asia/Shanghai")
@@ -159,14 +159,35 @@ def main():
             assert current_brief.select_one(".brief-home-more")["href"] == latest["pages"]["brief"]
             assert current_brief.select_one(".brief-home-lead h3 a")["href"] == latest["pages"]["brief"] + "#research-item-1"
             headline_links = current_brief.select(".brief-home-link")
-            assert len(headline_links) == 6
+            redesigned = home.select_one("body.homepage-edition") is not None
+            assert len(headline_links) == (4 if redesigned else 6)
             assert all(link["href"].startswith(latest["pages"]["brief"] + "#research-item-") for link in headline_links)
+            if redesigned:
+                assert current_brief.select_one(".brief-lead-read")["href"] == current_brief.select_one(".brief-home-lead h3 a")["href"]
+                assert len({link["href"] for link in headline_links}) == 4
+                assert all(link["href"] != current_brief.select_one(".brief-home-lead h3 a")["href"] for link in headline_links)
+                assert all(link.select_one("h4") and link.select_one(".brief-home-meta time") for link in headline_links)
+                assert current_brief.select_one(".brief-home-lead h3 a").get_text(strip=True) == expected_display[0]["title"]
+                assert home.select_one("#live-news-pause") is not None
         history = BeautifulSoup((root / "briefs.html").read_text(encoding="utf-8"), "html.parser")
         assert history.select_one(".issue-row .issue-action")["href"] == latest["pages"]["brief"]
 
         # A second identical run never rewrites the same published edition.
         assert publish(root, data, RUN_TIME)["status"] == "already_published"
-    print("Structured news release: 8 negative/positive checks and idempotence passed.")
+    # Editorial choices can select an explicitly ranked lead/supplement without
+    # reordering or altering the article. Missing or invalid ranks are benign.
+    choices = synthetic_draft()["items"]
+    choices[3]["homepage_priority"] = 1
+    choices[5]["homepage_priority"] = 2
+    choices[9]["homepage_priority"] = "invalid"
+    lead, domestic, foreign = select_home_news(choices)
+    assert lead is choices[3] and domestic[0] is choices[5]
+    assert len({x["id"] for x in domestic+foreign}) == 4
+    assert lead not in domestic+foreign
+    all_domestic = [dict(x, domestic=True) for x in choices]
+    lead, domestic, foreign = select_home_news(all_domestic)
+    assert len(domestic) == 4 and not foreign and lead not in domestic
+    print("Structured news release: negative/positive checks, idempotence, four distinct priority headlines and group fallback passed.")
 
 
 if __name__ == "__main__":
