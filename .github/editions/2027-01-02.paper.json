@@ -1,0 +1,77 @@
+{
+  "date": "2027-01-02",
+  "column": "paper",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2027-01-02-huq-right-to-human-decision.html",
+  "target_path": "articles/2027-01-02-huq-right-to-human-decision.html",
+  "checked_at": "2027-01-02T20:02:50.981926+08:00",
+  "base_main_sha": "ff01e93eb0e0ecf55e1bbf8e59da3673d3461334",
+  "selection": "A Right to a Human Decision",
+  "source_urls": [
+    "https://virginialawreview.org/wp-content/uploads/2020/05/106VaLRev611.pdf",
+    "https://virginialawreview.org/articles/right-human-decision/",
+    "https://www.law.uchicago.edu/node/76516",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3382521",
+    "https://juris.curia.europa.eu/juris/document/document.jsf?cid=1505002&docid=280426&doclang=EN&mode=lst&occ=first&pageIndex=0&part=1",
+    "https://eur-lex.europa.eu/eli/reg/2024/1689"
+  ],
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "body_sha256": "2c43dcbf09ad7e601bb3bb1aa88c9ad64c1d76bc85ec54b3ef8875acc6a6f13f",
+  "sections": 9,
+  "prose_length": 4098,
+  "history_scope": "全部现行论文目录及分历史目录（117行）、90份现存核验记录和历史论文原题/作者检索，未发现同篇。",
+  "checks": {
+    "full_original_text_read": true,
+    "formal_bibliography_verified": true,
+    "history_deduplication": true,
+    "natural_chinese_reviewed": true,
+    "related_reading_direct_only": true,
+    "timeline_threshold_applied": true,
+    "final_html_complete": true,
+    "security_preflight": true
+  },
+  "versions": {
+    "full_text": "期刊正式2020版PDF78页、原印页611–688，完整提取35083词；逐节阅读引言、三部分所有子节及结论，参照期刊和作者单位书目信息。2019年SSRN工作论文仅用于版本区别，正式期刊DOI未核实留空。"
+  },
+  "bibliography": {
+    "type": "article",
+    "author": "Aziz Z. Huq",
+    "originalTitle": "A Right to a Human Decision",
+    "journal": "Virginia Law Review",
+    "year": "2020",
+    "volume": "106",
+    "issue": "3",
+    "pages": "611–688",
+    "doi": "",
+    "url": "https://virginialawreview.org/articles/right-human-decision/",
+    "cnTitle": "获得人类决定的权利"
+  },
+  "sources": [
+    "https://virginialawreview.org/wp-content/uploads/2020/05/106VaLRev611.pdf",
+    "https://virginialawreview.org/articles/right-human-decision/",
+    "https://www.law.uchicago.edu/node/76516",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3382521",
+    "https://juris.curia.europa.eu/juris/document/document.jsf?cid=1505002&docid=280426&doclang=EN&mode=lst&occ=first&pageIndex=0&part=1",
+    "https://eur-lex.europa.eu/eli/reg/2024/1689"
+  ],
+  "related_reading": [
+    {
+      "path": "articles/2027-01-01-wexler-life-liberty-trade-secrets.html",
+      "reason": "同样分析Loomis案与刑事风险评估，补充当事人取得相关材料的程序条件。"
+    },
+    {
+      "path": "articles/2026-11-26-green-human-oversight-government-algorithms.html",
+      "reason": "直接讨论人工监督的有效性及其制度局限。"
+    },
+    {
+      "path": "articles/2026-12-27-kaminski-urban-right-to-contest-ai.html",
+      "reason": "从个案异议与决定救济角度回应论文关于人工复核的论证。"
+    }
+  ],
+  "timeline": null,
+  "security_review": "仅保留法律制度、机器学习高层机制和案例法律分析，无操作性攻击步骤、利用方法、凭据、代码或可执行指令；静态HTML无脚本或iframe。"
+}
