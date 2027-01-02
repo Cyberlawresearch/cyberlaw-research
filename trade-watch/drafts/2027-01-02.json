@@ -214,8 +214,8 @@
       "deadline": "12月31日立案；自申请非保密版发布或传送起37日提交问卷，范围及PCN意见15日并行。",
       "sources": [
         [
-          "DGTR：7/34/2026-DGTR日落复审立案通知",
-          "https://dgtr.gov.in/sites/default/files/2026-12/Opal%20Glassware-Initiation%20Notification%20-%2031.12.26%20%28Signed%29%20%281%29.pdf"
+          "DGTR：7/34/2026-DGTR案件及日落复审立案通知",
+          "https://www.dgtr.gov.in/en/anti-dumping-cases/opal-glassware-originating-or-exported-china-pr-and-uae?blink=9489"
         ]
       ]
     },
@@ -233,8 +233,8 @@
       "deadline": "1月1日通知；原1月8日听证延期，新日期待定。",
       "sources": [
         [
-          "DGTR：1月1日听证延期公告",
-          "https://dgtr.gov.in/sites/default/files/2027-01/Postponement%20Oral%20Hearing_CR%20300%20400%20%281%29.pdf"
+          "DGTR：6/28/2025-DGTR案件及1月1日听证延期公告",
+          "https://www.dgtr.gov.in/en/anti-dumping-cases/anti-dumping-investigation-concerning-imports-cold-rolled-flat-products?blink=9493"
         ]
       ]
     }
@@ -257,7 +257,13 @@
     "正式写入正文、首页及归档并逐一回读，验证Pages部署和公开内容"
   ],
   "deduplication": "读取2026-12-26至2027-01-01七期全文及目录：网联汽车从先前议会通过变为签署成法、商务部明确反制；铝挤压型材为不同反补贴程序；钢架为加拿大损害终裁；纸板杯为最终损害调查正式启动及新日期而非重复初裁；进口目录/资格名单与第115期出口许可证货物目录不同；S.6088未核实成法，未重复刊登。",
-  "source_verification": "16个不同URL逐一直接HTTP 200，法律原文、原始公告及PDF正文核验；印度铝挤压反补贴直接PDF web工具可读但shell 404，正文选用直接官方案件页（200）及该页所载12/31立案通知。",
+  "source_verification": "16个不同URL逐一直接HTTP 200，法律原文、原始公告及PDF正文核验；印度铝挤压反补贴直接PDF web工具可读但shell 404，正文选用直接官方案件页（200）及该页所载12/31立案通知。；09:19线上验收两条印度DGTR直接PDF从200变404、两次重试均404，已确认相应官方案件页HTTP200及附件标题，改用稳定的具体案件页，保留原研究事实。",
   "final_scan": "2027-01-02 北京09:09，追加中国商务部、美国白宫/BIS及Reuters、欧委会、METI、韩国MOTIR、加拿大CITT、澳大利亚TRA；无其它核实的实质新进展；S.6088美东仍为Jan1，待午后核实。",
-  "deck": "美国网联汽车安全法正式成法，中国宣布将采取反制措施；欧盟与印度尼西亚贸易投资协定开始临时适用，加拿大钢制货架双反损害终裁，印度对铝挤压制品启动反补贴调查。"
+  "deck": "美国网联汽车安全法正式成法，中国宣布将采取反制措施；欧盟与印度尼西亚贸易投资协定开始临时适用，加拿大钢制货架双反损害终裁，印度对铝挤压制品启动反补贴调查。",
+  "publication_attempt": {
+    "time": "2027-01-02 09:19 Beijing",
+    "stage": "public source diagnostics",
+    "error": "DGTR opal and stainless PDF returned HTTP404 twice after initial HTTP200; specific case pages 200 and attachment entries confirmed",
+    "fix": "replace two reader links only; redeploy"
+  }
 }
