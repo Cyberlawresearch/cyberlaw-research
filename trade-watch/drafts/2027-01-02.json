@@ -2,8 +2,8 @@
   "date": "2027-01-02",
   "issue": 116,
   "base_main_sha": "fa95c3d8f64f8caafa047dbcd40aacc0b3e1f8a2",
-  "phase": "verifying",
-  "publication_ready": false,
+  "phase": "ready",
+  "publication_ready": true,
   "items": [
     {
       "id": "us-connected-vehicle",
@@ -33,25 +33,25 @@
       ]
     },
     {
-      "id": "us-supply-chain",
-      "date": "2026-12-31",
-      "jurisdiction": "美国",
-      "agency": "美国总统、商务部",
-      "stage": "法律已签署，具体指定、报告及战略待实施",
-      "rank": 4,
-      "title": "美国签署关键供应链韧性法，要求建立跨部门供应链风险监测机制",
-      "body": "白宫12月31日确认，S.257《2025年促进供应链韧性法》已于12月30日成法。该法要求商务部在成法后120日内设立供应链韧性工作组，并指定关键产业、供应链和商品、提供公众评议；一年内开展风险映射评估及提交实施报告，18个月内向国会提交国家战略及年度审查。法案要求促进美国及盟友、伙伴国供给能力并鼓励减少对指定国家关键商品依赖，未直接设立新的关税或出口许可。",
-      "scope": "关键商品、制造设备、供应链及新兴技术产业；供应链风险评估和采购。",
-      "impact": "中资企业应跟踪后续具体关键商品、产业及供应链指定，提前明确供应商、生产地、库存和交付证明；不能将战略性立法直接等同于现行进口禁令。",
-      "deadline": "12月30日成法；120日工作组及指定、一年实施报告、18个月国家战略。",
+      "id": "eu-indonesia-cepa",
+      "date": "2027-01-01",
+      "jurisdiction": "欧盟、印度尼西亚",
+      "agency": "欧盟委员会",
+      "stage": "两项协定开始临时适用",
+      "rank": 5,
+      "title": "欧盟与印度尼西亚贸易和投资协定1月1日起临时适用",
+      "body": "欧盟委员会确认，2026年11月21日签署的欧印尼全面经济伙伴关系协定（CEPA）及投资保护协定（IPA）于2027年1月1日起临时适用。CEPA安排逐步削减绝大多数关税税目，并涉及原产地规则、海关合作、贸易救济、技术标准、数字贸易和投资。原产地优惠限于符合协定规则的货物；双方将强化海关信息交换，协定保留反倾销、反补贴和保障措施机制。",
+      "scope": "印尼与欧盟之间的汽车、电子、机械、纺织服装、鞋类、化工和原材料贸易及投资。",
+      "impact": "在印尼设厂的中国企业应按具体税号和协定原产地规则评估优惠资格，整理加工工序、原料来源和成本资料；中国直运货物不因转口印尼自动获得优惠，仍须符合欧盟产品合规及贸易救济要求。",
+      "deadline": "2027年1月1日起临时适用；具体产品减让按协定税率表分阶段实施。",
       "sources": [
         [
-          "白宫：签署七项法案公告",
-          "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+          "欧委会：欧印尼协定及临时适用日期",
+          "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia/eu-indonesia-agreements_en"
         ],
         [
-          "S.257送呈文本",
-          "https://www.govinfo.gov/content/pkg/BILLS-119s257enr/html/BILLS-119s257enr.htm"
+          "欧委会：协定主要内容及原产地规则",
+          "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia/eu-indonesia-agreements/key-elements-eu-indonesia-trade-agreement-and-investment-protection-agreement_en"
         ]
       ]
     },
@@ -98,48 +98,6 @@
       ]
     },
     {
-      "id": "in-stainless-hearing",
-      "date": "2027-01-01",
-      "jurisdiction": "印度",
-      "agency": "贸易救济总局（DGTR）",
-      "stage": "反倾销调查听证延期，未作税率决定",
-      "rank": 3,
-      "title": "印度推迟对华及印尼、越南冷轧不锈钢反倾销调查听证",
-      "body": "1月1日DGTR公告，原定2027年1月8日15:00举行的300、400系列冷轧不锈钢扁平产品反倾销调查听证会延期，后续日期另行通知。调查涉及中国、印度尼西亚和越南，案号6/28/2025-DGTR。",
-      "scope": "涉案冷轧不锈钢生产、出口商及印度进口商。",
-      "impact": "保留听证陈述及已提交的成本、价格和销售资料，及时核对更新的程序日期；延期不表示终止调查或确定税率。",
-      "deadline": "1月1日通知；原1月8日听证延期，新日期待定。",
-      "sources": [
-        [
-          "DGTR：1月1日听证延期公告",
-          "https://dgtr.gov.in/sites/default/files/2027-01/Postponement%20Oral%20Hearing_CR%20300%20400%20%281%29.pdf"
-        ]
-      ]
-    },
-    {
-      "id": "eu-indonesia-cepa",
-      "date": "2027-01-01",
-      "jurisdiction": "欧盟、印度尼西亚",
-      "agency": "欧盟委员会",
-      "stage": "两项协定开始临时适用",
-      "rank": 5,
-      "title": "欧盟与印度尼西亚贸易和投资协定1月1日起临时适用",
-      "body": "欧盟委员会确认，2026年11月21日签署的欧印尼全面经济伙伴关系协定（CEPA）及投资保护协定（IPA）于2027年1月1日起临时适用。CEPA安排逐步削减绝大多数关税税目，并涉及原产地规则、海关合作、贸易救济、技术标准、数字贸易和投资。原产地优惠限于符合协定规则的货物；双方将强化海关信息交换，协定保留反倾销、反补贴和保障措施机制。",
-      "scope": "印尼与欧盟之间的汽车、电子、机械、纺织服装、鞋类、化工和原材料贸易及投资。",
-      "impact": "在印尼设厂的中国企业应按具体税号和协定原产地规则评估优惠资格，整理加工工序、原料来源和成本资料；中国直运货物不因转口印尼自动获得优惠，仍须符合欧盟产品合规及贸易救济要求。",
-      "deadline": "2027年1月1日起临时适用；具体产品减让按协定税率表分阶段实施。",
-      "sources": [
-        [
-          "欧委会：欧印尼协定及临时适用日期",
-          "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia/eu-indonesia-agreements_en"
-        ],
-        [
-          "欧委会：协定主要内容及原产地规则",
-          "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia/eu-indonesia-agreements/key-elements-eu-indonesia-trade-agreement-and-investment-protection-agreement_en"
-        ]
-      ]
-    },
-    {
       "id": "us-itc-foundry",
       "date": "2026-12-31",
       "jurisdiction": "美国",
@@ -155,6 +113,48 @@
         [
           "联邦公报91 FR 88185–88186，2026-26608",
           "https://www.govinfo.gov/content/pkg/FR-2026-12-31/html/2026-26608.htm"
+        ]
+      ]
+    },
+    {
+      "id": "us-supply-chain",
+      "date": "2026-12-31",
+      "jurisdiction": "美国",
+      "agency": "美国总统、商务部",
+      "stage": "法律已签署，具体指定、报告及战略待实施",
+      "rank": 4,
+      "title": "美国签署关键供应链韧性法，要求建立跨部门供应链风险监测机制",
+      "body": "白宫12月31日确认，S.257《2025年促进供应链韧性法》已于12月30日成法。该法要求商务部在成法后120日内设立供应链韧性工作组，并指定关键产业、供应链和商品、提供公众评议；一年内开展风险映射评估及提交实施报告，18个月内向国会提交国家战略及年度审查。法案要求促进美国及盟友、伙伴国供给能力并鼓励减少对指定国家关键商品依赖，未直接设立新的关税或出口许可。",
+      "scope": "关键商品、制造设备、供应链及新兴技术产业；供应链风险评估和采购。",
+      "impact": "中资企业应跟踪后续具体关键商品、产业及供应链指定，提前明确供应商、生产地、库存和交付证明；不能将战略性立法直接等同于现行进口禁令。",
+      "deadline": "12月30日成法；120日工作组及指定、一年实施报告、18个月国家战略。",
+      "sources": [
+        [
+          "白宫：签署七项法案公告",
+          "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+        ],
+        [
+          "S.257送呈文本",
+          "https://www.govinfo.gov/content/pkg/BILLS-119s257enr/html/BILLS-119s257enr.htm"
+        ]
+      ]
+    },
+    {
+      "id": "cn-auto-qualification",
+      "date": "2026-12-30",
+      "jurisdiction": "中国",
+      "agency": "商务部、工业和信息化部、市场监管总局",
+      "stage": "年度符合申领条件企业名单公布",
+      "rank": 4,
+      "title": "中国公布2027年度汽车及摩托车出口许可证申领条件企业名单",
+      "body": "商务部、工业和信息化部、市场监管总局确认并于12月30日公开2027年度符合申领汽车、摩托车、非公路用两轮摩托车及全地形车出口许可证条件的企业名单（商务部2026年第61号公告，12月28日签发），按产品类别分列三份附件。名单确认的是符合申领条件的主体，不是所有货物直接免许可出口。",
+      "scope": "汽车、摩托车、非公路用两轮摩托车及全地形车生产、出口经营主体。",
+      "impact": "出口企业在签订2027年订单和申领许可证前核查企业名称、产品类别及名单对应关系，并同步履行年度第73号出口许可证目录及适用目的国准入要求。",
+      "deadline": "12月30日公开，适用2027年度。",
+      "sources": [
+        [
+          "商务部2026年第61号公告及三份企业名单",
+          "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_cc1cc05999ed496ca01e89ec9417a684.html"
         ]
       ]
     },
@@ -182,21 +182,21 @@
       ]
     },
     {
-      "id": "cn-auto-qualification",
-      "date": "2026-12-30",
-      "jurisdiction": "中国",
-      "agency": "商务部、工业和信息化部、市场监管总局",
-      "stage": "年度符合申领条件企业名单公布",
+      "id": "ca-cups-inquiry",
+      "date": "2026-12-31",
+      "jurisdiction": "加拿大",
+      "agency": "加拿大国际贸易法庭（CITT）",
+      "stage": "最终损害调查正式启动，尚未裁定损害",
       "rank": 4,
-      "title": "中国公布2027年度汽车及摩托车出口许可证申领条件企业名单",
-      "body": "商务部、工业和信息化部、市场监管总局确认并于12月30日公开2027年度符合申领汽车、摩托车、非公路用两轮摩托车及全地形车出口许可证条件的企业名单（商务部2026年第61号公告，12月28日签发），按产品类别分列三份附件。名单确认的是符合申领条件的主体，不是所有货物直接免许可出口。",
-      "scope": "汽车、摩托车、非公路用两轮摩托车及全地形车生产、出口经营主体。",
-      "impact": "出口企业在签订2027年订单和申领许可证前核查企业名称、产品类别及名单对应关系，并同步履行年度第73号出口许可证目录及适用目的国准入要求。",
-      "deadline": "12月30日公开，适用2027年度。",
+      "title": "加拿大对中国纸板杯和容器启动最终损害调查",
+      "body": "12月31日CITT启动NQ-2026-007最终损害调查，审查原产或出口自中国的纸板杯和容器倾销及补贴是否造成或威胁造成加国产业损害。此为加拿大边境服务局初裁之后的独立损害程序，第114期报道的临时双反措施不等于本次最终损害裁定。",
+      "scope": "中国纸板杯及容器生产出口商、加方进口及下游餐饮包装企业。",
+      "impact": "出口商及进口商应按程序提交参与通知、核查临时税负、保存出口量价及市场影响证据，并关注最终损害认定对后续正式征税和合同履行的影响。",
+      "deadline": "12月31日启动；法庭计划2027年4月29日裁定损害。",
       "sources": [
         [
-          "商务部2026年第61号公告及三份企业名单",
-          "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_cc1cc05999ed496ca01e89ec9417a684.html"
+          "CITT：NQ-2026-007启动最终损害调查",
+          "https://citt-tcce.gc.ca/en/news/tribunal-initiates-final-injury-inquiry-paperboard-cups-and-containers-china"
         ]
       ]
     },
@@ -220,21 +220,21 @@
       ]
     },
     {
-      "id": "ca-cups-inquiry",
-      "date": "2026-12-31",
-      "jurisdiction": "加拿大",
-      "agency": "加拿大国际贸易法庭（CITT）",
-      "stage": "最终损害调查正式启动，尚未裁定损害",
-      "rank": 4,
-      "title": "加拿大对中国纸板杯和容器启动最终损害调查",
-      "body": "12月31日CITT启动NQ-2026-007最终损害调查，审查原产或出口自中国的纸板杯和容器倾销及补贴是否造成或威胁造成加国产业损害。此为加拿大边境服务局初裁之后的独立损害程序，第114期报道的临时双反措施不等于本次最终损害裁定。",
-      "scope": "中国纸板杯及容器生产出口商、加方进口及下游餐饮包装企业。",
-      "impact": "出口商及进口商应按程序提交参与通知、核查临时税负、保存出口量价及市场影响证据，并关注最终损害认定对后续正式征税和合同履行的影响。",
-      "deadline": "12月31日启动；法庭计划2027年4月29日裁定损害。",
+      "id": "in-stainless-hearing",
+      "date": "2027-01-01",
+      "jurisdiction": "印度",
+      "agency": "贸易救济总局（DGTR）",
+      "stage": "反倾销调查听证延期，未作税率决定",
+      "rank": 3,
+      "title": "印度推迟对华及印尼、越南冷轧不锈钢反倾销调查听证",
+      "body": "1月1日DGTR公告，原定2027年1月8日15:00举行的300、400系列冷轧不锈钢扁平产品反倾销调查听证会延期，后续日期另行通知。调查涉及中国、印度尼西亚和越南，案号6/28/2025-DGTR。",
+      "scope": "涉案冷轧不锈钢生产、出口商及印度进口商。",
+      "impact": "保留听证陈述及已提交的成本、价格和销售资料，及时核对更新的程序日期；延期不表示终止调查或确定税率。",
+      "deadline": "1月1日通知；原1月8日听证延期，新日期待定。",
       "sources": [
         [
-          "CITT：NQ-2026-007启动最终损害调查",
-          "https://citt-tcce.gc.ca/en/news/tribunal-initiates-final-injury-inquiry-paperboard-cups-and-containers-china"
+          "DGTR：1月1日听证延期公告",
+          "https://dgtr.gov.in/sites/default/files/2027-01/Postponement%20Oral%20Hearing_CR%20300%20400%20%281%29.pdf"
         ]
       ]
     }
@@ -254,7 +254,10 @@
   },
   "last_error": null,
   "next_actions": [
-    "近7期去重终扫",
-    "逐一核验链接及日期，发布正文、首页、归档"
-  ]
+    "正式写入正文、首页及归档并逐一回读，验证Pages部署和公开内容"
+  ],
+  "deduplication": "读取2026-12-26至2027-01-01七期全文及目录：网联汽车从先前议会通过变为签署成法、商务部明确反制；铝挤压型材为不同反补贴程序；钢架为加拿大损害终裁；纸板杯为最终损害调查正式启动及新日期而非重复初裁；进口目录/资格名单与第115期出口许可证货物目录不同；S.6088未核实成法，未重复刊登。",
+  "source_verification": "16个不同URL逐一直接HTTP 200，法律原文、原始公告及PDF正文核验；印度铝挤压反补贴直接PDF web工具可读但shell 404，正文选用直接官方案件页（200）及该页所载12/31立案通知。",
+  "final_scan": "2027-01-02 北京09:09，追加中国商务部、美国白宫/BIS及Reuters、欧委会、METI、韩国MOTIR、加拿大CITT、澳大利亚TRA；无其它核实的实质新进展；S.6088美东仍为Jan1，待午后核实。",
+  "deck": "美国网联汽车安全法正式成法，中国宣布将采取反制措施；欧盟与印度尼西亚贸易投资协定开始临时适用，加拿大钢制货架双反损害终裁，印度对铝挤压制品启动反补贴调查。"
 }
