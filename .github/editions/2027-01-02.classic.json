@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-02",
+  "column": "classic",
+  "state": "verified",
+  "phase": "publishing",
+  "page": "articles/2027-01-02-mcilwain-constitutionalism-ancient-modern.html",
+  "target_path": "articles/2027-01-02-mcilwain-constitutionalism-ancient-modern.html",
+  "checked_at": "2027-01-02T20:08:02.442768+08:00",
+  "base_main_sha": "c7ce0923dde4ce78d3eafa9799295c1506e70407",
+  "selection": "Constitutionalism: Ancient and Modern",
+  "source_urls": [
+    "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2145/McIlwain_7850_EBk_v6.0.pdf",
+    "https://oll.libertyfund.org/titles/mcilwain-constitutionalism-ancient-and-modern",
+    "https://about.libertyfund.org/books/constitutionalism-ancient-and-modern/",
+    "https://contemporarythinkers.org/leo-strauss/essay/review-of-c-h-mcilwain-constitutionalism-ancient-and-modern/",
+    "https://link.springer.com/article/10.1007/s42439-025-00109-7"
+  ],
+  "publication": {
+    "status": "READY",
+    "pages_run_id": null
+  },
+  "body_sha256": "b551c27f16f24f0a2f4b528eceb98108b90ef5a430e2db85706192aed2873eb3",
+  "sections": 16,
+  "prose_length": 7799,
+  "history_scope": "完整classics目录（118行）及全部已有经典核验记录、历史目录检索McIlwain、麦基尔文、麦基文和原题，无重复。",
+  "checks": {
+    "full_original_text_systematically_checked": true,
+    "book_bibliography_verified": true,
+    "edition_distinction_verified": true,
+    "history_deduplicated": true,
+    "critics_cited": true,
+    "natural_chinese_reviewed": true,
+    "non_anachronism_reviewed": true,
+    "not_placeholder": true
+  },
+  "book": {
+    "author": "Charles Howard McIlwain",
+    "original_title": "Constitutionalism: Ancient and Modern",
+    "publisher": "Liberty Fund",
+    "year": 2008,
+    "edition": "1940年初版；1947年修订版（2008年授权重印）",
+    "title_zh": "古代与现代宪政主义",
+    "text_used": "公开授权的2008年重印1947年修订版，PDF114页，1940与1947序言清楚；1947附录与原六讲区分。"
+  },
+  "original_verification": "完整电子书598141 bytes，PDF114页，提取61746词；系统核对题名、版权、序言、六讲的始末和重要段落（PDF 6–17、18–27、28–41、42–55、56–72、73–85）及附录（86–95）与末尾注释；非逐字阅读全部注释。",
+  "critics": [
+    {
+      "name": "Leo Strauss",
+      "work": "Review of C. H. McIlwain: Constitutionalism, Ancient and Modern, Social Research 9(1) (February 1942)",
+      "url": "https://contemporarythinkers.org/leo-strauss/essay/review-of-c-h-mcilwain-constitutionalism-ancient-and-modern/",
+      "scope": "核对公开节选，概括六讲和法律限制、有效政府的协调；不推断未读评论。"
+    },
+    {
+      "name": "Franz Xavier Barrios-Suvelza",
+      "work": "The Case for a Strict Theory of Constitutionalism: From McIlwain and Loewenstein, to Heller’s Socio-Legal Turn, Jus Cogens 7 (2025), 311–330",
+      "url": "https://link.springer.com/article/10.1007/s42439-025-00109-7",
+      "scope": "核对原文第2、4节，区分术语、思想与制度；限制权力古老并不等于严格宪政古老。"
+    }
+  ],
+  "related_reading": [],
+  "timeline": null
+}
