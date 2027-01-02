@@ -4,6 +4,7 @@
   const endpoint='https://btgmuyuhmjzgxmpkglah.supabase.co/functions/v1/site-presence';
   const publishable='sb_publishable_7t_PVlGt7Kbv4HH7S__TZQ_otacb3-H';
   const storageKey='technologyLawPresenceSessionV1',pingKey='technologyLawPresenceLastAttemptV1';
+  const loginQueueKey='technologyLawLoginQueueV1',loginWindowMs=120000;
   const validAccount=a=>/^researcher(0[1-9]|[1-3][0-9]|40)$/.test(a||'');
   const validKey=k=>/^[0-9a-f]{64}$/.test(k||'');
   const $=id=>document.getElementById(id);
@@ -14,7 +15,7 @@
   async function call(action,key,account='',params={}){
     const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),8000);
     try{
-      const r=await fetch(endpoint,{method:'POST',mode:'cors',credentials:'omit',cache:'no-store',signal:abort.signal,headers:{'Content-Type':'application/json','apikey':publishable},body:JSON.stringify(action==='report'?{action,account}:{action,key,account,...params})});
+      const r=await fetch(endpoint,{method:'POST',mode:'cors',credentials:'omit',cache:'no-store',keepalive:action==='login_record',signal:abort.signal,headers:{'Content-Type':'application/json','apikey':publishable},body:JSON.stringify(action==='report'?{action,account}:action==='login_record'&&params.source==='browser_reported'?{action,account,...params}:{action,key,account,...params})});
       const data=await r.json();
       if(!r.ok||!data?.ok)throw new Error(data?.error==='unauthorized'?'unauthorized':data?.error==='forbidden'?'forbidden':'unavailable');
       return data;
@@ -27,7 +28,45 @@
     setSession(account,key);
     return data;
   }
-  window.CyberlawPresence={verify,forget};
+  // Only called from a successful submit on the login page. Pending records contain
+  // no access key or password. Retried for 2 minutes in this tab, with the same ID.
+  let loginBusy=false,volatileQueue=[];
+  const validEventId=id=>/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(id||'');
+  function readLoginQueue(){
+    let saved=[];try{saved=JSON.parse(sessionStorage.getItem(loginQueueKey)||'[]')}catch{}
+    const all=[...volatileQueue,...(Array.isArray(saved)?saved:[])];
+    const now=Date.now(),seen=new Set();
+    return all.filter(e=>e&&validEventId(e.id)&&validAccount(e.account)&&['browser_reported','verified_key'].includes(e.source)&&Number.isFinite(e.createdAt)&&now-e.createdAt>=0&&now-e.createdAt<=loginWindowMs&&!seen.has(e.id)&&seen.add(e.id)).slice(-8);
+  }
+  function saveLoginQueue(q){
+    volatileQueue=q;
+    try{if(q.length)sessionStorage.setItem(loginQueueKey,JSON.stringify(q));else sessionStorage.removeItem(loginQueueKey)}catch{}
+  }
+  async function flushLoginQueue(account){
+    if(!validAccount(account)||loginBusy)return;
+    let q=readLoginQueue();saveLoginQueue(q);
+    if(!q.some(e=>e.account===account))return;
+    loginBusy=true;
+    try{
+      for(const e of q.filter(e=>e.account===account)){
+        const session=current();
+        if(e.source==='verified_key'&&session?.account!==account)continue;
+        try{
+          await call('login_record',e.source==='verified_key'?session.key:'',account,{event_id:e.id,source:e.source});
+          saveLoginQueue(readLoginQueue().filter(row=>row.id!==e.id));
+        }catch(_e){/* Login never depends on event collection. Retry same ID. */}
+      }
+    }finally{loginBusy=false}
+  }
+  function recordLogin(account,source){
+    try{
+      if(!validAccount(account)||!['browser_reported','verified_key'].includes(source))return;
+      const id=crypto.randomUUID();
+      saveLoginQueue([...readLoginQueue(),{id,account,source,createdAt:Date.now()}].slice(-8));
+      void flushLoginQueue(account);
+    }catch(_e){}
+  }
+  window.CyberlawPresence={verify,forget,recordLogin};
   document.addEventListener('click',e=>{if(e.target.closest('.account-logout,#account-signout'))forget()},true);
 
   let activeAt=Date.now(),heartbeatBusy=false,lastSuccess=0,lastAccount='';
@@ -57,16 +96,64 @@
     if(!panel||auth?.user!=='researcher02')return;
     panel.hidden=false;
     const form=$('presence-verify-form'),status=$('presence-status'),dashboard=$('presence-dashboard'),list=$('presence-online-list'),count=$('presence-count'),refreshButton=$('presence-refresh'),issueForm=$('presence-issue-form'),select=$('presence-issue-account'),issued=$('presence-issued'),issueStatus=$('presence-issue-status'),issuedKey=$('presence-issued-key');
-    let refreshing=false,verified=false,issuing=false,historyBusy=false,historyPage=1,historyTotal=0,historyEpoch=0;
+    let refreshing=false,verified=false,issuing=false,historyBusy=false,historyPage=1,historyTotal=0,historyEpoch=0,loginHistoryBusy=false,loginHistoryPage=1,loginHistoryEpoch=0;
     const historyDays=$('presence-history-days'),historyAccount=$('presence-history-account'),historyRows=$('presence-history-rows'),historyStatus=$('presence-history-status'),historyPager=$('presence-history-pager');
     const historyRefresh=$('presence-history-refresh'),historyPrev=$('presence-history-prev'),historyNext=$('presence-history-next');
+    const loginDays=$('login-history-days'),loginAccount=$('login-history-account'),loginRows=$('login-history-rows'),loginStatus=$('login-history-status'),loginPager=$('login-history-pager');
+    const loginRefresh=$('login-history-refresh'),loginPrev=$('login-history-prev'),loginNext=$('login-history-next');
+    const hasLoginPanel=!!(loginDays&&loginAccount&&loginRows&&loginStatus&&loginPager&&loginRefresh&&loginPrev&&loginNext);
+    function clearLoginHistory(message='尚未查询。'){
+      if(!hasLoginPanel)return;loginHistoryEpoch++;loginHistoryBusy=false;loginHistoryPage=1;
+      loginRows.replaceChildren();loginPager.hidden=true;loginStatus.textContent=message;
+      loginDays.disabled=false;loginAccount.disabled=false;loginRefresh.disabled=false;
+    }
+    function renderLoginHistory(data){
+      loginRows.replaceChildren();
+      const rows=Array.isArray(data.rows)?data.rows.filter(r=>validAccount(r.account)&&Number.isFinite(Date.parse(r.received_at))&&['browser_reported','verified_key'].includes(r.source)):[];
+      const total=Number.isInteger(data.total)&&data.total>=0?data.total:0;
+      loginHistoryPage=Number.isInteger(data.page)&&data.page>=1?data.page:1;
+      const pages=Math.max(1,Math.ceil(total/50));
+      const fmt=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
+      rows.forEach(r=>{
+        const tr=document.createElement('tr');
+        [fmt.format(new Date(r.received_at)),r.account,r.source==='verified_key'?'密钥验证':'普通登录（浏览器上报）'].forEach(value=>{const td=document.createElement('td');td.textContent=value;tr.append(td)});
+        loginRows.append(tr);
+      });
+      if(!rows.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=3;td.textContent='所选范围暂无登录事件。';tr.append(td);loginRows.append(tr)}
+      loginStatus.textContent='共 '+total+' 条登录事件'+(total?' · 第 '+loginHistoryPage+' / '+pages+' 页':'')+'（北京时间）';
+      loginPager.hidden=pages<=1;$('login-history-page').textContent=loginHistoryPage+' / '+pages;
+      loginPrev.disabled=loginHistoryPage<=1;loginNext.disabled=loginHistoryPage>=pages;
+    }
+    async function refreshLoginHistory(page=1){
+      const s=current();if(!hasLoginPanel||!verified||!s||s.account!=='researcher02'||loginHistoryBusy)return;
+      const epoch=++loginHistoryEpoch;loginHistoryBusy=true;
+      loginDays.disabled=true;loginAccount.disabled=true;loginRefresh.disabled=true;loginPrev.disabled=true;loginNext.disabled=true;
+      loginStatus.textContent='正在查询…';
+      try{
+        const result=await call('login_history',s.key,loginAccount.value,{days:Number(loginDays.value),page});
+        if(epoch!==loginHistoryEpoch||!verified||current()?.key!==s.key)return;
+        renderLoginHistory(result);
+      }catch(e){
+        if(epoch!==loginHistoryEpoch)return;
+        if(e?.message==='unauthorized'||e?.message==='forbidden'){forget();reset('后台身份已失效，请重新验证。')}
+        else clearLoginHistory('登录事件暂时无法获取，请重试。');
+      }finally{
+        if(epoch===loginHistoryEpoch){loginHistoryBusy=false;loginDays.disabled=false;loginAccount.disabled=false;loginRefresh.disabled=false}
+      }
+    }
+    if(hasLoginPanel){for(let i=1;i<=40;i++){const option=document.createElement('option');option.value=option.textContent='researcher'+String(i).padStart(2,'0');loginAccount.append(option)}
+    loginRefresh.addEventListener('click',()=>refreshLoginHistory(1));
+    loginDays.addEventListener('change',()=>refreshLoginHistory(1));
+    loginAccount.addEventListener('change',()=>refreshLoginHistory(1));
+    loginPrev.addEventListener('click',()=>refreshLoginHistory(loginHistoryPage-1));
+    loginNext.addEventListener('click',()=>refreshLoginHistory(loginHistoryPage+1));}
     const clearList=()=>{list.replaceChildren();count.textContent='—'};
-    function reset(msg='尚未验证后台身份。'){verified=false;historyEpoch++;historyBusy=false;dashboard.hidden=true;form.hidden=false;clearList();clearHistory();issued.hidden=true;issuedKey.value='';issueStatus.textContent='';status.textContent=msg}
+    function reset(msg='尚未验证后台身份。'){verified=false;historyEpoch++;historyBusy=false;dashboard.hidden=true;form.hidden=false;clearList();clearHistory();clearLoginHistory();issued.hidden=true;issuedKey.value='';issueStatus.textContent='';status.textContent=msg}
     function render(rows){
       list.replaceChildren();
       const users=Array.isArray(rows)?rows.filter(r=>validAccount(r.account)&&Number.isFinite(Date.parse(r.last_seen))):[];
       count.textContent=String(users.length);
-      if(!users.length){const p=document.createElement('p');p.className='presence-empty';p.textContent='当前没有在线账号。';list.append(p);return}
+      if(!users.length){const p=document.createElement('p');p.className='presence-empty';p.textContent='最近5分钟没有收到账号活动上报。';list.append(p);return}
       users.forEach(r=>{
         const row=document.createElement('div');row.className='presence-row';
         const name=document.createElement('span');name.className='presence-account';name.textContent=r.account;reportedLabel(name,r.browser_reported);
@@ -93,7 +180,7 @@
         historyRows.append(tr);
       });
       if(!rows.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=4;td.textContent='所选范围暂无记录。';tr.append(td);historyRows.append(tr)}
-      historyStatus.textContent='共 '+historyTotal+' 条账号日记录'+(historyTotal?' · 第 '+historyPage+' / '+pages+' 页':'')+'（北京时间）';
+      historyStatus.textContent='共 '+historyTotal+' 条每日账号活跃记录'+(historyTotal?' · 第 '+historyPage+' / '+pages+' 页':'')+'（北京时间）';
       historyPager.hidden=pages<=1;$('presence-history-page').textContent=historyPage+' / '+pages;
       historyPrev.disabled=historyPage<=1;historyNext.disabled=historyPage>=pages;
     }
@@ -126,8 +213,8 @@
       try{
         const data=await call('online',s.key);
         const live=current();if(!live||live.key!==s.key)return;
-        const first=!verified;verified=true;form.hidden=true;dashboard.hidden=false;render(data.online);void refreshHistory(first?1:historyPage);
-        status.textContent='已验证管理员身份 · 最近活跃时间（北京时间）';
+        const first=!verified;verified=true;form.hidden=true;dashboard.hidden=false;render(data.online);void refreshHistory(first?1:historyPage);if(first)void refreshLoginHistory(1);
+        status.textContent='已验证管理员身份 · 最近成功上报时间（北京时间）';
       }catch(e){
         if(e?.message==='unauthorized'||e?.message==='forbidden'){forget();reset('后台身份已失效，请重新验证。')}
         else{clearList();status.textContent='在线名单暂时无法获取，请重试。';if(!verified)reset('在线服务暂时不可用，请重新验证。')}
@@ -164,7 +251,7 @@
     for(const event of ['pointerdown','keydown','scroll','touchstart'])window.addEventListener(event,markActive,{passive:true});
     document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')markActive()});
     window.addEventListener('focus',markActive);
-    void heartbeat();setInterval(heartbeat,15000);adminPanel();
+    void heartbeat();setInterval(heartbeat,15000);void flushLoginQueue(u);setInterval(()=>void flushLoginQueue(u),10000);adminPanel();
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
