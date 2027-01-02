@@ -1,10 +1,20 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-02T03:19:22.766680+00:00",
-  "sources_ok": 15,
+  "checked_at": "2027-01-02T04:25:18.760921+00:00",
+  "sources_ok": 13,
   "sources_total": 17,
-  "sources_failed": 2,
+  "sources_failed": 4,
   "items": [
+    {
+      "id": "9eecb16932fab1c87fcb",
+      "title": "三部门联合印发《网络交易小程序平台合规经营指引》",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758877.shtml",
+      "source": "中国新闻网",
+      "source_id": "cns-scroll",
+      "category": "平台与数字竞争",
+      "published_at": "2027-01-02T12:09:30+08:00",
+      "date_kind": "published"
+    },
     {
       "id": "3de1496858a8a3a4a406",
       "title": "伊朗媒体称发布红色网络警报应对可能发生的网络安全事件",
@@ -194,16 +204,6 @@
       "date_kind": "published",
       "title_zh": "美国CISA将1项已知遭利用漏洞新增至目录",
       "translation_model": "assistant-zh-v1"
-    },
-    {
-      "id": "92742fb3e948c9e402e1",
-      "title": "国家发展改革委：深化广州南沙与粤港澳全面合作",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758106.shtml",
-      "source": "中国新闻网",
-      "source_id": "cns-china",
-      "category": "个人信息与数据",
-      "published_at": "2026-12-31T18:39:51+08:00",
-      "date_kind": "published"
     },
     {
       "id": "16068588fa302a3db17c",
