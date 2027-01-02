@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import shutil
 import time
 from pathlib import Path
@@ -32,6 +33,7 @@ def main():
                 # Presence UI test: no real account credentials or online events in CI.
                 presence_api = 'https://btgmuyuhmjzgxmpkglah.supabase.co/functions/v1/site-presence'
                 calls = []
+                login_events = {}
                 def presence_stub(route):
                     request = route.request
                     headers = {'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'content-type, apikey, authorization', 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Content-Type': 'application/json'}
@@ -44,6 +46,12 @@ def main():
                         assert set(data)=={'action','account'}
                         route.fulfill(status=200,headers=headers,body=json.dumps({'ok':True}))
                         return
+                    if data['action'] == 'login_record' and data.get('source') == 'browser_reported':
+                        assert set(data)=={'action','account','source','event_id'}
+                        assert re.fullmatch(r'[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}',data['event_id'])
+                        login_events.setdefault(data['event_id'],{'event_id':data['event_id'],'account':data['account'],'received_at':'2027-01-02T11:00:00Z','source':'browser_reported'})
+                        route.fulfill(status=200,headers=headers,body=json.dumps({'ok':True}))
+                        return
                     good = data.get('key') == 'a' * 64
                     if not good:
                         route.fulfill(status=401, headers=headers, body=json.dumps({'ok':False,'error':'unauthorized'}))
@@ -51,6 +59,13 @@ def main():
                         route.fulfill(status=200, headers=headers, body=json.dumps({'ok':True,'account':'researcher02','admin':True}))
                     elif data['action'] == 'online':
                         route.fulfill(status=200, headers=headers, body=json.dumps({'ok':True,'online':[{'account':'researcher02','last_seen':'2026-11-25T11:00:00Z'},{'account':'researcher03','browser_reported':True,'last_seen':'2026-11-25T11:01:00Z'}]}))
+                    elif data['action'] == 'login_history':
+                        assert data.get('days') in (1,7,30,90)
+                        assert isinstance(data.get('page'),int)
+                        rows=list(login_events.values())+[{'event_id':'04b9c060-1ad5-4539-a010-8f2a787ecc8d','account':'researcher02','received_at':'2027-01-02T11:01:00Z','source':'verified_key'}]
+                        if data.get('account'):
+                            rows=[row for row in rows if row['account']==data['account']]
+                        route.fulfill(status=200,headers=headers,body=json.dumps({'ok':True,'rows':rows,'total':len(rows),'page':1,'page_size':50}))
                     elif data['action'] == 'history':
                         assert data.get('days') in (7,30,90,366,400)
                         assert isinstance(data.get('page'),int)
@@ -245,6 +260,10 @@ def main():
                     page.locator('#login-form button').click()
                 assert reported.value.ok
                 assert any(c.get('action')=='report' and c.get('account')=='researcher20' for c in calls)
+                for _ in range(30):
+                    if any(v['account']=='researcher20' for v in login_events.values()): break
+                    page.wait_for_timeout(100)
+                assert len([v for v in login_events.values() if v['account']=='researcher20'])==1
                 page.goto(urljoin(base,'account.html'), wait_until='domcontentloaded')
                 assert page.locator('#presence-admin').is_hidden()
                 # New ordinary account must log in and report through the isolated mock.
@@ -257,13 +276,17 @@ def main():
                     page.locator('#login-form button').click()
                 assert reported.value.ok
                 assert any(c.get('action')=='report' and c.get('account')=='researcher40' for c in calls)
+                for _ in range(30):
+                    if any(v['account']=='researcher40' for v in login_events.values()): break
+                    page.wait_for_timeout(100)
+                assert len([v for v in login_events.values() if v['account']=='researcher40'])==1
                 page.goto(urljoin(base,'account.html'),wait_until='domcontentloaded')
                 assert page.locator('#presence-admin').is_hidden()
                 context.add_cookies([{'name':'cyberlaw_user','value':'researcher02','url':base,'sameSite':'Lax'}])
                 page.reload(wait_until='domcontentloaded')
                 page.locator('#presence-verify-form').wait_for()
                 assert page.locator('#presence-dashboard').is_hidden()
-                assert not any(c.get('action') in ('online','history','issue','verify') for c in calls), 'legacy cookie alone must not authorize administrator queries'
+                assert not any(c.get('action') in ('online','history','login_history','issue','verify') for c in calls), 'legacy cookie alone must not authorize administrator queries'
                 page.locator('#presence-verify-key').fill('b'*64)
                 page.locator('#presence-verify-form button').click()
                 page.wait_for_function("document.getElementById('presence-status').textContent.includes('不正确')")
@@ -284,14 +307,27 @@ def main():
                 assert 'researcher02' not in page.locator('#presence-history-rows').inner_text()
                 assert page.locator('#presence-history-rows .presence-record-source').count()==1
                 assert any(x.get('action')=='history' and x.get('days')==400 and x.get('account')=='researcher03' for x in calls)
-                assert all(set(x) <= {'action','account','days','page'} for x in calls)
+                page.wait_for_function("document.getElementById('login-history-status').textContent.includes('共 3 条')")
+                assert page.locator('#login-history-rows tr').count()==3
+                assert '密钥验证' in page.locator('#login-history-rows').inner_text()
+                assert '普通登录（浏览器上报）' in page.locator('#login-history-rows').inner_text()
+                assert '19:00:00' in page.locator('#login-history-rows').inner_text()
+                assert len(login_events)==2, 'page reload and admin verification must not create login records'
+                page.locator('#login-history-days').select_option('90')
+                page.wait_for_function("!document.getElementById('login-history-days').disabled")
+                page.locator('#login-history-account').select_option('researcher40')
+                page.wait_for_function("document.getElementById('login-history-status').textContent.includes('共 1 条')")
+                assert 'researcher40' in page.locator('#login-history-rows').inner_text()
+                assert 'researcher20' not in page.locator('#login-history-rows').inner_text()
+                assert any(x.get('action')=='login_history' and x.get('days')==90 and x.get('account')=='researcher40' for x in calls)
+                assert all(set(x) <= ({'action','account','source','event_id'} if x.get('action')=='login_record' else {'action','account','days','page'}) for x in calls)
                 assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 1')
                 page.locator('#presence-disconnect').click()
                 assert page.locator('#presence-dashboard').is_hidden()
                 assert page.evaluate("sessionStorage.getItem('technologyLawPresenceSessionV1') === null")
                 assert page.locator('#presence-history-rows tr').count()==0
-                context.unroute(presence_api, presence_stub)
-                results.append({'test':f'presence-admin-{width}','status':'passed','detail':'Original-password login automatically reports, only verified 02 can query history, reported source marked, no page paths, mobile layout; mock API.'})
+                assert page.locator('#login-history-rows tr').count()==0
+                results.append({'test':f'presence-admin-{width}','status':'passed','detail':'Original-password login automatically records and reports, refresh/admin verification do not create events, only verified 02 can query separate histories, filters/time/source and mobile layout; mock API.'})
                 context.close()
             browser.close()
     except Exception as error:
